@@ -1,0 +1,326 @@
+{
+  "generated_at_utc": "2026-12-29T11:24:09Z",
+  "build": {
+    "profile": "measurement",
+    "patches": 159,
+    "hotpath_patches": 15,
+    "sor_hotpath_bits": "1 UpdateItem, 2 ItemLateUpdate, 4 AgentLateUpdate, 8 UpdateAnim; default 15, 0 baseline",
+    "assembly_csharp_sha256": "13fc00eef07a2bd9c4752363bf99ad5ac0069e76a54a7c1014ae470c1bc61958",
+    "generated_at_utc": "2026-12-29T11:07:32Z"
+  },
+  "harness": {
+    "script": "scripts/bench_scene.py",
+    "command_example": "python3 scripts/bench_scene.py --name pair1-ref --out reports/opt-hotpath/pair1-ref.json --seconds 60 --settle 3 --hotpath 0",
+    "scene": "level 7 save, HOME isolated from samples/saves, gamescope headless 1280x800, scripted WASD+mouse inputs"
+  },
+  "process_pairs": [
+    {
+      "pair": 1,
+      "order": "ref->opt",
+      "ref": {
+        "frames": 27453,
+        "durationSeconds": 60.003,
+        "fpsAvg": 457.528,
+        "fps1Low": 149.265,
+        "frameMsAvg": 2.182,
+        "frameMsP99": 5.282,
+        "frameMsWorst": 14.515,
+        "gcAllocBytesPerFrame": 38.875,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "opt": {
+        "frames": 32065,
+        "durationSeconds": 60.003,
+        "fpsAvg": 534.388,
+        "fps1Low": 250.278,
+        "frameMsAvg": 1.868,
+        "frameMsP99": 3.258,
+        "frameMsWorst": 16.207,
+        "gcAllocBytesPerFrame": 40.594,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "delta_pct": {
+        "fpsAvg_pct": 16.8,
+        "fps1Low_pct": 67.7,
+        "frameMsAvg_pct": -14.4,
+        "frameMsP99_pct": -38.3
+      }
+    },
+    {
+      "pair": 2,
+      "order": "ref->opt",
+      "ref": {
+        "frames": 28337,
+        "durationSeconds": 60.003,
+        "fpsAvg": 472.257,
+        "fps1Low": 175.644,
+        "frameMsAvg": 2.113,
+        "frameMsP99": 4.743,
+        "frameMsWorst": 12.972,
+        "gcAllocBytesPerFrame": 21.733,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "opt": {
+        "frames": 31555,
+        "durationSeconds": 60.002,
+        "fpsAvg": 525.899,
+        "fps1Low": 239.425,
+        "frameMsAvg": 1.898,
+        "frameMsP99": 3.475,
+        "frameMsWorst": 14.468,
+        "gcAllocBytesPerFrame": 37.652,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "delta_pct": {
+        "fpsAvg_pct": 11.4,
+        "fps1Low_pct": 36.3,
+        "frameMsAvg_pct": -10.2,
+        "frameMsP99_pct": -26.7
+      }
+    },
+    {
+      "pair": 3,
+      "order": "ref->opt",
+      "ref": {
+        "frames": 19500,
+        "durationSeconds": 60.002,
+        "fpsAvg": 324.988,
+        "fps1Low": 111.425,
+        "frameMsAvg": 3.069,
+        "frameMsP99": 7.441,
+        "frameMsWorst": 15.094,
+        "gcAllocBytesPerFrame": 22.123,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "opt": {
+        "frames": 23983,
+        "durationSeconds": 60.004,
+        "fpsAvg": 399.689,
+        "fps1Low": 165.835,
+        "frameMsAvg": 2.497,
+        "frameMsP99": 4.941,
+        "frameMsWorst": 18.528,
+        "gcAllocBytesPerFrame": 81.749,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "delta_pct": {
+        "fpsAvg_pct": 23.0,
+        "fps1Low_pct": 48.8,
+        "frameMsAvg_pct": -18.6,
+        "frameMsP99_pct": -33.6
+      }
+    },
+    {
+      "pair": 4,
+      "order": "opt->ref",
+      "ref": {
+        "frames": 29673,
+        "durationSeconds": 60.003,
+        "fpsAvg": 494.523,
+        "fps1Low": 256.831,
+        "frameMsAvg": 2.019,
+        "frameMsP99": 3.28,
+        "frameMsWorst": 16.456,
+        "gcAllocBytesPerFrame": 31.166,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "opt": {
+        "frames": 29146,
+        "durationSeconds": 60.004,
+        "fpsAvg": 485.738,
+        "fps1Low": 222.995,
+        "frameMsAvg": 2.055,
+        "frameMsP99": 3.836,
+        "frameMsWorst": 7.785,
+        "gcAllocBytesPerFrame": 17.833,
+        "gcPauseCount": 0,
+        "gcPauseMsTotal": 0,
+        "sceneStable": true
+      },
+      "delta_pct": {
+        "fpsAvg_pct": -1.8,
+        "fps1Low_pct": -13.2,
+        "frameMsAvg_pct": 1.8,
+        "frameMsP99_pct": 17.0
+      }
+    }
+  ],
+  "medians": {
+    "ref": {
+      "fpsAvg": 464.893,
+      "fps1Low": 162.454,
+      "frameMsAvg": 2.147,
+      "frameMsP99": 5.013
+    },
+    "opt": {
+      "fpsAvg": 505.818,
+      "fps1Low": 231.21,
+      "frameMsAvg": 1.977,
+      "frameMsP99": 3.655
+    },
+    "fpsAvg_delta_median_pct": 8.8
+  },
+  "timings": {
+    "UpdateItems.UpdateItem": {
+      "ref_usPerCall": [
+        1.349,
+        1.324,
+        1.925,
+        1.21
+      ],
+      "opt_usPerCall": [
+        0.625,
+        0.64,
+        0.922,
+        0.688
+      ],
+      "median_ref_usPerCall": 1.337,
+      "median_opt_usPerCall": 0.664,
+      "paired_delta_pct": [
+        -53.7,
+        -51.7,
+        -52.1,
+        -43.1
+      ]
+    },
+    "LateUpdateAgents.AgentLateUpdate": {
+      "ref_usPerCall": [
+        1.828,
+        1.779,
+        2.59,
+        1.766
+      ],
+      "opt_usPerCall": [
+        1.461,
+        1.499,
+        2.003,
+        1.525
+      ],
+      "median_ref_usPerCall": 1.804,
+      "median_opt_usPerCall": 1.512,
+      "paired_delta_pct": [
+        -20.1,
+        -15.7,
+        -22.7,
+        -13.6
+      ]
+    },
+    "UpdateAgents.UpdateAnim": {
+      "ref_usPerCall": [
+        4.146,
+        3.972,
+        7.241,
+        3.237
+      ],
+      "opt_usPerCall": [
+        1.149,
+        1.421,
+        1.706,
+        2.402
+      ],
+      "median_ref_usPerCall": 4.059,
+      "median_opt_usPerCall": 1.563,
+      "paired_delta_pct": [
+        -72.3,
+        -64.2,
+        -76.4,
+        -25.8
+      ]
+    },
+    "LateUpdateItems.ItemLateUpdate": {
+      "ref_usPerCall": [
+        0.236,
+        0.242,
+        0.413,
+        0.262
+      ],
+      "opt_usPerCall": [
+        0.18,
+        0.165,
+        0.251,
+        0.185
+      ],
+      "median_ref_usPerCall": 0.252,
+      "median_opt_usPerCall": 0.182,
+      "paired_delta_pct": [
+        -23.7,
+        -31.8,
+        -39.2,
+        -29.4
+      ]
+    }
+  },
+  "alternate_run": {
+    "file": "alt1.json",
+    "block_seconds": 5,
+    "sequence": "0,15,15,0",
+    "total_blocks": 12,
+    "blocks_per_arm": {
+      "ref": 6,
+      "opt": 6
+    },
+    "block_fps": {
+      "ref": [
+        490.3,
+        460.0,
+        400.0,
+        527.4,
+        495.4,
+        262.1
+      ],
+      "opt": [
+        482.3,
+        489.3,
+        378.7,
+        466.7,
+        456.0,
+        278.0
+      ]
+    },
+    "block_fps_median_ref": 475.1,
+    "block_fps_mean_ref": 439.2,
+    "block_fps_median_opt": 461.3,
+    "block_fps_mean_opt": 425.2,
+    "weighted_timings": {
+      "UpdateItems.UpdateItem": {
+        "ref_weighted_usPerCall": 1.429,
+        "opt_weighted_usPerCall": 0.87,
+        "delta_pct": -39.1
+      },
+      "LateUpdateAgents.AgentLateUpdate": {
+        "ref_weighted_usPerCall": 1.788,
+        "opt_weighted_usPerCall": 1.803,
+        "delta_pct": 0.8
+      },
+      "UpdateAgents.UpdateAnim": {
+        "ref_weighted_usPerCall": 4.607,
+        "opt_weighted_usPerCall": 1.827,
+        "delta_pct": -60.3
+      },
+      "LateUpdateItems.ItemLateUpdate": {
+        "ref_weighted_usPerCall": 0.239,
+        "opt_weighted_usPerCall": 0.212,
+        "delta_pct": -11.3
+      }
+    }
+  },
+  "notes": [
+    "Machine shared (load average about 5-9 during runs); external load moves FPS by +/-10-20% between runs.",
+    "The 3 forward pairs show +11.4% to +23.0% FPS; the reversed-order pair (pair4) shows -1.8%: the end-to-end FPS delta is dominated by machine load, not a stable 15%+ gain.",
+    "Per-call timings and wrapped topTimings deltas are consistent across all runs; wrapped script time/frame is only ~0.14-0.19 ms of a ~2 ms frame, so the expected CPU-bound FPS gain is ~1-2%."
+  ]
+}

@@ -603,6 +603,12 @@ public class OfflinePerfProbe : MonoBehaviour
 	private bool windowStarted;
 	private bool finalizing;
 	private bool written;
+	private double altSeconds;
+	private int[] altSequence;
+	private int altBlockIndex;
+	private int altBlockStartFrame;
+	private double altBlockStartAt = -1.0;
+	private readonly List<string> altBlocks = new List<string>();
 	private ulong gcTotalStart;
 	private ulong gcTotalEnd;
 	private string gcCounterName = "unavailable";
@@ -651,6 +657,24 @@ public class OfflinePerfProbe : MonoBehaviour
 		gcFlags = new bool[MaxFrames];
 		gcCounterName = OfflinePerf.CounterName;
 		UnityEngine.Debug.Log("[PerfProbe] gc counter=" + gcCounterName);
+		double altParsed;
+		if (double.TryParse(Env("SOR_BENCH_ALT_SECONDS", ""), NumberStyles.Float, CultureInfo.InvariantCulture, out altParsed) && altParsed >= 1.0)
+		{
+			altSeconds = altParsed;
+			string seq = Env("SOR_BENCH_ALT_SEQUENCE", "0,15,15,0");
+			string[] parts = seq.Split(',');
+			List<int> parsedSeq = new List<int>();
+			for (int i = 0; i < parts.Length; i++)
+			{
+				int m;
+				if (int.TryParse(parts[i].Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out m))
+				{
+					parsedSeq.Add(m);
+				}
+			}
+			altSequence = parsedSeq.Count > 0 ? parsedSeq.ToArray() : new int[] { 0, 15, 15, 0 };
+			UnityEngine.Debug.Log("[PerfProbe] alt seconds=" + altSeconds.ToString(CultureInfo.InvariantCulture) + " sequence=" + seq);
+		}
 	}
 
 	private static double Now()
@@ -1124,6 +1148,16 @@ public class OfflinePerfProbe : MonoBehaviour
 		sb.Append("    \"start\": {\"curLevel\": ").Append(curLevelStart).Append(", \"agents\": ").Append(agentsCountStart).Append(", \"objectsUpdate\": ").Append(objectsUpdateCountStart).Append(", \"items\": ").Append(itemsCountStart).Append(", \"playerHealth\": ").Append(F(playerHealthStart)).Append(", \"playerHealthMax\": ").Append(F(playerHealthMaxStart)).Append(", \"playerX\": ").Append(F(playerXStart)).Append(", \"playerY\": ").Append(F(playerYStart)).Append(", \"skillLevel\": ").Append(skillLevelStart).Append(", \"skillPoints\": ").Append(skillPointsStart).Append("},\n");
 		sb.Append("    \"end\": {\"curLevel\": ").Append(curLevelEnd).Append(", \"agents\": ").Append(agentsEnd).Append(", \"objectsUpdate\": ").Append(objectsUpdateEnd).Append(", \"items\": ").Append(itemsEnd).Append(", \"playerHealth\": ").Append(F(endHealth)).Append(", \"playerHealthMax\": ").Append(F(endHealthMax)).Append(", \"playerX\": ").Append(F(endX)).Append(", \"playerY\": ").Append(F(endY)).Append(", \"skillLevel\": ").Append(skillLevelEnd).Append(", \"skillPoints\": ").Append(skillPointsEnd).Append("}\n");
 		sb.Append("  },\n");
+		if (altBlocks.Count > 0)
+		{
+			sb.Append("  \"alternateBlocks\": [\n");
+			for (int k = 0; k < altBlocks.Count; k++)
+			{
+				sb.Append(altBlocks[k]);
+				sb.Append(k + 1 < altBlocks.Count ? ",\n" : "\n");
+			}
+			sb.Append("  ],\n");
+		}
 		sb.Append("  \"topTimings\": [\n");
 		int limit = order.Count;
 		for (int k = 0; k < limit; k++)
@@ -1155,6 +1189,81 @@ public class OfflinePerfProbe : MonoBehaviour
 		{
 			UnityEngine.Debug.LogWarning("[PerfProbe] write failed: " + e.Message);
 		}
+	}
+
+	private static void ApplyHotPathMask(int mask)
+	{
+		OfflineOptions.SetHotPathMask(mask);
+		try
+		{
+			AgentHitbox[] boxes = UnityEngine.Object.FindObjectsOfType<AgentHitbox>();
+			MethodInfo reset = typeof(AgentHitbox).GetMethod("HotAnimResetCache", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+			if (reset != null)
+			{
+				for (int i = 0; i < boxes.Length; i++)
+				{
+					if (boxes[i] != null)
+					{
+						reset.Invoke(boxes[i], null);
+					}
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			UnityEngine.Debug.LogWarning("[PerfProbe] hotpath cache reset failed: " + e.Message);
+		}
+		UnityEngine.Debug.Log("[PerfProbe] HOTPATH mask=" + mask);
+	}
+
+	private void FinishAltBlock()
+	{
+		int start = altBlockStartFrame;
+		int n = Math.Max(0, frameCount - start);
+		double sum = 0.0;
+		double[] sorted = new double[n];
+		for (int i = 0; i < n; i++)
+		{
+			sorted[i] = frames[start + i];
+			sum += sorted[i];
+		}
+		Array.Sort(sorted);
+		double avg = n > 0 ? sum / n : 0.0;
+		double fpsAvgBlock = sum > 0.0 ? n * 1000.0 / sum : 0.0;
+		double p99 = n > 0 ? sorted[Math.Min(n - 1, (int)(n * 0.99))] : 0.0;
+		int slowCount = Math.Max(1, (int)Math.Ceiling(n * 0.01));
+		double slowSum = 0.0;
+		for (int i = Math.Max(0, n - slowCount); i < n; i++)
+		{
+			slowSum += sorted[i];
+		}
+		double fps1LowBlock = slowSum > 0.0 ? 1000.0 * slowCount / slowSum : 0.0;
+		double[] totalsB = OfflinePerf.GetTotalsCopy();
+		long[] callsB = OfflinePerf.GetCallsCopy();
+		int[] ids = new int[] { OfflinePerf.UpdateItem, OfflinePerf.AgentLateUpdate, OfflinePerf.UpdateAnim, OfflinePerf.ItemLate };
+		StringBuilder sb = new StringBuilder();
+		sb.Append("    {\"block\": ").Append(altBlockIndex)
+			.Append(", \"mask\": ").Append(OfflineOptions.HotPathMask)
+			.Append(", \"arm\": \"").Append(OfflineOptions.HotPathMask == 0 ? "ref" : "opt").Append("\"")
+			.Append(", \"frames\": ").Append(n)
+			.Append(", \"durationSeconds\": ").Append(F(sum / 1000.0))
+			.Append(", \"fpsAvg\": ").Append(F(fpsAvgBlock))
+			.Append(", \"fps1Low\": ").Append(F(fps1LowBlock))
+			.Append(", \"frameMsAvg\": ").Append(F(avg))
+			.Append(", \"frameMsP99\": ").Append(F(p99))
+			.Append(", \"timings\": [");
+		for (int k = 0; k < ids.Length; k++)
+		{
+			int id = ids[k];
+			if (k > 0)
+			{
+				sb.Append(", ");
+			}
+			sb.Append("{\"name\": \"").Append(JsonEscape(OfflinePerf.Names[id])).Append("\", \"ms\": ").Append(F(totalsB[id])).Append(", \"calls\": ").Append(callsB[id]).Append(", \"usPerCall\": ").Append(F(callsB[id] > 0 ? totalsB[id] * 1000.0 / callsB[id] : 0.0)).Append("}");
+		}
+		sb.Append("]}");
+		altBlocks.Add(sb.ToString());
+		UnityEngine.Debug.Log("[PerfProbe] ALT block=" + altBlockIndex + " mask=" + OfflineOptions.HotPathMask + " frames=" + n + " fpsAvg=" + F(fpsAvgBlock) + " fps1Low=" + F(fps1LowBlock) + " msAvg=" + F(avg));
 	}
 
 	private void Update()
@@ -1238,7 +1347,14 @@ public class OfflinePerfProbe : MonoBehaviour
 			lastWriteTs = Stopwatch.GetTimestamp();
 			windowStartTs = lastWriteTs;
 			OfflinePerf.Measuring = true;
-			UnityEngine.Debug.Log("[PerfProbe] START t=" + F(now) + " duration=" + durationSeconds.ToString(CultureInfo.InvariantCulture));
+			if (altSeconds > 0.0)
+			{
+				altBlockIndex = 0;
+				altBlockStartFrame = frameCount;
+				altBlockStartAt = now;
+				ApplyHotPathMask(altSequence[0]);
+			}
+			UnityEngine.Debug.Log("[PerfProbe] START t=" + F(now) + " duration=" + durationSeconds.ToString(CultureInfo.InvariantCulture) + (altSeconds > 0.0 ? " alt=" + altSeconds.ToString(CultureInfo.InvariantCulture) : ""));
 			return;
 		}
 		if (OfflinePerf.Measuring)
@@ -1275,8 +1391,21 @@ public class OfflinePerfProbe : MonoBehaviour
 				}
 				frameCount++;
 			}
+			if (altSeconds > 0.0 && now >= altBlockStartAt + altSeconds && now < windowStartAt + durationSeconds)
+			{
+				FinishAltBlock();
+				altBlockIndex++;
+				ApplyHotPathMask(altSequence[altBlockIndex % altSequence.Length]);
+				altBlockStartAt = now;
+				altBlockStartFrame = frameCount;
+				OfflinePerf.Reset();
+			}
 			if (now >= windowStartAt + durationSeconds)
 			{
+				if (altSeconds > 0.0)
+				{
+					FinishAltBlock();
+				}
 				OfflinePerf.Measuring = false;
 				gcTotalEnd = OfflinePerf.ReadGcTotalBytes();
 				finalizing = true;

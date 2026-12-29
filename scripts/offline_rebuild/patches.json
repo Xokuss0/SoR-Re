@@ -784,7 +784,8 @@
     "marker": "private Vector3 lastShadowPos;",
     "old": "\t}\n\n\tpublic void UpdateItem()\n\t{\n",
     "new": "\t}\n\n\tprivate Vector3 lastShadowPos;\n\tprivate bool shadowPosCached;\n\n\tpublic void UpdateItem()\n\t{\n",
-    "all": false
+    "all": false,
+    "allow_partial_new": true
   },
   {
     "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
@@ -792,7 +793,8 @@
     "marker": "if (itemImageTransform.rotation != Quaternion.identity)",
     "old": "\t\t\tcurTileDataLower = gc.tileInfo.GetTileData(new Vector3(curPosition.x, curPosition.y - 0.2f));\n\t\t}\n\t\titemImageTransform.rotation = Quaternion.identity;\n\t\tfloat magnitude = rb.velocity.magnitude;\n\t\tif (hasItemObject)\n",
     "new": "\t\t\tcurTileDataLower = gc.tileInfo.GetTileData(new Vector3(curPosition.x, curPosition.y - 0.2f));\n\t\t}\n\t\tif (itemImageTransform.rotation != Quaternion.identity)\n\t\t{\n\t\t\titemImageTransform.rotation = Quaternion.identity;\n\t\t}\n\t\tfloat magnitude = rb.velocity.magnitude;\n\t\tif (hasItemObject)\n",
-    "all": false
+    "all": false,
+    "allow_partial_new": true
   },
   {
     "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
@@ -808,7 +810,8 @@
     "marker": "Vector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);",
     "old": "\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, 0f);\n\t\t}\n\t\tshadowTr.rotation = Quaternion.Euler(0f, 0f, 0f);\n\t\tshadowTr.position = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t}\n\n",
     "new": "\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t}\n\t\telse if (spriteTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.identity;\n\t\t}\n\t\tif (shadowTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tshadowTr.rotation = Quaternion.identity;\n\t\t}\n\t\tVector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t\tif (!shadowPosCached || shadowTarget != lastShadowPos)\n\t\t{\n\t\t\tshadowTr.position = shadowTarget;\n\t\t\tlastShadowPos = shadowTarget;\n\t\t\tshadowPosCached = true;\n\t\t}\n\t}\n\n",
-    "all": false
+    "all": false,
+    "allow_partial_new": true
   },
   {
     "file": "Assets/Scripts/Assembly-CSharp/SoundHelper.cs",

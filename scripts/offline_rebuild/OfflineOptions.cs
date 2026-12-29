@@ -25,11 +25,21 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 
 	// Hot-path A/B mask (SOR_HOTPATH): 0 = baseline, unset = all optimizations on.
 	// Bits: 1 UpdateItem, 2 ItemLateUpdate, 4 AgentLateUpdate, 8 UpdateAnim.
-	public static readonly int HotPathMask = ReadHotPathMask();
-	public static readonly bool HotPathItems = (HotPathMask & 1) != 0;
-	public static readonly bool HotPathItemLate = (HotPathMask & 2) != 0;
-	public static readonly bool HotPathAgents = (HotPathMask & 4) != 0;
-	public static readonly bool HotPathAnim = (HotPathMask & 8) != 0;
+	// Mutable through SetHotPathMask so the measurement probe can alternate arms in one run.
+	public static int HotPathMask = ReadHotPathMask();
+	public static bool HotPathItems = (HotPathMask & 1) != 0;
+	public static bool HotPathItemLate = (HotPathMask & 2) != 0;
+	public static bool HotPathAgents = (HotPathMask & 4) != 0;
+	public static bool HotPathAnim = (HotPathMask & 8) != 0;
+
+	public static void SetHotPathMask(int mask)
+	{
+		HotPathMask = mask;
+		HotPathItems = (mask & 1) != 0;
+		HotPathItemLate = (mask & 2) != 0;
+		HotPathAgents = (mask & 4) != 0;
+		HotPathAnim = (mask & 8) != 0;
+	}
 
 	private static int ReadHotPathMask()
 	{

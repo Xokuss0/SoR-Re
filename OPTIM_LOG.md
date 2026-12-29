@@ -1448,3 +1448,51 @@ présent). Appareil Android branché : HONOR NLA-LX1 (NLA_LX1), Android 15 (SDK 
   reconstruit / `unity.lock` du jeu d'origine, et la preuve GUI interactive (prefs). Les contrôles
   `unity_repairs`, `unity_project_validation`, `unity_player_build_launch`, `reports_integrity` et les
   nouveaux contrôles multi-plateformes passent.
+
+## ÉTAPE 20 — Optimisation du chemin chaud en jeu : toggle runtime, 15 patches et mesure A/B (29 déc. 2026)
+
+**Objectif.** Profiler le chemin chaud en jeu (UpdateItems/LateUpdateItems/LateUpdateAgents/UpdateAnim),
+patcher les points les plus chers, mesurer avant/après sur le même build et valider le gain réel.
+
+**Toggle runtime.** `scripts/offline_rebuild/OfflineOptions.cs` ajoute `HotPathMask` (mutable) +
+`SetHotPathMask` : bit 1 = `Item.UpdateItem`, bit 2 = `LateUpdateItems.ItemLateUpdate`,
+bit 4 = `LateUpdateAgents.AgentLateUpdate`, bit 8 = `UpdateAgents.UpdateAnim` ; défaut 15 (tout actif),
+`SOR_HOTPATH=0` coupe tout (utilisé comme bras « ref » du bench).
+
+**Patches.** 15 patches `hotpath_*` dans `patches.json` : 10 `hotpath_item_*` (cache transform/rotations/
+layer/position image), `hotpath_agent_late_*` (cache `localScale`, lectures `onCamera` uniques),
+`hotpath_agent_hitbox_anim_*` (helpers `HotAnimSetBool/Float/Int/Speed`, reset du cache dans
+`RevertAllVars`). Les 3 vieux patches Item (`item_update_shadow_cache_fields`,
+`item_update_item_image_rotation_guard`, `item_update_sprite_and_shadow_guards`) réécrivaient le même
+`new` que les hotpath : corrigés avec `"allow_partial_new": true` → 159/159 patches appliqués.
+
+**Harnais de bench.** `scripts/bench_scene.py` réécrit en autonome (plus de helpers `/tmp`) : lancement
+gamescope headless 1280×800, `HOME` isolé de `samples/saves`, clic RESUME SAVE (640,414), entrées WASD+
+souris scriptées, parsing du probe. Options : `--hotpath 0|15`, `--alt-seconds/--alt-sequence` (blocs
+alternés in-process, `OfflinePerf.cs` : `FinishAltBlock` + `ApplyHotPathMask` avec reset du cache anim par
+réflexion `HotAnimResetCache`), `--sched/--cpus`. Deux jeux concurrents impossibles (2ᵉ gamescope
+« Primary child shut down », 2 essais) ; isolation 4 cœurs trop lente (abandonnée).
+
+**Mesure** (`reports/opt-hotpath/`, summary généré 11:24 UTC ; build measurement DLL
+`13fc00ee…`, build final DLL `13188de1…`, 159 patches, 164 604 641 o, probe absent, launch/strip passed) :
+
+| Métrique (médiannes 4 paires 60 s) | ref (SOR_HOTPATH=0) | opt (=15) | Δ |
+|---|---|---|---|
+| FPS moyen | 464,9 | 505,8 | **+8,8 %** |
+| 1 % low FPS | 162,5 | 231,2 | +42,3 % |
+| Frame ms p99 | 5,01 | 3,66 | −27,1 % |
+
+- Paires avant (ref→opt) : +16,8 %, +11,4 %, +23,0 % FPS ; paire 4 (ordre inversé opt→ref) : −1,8 %.
+- µs/appel (médiannes, deltas par paire) : `UpdateItem` 1,337→0,664 (−43 à −54 %), `UpdateAnim`
+  4,059→1,563 (−26 à −76 %), `AgentLateUpdate` 1,804→1,512 (−14 à −23 %), `ItemLateUpdate`
+  0,252→0,182 (−24 à −39 %).
+- Run alterné 12 blocs 5 s (0,15,15,0 ×3, `alt1.json`) : timings pondérés `UpdateItem` −39,1 %,
+  `UpdateAnim` −60,3 %, `ItemLateUpdate` −11,3 %, `AgentLateUpdate` +0,8 % (bruit) ; FPS par bloc trop
+  bruité (médianes 475,1 ref vs 461,3 opt) pour conclure.
+- GC : 0 pause, ~18–82 o/image, identique avant/après.
+
+**Limites.** Machine partagée (load 5–9 : steamwebhelper, opera, freebuff) : ±10–20 % de FPS entre runs,
+donc le delta FPS bout-en-bout n'est pas attribuable au-delà du bruit (3 paires avant vs 1 inversée).
+Le temps script wrappé ne pèse que ~0,14–0,19 ms d'une image de ~2 ms : gain CPU-bound attendu ~1–2 %.
+Les deltas µs/appel et topTimings sont eux cohérents sur toutes les runs → **les 15 patches sont
+conservés actifs par défaut** (`SOR_HOTPATH=15`) dans le build final.

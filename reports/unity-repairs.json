@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-29T01:52:31Z",
+  "generated_at_utc": "2026-12-29T11:24:35Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
-  "build_profile": "measurement",
+  "build_profile": "final",
   "project_settings": {
     "default_files_expected": [
       "AudioManager.asset",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-29T01:52:30Z",
+    "generated_at_utc": "2026-12-29T11:24:34Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1528,10 +1528,16 @@
   "offline_rebuild": {
     "source_dir": "scripts/offline_rebuild",
     "patches_file": "scripts/offline_rebuild/patches.json",
-    "build_profile": "measurement",
-    "file_count": 10,
-    "stale_measurement_files_removed": [],
-    "stale_profile_files_removed": [],
+    "build_profile": "final",
+    "file_count": 9,
+    "stale_measurement_files_removed": [
+      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
+      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
+    ],
+    "stale_profile_files_removed": [
+      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
+      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
+    ],
     "patch_count": 159,
     "streaming_assets": [
       {
@@ -1569,10 +1575,10 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOptions.cs",
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
-        "status": "applied",
-        "changed_this_run": true,
-        "bytes": 24326,
-        "sha256": "c623df3822a710bb161ff8dcfa12d6a6fe057da168b8eba0fd7c09f6d2d5b6bd",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 24585,
+        "sha256": "9091c849a0c479ba7b1da9c7770aa1ba63855a2a84013736a8f65e445166278c",
         "guid": "99c94611cd25c8001c6f747480e837cd"
       },
       {
@@ -1613,11 +1619,11 @@
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Updater.cs",
-        "template": "scripts/offline_rebuild/measurement/Updater.cs",
+        "template": "scripts/offline_rebuild/Updater.cs",
         "status": "applied",
         "changed_this_run": true,
-        "bytes": 23347,
-        "sha256": "44abf32d758d7615c3d050118a82e34077b9b033d99574c90dbcb3e7c54b0cff"
+        "bytes": 17404,
+        "sha256": "813e484d8646c064bd229aaa8852a79987b7d69e3d7cb468871bb43ee51db53c"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MeleeColliders.cs",
@@ -1626,15 +1632,6 @@
         "changed_this_run": false,
         "bytes": 47107,
         "sha256": "ecacb12d8ed7df670fd588f5cf6f9dd02c83d0cd92becba68699b9a924763b42"
-      },
-      {
-        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
-        "template": "scripts/offline_rebuild/measurement/OfflinePerf.cs",
-        "status": "applied",
-        "changed_this_run": true,
-        "bytes": 40275,
-        "sha256": "5cccba5d430b5c4602f954041da39886f7e28494ed79fd17d34801179ab12738",
-        "guid": "251a20c89533d665627d7d675f105eaa"
       }
     ],
     "patches": [
@@ -2505,92 +2502,92 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_fields",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_layer_read",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_image_rotation",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_specialdamage_guard",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_layer_ground_check",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_layer_ground_set",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_layer_wreckage_set",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_layer_airborne",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_tail_nextframe",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
         "patch": "hotpath_item_lateupdate_image_pos",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
         "patch": "hotpath_agent_late_fields",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
         "patch": "hotpath_agent_late_oncamera",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
         "patch": "hotpath_agent_hitbox_anim_fields",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
         "patch": "hotpath_agent_hitbox_anim_updateanim",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
         "patch": "hotpath_agent_hitbox_anim_reset",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       }
     ],
     "persistent_data_path_redirect": {
