@@ -94,6 +94,10 @@ noise, so **the 15 patches are kept active by default** (`SOR_HOTPATH=15`) in th
 
 ![Level 7 gameplay during the final run](../reports/perf-runs/opt-2026-12-28-final-level7.png)
 ![Display options page](../reports/perf-runs/opt-2026-12-28-final-options-display.png)
+![GC allocation diagnostics and fix](../reports/perf-runs/fix-alloc-1.png)
+
+The third screenshot shows the allocation-diagnostic run that led to the GC fixes; the benchmark
+sessions recorded 0 GC pauses and ~18–82 bytes allocated per frame in both arms.
 
 ## References
 

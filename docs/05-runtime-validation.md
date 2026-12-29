@@ -31,9 +31,12 @@ code actually executes, not just compiles.
 every agent archetype, long sessions, platform-specific paths). The remaining gaps feed the verification
 tasks in [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md).
 
+![Interactive open proof](images/unity-interactive-open.png)
+
 ![Interactive open proof — console](images/unity-interactive-open-console.png)
 
-The screenshot shows the harness console during an interactive open proof. Like the other images in
+The screenshots show an interactive Editor open of the staged project and the harness console
+during the same proof. Like the other images in
 `docs/images/`, it is a copy of a gitignored `logs/` capture kept so GitHub renders it
 (see [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md)).
 

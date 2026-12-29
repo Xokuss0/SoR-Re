@@ -21,6 +21,10 @@ modified; every run uses workspace copies and isolated save directories.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to
   the rendered main menu with 0 exceptions, loads saves, and runs a scripted
   headless benchmark harness.
+- **F1 in-game menu and optional AI behaviours** (`sor.ai.*`, classic AI by default):
+  cautious curiosity, let-others-pass, gang alerts on witness, greetings, ambient
+  lines, neighbour chatter, civilian small wants — see
+  [docs/10-ai-features-and-f1-menu.md](docs/10-ai-features-and-f1-menu.md).
 - **Hot-path optimization** with a runtime toggle (`SOR_HOTPATH`, 15 patches):
   A/B measured on the same build — per-call `UpdateItem` −52 %, `UpdateAnim`
   −61…−76 %; median FPS 464.9 → 505.8 (+8.8 %, within shared-machine noise, see
@@ -35,7 +39,8 @@ modified; every run uses workspace copies and isolated save directories.
 
 The detailed documentation lives in [`docs/`](docs/) — start with
 [the overview](docs/00-overview.md). Raw evidence stays in [`analysis/`](analysis/),
-[`reports/`](reports/) and [`OPTIM_LOG.md`](OPTIM_LOG.md).
+[`reports/`](reports/) and [`OPTIM_LOG.md`](OPTIM_LOG.md) (the optimization journal,
+referenced in the table below).
 
 | Doc | Contents |
 |---|---|
@@ -48,7 +53,9 @@ The detailed documentation lives in [`docs/`](docs/) — start with
 | [06 · Hot-path optimization](docs/06-hotpath-optimization.md) | Profiling, `SOR_HOTPATH` toggle, A/B benchmark protocol and numbers |
 | [07 · Build size and audio](docs/07-build-size-and-audio.md) | ADPCM→Vorbis conversion, Mono strip, 176 → 164.6 MB |
 | [08 · Multi-platform ports](docs/08-multiplatform-ports.md) | Windows, Android on-device test, retired macOS/iOS |
-| [09 · Verification and reproducibility](docs/09-verification-and-reproducibility.md) | `verify.py` suite, hash manifests, reproduction commands |
+| [09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md) | `verify.py` suite, hash manifests, reproduction commands |
+| [10 · AI features and F1 menu](docs/10-ai-features-and-f1-menu.md) | F1 in-game menu and the optional `sor.ai.*` NPC behaviours |
+| [OPTIM_LOG.md](OPTIM_LOG.md) | The optimization journal: every step, fix and measured number (ÉTAPES 0–20) |
 
 ## Repository layout
 

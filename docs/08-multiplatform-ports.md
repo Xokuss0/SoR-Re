@@ -28,6 +28,8 @@ Build tested on a real device (HONOR NLA-LX1):
 | FPS measurement | Not done (release build exposes no Unity logs) |
 
 ![Android main menu at 1600x720](../reports/multiplatform/android-main-menu.png)
+![Android graphics settings at 1600x720](../reports/multiplatform/android-settings-graphics-1600x720.png)
+![Android main menu after settings](../reports/multiplatform/android-main-menu-after-settings.png)
 ![Android character select, 32 characters](../reports/multiplatform/android-character-select-32.png)
 
 Pending: APK rebuild with the audio-optimized `.meta` files (current APK 177.4 MB), a virtual joystick

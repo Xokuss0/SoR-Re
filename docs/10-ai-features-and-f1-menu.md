@@ -1,0 +1,61 @@
+# AI Features and the F1 In-Game Menu
+
+The offline build adds an in-game menu and a set of optional NPC behaviours, all implemented as
+offline patches and proved in `reports/offline-rebuild-proof.json` (steps `aiOptionsStep1` …
+`aiErrandsStep7`). Everything is off by default: the game ships with classic AI
+(`sor.ai.classic = 1`) until you turn a feature on.
+
+![F1 menu — Display page](../reports/perf-runs/opt-2026-12-28-final-options-display.png)
+
+## The F1 menu (3 pages)
+
+- **Display** — untouched vanilla display settings, plus the mobile 60 FPS profile
+  (see [`08-multiplatform-ports.md`](08-multiplatform-ports.md)).
+- **AI** — one toggle per optional behaviour (keys `sor.ai.*`), plus a "classic AI" switch.
+- **Ambiance** — the ambient-line settings.
+
+Settings apply live (no restart), and the feature texts live in an external `repliques.txt`
+file (40 lines, 16 categories) so they can be edited without recompiling.
+
+## Optional NPC behaviours
+
+| Toggle | Behaviour | Key facts |
+|---|---|---|
+| `sor.ai.curiosite` | Cautious curiosity | On a noise, the NPC stops at 6 u, looks at the source, and only moves closer with line of sight or at ≤ 2.5 u; otherwise a short alert, then back to its goal |
+| `sor.ai.temoignage` | Gang alert on witness | A crime no longer turns the whole gang hostile; direct witnesses become hostile and alert nearby allies (sight 9 u / hearing 6 u) via `SetRel Hateful` + `SetRelHate 5` + `TattleOnAgent`, with no chain propagation (2 s cooldown per witness) |
+| `sor.ai.laisserpasser` | Let others pass | A moving NPC stops 0.8–1.1 u in front of the player instead of walking through them; v4 fixed the v3 detection bug and dropped the deadly-push patch |
+| `sor.ai.salutations` | Greetings | Speech bubble driven by the social link between agents |
+| `sor.ai.ambiance` | Ambient lines | Contextual one-liners; never in combat, one bubble per NPC, 4 s minimum global gap |
+| `sor.ai.chatter` | Neighbour chatter | Two idle non-player NPCs within 3 u exchange an opening line and a reply (+1.2 s); first exchange ≥ 8 s after load, 8–18 s delay per pair |
+| `sor.ai.errands` | Civilian small wants | An idle civilian rarely leaves to do a vanilla errand (`UseToilet`, `UseATM`, `GetDrink`, `GetSupplies`, `GetDrugs`) at a real target 2.5–10 u away, exactly like vanilla |
+
+All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is drawn on screen.
+
+![F1 menu — mobile profile](../reports/perf-runs/opt-2026-12-28-final-options-mobile.png)
+
+## How it is built and proved
+
+- The behaviours are offline source patches (the `offline` patch set in
+  `scripts/offline_rebuild/patches.json`) plus the `OfflineAI.cs` component; the F1 menu lives in
+  `OfflineOptions.cs`. See [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) for
+  the patch system.
+- Each step has a runtime proof in `reports/offline-rebuild-proof.json` with its date, scope and
+  decision record — for example `aiCuriositeStep2` (2026-12-20) and `aiTemoignageStep4`
+  (2026-12-23). The BepInEx harness used for these observations is described in
+  [`05-runtime-validation.md`](05-runtime-validation.md).
+
+## Known gaps
+
+Open observations, tracked as tasks: the "noise in view" curiosity proof still needs a real
+window (the level-10 scene had a solid steel wall), the Friendly/Loyal greeting branches need
+cloned aligned NPCs, some ambiance categories were never observed in game, and the gang-member
+out-of-sight case is not yet proved. The `OfflineAI.cs` file also needs a split into modules and
+its duplicated labels factorized.
+
+## References
+
+- [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — the patch system that installs these features.
+- [`05-runtime-validation.md`](05-runtime-validation.md) — the observation harness.
+- [`08-multiplatform-ports.md`](08-multiplatform-ports.md) — the mobile profile behind the F1 Display page.
+- [`../reports/offline-rebuild-proof.json`](../reports/offline-rebuild-proof.json) — per-step proofs and decisions.
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — the journal entries for the AI steps.

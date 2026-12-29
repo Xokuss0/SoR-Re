@@ -61,6 +61,7 @@ The full optimization history and every measured number are in [`OPTIM_LOG.md`](
 | [07-build-size-and-audio.md](07-build-size-and-audio.md) | Build size reduction: audio conversion and Mono strip |
 | [08-multiplatform-ports.md](08-multiplatform-ports.md) | Windows and Android ports, retired macOS/iOS |
 | [09-verification-and-reproducibility.md](09-verification-and-reproducibility.md) | Verification suite, hash manifests, reproduction commands |
+| [10-ai-features-and-f1-menu.md](10-ai-features-and-f1-menu.md) | F1 in-game menu and the optional `sor.ai.*` NPC behaviours |
 
 ## References
 
