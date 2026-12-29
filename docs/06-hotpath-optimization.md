@@ -1,0 +1,107 @@
+# Hot-Path Optimization
+
+This document describes the in-game hot-path optimization work: profiling, a runtime toggle, 15 patches,
+a standalone benchmark harness and the A/B measurements. Journal entry: [`../OPTIM_LOG.md`](../OPTIM_LOG.md)
+(ÉTAPE 20). Raw numbers: `reports/opt-hotpath/`.
+
+## 1. Profiling
+
+The measurement probe (`scripts/offline_rebuild/measurement/OfflinePerf.cs`) wraps the four hottest
+script entry points and reports per-call timings and topTimings over 60-second runs:
+
+- `Item.UpdateItem` — top cost, ~702 ms over a 60 s run.
+- `Item.ItemLateUpdate`, `Agent.AgentLateUpdate`, `AgentHitbox.UpdateAnim`.
+
+The wrapped script time is ≈0.14–0.19 ms of a ~2 ms frame, so the expected CPU-bound gain is ~1–2%;
+the point of the work was to reduce per-call cost and frame-time tail, not to chase headline FPS.
+
+## 2. Runtime toggle
+
+`scripts/offline_rebuild/OfflineOptions.cs` exposes `HotPathMask` (mutable) and `SetHotPathMask`:
+
+| Bit | Patched path |
+|---|---|
+| 1 | `Item.UpdateItem` |
+| 2 | `ItemLateUpdate.ItemLateUpdate` |
+| 4 | `LateUpdateAgents.AgentLateUpdate` |
+| 8 | `UpdateAgents.UpdateAnim` |
+
+Default mask is 15 (all active); `SOR_HOTPATH=0` disables everything — this is the reference arm of the
+benchmark.
+
+## 3. Patches
+
+15 `hotpath_*` patches in `scripts/offline_rebuild/patches.json`:
+
+- 10 `hotpath_item_*` — cached transform/rotation/layer/image-position reads inside `Item.UpdateItem`.
+- `hotpath_agent_late_*` — cached `localScale`, single `onCamera` reads in `AgentLateUpdate`.
+- `hotpath_agent_hitbox_anim_*` — `HotAnimSetBool/Float/Int/Speed` helpers that only write when the value
+  changes; the cache is reset in `RevertAllVars` so state changes still propagate.
+
+Three older Item patches (`item_update_shadow_cache_fields`, `item_update_item_image_rotation_guard`,
+`item_update_sprite_and_shadow_guards`) rewrote the same `new` expression as the hot-path patches; they
+were fixed with `"allow_partial_new": true` so all apply (159/159).
+
+## 4. Benchmark harness
+
+`scripts/bench_scene.py` is standalone (no `/tmp` helpers):
+
+- gamescope headless 1280×800, isolated `HOME` (from `samples/saves`), scripted WASD + mouse inputs,
+  level 7 save, probe parsing.
+- A/B protocol: `--hotpath 0|15` pairs of 60-second runs, plus an alternating run
+  (`--alt-seconds 5 --alt-sequence 0,15,15,0`) that switches arms in-process via `OfflinePerf`.
+- The alternating run **needs the reflection cache reset (`HotAnimResetCache`) on arm switch** — without
+  it the opt arm silently degrades to ref behaviour.
+- Constraints found: a second concurrent gamescope instance fails ("Primary child shut down"), and
+  4-core CPU isolation is too slow to be usable — both were abandoned.
+
+## 5. Measurements
+
+Source: `reports/opt-hotpath/summary.json` (generated 2026-12-29T11:24:09Z). Measurement build DLL
+SHA256 `13fc00ee…`; final build DLL SHA256 `13188de1…`, 164,604,641 bytes, probe symbols absent,
+launch and strip checks passed.
+
+Medians over the 4 forward 60 s pairs:
+
+| Metric | ref (`SOR_HOTPATH=0`) | opt (=15) | Δ |
+|---|---|---|---|
+| Average FPS | 464.9 | 505.8 | +8.8% |
+| 1% low FPS | 162.5 | 231.2 | +42.3% |
+| p99 frame time | 5.01 ms | 3.66 ms | −27.1% |
+
+Forward pairs: +16.8%, +11.4%, +23.0% FPS; the reversed-order pair shows −1.8%, so the end-to-end FPS
+delta is **not attributable beyond machine noise** (shared machine, load average 5–9, ±10–20% FPS
+run-to-run).
+
+Per-call medians (µs/call, deltas per pair):
+
+| Call | ref | opt | Δ |
+|---|---|---|---|
+| `UpdateItem` | 1.337 | 0.664 | −52% (−43…−54%) |
+| `UpdateAnim` | 4.059 | 1.563 | −61% (−26…−76%) |
+| `AgentLateUpdate` | 1.804 | 1.512 | −14…−23% |
+| `ItemLateUpdate` | 0.252 | 0.182 | −24…−39% |
+
+The alternating run (12 blocks of 5 s, sequence 0,15,15,0 ×3, `reports/opt-hotpath/alt1.json`) confirms
+the timing deltas (`UpdateItem` −39.1%, `UpdateAnim` −60.3%, `ItemLateUpdate` −11.3%,
+`AgentLateUpdate` +0.8% ≈ noise) but its per-block FPS is too noisy to conclude (medians 475.1 ref vs
+461.3 opt). GC: 0 pauses, ~18–82 bytes/frame, identical in both arms.
+
+## 6. Decision
+
+Per-call and timing deltas are consistent across all runs while end-to-end FPS is dominated by machine
+noise, so **the 15 patches are kept active by default** (`SOR_HOTPATH=15`) in the final build.
+
+![Level 7 gameplay during the final run](../reports/perf-runs/opt-2026-12-28-final-level7.png)
+![Display options page](../reports/perf-runs/opt-2026-12-28-final-options-display.png)
+
+## References
+
+- [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — how patches are applied.
+- [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the final build the patches ship in.
+- [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — how to re-run checks.
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — ÉTAPE 20 (full protocol and limits).
+- [`../scripts/bench_scene.py`](../scripts/bench_scene.py),
+  [`../scripts/offline_rebuild/OfflineOptions.cs`](../scripts/offline_rebuild/OfflineOptions.cs),
+  [`../scripts/offline_rebuild/measurement/OfflinePerf.cs`](../scripts/offline_rebuild/measurement/OfflinePerf.cs)
+- [`../reports/opt-hotpath/`](../reports/opt-hotpath/) — all pair and alternating-run JSON files.
