@@ -6,6 +6,8 @@ offline, self-contained game. The original game installation and live saves are 
 modified; every run uses workspace copies and isolated save directories.
 
 ![Linux main menu](docs/images/unity-linux-main-menu.png)
+![F1 AI menu](docs/images/f1-ai-menu.png)
+![Character select](docs/images/character-select.png)
 
 ## What it does
 
@@ -33,7 +35,7 @@ modified; every run uses workspace copies and isolated save directories.
   device: boot, menu, saves; touch gameplay controls not yet built). macOS/iOS
   targets are retired.
 
-![Optimized level 7 run](reports/perf-runs/opt-2026-12-28-final-level7.png)
+![Optimized level 7 run](docs/images/gameplay-chatter.png)
 
 ## Documentation
 
@@ -76,7 +78,7 @@ Heavy generated or third-party data stay local and are rebuilt from the installe
 game (see `.gitignore`); the repository tracks scripts, patches, documentation,
 reports and proof screenshots.
 
-![Android main menu](reports/multiplatform/android-main-menu.png)
+![Android main menu](docs/images/unity-interactive-open.png)
 
 ## Quick start
 
