@@ -1,0 +1,461 @@
+{
+  "session": "gang-off",
+  "mode": "off",
+  "shots": {
+    "sonar": {
+      "file": "gang-off-01-sonar.png",
+      "bytes": 558644,
+      "sha256": "ce0b4bc0aaf7646fa1baf1e76fe5d3ee7ce1bd6e536599979588ff090b550003"
+    },
+    "near": {
+      "file": "gang-off-02-near.png",
+      "bytes": 573989,
+      "sha256": "c7890794335ef32c516172637f50dd19eceaf8ed348336e38d63dceaf069105f"
+    },
+    "hit0": {
+      "file": "gang-off-03-hit0.png",
+      "bytes": 596993,
+      "sha256": "fe8d61b96e93f8c06cc4197cca0ce316ec125f7c5d66c2a9db71c2c328f4e15f"
+    },
+    "hit1": {
+      "file": "gang-off-03-hit1.png",
+      "bytes": 650797,
+      "sha256": "dc315069dc1943498bb09bae6f00f68e4f6bd6339c051c91703a520bd25b2f7c"
+    },
+    "hit2": {
+      "file": "gang-off-03-hit2.png",
+      "bytes": 680854,
+      "sha256": "0645c04c0c1fa1a38b9c6195c7053a3c5b9e025f8ce3029e4ac343d81f07dcd0"
+    },
+    "hit3": {
+      "file": "gang-off-03-hit3.png",
+      "bytes": 481159,
+      "sha256": "7153b63ae31693052248d10296a170099bfbfe95977b03a77d55de6cd7edd8dd"
+    }
+  },
+  "loadAtStart": [
+    4.47900390625,
+    7.2578125,
+    6.7890625
+  ],
+  "savePatchOffset": 6527,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "posStart": [
+    44.27,
+    6.73
+  ],
+  "posStreet": [
+    50.35,
+    15.26
+  ],
+  "sonar": [
+    {
+      "i": 0,
+      "pos": [
+        49.72,
+        15.25
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 1,
+      "pos": [
+        48.83,
+        17.01
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 2,
+      "pos": [
+        48.95,
+        18.29
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 3,
+      "pos": [
+        48.87,
+        19.66
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 4,
+      "pos": [
+        50.93,
+        21.76
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 5,
+      "pos": [
+        50.03,
+        25.93
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 6,
+      "pos": [
+        48.4,
+        27.59
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 7,
+      "pos": [
+        47.46,
+        28.96
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 8,
+      "pos": [
+        46.58,
+        30.53
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 9,
+      "pos": [
+        46.42,
+        32.92
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 10,
+      "pos": [
+        45.6,
+        34.79
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 11,
+      "pos": [
+        44.78,
+        36.61
+      ],
+      "mafia": {
+        "-431284": [
+          43.5,
+          38.2
+        ],
+        "-432728": [
+          43.5,
+          38.87
+        ],
+        "-434172": [
+          43.5,
+          39.77
+        ],
+        "-429840": [
+          43.5,
+          40.56
+        ]
+      }
+    }
+  ],
+  "mafiaPositions": {
+    "-431284": [
+      43.5,
+      38.2
+    ],
+    "-432728": [
+      43.5,
+      38.87
+    ],
+    "-434172": [
+      43.5,
+      39.77
+    ],
+    "-429840": [
+      43.5,
+      40.56
+    ]
+  },
+  "target": [
+    43.5,
+    40.56
+  ],
+  "approach": [
+    {
+      "k": "w",
+      "from": [
+        44.78,
+        36.61
+      ],
+      "to": [
+        44.62,
+        37.42
+      ],
+      "moved": 0.970000000000006
+    },
+    {
+      "k": "w",
+      "from": [
+        44.62,
+        37.42
+      ],
+      "to": [
+        44.66,
+        38.15
+      ],
+      "moved": 0.769999999999996
+    },
+    {
+      "k": "w",
+      "from": [
+        44.66,
+        38.15
+      ],
+      "to": [
+        44.78,
+        39.17
+      ],
+      "moved": 1.1400000000000077
+    },
+    {
+      "k": "w",
+      "from": [
+        44.78,
+        39.17
+      ],
+      "to": [
+        44.65,
+        39.98
+      ],
+      "moved": 0.9399999999999977
+    },
+    {
+      "k": "a",
+      "from": [
+        44.65,
+        39.98
+      ],
+      "to": [
+        43.99,
+        40.24
+      ],
+      "moved": 0.9200000000000017
+    }
+  ],
+  "posNear": [
+    43.99,
+    40.24
+  ],
+  "hateBefore": [],
+  "hatedBefore": [],
+  "hits": [
+    {
+      "i": 0,
+      "temo": 0,
+      "hate": 6,
+      "hurt": 7,
+      "react": 9
+    },
+    {
+      "i": 1,
+      "temo": 0,
+      "hate": 1,
+      "hurt": 0,
+      "react": 10
+    },
+    {
+      "i": 2,
+      "temo": 0,
+      "hate": 0,
+      "hurt": 0,
+      "react": 8
+    },
+    {
+      "i": 3,
+      "temo": 0,
+      "hate": 2,
+      "hurt": 0,
+      "react": 8
+    }
+  ],
+  "hateAfter": [
+    "ADDRELHATE: Mafia (1807) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1789) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: Mafia (1801) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1775) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1803) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1805) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: DrugDealer (1120) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Ghost (1867) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1783) (Agent) - Playerr (Agent)"
+  ],
+  "hatedAfter": [
+    "Mafia (1807)",
+    "Cop (1789)",
+    "Mafia (1801)",
+    "Cop (1775)",
+    "Mafia (1803)",
+    "Mafia (1805)",
+    "DrugDealer (1120)",
+    "Ghost (1867)",
+    "Cop (1783)"
+  ],
+  "newHate": [
+    "ADDRELHATE: Mafia (1807) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1789) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: Mafia (1801) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1775) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1803) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1805) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: DrugDealer (1120) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Ghost (1867) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1783) (Agent) - Playerr (Agent)"
+  ],
+  "temoignageLines": [],
+  "temoignageWitness": [],
+  "temoignageMembers": [],
+  "temoignageAlerts": [],
+  "temoignageSkips": [],
+  "gangAlerts": [],
+  "hurtFriendLines": [
+    "HurtFriendCheck2: Cop (1789) (Agent) - Cop (1775) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1803) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)",
+    "HurtFriendCheck2: Mafia (1805) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)"
+  ],
+  "hurtAgents": [
+    "Cop (1775) (Agent)",
+    "Mafia (1803) (Agent)",
+    "Mafia (1805) (Agent)",
+    "Mafia (1807) (Agent)"
+  ],
+  "neutralMembers": [],
+  "outOfRangeMembers": [],
+  "exception_count": 0,
+  "player_dead": false,
+  "checks": {
+    "boot_temoignage_0": true,
+    "mafia_sonar_found": true,
+    "zero_exceptions": true,
+    "no_temoignage_trace_off": true,
+    "vanilla_hurtfriend_lines": true,
+    "vanilla_gang_reacts": true,
+    "hostile_after_mafia_ge_4": true
+  },
+  "summary": {
+    "mode": "off",
+    "boot": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+    "savePatchOffset": 6527,
+    "mafiaPositions": {
+      "-431284": [
+        43.5,
+        38.2
+      ],
+      "-432728": [
+        43.5,
+        38.87
+      ],
+      "-434172": [
+        43.5,
+        39.77
+      ],
+      "-429840": [
+        43.5,
+        40.56
+      ]
+    },
+    "target": [
+      43.5,
+      40.56
+    ],
+    "posNear": [
+      43.99,
+      40.24
+    ],
+    "hits": [
+      {
+        "i": 0,
+        "temo": 0,
+        "hate": 6,
+        "hurt": 7,
+        "react": 9
+      },
+      {
+        "i": 1,
+        "temo": 0,
+        "hate": 1,
+        "hurt": 0,
+        "react": 10
+      },
+      {
+        "i": 2,
+        "temo": 0,
+        "hate": 0,
+        "hurt": 0,
+        "react": 8
+      },
+      {
+        "i": 3,
+        "temo": 0,
+        "hate": 2,
+        "hurt": 0,
+        "react": 8
+      }
+    ],
+    "hatedBefore": [],
+    "hatedAfter": [
+      "Mafia (1807)",
+      "Cop (1789)",
+      "Mafia (1801)",
+      "Cop (1775)",
+      "Mafia (1803)",
+      "Mafia (1805)",
+      "DrugDealer (1120)",
+      "Ghost (1867)",
+      "Cop (1783)"
+    ],
+    "hostileCount": {
+      "before": 0,
+      "after": 9,
+      "mafiaAfter": 4,
+      "copAfter": 3
+    },
+    "gangAlerts": [],
+    "hurtFriendLines": [
+      "HurtFriendCheck2: Cop (1789) (Agent) - Cop (1775) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1803) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)",
+      "HurtFriendCheck2: Mafia (1805) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)"
+    ],
+    "hurtAgents": [
+      "Cop (1775) (Agent)",
+      "Mafia (1803) (Agent)",
+      "Mafia (1805) (Agent)",
+      "Mafia (1807) (Agent)"
+    ],
+    "neutralMembers": [],
+    "outOfRangeMembers": [],
+    "checks": {
+      "boot_temoignage_0": true,
+      "mafia_sonar_found": true,
+      "zero_exceptions": true,
+      "no_temoignage_trace_off": true,
+      "vanilla_hurtfriend_lines": true,
+      "vanilla_gang_reacts": true,
+      "hostile_after_mafia_ge_4": true
+    }
+  },
+  "log": "/tmp/replay14/s4/gang-off.game.log",
+  "log_sha256": "b60f42a907b31241d370d35cae4e636d93d3590611eb403fbc216b2e4e8a63fc"
+}

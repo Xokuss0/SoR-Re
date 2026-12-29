@@ -1,0 +1,1258 @@
+{
+  "session": "errands-on-follow",
+  "mode": "on",
+  "level": 10,
+  "seed": 123456789,
+  "theme": null,
+  "build": "cam",
+  "waitSeconds": 170.0,
+  "kinds": [
+    "start",
+    "move",
+    "use",
+    "done",
+    "idle",
+    "home"
+  ],
+  "maxShots": 40,
+  "camAgent": "Hobo",
+  "camHome": "15.36,26.88",
+  "cutOnReturn": false,
+  "shots": [
+    {
+      "n": 1,
+      "kind": "post",
+      "path": "/tmp/errands17/proof/errands-on-follow-01-post.png",
+      "line": ""
+    },
+    {
+      "n": 2,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-follow-02-start.png",
+      "line": "[OfflineErrands] start t=36.347 sinceLoad=36.35 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.36,26.88 targetPos=16.20,24.32 d=2.69 count=0 starts=1 uses=0 aborts=0"
+    },
+    {
+      "n": 3,
+      "kind": "move",
+      "path": "/tmp/errands17/proof/errands-on-follow-03-move.png",
+      "line": "[OfflineErrands] move t=37.352 sinceLoad=37.35 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.61,24.34 targetPos=16.20,24.32 d=0.59 count=0 starts=1 uses=0 aborts=0"
+    },
+    {
+      "n": 4,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-follow-04-use.png",
+      "line": "[OfflineErrands] use t=37.488 sinceLoad=37.49 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.69,24.27 targetPos=16.20,24.32 d=0.51 count=0 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 5,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-follow-05-done.png",
+      "line": "[OfflineErrands] done t=39.572 sinceLoad=39.57 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.73,24.24 targetPos=16.20,24.32 d=0.48 count=1 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 6,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-follow-06-idle.png",
+      "line": "[OfflineErrands] idle t=39.802 sinceLoad=39.80 agent=Hobo#-154512 pos=15.54,24.42 home=15.36,26.88 dHome=2.47 count=1"
+    },
+    {
+      "n": 7,
+      "kind": "home",
+      "path": "/tmp/errands17/proof/errands-on-follow-07-home.png",
+      "line": "[OfflineErrands] home t=40.670 sinceLoad=40.67 agent=Hobo#-154512 pos=15.35,26.92 home=15.36,26.88 dHome=0.04 pathing=0 count=1"
+    },
+    {
+      "n": 8,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-follow-08-start.png",
+      "line": "[OfflineErrands] start t=66.229 sinceLoad=66.23 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.36,32.00 targetPos=16.20,29.44 d=2.69 count=1 starts=2 uses=1 aborts=0"
+    },
+    {
+      "n": 9,
+      "kind": "move",
+      "path": "/tmp/errands17/proof/errands-on-follow-09-move.png",
+      "line": "[OfflineErrands] move t=67.229 sinceLoad=67.23 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.76,29.26 targetPos=16.20,29.44 d=0.47 count=1 starts=2 uses=1 aborts=0"
+    },
+    {
+      "n": 10,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-follow-10-use.png",
+      "line": "[OfflineErrands] use t=67.317 sinceLoad=67.32 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.87,29.15 targetPos=16.20,29.44 d=0.44 count=1 starts=2 uses=2 aborts=0"
+    },
+    {
+      "n": 11,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-follow-11-done.png",
+      "line": "[OfflineErrands] done t=69.359 sinceLoad=69.36 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.96,29.05 targetPos=16.20,29.44 d=0.45 count=2 starts=2 uses=2 aborts=0"
+    },
+    {
+      "n": 12,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-follow-12-idle.png",
+      "line": "[OfflineErrands] idle t=69.701 sinceLoad=69.70 agent=OfficeDrone#-188260 pos=15.52,29.51 home=15.36,32.00 dHome=2.49 count=2"
+    },
+    {
+      "n": 13,
+      "kind": "home",
+      "path": "/tmp/errands17/proof/errands-on-follow-13-home.png",
+      "line": "[OfflineErrands] home t=70.458 sinceLoad=70.46 agent=OfficeDrone#-188260 pos=15.14,31.87 home=15.36,32.00 dHome=0.25 pathing=0 count=2"
+    },
+    {
+      "n": 14,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-follow-14-start.png",
+      "line": "[OfflineErrands] start t=98.021 sinceLoad=98.02 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=33.92,68.48 targetPos=33.72,63.44 d=5.04 count=2 starts=3 uses=2 aborts=0"
+    },
+    {
+      "n": 15,
+      "kind": "move",
+      "path": "/tmp/errands17/proof/errands-on-follow-15-move.png",
+      "line": "[OfflineErrands] move t=99.022 sinceLoad=99.02 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=33.90,64.93 targetPos=33.72,63.44 d=1.50 count=2 starts=3 uses=2 aborts=0"
+    },
+    {
+      "n": 16,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-follow-16-use.png",
+      "line": "[OfflineErrands] use t=99.440 sinceLoad=99.44 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=34.13,63.86 targetPos=33.72,63.44 d=0.59 count=2 starts=3 uses=3 aborts=0"
+    },
+    {
+      "n": 17,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-follow-17-done.png",
+      "line": "[OfflineErrands] done t=101.464 sinceLoad=101.46 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=34.15,63.81 targetPos=33.72,63.44 d=0.57 count=3 starts=3 uses=3 aborts=0"
+    },
+    {
+      "n": 18,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-follow-18-idle.png",
+      "line": "[OfflineErrands] idle t=102.441 sinceLoad=102.44 agent=GangbangerB#-192352 pos=33.90,65.99 home=33.92,68.48 dHome=2.49 count=3"
+    },
+    {
+      "n": 19,
+      "kind": "home",
+      "path": "/tmp/errands17/proof/errands-on-follow-19-home.png",
+      "line": "[OfflineErrands] home t=103.097 sinceLoad=103.10 agent=GangbangerB#-192352 pos=33.91,68.46 home=33.92,68.48 dHome=0.02 pathing=0 count=3"
+    },
+    {
+      "n": 20,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-follow-20-start.png",
+      "line": "[OfflineErrands] start t=148.695 sinceLoad=148.70 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.44,26.98 targetPos=16.20,29.44 d=2.57 count=3 starts=4 uses=3 aborts=0"
+    },
+    {
+      "n": 21,
+      "kind": "move",
+      "path": "/tmp/errands17/proof/errands-on-follow-21-move.png",
+      "line": "[OfflineErrands] move t=149.697 sinceLoad=149.70 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.78,29.19 targetPos=16.20,29.44 d=0.49 count=3 starts=4 uses=3 aborts=0"
+    },
+    {
+      "n": 22,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-follow-22-use.png",
+      "line": "[OfflineErrands] use t=149.820 sinceLoad=149.82 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.96,29.11 targetPos=16.20,29.44 d=0.41 count=3 starts=4 uses=4 aborts=0"
+    },
+    {
+      "n": 23,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-follow-23-done.png",
+      "line": "[OfflineErrands] done t=151.880 sinceLoad=151.88 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=16.02,29.06 targetPos=16.20,29.44 d=0.43 count=4 starts=4 uses=4 aborts=0"
+    },
+    {
+      "n": 24,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-follow-24-idle.png",
+      "line": "[OfflineErrands] idle t=151.988 sinceLoad=151.99 agent=Hobo#-154512 pos=16.02,29.06 home=15.36,26.88 dHome=2.27 count=4"
+    },
+    {
+      "n": 25,
+      "kind": "home",
+      "path": "/tmp/errands17/proof/errands-on-follow-25-home.png",
+      "line": "[OfflineErrands] home t=152.962 sinceLoad=152.96 agent=Hobo#-154512 pos=15.30,27.12 home=15.36,26.88 dHome=0.24 pathing=0 count=4"
+    }
+  ],
+  "loadAtStart": [
+    13.23388671875,
+    10.5859375,
+    7.056640625
+  ],
+  "savePatchOffset": 6527,
+  "saveSeedOffset": 5875,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "5ba51802e91629c94f32490583017b0379f84e5e11ec8d82d613470871cecc76",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "e021bf294ecaaf67638a710e3048b3c4bf07084620dc81c05bc5feef3d0e562e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "81f2b5faee1c799f709be72aa1bd84f64169bce9a4d00f194475a646717f3055",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "ffaf8846cba970d0be7dddbe37de4aa92198d6d65b8e861116d977316e5315ac",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "1a68c2304eadfbeeaaa4e4ba5a6ca733a2faf2741a9745b3fd21ccb0969d8933",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "98122ab5b5cb210b17abbe7e60cf5f76f324b38b88a3ce381cfe881823775549",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": null,
+  "errandLines": [
+    "[OfflineErrands] start t=36.347 sinceLoad=36.35 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.36,26.88 targetPos=16.20,24.32 d=2.69 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=37.352 sinceLoad=37.35 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.61,24.34 targetPos=16.20,24.32 d=0.59 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] use t=37.488 sinceLoad=37.49 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.69,24.27 targetPos=16.20,24.32 d=0.51 count=0 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] done t=39.572 sinceLoad=39.57 agent=Hobo#-154512 job=UseToilet target=Toilet#-169348 pos=15.73,24.24 targetPos=16.20,24.32 d=0.48 count=1 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] idle t=39.802 sinceLoad=39.80 agent=Hobo#-154512 pos=15.54,24.42 home=15.36,26.88 dHome=2.47 count=1",
+    "[OfflineErrands] home t=40.670 sinceLoad=40.67 agent=Hobo#-154512 pos=15.35,26.92 home=15.36,26.88 dHome=0.04 pathing=0 count=1",
+    "[OfflineErrands] start t=66.229 sinceLoad=66.23 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.36,32.00 targetPos=16.20,29.44 d=2.69 count=1 starts=2 uses=1 aborts=0",
+    "[OfflineErrands] move t=67.229 sinceLoad=67.23 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.76,29.26 targetPos=16.20,29.44 d=0.47 count=1 starts=2 uses=1 aborts=0",
+    "[OfflineErrands] use t=67.317 sinceLoad=67.32 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.87,29.15 targetPos=16.20,29.44 d=0.44 count=1 starts=2 uses=2 aborts=0",
+    "[OfflineErrands] done t=69.359 sinceLoad=69.36 agent=OfficeDrone#-188260 job=UseToilet target=Toilet#-188178 pos=15.96,29.05 targetPos=16.20,29.44 d=0.45 count=2 starts=2 uses=2 aborts=0",
+    "[OfflineErrands] idle t=69.701 sinceLoad=69.70 agent=OfficeDrone#-188260 pos=15.52,29.51 home=15.36,32.00 dHome=2.49 count=2",
+    "[OfflineErrands] home t=70.458 sinceLoad=70.46 agent=OfficeDrone#-188260 pos=15.14,31.87 home=15.36,32.00 dHome=0.25 pathing=0 count=2",
+    "[OfflineErrands] start t=98.021 sinceLoad=98.02 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=33.92,68.48 targetPos=33.72,63.44 d=5.04 count=2 starts=3 uses=2 aborts=0",
+    "[OfflineErrands] move t=99.022 sinceLoad=99.02 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=33.90,64.93 targetPos=33.72,63.44 d=1.50 count=2 starts=3 uses=2 aborts=0",
+    "[OfflineErrands] use t=99.440 sinceLoad=99.44 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=34.13,63.86 targetPos=33.72,63.44 d=0.59 count=2 starts=3 uses=3 aborts=0",
+    "[OfflineErrands] done t=101.464 sinceLoad=101.46 agent=GangbangerB#-192352 job=UseATM target=AmmoDispenser#-189840 pos=34.15,63.81 targetPos=33.72,63.44 d=0.57 count=3 starts=3 uses=3 aborts=0",
+    "[OfflineErrands] idle t=102.441 sinceLoad=102.44 agent=GangbangerB#-192352 pos=33.90,65.99 home=33.92,68.48 dHome=2.49 count=3",
+    "[OfflineErrands] home t=103.097 sinceLoad=103.10 agent=GangbangerB#-192352 pos=33.91,68.46 home=33.92,68.48 dHome=0.02 pathing=0 count=3",
+    "[OfflineErrands] skip t=121.133 agent=Hobo#-211996 reason=no_target bestJob=UseToilet bestDist=0.84",
+    "[OfflineErrands] start t=148.695 sinceLoad=148.70 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.44,26.98 targetPos=16.20,29.44 d=2.57 count=3 starts=4 uses=3 aborts=0",
+    "[OfflineErrands] move t=149.697 sinceLoad=149.70 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.78,29.19 targetPos=16.20,29.44 d=0.49 count=3 starts=4 uses=3 aborts=0",
+    "[OfflineErrands] use t=149.820 sinceLoad=149.82 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=15.96,29.11 targetPos=16.20,29.44 d=0.41 count=3 starts=4 uses=4 aborts=0",
+    "[OfflineErrands] done t=151.880 sinceLoad=151.88 agent=Hobo#-154512 job=UseToilet target=Toilet#-188178 pos=16.02,29.06 targetPos=16.20,29.44 d=0.43 count=4 starts=4 uses=4 aborts=0",
+    "[OfflineErrands] idle t=151.988 sinceLoad=151.99 agent=Hobo#-154512 pos=16.02,29.06 home=15.36,26.88 dHome=2.27 count=4",
+    "[OfflineErrands] home t=152.962 sinceLoad=152.96 agent=Hobo#-154512 pos=15.30,27.12 home=15.36,26.88 dHome=0.24 pathing=0 count=4"
+  ],
+  "events": [
+    {
+      "kind": "start",
+      "t": 36.347,
+      "sinceLoad": 36.35,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "pos": "15.36,26.88",
+      "targetPos": "16.20,24.32",
+      "d": 2.69,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 15.36,
+      "pos_y": 26.88,
+      "targetPos_x": 16.2,
+      "targetPos_y": 24.32
+    },
+    {
+      "kind": "move",
+      "t": 37.352,
+      "sinceLoad": 37.35,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "pos": "15.61,24.34",
+      "targetPos": "16.20,24.32",
+      "d": 0.59,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 15.61,
+      "pos_y": 24.34,
+      "targetPos_x": 16.2,
+      "targetPos_y": 24.32
+    },
+    {
+      "kind": "use",
+      "t": 37.488,
+      "sinceLoad": 37.49,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "pos": "15.69,24.27",
+      "targetPos": "16.20,24.32",
+      "d": 0.51,
+      "count": 0,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 15.69,
+      "pos_y": 24.27,
+      "targetPos_x": 16.2,
+      "targetPos_y": 24.32
+    },
+    {
+      "kind": "done",
+      "t": 39.572,
+      "sinceLoad": 39.57,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "pos": "15.73,24.24",
+      "targetPos": "16.20,24.32",
+      "d": 0.48,
+      "count": 1,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 15.73,
+      "pos_y": 24.24,
+      "targetPos_x": 16.2,
+      "targetPos_y": 24.32
+    },
+    {
+      "kind": "idle",
+      "t": 39.802,
+      "sinceLoad": 39.8,
+      "agent": "Hobo#-154512",
+      "pos": "15.54,24.42",
+      "count": 1,
+      "home": "15.36,26.88",
+      "dHome": 2.47,
+      "pos_x": 15.54,
+      "pos_y": 24.42,
+      "home_x": 15.36,
+      "home_y": 26.88
+    },
+    {
+      "kind": "home",
+      "t": 40.67,
+      "sinceLoad": 40.67,
+      "agent": "Hobo#-154512",
+      "pos": "15.35,26.92",
+      "count": 1,
+      "home": "15.36,26.88",
+      "dHome": 0.04,
+      "pathing": 0,
+      "pos_x": 15.35,
+      "pos_y": 26.92,
+      "home_x": 15.36,
+      "home_y": 26.88
+    },
+    {
+      "kind": "start",
+      "t": 66.229,
+      "sinceLoad": 66.23,
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.36,32.00",
+      "targetPos": "16.20,29.44",
+      "d": 2.69,
+      "count": 1,
+      "starts": 2,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 15.36,
+      "pos_y": 32.0,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "move",
+      "t": 67.229,
+      "sinceLoad": 67.23,
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.76,29.26",
+      "targetPos": "16.20,29.44",
+      "d": 0.47,
+      "count": 1,
+      "starts": 2,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 15.76,
+      "pos_y": 29.26,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "use",
+      "t": 67.317,
+      "sinceLoad": 67.32,
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.87,29.15",
+      "targetPos": "16.20,29.44",
+      "d": 0.44,
+      "count": 1,
+      "starts": 2,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 15.87,
+      "pos_y": 29.15,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "done",
+      "t": 69.359,
+      "sinceLoad": 69.36,
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.96,29.05",
+      "targetPos": "16.20,29.44",
+      "d": 0.45,
+      "count": 2,
+      "starts": 2,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 15.96,
+      "pos_y": 29.05,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "idle",
+      "t": 69.701,
+      "sinceLoad": 69.7,
+      "agent": "OfficeDrone#-188260",
+      "pos": "15.52,29.51",
+      "count": 2,
+      "home": "15.36,32.00",
+      "dHome": 2.49,
+      "pos_x": 15.52,
+      "pos_y": 29.51,
+      "home_x": 15.36,
+      "home_y": 32.0
+    },
+    {
+      "kind": "home",
+      "t": 70.458,
+      "sinceLoad": 70.46,
+      "agent": "OfficeDrone#-188260",
+      "pos": "15.14,31.87",
+      "count": 2,
+      "home": "15.36,32.00",
+      "dHome": 0.25,
+      "pathing": 0,
+      "pos_x": 15.14,
+      "pos_y": 31.87,
+      "home_x": 15.36,
+      "home_y": 32.0
+    },
+    {
+      "kind": "start",
+      "t": 98.021,
+      "sinceLoad": 98.02,
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "pos": "33.92,68.48",
+      "targetPos": "33.72,63.44",
+      "d": 5.04,
+      "count": 2,
+      "starts": 3,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 33.92,
+      "pos_y": 68.48,
+      "targetPos_x": 33.72,
+      "targetPos_y": 63.44
+    },
+    {
+      "kind": "move",
+      "t": 99.022,
+      "sinceLoad": 99.02,
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "pos": "33.90,64.93",
+      "targetPos": "33.72,63.44",
+      "d": 1.5,
+      "count": 2,
+      "starts": 3,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 33.9,
+      "pos_y": 64.93,
+      "targetPos_x": 33.72,
+      "targetPos_y": 63.44
+    },
+    {
+      "kind": "use",
+      "t": 99.44,
+      "sinceLoad": 99.44,
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "pos": "34.13,63.86",
+      "targetPos": "33.72,63.44",
+      "d": 0.59,
+      "count": 2,
+      "starts": 3,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 34.13,
+      "pos_y": 63.86,
+      "targetPos_x": 33.72,
+      "targetPos_y": 63.44
+    },
+    {
+      "kind": "done",
+      "t": 101.464,
+      "sinceLoad": 101.46,
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "pos": "34.15,63.81",
+      "targetPos": "33.72,63.44",
+      "d": 0.57,
+      "count": 3,
+      "starts": 3,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 34.15,
+      "pos_y": 63.81,
+      "targetPos_x": 33.72,
+      "targetPos_y": 63.44
+    },
+    {
+      "kind": "idle",
+      "t": 102.441,
+      "sinceLoad": 102.44,
+      "agent": "GangbangerB#-192352",
+      "pos": "33.90,65.99",
+      "count": 3,
+      "home": "33.92,68.48",
+      "dHome": 2.49,
+      "pos_x": 33.9,
+      "pos_y": 65.99,
+      "home_x": 33.92,
+      "home_y": 68.48
+    },
+    {
+      "kind": "home",
+      "t": 103.097,
+      "sinceLoad": 103.1,
+      "agent": "GangbangerB#-192352",
+      "pos": "33.91,68.46",
+      "count": 3,
+      "home": "33.92,68.48",
+      "dHome": 0.02,
+      "pathing": 0,
+      "pos_x": 33.91,
+      "pos_y": 68.46,
+      "home_x": 33.92,
+      "home_y": 68.48
+    },
+    {
+      "reason": "no_target bestJob=UseToilet bestDist=0.84",
+      "kind": "skip",
+      "t": 121.133,
+      "agent": "Hobo#-211996"
+    },
+    {
+      "kind": "start",
+      "t": 148.695,
+      "sinceLoad": 148.7,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.44,26.98",
+      "targetPos": "16.20,29.44",
+      "d": 2.57,
+      "count": 3,
+      "starts": 4,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 15.44,
+      "pos_y": 26.98,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "move",
+      "t": 149.697,
+      "sinceLoad": 149.7,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.78,29.19",
+      "targetPos": "16.20,29.44",
+      "d": 0.49,
+      "count": 3,
+      "starts": 4,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 15.78,
+      "pos_y": 29.19,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "use",
+      "t": 149.82,
+      "sinceLoad": 149.82,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "15.96,29.11",
+      "targetPos": "16.20,29.44",
+      "d": 0.41,
+      "count": 3,
+      "starts": 4,
+      "uses": 4,
+      "aborts": 0,
+      "pos_x": 15.96,
+      "pos_y": 29.11,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "done",
+      "t": 151.88,
+      "sinceLoad": 151.88,
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "pos": "16.02,29.06",
+      "targetPos": "16.20,29.44",
+      "d": 0.43,
+      "count": 4,
+      "starts": 4,
+      "uses": 4,
+      "aborts": 0,
+      "pos_x": 16.02,
+      "pos_y": 29.06,
+      "targetPos_x": 16.2,
+      "targetPos_y": 29.44
+    },
+    {
+      "kind": "idle",
+      "t": 151.988,
+      "sinceLoad": 151.99,
+      "agent": "Hobo#-154512",
+      "pos": "16.02,29.06",
+      "count": 4,
+      "home": "15.36,26.88",
+      "dHome": 2.27,
+      "pos_x": 16.02,
+      "pos_y": 29.06,
+      "home_x": 15.36,
+      "home_y": 26.88
+    },
+    {
+      "kind": "home",
+      "t": 152.962,
+      "sinceLoad": 152.96,
+      "agent": "Hobo#-154512",
+      "pos": "15.30,27.12",
+      "count": 4,
+      "home": "15.36,26.88",
+      "dHome": 0.24,
+      "pathing": 0,
+      "pos_x": 15.3,
+      "pos_y": 27.12,
+      "home_x": 15.36,
+      "home_y": 26.88
+    }
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "5ba51802e91629c94f32490583017b0379f84e5e11ec8d82d613470871cecc76",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "e021bf294ecaaf67638a710e3048b3c4bf07084620dc81c05bc5feef3d0e562e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "81f2b5faee1c799f709be72aa1bd84f64169bce9a4d00f194475a646717f3055",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "ffaf8846cba970d0be7dddbe37de4aa92198d6d65b8e861116d977316e5315ac",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "1a68c2304eadfbeeaaa4e4ba5a6ca733a2faf2741a9745b3fd21ccb0969d8933",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "98122ab5b5cb210b17abbe7e60cf5f76f324b38b88a3ce381cfe881823775549",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "theme_line": "Set Level Theme: 3",
+  "level_line": "LEVEL NUM: 10 - 10 (Endless)",
+  "counts": {
+    "starts": 4,
+    "uses": 4,
+    "done": 4,
+    "aborts": 0,
+    "idle": 4,
+    "home": 4,
+    "returnTimeouts": 0,
+    "returnCuts": 0,
+    "skips": 1,
+    "moves": 4,
+    "lastCount": 3
+  },
+  "overlaps": [],
+  "strayEvents": 0,
+  "episodes": [
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "startT": 36.347,
+      "startD": 2.69,
+      "startPos": [
+        15.36,
+        26.88
+      ],
+      "targetPos": [
+        16.2,
+        24.32
+      ],
+      "useT": 37.488,
+      "useD": 0.51,
+      "usePos": [
+        15.69,
+        24.27
+      ],
+      "doneT": 39.572,
+      "doneD": 0.48,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 37.352,
+          "d": 0.59,
+          "pos": [
+            15.61,
+            24.34
+          ]
+        }
+      ],
+      "moved": 2.631,
+      "dDrop": 2.18,
+      "idleT": 39.802,
+      "idleDHome": 2.47,
+      "homeT": 40.67,
+      "homeDHome": 0.04,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "startT": 66.229,
+      "startD": 2.69,
+      "startPos": [
+        15.36,
+        32.0
+      ],
+      "targetPos": [
+        16.2,
+        29.44
+      ],
+      "useT": 67.317,
+      "useD": 0.44,
+      "usePos": [
+        15.87,
+        29.15
+      ],
+      "doneT": 69.359,
+      "doneD": 0.45,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 67.229,
+          "d": 0.47,
+          "pos": [
+            15.76,
+            29.26
+          ]
+        }
+      ],
+      "moved": 2.895,
+      "dDrop": 2.25,
+      "idleT": 69.701,
+      "idleDHome": 2.49,
+      "homeT": 70.458,
+      "homeDHome": 0.25,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "startT": 98.021,
+      "startD": 5.04,
+      "startPos": [
+        33.92,
+        68.48
+      ],
+      "targetPos": [
+        33.72,
+        63.44
+      ],
+      "useT": 99.44,
+      "useD": 0.59,
+      "usePos": [
+        34.13,
+        63.86
+      ],
+      "doneT": 101.464,
+      "doneD": 0.57,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 99.022,
+          "d": 1.5,
+          "pos": [
+            33.9,
+            64.93
+          ]
+        }
+      ],
+      "moved": 4.625,
+      "dDrop": 4.45,
+      "idleT": 102.441,
+      "idleDHome": 2.49,
+      "homeT": 103.097,
+      "homeDHome": 0.02,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "startT": 148.695,
+      "startD": 2.57,
+      "startPos": [
+        15.44,
+        26.98
+      ],
+      "targetPos": [
+        16.2,
+        29.44
+      ],
+      "useT": 149.82,
+      "useD": 0.41,
+      "usePos": [
+        15.96,
+        29.11
+      ],
+      "doneT": 151.88,
+      "doneD": 0.43,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 149.697,
+          "d": 0.49,
+          "pos": [
+            15.78,
+            29.19
+          ]
+        }
+      ],
+      "moved": 2.193,
+      "dDrop": 2.16,
+      "idleT": 151.988,
+      "idleDHome": 2.27,
+      "homeT": 152.962,
+      "homeDHome": 0.24,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "completedEpisodes": 4,
+  "globalGaps": [
+    29.882,
+    31.792,
+    50.674
+  ],
+  "agentGaps": {
+    "Hobo#-154512": [
+      112.348
+    ]
+  },
+  "jobs": [
+    "UseATM",
+    "UseToilet"
+  ],
+  "targets": [
+    "AmmoDispenser#-189840",
+    "Toilet#-169348",
+    "Toilet#-188178"
+  ],
+  "agents": [
+    "GangbangerB#-192352",
+    "Hobo#-154512",
+    "OfficeDrone#-188260"
+  ],
+  "branches": {
+    "UseToilet_Toilet": true,
+    "UseATM_ATMMachine": false,
+    "UseATM_PawnShopMachine": false,
+    "UseATM_AmmoDispenser": true,
+    "UseATM_CloneMachine": false,
+    "UseATM_SlotMachine": false,
+    "UseATM_CapsuleMachine": false,
+    "UseATM_LoadoutMachine": false,
+    "UseATM_AugmentationBooth": false,
+    "GetDrink_Bartender": false,
+    "GetSupplies_Shopkeeper": false,
+    "GetDrugs_DrugDealer": false
+  },
+  "abortReasons": [],
+  "badJobs": [],
+  "badTargets": [],
+  "badRadius": [],
+  "useChecks": [
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "startD": 2.69,
+      "useD": 0.51,
+      "moved": 2.631,
+      "dDrop": 2.18,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    },
+    {
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "startD": 2.69,
+      "useD": 0.44,
+      "moved": 2.895,
+      "dDrop": 2.25,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    },
+    {
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "startD": 5.04,
+      "useD": 0.59,
+      "moved": 4.625,
+      "dDrop": 4.45,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    },
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "startD": 2.57,
+      "useD": 0.41,
+      "moved": 2.193,
+      "dDrop": 2.16,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    }
+  ],
+  "returnCuts": [],
+  "idleReturns": [
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-169348",
+      "startT": 36.347,
+      "startD": 2.69,
+      "startPos": [
+        15.36,
+        26.88
+      ],
+      "targetPos": [
+        16.2,
+        24.32
+      ],
+      "useT": 37.488,
+      "useD": 0.51,
+      "usePos": [
+        15.69,
+        24.27
+      ],
+      "doneT": 39.572,
+      "doneD": 0.48,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 37.352,
+          "d": 0.59,
+          "pos": [
+            15.61,
+            24.34
+          ]
+        }
+      ],
+      "moved": 2.631,
+      "dDrop": 2.18,
+      "idleT": 39.802,
+      "idleDHome": 2.47,
+      "homeT": 40.67,
+      "homeDHome": 0.04,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "startT": 66.229,
+      "startD": 2.69,
+      "startPos": [
+        15.36,
+        32.0
+      ],
+      "targetPos": [
+        16.2,
+        29.44
+      ],
+      "useT": 67.317,
+      "useD": 0.44,
+      "usePos": [
+        15.87,
+        29.15
+      ],
+      "doneT": 69.359,
+      "doneD": 0.45,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 67.229,
+          "d": 0.47,
+          "pos": [
+            15.76,
+            29.26
+          ]
+        }
+      ],
+      "moved": 2.895,
+      "dDrop": 2.25,
+      "idleT": 69.701,
+      "idleDHome": 2.49,
+      "homeT": 70.458,
+      "homeDHome": 0.25,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "target": "AmmoDispenser#-189840",
+      "startT": 98.021,
+      "startD": 5.04,
+      "startPos": [
+        33.92,
+        68.48
+      ],
+      "targetPos": [
+        33.72,
+        63.44
+      ],
+      "useT": 99.44,
+      "useD": 0.59,
+      "usePos": [
+        34.13,
+        63.86
+      ],
+      "doneT": 101.464,
+      "doneD": 0.57,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 99.022,
+          "d": 1.5,
+          "pos": [
+            33.9,
+            64.93
+          ]
+        }
+      ],
+      "moved": 4.625,
+      "dDrop": 4.45,
+      "idleT": 102.441,
+      "idleDHome": 2.49,
+      "homeT": 103.097,
+      "homeDHome": 0.02,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "target": "Toilet#-188178",
+      "startT": 148.695,
+      "startD": 2.57,
+      "startPos": [
+        15.44,
+        26.98
+      ],
+      "targetPos": [
+        16.2,
+        29.44
+      ],
+      "useT": 149.82,
+      "useD": 0.41,
+      "usePos": [
+        15.96,
+        29.11
+      ],
+      "doneT": 151.88,
+      "doneD": 0.43,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 149.697,
+          "d": 0.49,
+          "pos": [
+            15.78,
+            29.19
+          ]
+        }
+      ],
+      "moved": 2.193,
+      "dDrop": 2.16,
+      "idleT": 151.988,
+      "idleDHome": 2.27,
+      "homeT": 152.962,
+      "homeDHome": 0.24,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "homeReturns": [
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "doneT": 39.572,
+      "idleT": 39.802,
+      "homeT": 40.67,
+      "homeDHome": 0.04,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "OfficeDrone#-188260",
+      "job": "UseToilet",
+      "doneT": 69.359,
+      "idleT": 69.701,
+      "homeT": 70.458,
+      "homeDHome": 0.25,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-192352",
+      "job": "UseATM",
+      "doneT": 101.464,
+      "idleT": 102.441,
+      "homeT": 103.097,
+      "homeDHome": 0.02,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Hobo#-154512",
+      "job": "UseToilet",
+      "doneT": 151.88,
+      "idleT": 151.988,
+      "homeT": 152.962,
+      "homeDHome": 0.24,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "checks": {
+    "level_loaded_10": true,
+    "boot_errands_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "player_alive": true,
+    "errand_started": true,
+    "errand_used": true,
+    "errand_done": true,
+    "course_count_ge_1": true,
+    "vanilla_jobs_only": true,
+    "vanilla_targets_only": true,
+    "start_distance_in_radius": true,
+    "single_errand_at_a_time": true,
+    "no_stray_events": true,
+    "use_near_target": true,
+    "civilian_moved_to_target": true,
+    "use_then_business_then_done": true,
+    "returned_to_idle": true,
+    "returned_home_before_sleep": true,
+    "no_return_timeout": true,
+    "global_gap_ge_18s": true,
+    "same_agent_cooldown_ge_70s": true,
+    "screenshots_start_use_done": true,
+    "cam_boot": true,
+    "cam_follow": true,
+    "cam_errors_0": true,
+    "screenshot_post": true
+  },
+  "log": "/tmp/errands17/proof/errands-on-follow.game.log",
+  "log_sha256": "a30bfe48aeb605ed407992facf03120e4bca14b0fb32b9b677bcd99fcfefcd92"
+}

@@ -1,0 +1,20 @@
+# Final build P2P join test, display :1, isolated HOME /tmp/sor-p2p-test/h
+[OfflineSave] Legacy migration complete: 3 file(s) copied to new format (Steam save folder untouched)
+[OfflineSave] Migration accepted via environment: 3 file(s) copied
+[P2P] LAN discovery ready on UDP broadcast port 27016
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))
+[P2P] Host ready: UDP port 27015, version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35
+OnServerAddPlayer: connection(0)
+OnServerAddPlayer3: connection(0)
+InitialCharacterSelect
+Player verified: Playerr (Agent) - 0
+Player verified (list): 0
+[P2P] Handshake accepted: ClientTest from 127.0.0.1 (version=v99i)
+OnServerAddPlayer: connection(1883334876)
+OnServerAddPlayer3: connection(1883334876)
+InitialCharacterSelect2
+InitialCharacterSelect3 Normal
+Player verified: PlayerrX (Agent) - 1
+Player verified (list): 1
+FADE11

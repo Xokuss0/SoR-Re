@@ -1,0 +1,7 @@
+# Extrait de /tmp/sor-log-client1.log (vrai mod The X-COM Operative retire)
+98:[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+111:[OfflineSave] Mods/custom content hash: mods-v1:e93a93622442d341a771b691af09c50eeb139d9ab81d6933a15014e32424ca6a (36 file(s))
+117:[P2P] Joining host at 127.0.0.1:27015 (version=v99i, mods=mods-v1:e93a93622442d341a771b691af09c50eeb139d9ab81d6933a15014e32424ca6a)
+122:[P2P] Handshake result: accepted=False, reason=liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:e93a93622442d341...), hostVersion=v99i, hostMods=mods-v1:a05bfda85ae77868...
+123:[P2P] Join refused by host: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:e93a93622442d341...)
+124:[P2P] Join failed -> Connexion impossible: Refuse par l'hote: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:e93a93622442d341...)

@@ -1,0 +1,1272 @@
+[
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "offline_save_init_in_awake",
+    "marker": "OfflineSaveStore.Initialize();",
+    "old": "\tprivate void Awake()\n\t{\n\t\tDebug.Log(\"------- LOADED SCENE -------\");",
+    "new": "\tprivate void Awake()\n\t{\n\t\tOfflineSaveStore.Initialize();\n\t\tDebug.Log(\"------- LOADED SCENE -------\");",
+    "all": false,
+    "allow_partial_new": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "disable_steam_backend_by_default",
+    "marker": "if (!SteamManager.Initialized)\n\t\t{\n\t\t\tsessionDataBig.usingSteam = false;",
+    "old": "\t\tsessionDataBig.usingSteam = true;\n\t\tif (freeVersion || demoMode || debugMode || consoleVersion || usingUWP || usingUWPFake || usingGDK)\n\t\t{\n\t\t\tsessionDataBig.usingSteam = false;\n\t\t}\n",
+    "new": "\t\tsessionDataBig.usingSteam = true;\n\t\tif (freeVersion || demoMode || debugMode || consoleVersion || usingUWP || usingUWPFake || usingGDK)\n\t\t{\n\t\t\tsessionDataBig.usingSteam = false;\n\t\t}\n\t\tif (!SteamManager.Initialized)\n\t\t{\n\t\t\tsessionDataBig.usingSteam = false;\n\t\t\tsessionDataBig.usingSteamReal = false;\n\t\t\tDebug.Log(\"[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.\");\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "invalidate2_use_offline_store",
+    "marker": "OfflineSaveStore.SaveSave(saveSlotText + text, saveGameData);",
+    "old": "\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\tFileStream fileStream = File.Create(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\");\n\t\t\tbinaryFormatter.Serialize(fileStream, saveGameData);\n\t\t\tfileStream.Close();\n\t\t\tgc.steamGog.CloudSave(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\");\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\tgc.gdkFunctions.SaveData(saveGameData, saveSlotText + text, binaryFormatter);\n\t\t\t}\n",
+    "new": "\t\t\tOfflineSaveStore.SaveSave(saveSlotText + text, saveGameData);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "create_saved_game_client_use_offline_store",
+    "marker": "OfflineSaveStore.SaveSave(saveSlotText + \"SavedGameClient\", saveGameData);",
+    "old": "\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\tFileStream fileStream = File.Create(text + \"/CloudData/\" + saveSlotText + \"SavedGameClient.dat\");\n\t\t\tbinaryFormatter.Serialize(fileStream, saveGameData);\n\t\t\tfileStream.Close();\n\t\t\tgc.steamGog.CloudSave(text + \"/CloudData/\" + saveSlotText + \"SavedGameClient.dat\");\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\tgc.gdkFunctions.SaveData(saveGameData, saveSlotText + \"SavedGameClient\", binaryFormatter);\n\t\t\t}\n",
+    "new": "\t\t\tOfflineSaveStore.SaveSave(saveSlotText + \"SavedGameClient\", saveGameData);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "isvalid_use_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsSave(saveSlotText + text))",
+    "old": "\t\tstring text2 = Application.persistentDataPath;\n\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t{\n\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t}\n\t\tif (File.Exists(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\"))\n\t\t{\n\t\t\tIsValid2(foundFile: true, null, isMultiplayer, isClient);",
+    "new": "\t\tif (OfflineSaveStore.ExistsSave(saveSlotText + text))\n\t\t{\n\t\t\tIsValid2(foundFile: true, null, isMultiplayer, isClient);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "isvalid2_read_offline_store",
+    "marker": "saveGameData = OfflineSaveStore.LoadSave(saveSlotText + text);",
+    "old": "\t\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tFileStream fileStream = File.Open(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\", FileMode.Open);\n\t\t\t\t\tsaveGameData = (SaveGameData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\tsaveGameData = OfflineSaveStore.LoadSave(saveSlotText + text);\n\t\t\t\t\tif (saveGameData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Save not found: \" + saveSlotText + text);\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "deplete_continue_exists_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsSave(saveSlotText + text))\n\t\t{\n\t\t\tDepleteContinue2(foundFile: true, null);",
+    "old": "\t\tstring text2 = Application.persistentDataPath;\n\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t{\n\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t}\n\t\tif (File.Exists(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\"))\n\t\t{\n\t\t\tDepleteContinue2(foundFile: true, null);",
+    "new": "\t\tif (OfflineSaveStore.ExistsSave(saveSlotText + text))\n\t\t{\n\t\t\tDepleteContinue2(foundFile: true, null);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "deplete_continue2_read_offline_store",
+    "marker": "saveGameData = OfflineSaveStore.LoadSave(saveSlotText + text);\n\t\t\t\tif (saveGameData == null)",
+    "old": "\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t{\n\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t}\n\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Open(text2 + \"/CloudData/\" + saveSlotText + text + \".dat\", FileMode.Open);\n\t\t\t\tsaveGameData = (SaveGameData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\tsaveGameData = OfflineSaveStore.LoadSave(saveSlotText + text);\n\t\t\t\tif (saveGameData == null)\n\t\t\t\t{\n\t\t\t\t\tthrow new FileNotFoundException(\"Save not found: \" + saveSlotText + text);\n\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "deplete_continue2_write_offline_store",
+    "marker": "OfflineSaveStore.SaveSave(saveSlotText + text, saveGameData);\n\t\t\t}",
+    "old": "\t\t\telse\n\t\t\t{\n\t\t\t\tstring text3 = Application.persistentDataPath;\n\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t{\n\t\t\t\t\ttext3 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t}\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text3 + \"/CloudData/\" + saveSlotText + text + \".dat\");\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, saveGameData);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tgc.steamGog.CloudSave(text3 + \"/CloudData/\" + saveSlotText + text + \".dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(saveGameData, saveSlotText + text, binaryFormatter2);\n\t\t\t\t}\n",
+    "new": "\t\t\telse\n\t\t\t{\n\t\t\t\tOfflineSaveStore.SaveSave(saveSlotText + text, saveGameData);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "save_use_offline_store",
+    "marker": "OfflineSaveStore.SaveSave(saveSlotText + text2, saveGameData);",
+    "old": "\t\t\tif (gc.usingUWP)\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/CloudData/\" + saveSlotText + text2 + \".dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, saveGameData);\n\t\t\t\tfileStream.Close();\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text + \"/CloudData/Temp.dat\");\n\t\t\t\tif (!File.Exists(text + \"/CloudData/\" + saveSlotText + text2 + \".dat\"))\n\t\t\t\t{\n\t\t\t\t\tFile.Create(text + \"/CloudData/\" + saveSlotText + text2 + \".dat\");\n\t\t\t\t}\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, saveGameData);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tFile.Replace(text + \"/CloudData/Temp.dat\", text + \"/CloudData/\" + saveSlotText + text2 + \".dat\", text + \"/BackupData/\" + saveSlotText + \"Backup\" + text2 + \".dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(saveGameData, saveSlotText + text2, binaryFormatter2);\n\t\t\t\t}\n\t\t\t}\n\t\t\tStartCoroutine(BackupSavedGame(text, saveSlotText, saveGameData, text2));\n\t\t\tgc.steamGog.CloudSave(text + \"/CloudData/\" + saveSlotText + text2 + \".dat\");",
+    "new": "\t\t\tOfflineSaveStore.SaveSave(saveSlotText + text2, saveGameData);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "load_exists_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsSave(saveSlotText + text, secondTry))",
+    "old": "\t\tstring text3 = Application.persistentDataPath;\n\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t{\n\t\t\ttext3 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t}\n\t\tif (File.Exists(text3 + text2))\n\t\t{\n\t\t\tLoad2(secondTry, foundFile: true, null, isMultiplayer);",
+    "new": "\t\tif (OfflineSaveStore.ExistsSave(saveSlotText + text, secondTry))\n\t\t{\n\t\t\tLoad2(secondTry, foundFile: true, null, isMultiplayer);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "load2_read_offline_store",
+    "marker": "saveGameData = OfflineSaveStore.LoadSave(saveSlotText + text, secondTry);",
+    "old": "\t\t\t\t\tstring text3 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext3 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tfileStream = File.Open(text3 + text2, FileMode.Open);\n\t\t\t\t\tsaveGameData = (SaveGameData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\tsaveGameData = OfflineSaveStore.LoadSave(saveSlotText + text, secondTry);\n\t\t\t\t\tif (saveGameData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Save not found: \" + saveSlotText + text);\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "loadclient2_read_offline_store",
+    "marker": "saveGameData = OfflineSaveStore.LoadSave(saveSlotText + \"SavedGameClient\", secondTry);",
+    "old": "\t\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tfileStream = File.Open(text2 + text, FileMode.Open);\n\t\t\t\t\tsaveGameData = (SaveGameData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\tsaveGameData = OfflineSaveStore.LoadSave(saveSlotText + \"SavedGameClient\", secondTry);\n\t\t\t\t\tif (saveGameData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Save not found: \" + saveSlotText + \"SavedGameClient\");\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "save_settings_use_offline_store",
+    "marker": "OfflineSaveStore.SaveSettings(saveSlotText + \"GameSettings\", settingsSaveData);",
+    "old": "\t\t\tif (gc.usingUWP)\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, settingsSaveData);\n\t\t\t\tfileStream.Close();\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text + \"/CloudData/Temp.dat\");\n\t\t\t\tif (!File.Exists(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\"))\n\t\t\t\t{\n\t\t\t\t\tFile.Create(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\");\n\t\t\t\t}\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, settingsSaveData);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tFile.Replace(text + \"/CloudData/Temp.dat\", text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\", text + \"/BackupData/\" + saveSlotText + \"BackupGameSettings.dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(settingsSaveData, saveSlotText + \"GameSettings\", binaryFormatter2);\n\t\t\t\t}\n\t\t\t}\n\t\t\tStartCoroutine(BackupGameSettings(text, saveSlotText, settingsSaveData));\n\t\t\tgc.steamGog.CloudSave(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\");",
+    "new": "\t\t\tOfflineSaveStore.SaveSettings(saveSlotText + \"GameSettings\", settingsSaveData);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "save_tech_settings_use_offline_store",
+    "marker": "OfflineSaveStore.SaveTechSettings(techSettingsSaveData);",
+    "old": "\t\t\tif (gc.usingUWP)\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/TechSettings.dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, techSettingsSaveData);\n\t\t\t\tfileStream.Close();\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text + \"/Temp.dat\");\n\t\t\t\tif (!File.Exists(text + \"/TechSettings.dat\"))\n\t\t\t\t{\n\t\t\t\t\tFile.Create(text + \"/TechSettings.dat\");\n\t\t\t\t}\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, techSettingsSaveData);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tFile.Replace(text + \"/Temp.dat\", text + \"/TechSettings.dat\", text + \"/BackupData/BackupTechSettings.dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(techSettingsSaveData, \"TechSettings\", binaryFormatter2);\n\t\t\t\t}\n\t\t\t}\n\t\t\tStartCoroutine(BackupTechSettings(text, techSettingsSaveData));",
+    "new": "\t\t\tOfflineSaveStore.SaveTechSettings(techSettingsSaveData);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "load_settings_exists_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsSettings(saveSlotText + \"GameSettings\", secondTry))",
+    "old": "\t\tif (File.Exists(text2 + text))\n\t\t{\n\t\t\tLoadSettings2(secondTry, foundFile: true, null);",
+    "new": "\t\tif (OfflineSaveStore.ExistsSettings(saveSlotText + \"GameSettings\", secondTry))\n\t\t{\n\t\t\tLoadSettings2(secondTry, foundFile: true, null);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "load_settings2_read_offline_store",
+    "marker": "settingsSaveData = OfflineSaveStore.LoadSettings(saveSlotText + \"GameSettings\", secondTry);",
+    "old": "\t\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tfileStream = File.Open(text2 + text, FileMode.Open);\n\t\t\t\t\tsettingsSaveData = (SettingsSaveData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\tsettingsSaveData = OfflineSaveStore.LoadSettings(saveSlotText + \"GameSettings\", secondTry);\n\t\t\t\t\tif (settingsSaveData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Settings not found: \" + saveSlotText + \"GameSettings\");\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "load_tech_settings_exists_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsTechSettings(secondTry))",
+    "old": "\t\tif (File.Exists(text2 + text))\n\t\t{\n\t\t\tLoadTechSettings2(secondTry, foundFile: true, null);",
+    "new": "\t\tif (OfflineSaveStore.ExistsTechSettings(secondTry))\n\t\t{\n\t\t\tLoadTechSettings2(secondTry, foundFile: true, null);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "load_tech_settings2_read_offline_store",
+    "marker": "techSettingsSaveData = OfflineSaveStore.LoadTechSettings(secondTry);",
+    "old": "\t\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tfileStream = File.Open(text2 + text, FileMode.Open);\n\t\t\t\t\ttechSettingsSaveData = (TechSettingsSaveData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\ttechSettingsSaveData = OfflineSaveStore.LoadTechSettings(secondTry);\n\t\t\t\t\tif (techSettingsSaveData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Tech settings not found\");\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "create_settings_file_use_offline_store",
+    "marker": "OfflineSaveStore.SaveSettings(saveSlotText + \"GameSettings\", settingsSaveData);\n\t\t\t\tDebug.Log(\"CreateSettings 3\");",
+    "old": "\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, settingsSaveData);\n\t\t\t\tDebug.Log(\"CreateSettings 3\");\n\t\t\t\tfileStream.Close();\n\t\t\t\tgc.steamGog.CloudSave(text + \"/CloudData/\" + saveSlotText + \"GameSettings.dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(settingsSaveData, saveSlotText + \"GameSettings\", binaryFormatter);\n\t\t\t\t}\n\t\t\t\tDebug.Log(\"CreateSettings 4\");",
+    "new": "\t\t\t\tOfflineSaveStore.SaveSettings(saveSlotText + \"GameSettings\", settingsSaveData);\n\t\t\t\tDebug.Log(\"CreateSettings 3\");\n\t\t\t\tDebug.Log(\"CreateSettings 4\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "create_tech_settings_file_use_offline_store",
+    "marker": "OfflineSaveStore.SaveTechSettings(techSettingsSaveData);\n\t\t\t}\n\t\t}\n\t\tcatch\n\t\t{\n\t\t\tDebug.LogError(\"Couldn't create new file!\");",
+    "old": "\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/TechSettings.dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, techSettingsSaveData);\n\t\t\t\tfileStream.Close();\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(techSettingsSaveData, \"TechSettings\", binaryFormatter);\n\t\t\t\t}\n",
+    "new": "\t\t\t\tOfflineSaveStore.SaveTechSettings(techSettingsSaveData);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+    "name": "default_port_27015",
+    "marker": "= \"27015\";",
+    "old": "= \"7777\";",
+    "new": "= \"27015\";",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "set_achievement_store_locally",
+    "marker": "OfflineSaveStore.UnlockAchievement(achievementName);",
+    "old": "\tpublic void SetAchievement(string achievementName)\n\t{\n\t\tif (CanDoUnlocks())\n\t\t{\n\t\t\tif (gc.consoleVersion)\n\t\t\t{\n\t\t\t\tgc.consoleFunctions.SetAchievement(achievementName);\n\t\t\t}\n\t\t\telse if (gc.steamGog.Initialized())\n\t\t\t{\n\t\t\t\tgc.steamGog.SetAchievement(achievementName);\n\t\t\t\tgc.steamGog.StoreStats();\n\t\t\t}\n\t\t}\n\t}",
+    "new": "\tpublic void SetAchievement(string achievementName)\n\t{\n\t\tif (CanDoUnlocks())\n\t\t{\n\t\t\tOfflineSaveStore.UnlockAchievement(achievementName);\n\t\t\tif (gc.consoleVersion)\n\t\t\t{\n\t\t\t\tgc.consoleFunctions.SetAchievement(achievementName);\n\t\t\t}\n\t\t\telse if (gc.steamGog.Initialized())\n\t\t\t{\n\t\t\t\tgc.steamGog.SetAchievement(achievementName);\n\t\t\t\tgc.steamGog.StoreStats();\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "clear_achievement_store_locally",
+    "marker": "public void ClearAchievement(string achievementName)\n\t{\n\t\tOfflineSaveStore.ClearAchievement(achievementName);",
+    "old": "\tpublic void ClearAchievement(string achievementName)\n\t{\n\t\tif (gc.consoleVersion)\n\t\t{\n\t\t\tgc.consoleFunctions.RemoveAchievement(achievementName);\n\t\t}\n\t\telse if (gc.sessionDataBig.usingSteam && gc.steamGog.Initialized())\n\t\t{\n\t\t\tgc.steamGog.ClearAchievement(achievementName);\n\t\t\tgc.steamGog.StoreStats();\n\t\t}\n\t}",
+    "new": "\tpublic void ClearAchievement(string achievementName)\n\t{\n\t\tOfflineSaveStore.ClearAchievement(achievementName);\n\t\tif (gc.consoleVersion)\n\t\t{\n\t\t\tgc.consoleFunctions.RemoveAchievement(achievementName);\n\t\t}\n\t\telse if (gc.sessionDataBig.usingSteam && gc.steamGog.Initialized())\n\t\t{\n\t\t\tgc.steamGog.ClearAchievement(achievementName);\n\t\t\tgc.steamGog.StoreStats();\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "clear_achievement_light_store_locally",
+    "marker": "public void ClearAchievementLight(string achievementName)\n\t{\n\t\tOfflineSaveStore.ClearAchievement(achievementName);",
+    "old": "\tpublic void ClearAchievementLight(string achievementName)\n\t{\n\t\tif (gc.consoleVersion)\n\t\t{\n\t\t\tgc.consoleFunctions.RemoveAchievement(achievementName);\n\t\t}\n\t\telse if (gc.steamGog.Initialized())\n\t\t{\n\t\t\tgc.steamGog.ClearAchievement(achievementName);\n\t\t}\n\t}",
+    "new": "\tpublic void ClearAchievementLight(string achievementName)\n\t{\n\t\tOfflineSaveStore.ClearAchievement(achievementName);\n\t\tif (gc.consoleVersion)\n\t\t{\n\t\t\tgc.consoleFunctions.RemoveAchievement(achievementName);\n\t\t}\n\t\telse if (gc.steamGog.Initialized())\n\t\t{\n\t\t\tgc.steamGog.ClearAchievement(achievementName);\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "save_unlocks_use_offline_store",
+    "marker": "OfflineSaveStore.SaveUnlocks(saveSlotText + \"GameUnlocks\", unlockSaveData);",
+    "old": "\t\t\tif (gc.usingUWP)\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\tFileStream fileStream = File.Create(text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\");\n\t\t\t\tbinaryFormatter.Serialize(fileStream, unlockSaveData);\n\t\t\t\tfileStream.Close();\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text + \"/CloudData/Temp.dat\");\n\t\t\t\tif (!File.Exists(text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\"))\n\t\t\t\t{\n\t\t\t\t\tFile.Create(text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\");\n\t\t\t\t}\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, unlockSaveData);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tFile.Replace(text + \"/CloudData/Temp.dat\", text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\", text + \"/BackupData/\" + saveSlotText + \"BackupGameUnlocks.dat\");\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(unlockSaveData, saveSlotText + \"GameUnlocks\", binaryFormatter2);\n\t\t\t\t}\n\t\t\t}\n\t\t\tStartCoroutine(BackupGameUnlocks(text, saveSlotText, unlockSaveData));\n\t\t\tgc.steamGog.CloudSave(text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\");",
+    "new": "\t\t\tOfflineSaveStore.SaveUnlocks(saveSlotText + \"GameUnlocks\", unlockSaveData);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "load_unlocks_exists_offline_store",
+    "marker": "if (OfflineSaveStore.ExistsUnlocks(saveSlotText + \"GameUnlocks\", secondTry))",
+    "old": "\t\tif (File.Exists(text2 + text))\n\t\t{\n\t\t\tLoadUnlockData2(secondTry, foundFile: true, null);",
+    "new": "\t\tif (OfflineSaveStore.ExistsUnlocks(saveSlotText + \"GameUnlocks\", secondTry))\n\t\t{\n\t\t\tLoadUnlockData2(secondTry, foundFile: true, null);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "load_unlocks2_read_offline_store",
+    "marker": "unlockSaveData = OfflineSaveStore.LoadUnlocks(saveSlotText + \"GameUnlocks\", secondTry);",
+    "old": "\t\t\t\t\tstring text2 = Application.persistentDataPath;\n\t\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t\t{\n\t\t\t\t\t\ttext2 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t\t}\n\t\t\t\t\tBinaryFormatter binaryFormatter = new BinaryFormatter();\n\t\t\t\t\tfileStream = File.Open(text2 + text, FileMode.Open);\n\t\t\t\t\tunlockSaveData = (UnlockSaveData)binaryFormatter.Deserialize(fileStream);\n\t\t\t\t\tfileStream.Close();",
+    "new": "\t\t\t\t\tunlockSaveData = OfflineSaveStore.LoadUnlocks(saveSlotText + \"GameUnlocks\", secondTry);\n\t\t\t\t\tif (unlockSaveData == null)\n\t\t\t\t\t{\n\t\t\t\t\t\tthrow new FileNotFoundException(\"Unlocks not found: \" + saveSlotText + \"GameUnlocks\");\n\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "load_unlocks2_fallback_write_offline_store",
+    "marker": "OfflineSaveStore.SaveUnlocks(saveSlotText + \"GameUnlocks\", unlockSaveData2);",
+    "old": "\t\t\t\tstring text3 = Application.persistentDataPath;\n\t\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t\t{\n\t\t\t\t\ttext3 = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t\t}\n\t\t\t\tBinaryFormatter binaryFormatter2 = new BinaryFormatter();\n\t\t\t\tFileStream fileStream2 = File.Create(text3 + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\");\n\t\t\t\tbinaryFormatter2.Serialize(fileStream2, unlockSaveData2);\n\t\t\t\tfileStream2.Close();\n\t\t\t\tif (gc.usingGDK)\n\t\t\t\t{\n\t\t\t\t\tgc.gdkFunctions.SaveData(unlockSaveData2, saveSlotText + \"GameUnlocks\", binaryFormatter2);\n\t\t\t\t}\n",
+    "new": "\t\t\t\tOfflineSaveStore.SaveUnlocks(saveSlotText + \"GameUnlocks\", unlockSaveData2);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "copy_to_corrupted_noop",
+    "marker": "[OfflineSave] Legacy corrupted-copy skipped for",
+    "old": "\tpublic void CopyToCorrupted(string myFileName, string myFileNameOnly, string saveSlot)\n\t{\n\t\ttry\n\t\t{\n\t\t\tstring text = Application.persistentDataPath;\n\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t{\n\t\t\t\ttext = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t}\n\t\t\tif (!Directory.Exists(text + \"/Corrupted/\"))\n\t\t\t{\n\t\t\t\tDirectory.CreateDirectory(text + \"/Corrupted/\");\n\t\t\t}\n\t\t\tif (File.Exists(text + \"/Corrupted/\" + saveSlot + myFileNameOnly))\n\t\t\t{\n\t\t\t\tif (!gc.usingUWP)\n\t\t\t\t{\n\t\t\t\t\tFile.Replace(text + myFileName, text + \"/Corrupted/\" + saveSlot + myFileNameOnly, text + \"/Corrupted/\" + saveSlot + \"2-\" + myFileNameOnly);\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (!gc.usingUWP)\n\t\t\t{\n\t\t\t\tFile.Copy(text + myFileName, text + \"/Corrupted/\" + saveSlot + myFileNameOnly);\n\t\t\t}\n\t\t}\n\t\tcatch\n\t\t{\n\t\t\tDebug.LogError(\"Failed to copy to Corrupted folder: \" + myFileName + \" - \" + myFileNameOnly + \" - \" + saveSlot);\n\t\t}\n\t}",
+    "new": "\tpublic void CopyToCorrupted(string myFileName, string myFileNameOnly, string saveSlot)\n\t{\n\t\tDebug.Log(\"[OfflineSave] Legacy corrupted-copy skipped for \" + myFileNameOnly + \" (new store keeps .bak)\");\n\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+    "name": "delete_unlock_data_use_offline_store",
+    "marker": "OfflineSaveStore.DeleteGameData(saveSlotText);",
+    "old": "\t\telse\n\t\t{\n\t\t\tstring text = Application.persistentDataPath;\n\t\t\tif (gc.usingMyDocuments && !gc.macVersion && !gc.linuxVersion && !gc.usingUWP)\n\t\t\t{\n\t\t\t\ttext = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + \"/\" + gc.dataFolder;\n\t\t\t}\n\t\t\tFile.Delete(text + \"/CloudData/\" + saveSlotText + \"GameUnlocks.dat\");\n\t\t\tFile.Delete(text + \"/CloudData/\" + saveSlotText + \"SavedGame.dat\");\n\t\t\tFile.Delete(text + \"/CloudData/\" + saveSlotText + \"SavedGameHost.dat\");\n\t\t\tFile.Delete(text + \"/CloudData/\" + saveSlotText + \"SavedGameClient.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupGameUnlocks.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupGameUnlocks2.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGame.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGame2.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGameHost.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGameHost2.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGameClient.dat\");\n\t\t\tFile.Delete(text + \"/BackupData/\" + saveSlotText + \"BackupSavedGameClient2.dat\");",
+    "new": "\t\telse\n\t\t{\n\t\t\tOfflineSaveStore.DeleteGameData(saveSlotText);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "name": "steam_callbacks_require_steam_init",
+    "marker": "if (!gc.usingUWP && !gc.usingGDK && SteamManager.Initialized)",
+    "old": "\t\tif (!gc.usingUWP && !gc.usingGDK)\n\t\t{\n\t\t\tCallback_ItemInstalled",
+    "new": "\t\tif (!gc.usingUWP && !gc.usingGDK && SteamManager.Initialized)\n\t\t{\n\t\t\tCallback_ItemInstalled",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "name": "get_id_local_identity_fallback",
+    "marker": "return OfflineSaveStore.LocalPlayerIdHash;",
+    "old": "\tpublic ulong GetID()\n\t{\n\t\tif (gc.usingGalaxy && gc.usingGog)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\treturn GalaxyInstance.User().GetGalaxyID().GetRealID();\n\t\t\t}\n\t\t\tcatch (GalaxyInstance.Error error)\n\t\t\t{\n\t\t\t\tDebug.LogError(\"GetID Error: \" + error);\n\t\t\t}\n\t\t\treturn 0uL;\n\t\t}\n\t\tif (!gc.usingUWP)\n\t\t{\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\treturn gc.gdkFunctions.GetUserID();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t\tDebug.LogError(\"Failed to GetID 2\");\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (gc.sessionDataBig.usingSteam)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\treturn SteamUser.GetSteamID().m_SteamID;\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t\tDebug.LogError(\"Failed to GetID 3\");\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\treturn 0uL;\n\t}",
+    "new": "\tpublic ulong GetID()\n\t{\n\t\tif (gc.usingGalaxy && gc.usingGog)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\treturn GalaxyInstance.User().GetGalaxyID().GetRealID();\n\t\t\t}\n\t\t\tcatch (GalaxyInstance.Error error)\n\t\t\t{\n\t\t\t\tDebug.LogError(\"GetID Error: \" + error);\n\t\t\t}\n\t\t\treturn 0uL;\n\t\t}\n\t\tif (!gc.usingUWP)\n\t\t{\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\treturn gc.gdkFunctions.GetUserID();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t\tDebug.LogError(\"Failed to GetID 2\");\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (gc.sessionDataBig.usingSteam && SteamManager.Initialized)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\treturn SteamUser.GetSteamID().m_SteamID;\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t\tDebug.LogError(\"Failed to GetID 3\");\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\treturn OfflineSaveStore.LocalPlayerIdHash;\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "name": "get_persona_name_local_fallback",
+    "marker": "return OfflineSaveStore.GetDisplayName();",
+    "old": "\tpublic string GetPersonaName()\n\t{\n\t\tif (gc.usingGalaxy && gc.usingGog)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\treturn RemoveBadCharactersFromName(GalaxyInstance.Friends().GetPersonaName());\n\t\t\t}\n\t\t\tcatch (GalaxyInstance.Error error)\n\t\t\t{\n\t\t\t\tDebug.LogError(\"GetPersonaName Error: \" + error);\n\t\t\t}\n\t\t}\n\t\tif (!gc.usingUWP)\n\t\t{\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\tif (gc.gdkFunctions.xboxSdk != null)\n\t\t\t\t{\n\t\t\t\t\treturn RemoveBadCharactersFromName(gc.gdkFunctions.xboxSdk.myGamerTag);\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (gc.sessionDataBig.usingSteam)\n\t\t\t{\n\t\t\t\treturn RemoveBadCharactersFromName(SteamFriends.GetPersonaName());\n\t\t\t}\n\t\t}\n\t\treturn \"\";\n\t}",
+    "new": "\tpublic string GetPersonaName()\n\t{\n\t\tif (gc.usingGalaxy && gc.usingGog)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\treturn RemoveBadCharactersFromName(GalaxyInstance.Friends().GetPersonaName());\n\t\t\t}\n\t\t\tcatch (GalaxyInstance.Error error)\n\t\t\t{\n\t\t\t\tDebug.LogError(\"GetPersonaName Error: \" + error);\n\t\t\t}\n\t\t}\n\t\tif (!gc.usingUWP)\n\t\t{\n\t\t\tif (gc.usingGDK)\n\t\t\t{\n\t\t\t\tif (gc.gdkFunctions.xboxSdk != null)\n\t\t\t\t{\n\t\t\t\t\treturn RemoveBadCharactersFromName(gc.gdkFunctions.xboxSdk.myGamerTag);\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (gc.sessionDataBig.usingSteam && SteamManager.Initialized)\n\t\t\t{\n\t\t\t\treturn RemoveBadCharactersFromName(SteamFriends.GetPersonaName());\n\t\t\t}\n\t\t}\n\t\treturn OfflineSaveStore.GetDisplayName();\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+    "name": "notify_server_connect_handshake",
+    "marker": "OfflineRuntime.NotifyServerConnect(conn);",
+    "old": "\tpublic override void OnServerConnect(NetworkConnectionToClient conn)\n\t{\n\t\tbase.OnServerConnect(conn);\n\t\tDebug.Log(\"*** SERVER CONNECTED ***\");",
+    "new": "\tpublic override void OnServerConnect(NetworkConnectionToClient conn)\n\t{\n\t\tbase.OnServerConnect(conn);\n\t\tDebug.Log(\"*** SERVER CONNECTED ***\");\t\tOfflineRuntime.NotifyServerConnect(conn);\n\t\tDebug.Log(\"*** SERVER CONNECTED ***\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+    "name": "notify_client_connect_handshake",
+    "marker": "OfflineRuntime.NotifyClientConnect();",
+    "old": "\tpublic override void OnClientConnect()\n\t{\n\t\tbase.OnClientConnect();\n\t\tDebug.Log(\"ONCLIENTCONNECT\");",
+    "new": "\tpublic override void OnClientConnect()\n\t{\n\t\tbase.OnClientConnect();\n\t\tDebug.Log(\"ONCLIENTCONNECT\");\t\tOfflineRuntime.NotifyClientConnect();\n\t\tDebug.Log(\"ONCLIENTCONNECT\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+    "name": "disable_steam_in_network_manager_when_not_initialized",
+    "marker": "if (!gc.freeVersion && !gc.demoMode && !gc.debugMode && !gc.consoleVersion && !gc.usingUWP && !gc.usingUWPFake && !gc.usingGDK && !SteamManager.Initialized)",
+    "old": "\t\tgc.sessionDataBig.usingSteam = true;\n\t\tif (gc.freeVersion || gc.demoMode || gc.debugMode || gc.consoleVersion || gc.usingUWP || gc.usingUWPFake || gc.usingGDK)\n\t\t{\n\t\t\tgc.sessionDataBig.usingSteam = false;\n\t\t}\n",
+    "new": "\t\tgc.sessionDataBig.usingSteam = true;\n\t\tif (gc.freeVersion || gc.demoMode || gc.debugMode || gc.consoleVersion || gc.usingUWP || gc.usingUWPFake || gc.usingGDK)\n\t\t{\n\t\t\tgc.sessionDataBig.usingSteam = false;\n\t\t}\n\t\tif (!gc.freeVersion && !gc.demoMode && !gc.debugMode && !gc.consoleVersion && !gc.usingUWP && !gc.usingUWPFake && !gc.usingGDK && !SteamManager.Initialized)\n\t\t{\n\t\t\tgc.sessionDataBig.usingSteam = false;\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "open_lan_menu_labels_ports_recent",
+    "marker": "OfflineSaveStore.GetDefaultJoinAddress(gc.saveLoad.FindIPAddress())",
+    "old": "\t\tGameObject.Find(\"LANHostText\").GetComponent<Text>().text = gc.nameDB.GetName(\"LANHostText\", \"Interface\");\n\t\tGameObject.Find(\"LANJoinText\").GetComponent<Text>().text = gc.nameDB.GetName(\"LANJoinText\", \"Interface\");\n\t\tif (gc.sessionDataBig.multHostPort == \"\" || gc.sessionDataBig.multHostPort == null)\n\t\t{\n\t\t\tGameObject.Find(\"LANHostPortField\").GetComponent<InputField>().text = \"7777\";\n\t\t}\n\t\telse\n\t\t{\n\t\t\tGameObject.Find(\"LANHostPortField\").GetComponent<InputField>().text = gc.sessionDataBig.multHostPort;\n\t\t}\n\t\tif (gc.sessionDataBig.multClientPort == \"\" || gc.sessionDataBig.multClientPort == null)\n\t\t{\n\t\t\tGameObject.Find(\"LANClientPortField\").GetComponent<InputField>().text = \"7777\";\n\t\t}\n\t\telse\n\t\t{\n\t\t\tGameObject.Find(\"LANClientPortField\").GetComponent<InputField>().text = gc.sessionDataBig.multClientPort;\n\t\t}\n\t\tGameObject.Find(\"LANClientAddressField\").GetComponent<InputField>().text = gc.saveLoad.FindIPAddress();\n\t\tif (gc.sessionDataBig.multLANPlayerName == \"\" || gc.sessionDataBig.multLANPlayerName == null)\n\t\t{\n\t\t\tGameObject.Find(\"LANPlayerNameField\").GetComponent<InputField>().text = \"\";\n\t\t}\n\t\telse\n\t\t{\n\t\t\tGameObject.Find(\"LANPlayerNameField\").GetComponent<InputField>().text = gc.sessionDataBig.multLANPlayerName;\n\t\t}\n",
+    "new": "\t\tGameObject.Find(\"LANHostText\").GetComponent<Text>().text = \"HEBERGER\";\n\t\tGameObject.Find(\"LANJoinText\").GetComponent<Text>().text = \"REJOINDRE\";\n\t\tstring hostPortDefault = (gc.sessionDataBig.multHostPort == \"\" || gc.sessionDataBig.multHostPort == null || gc.sessionDataBig.multHostPort == \"7777\") ? \"27015\" : gc.sessionDataBig.multHostPort;\n\t\tGameObject.Find(\"LANHostPortField\").GetComponent<InputField>().text = hostPortDefault;\n\t\tstring clientPortDefault = (gc.sessionDataBig.multClientPort == \"\" || gc.sessionDataBig.multClientPort == null || gc.sessionDataBig.multClientPort == \"7777\") ? \"27015\" : gc.sessionDataBig.multClientPort;\n\t\tGameObject.Find(\"LANClientPortField\").GetComponent<InputField>().text = clientPortDefault;\n\t\tGameObject.Find(\"LANClientAddressField\").GetComponent<InputField>().text = OfflineSaveStore.GetDefaultJoinAddress(gc.saveLoad.FindIPAddress());\n\t\tOfflineSaveStore.SetStatus(\"P2P direct: port UDP par defaut 27015. Heberger ou Rejoindre.\", 5f);\n\t\tOfflineRuntime.EnsureMirrorRegistered();\n\t\tSetPlayerLimitText();",
+    "all": false,
+    "allow_partial_new": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "host_port_validation",
+    "marker": "OfflineSaveStore.SetStatus(\"Port invalide (1-65535): \" + text2, 6f);\n\t\t\tresumingMultGame = false;",
+    "old": "\t\telse if (text2.Length == 0)\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tnotificationType = \"PortBlank\";\n\t\t\tOpenNotification();\n\t\t\tresumingMultGame = false;\n\t\t}\n\t\telse\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"OpenMenu\");\n\t\t\tStartCoroutine(PressedStartLANHostButton2(text, text2));",
+    "new": "\t\telse if (text2.Length == 0)\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tnotificationType = \"PortBlank\";\n\t\t\tOpenNotification();\n\t\t\tresumingMultGame = false;\n\t\t}\n\t\telse if (!OfflineSaveStore.IsValidPort(text2))\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tOfflineSaveStore.SetStatus(\"Port invalide (1-65535): \" + text2, 6f);\n\t\t\tresumingMultGame = false;\n\t\t}\n\t\telse\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"OpenMenu\");\n\t\t\tStartCoroutine(PressedStartLANHostButton2(text, text2));",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "client_port_validation",
+    "marker": "Debug.Log(\"[P2P] Join requested: \"",
+    "old": "\t\tif (text3.Length == 0)\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tnotificationType = \"IPAddressBlank\";\n\t\t\tOpenNotification();\n\t\t\treturn;\n\t\t}\n\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"OpenMenu\");\n\t\tgc.sessionDataBig.multPlayerName = text;\n\t\tgc.sessionDataBig.multGameType = \"LAN\";\n\t\tgc.sessionDataBig.passwordProtection = true;\n\t\tgc.sessionDataBig.multLANPlayerName = text;\n\t\tgc.sessionDataBig.multIPAddress = text3;\n\t\tgc.sessionDataBig.multClientPort = text2;\n\t\tgc.saveLoad.SaveSettings();\n\t\tcurrentConnectingType = \"Client\";\n\t\tOpenConnecting();\n\t\tStartCoroutine(PressedStartLANClientButton2(text3, text2));",
+    "new": "\t\tif (text3.Length == 0)\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tnotificationType = \"IPAddressBlank\";\n\t\t\tOpenNotification();\n\t\t\treturn;\n\t\t}\n\t\tif (!OfflineSaveStore.IsValidPort(text2))\n\t\t{\n\t\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"CantDo\");\n\t\t\tOfflineSaveStore.SetStatus(\"Port invalide (1-65535): \" + text2, 6f);\n\t\t\treturn;\n\t\t}\n\t\tDebug.Log(\"[P2P] Join requested: \" + text3 + \":\" + text2);\n\t\tgc.audioHandler.PlayMust(gc.playerAgent, \"OpenMenu\");\n\t\tgc.sessionDataBig.multPlayerName = text;\n\t\tgc.sessionDataBig.multGameType = \"LAN\";\n\t\tgc.sessionDataBig.passwordProtection = true;\n\t\tgc.sessionDataBig.multLANPlayerName = text;\n\t\tgc.sessionDataBig.multIPAddress = text3;\n\t\tgc.sessionDataBig.multClientPort = text2;\n\t\tgc.saveLoad.SaveSettings();\n\t\tcurrentConnectingType = \"Client\";\n\t\tOpenConnecting();\n\t\tStartCoroutine(PressedStartLANClientButton2(text3, text2));",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "notify_host_starting_before_start_host",
+    "marker": "OfflineRuntime.NotifyHostStarting(myHostPort);",
+    "old": "\t\tBeginLANHostMatch();\n\t\tgc.networkManagerB.StartHost();",
+    "new": "\t\tBeginLANHostMatch();\n\t\tOfflineRuntime.NotifyHostStarting(myHostPort);\n\t\tgc.networkManagerB.StartHost();",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "notify_client_joining_before_start_client",
+    "marker": "OfflineRuntime.NotifyClientJoining(myClientAddress, myClientPort);",
+    "old": "\t\tcheckForLANConnectCoroutine = StartCoroutine(CheckForLANConnect());\n\t\tgc.networkManagerB.StartClient();\n\t}",
+    "new": "\t\tcheckForLANConnectCoroutine = StartCoroutine(CheckForLANConnect());\n\t\tOfflineRuntime.NotifyClientJoining(myClientAddress, myClientPort);\n\t\tgc.networkManagerB.StartClient();\n\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "check_for_lan_connect_timeout_and_handshake",
+    "marker": "[P2P] Join timeout after 12s",
+    "old": "\tpublic IEnumerator CheckForLANConnect()\n\t{\n\t\twhile (!gc.networkManagerB.IsClientConnected())\n\t\t{\n\t\t\tyield return null;\n\t\t}\n\t\tBeginLANJoinMatch();\n\t}",
+    "new": "\tpublic IEnumerator CheckForLANConnect()\n\t{\n\t\tfloat startTime = Time.realtimeSinceStartup;\n\t\twhile (!gc.networkManagerB.IsClientConnected())\n\t\t{\n\t\t\tif (Time.realtimeSinceStartup - startTime > 12f)\n\t\t\t{\n\t\t\t\tDebug.Log(\"[P2P] Join timeout after 12s\");\n\t\t\t\tOfflineRuntime.CleanupFailedJoin(\"Delai depasse (hote injoignable ou port ferme)\");\n\t\t\t\tyield break;\n\t\t\t}\n\t\t\tyield return null;\n\t\t}\n\t\tDebug.Log(\"[P2P] Transport connected; waiting for game version/mods handshake\");\n\t\tstartTime = Time.realtimeSinceStartup;\n\t\twhile (!OfflineRuntime.HandshakeAccepted)\n\t\t{\n\t\t\tif (OfflineRuntime.HandshakeRejected)\n\t\t\t{\n\t\t\t\tstring reason = OfflineRuntime.LastError;\n\t\t\t\tDebug.Log(\"[P2P] Join refused by host: \" + reason);\n\t\t\t\tOfflineRuntime.CleanupFailedJoin(\"Refuse par l'hote: \" + reason);\n\t\t\t\tyield break;\n\t\t\t}\n\t\t\tif (Time.realtimeSinceStartup - startTime > 8f)\n\t\t\t{\n\t\t\t\tDebug.Log(\"[P2P] Handshake timeout\");\n\t\t\t\tOfflineRuntime.CleanupFailedJoin(\"Aucune reponse au handshake\");\n\t\t\t\tyield break;\n\t\t\t}\n\t\t\tyield return null;\n\t\t}\n\t\tDebug.Log(\"[P2P] Handshake OK; joining match\");\n\t\tBeginLANJoinMatch();\n\t\ttry\n\t\t{\n\t\t\tif (gc.networkManagerUWP != null)\n\t\t\t{\n\t\t\t\tgc.networkManagerUWP.holdClientScene = false;\n\t\t\t\tgc.networkManagerUWP.ResumeHeldClientScene();\n\t\t\t}\n\t\t}\n\t\tcatch (Exception e)\n\t\t{\n\t\t\tDebug.Log(\"[P2P] Could not resume client scene: \" + e.Message);\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "notify_cancelled_on_cancel",
+    "marker": "OfflineRuntime.NotifyCancelled();",
+    "old": "\t\telse if (currentConnectingType == \"Client\")\n\t\t{\n\t\t\tgc.networkManagerB.StopClient();\n\t\t\tif (checkForLANConnectCoroutine != null)\n\t\t\t{\n\t\t\t\tStopCoroutine(checkForLANConnectCoroutine);\n\t\t\t}\n\t\t\tif (checkForInternetConnectCoroutine != null)\n\t\t\t{\n\t\t\t\tStopCoroutine(checkForInternetConnectCoroutine);\n\t\t\t}\n",
+    "new": "\t\telse if (currentConnectingType == \"Client\")\n\t\t{\n\t\t\tgc.networkManagerB.StopClient();\n\t\t\tOfflineRuntime.NotifyCancelled();\n\t\t\tif (checkForLANConnectCoroutine != null)\n\t\t\t{\n\t\t\t\tStopCoroutine(checkForLANConnectCoroutine);\n\t\t\t}\n\t\t\tif (checkForInternetConnectCoroutine != null)\n\t\t\t{\n\t\t\t\tStopCoroutine(checkForInternetConnectCoroutine);\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "autosave_on_quit_to_main_menu_singleplayer",
+    "marker": "[OfflineSave] Autosave on return to main menu",
+    "old": "\t\tif (mustInvalidateSave)\n\t\t{\n\t\t\tgc.saveGame.Invalidate(gc.multiplayerMode);\n\t\t}\n\t\telse if (mustDepleteContinue)\n\t\t{\n\t\t\tgc.saveGame.DepleteContinue();\n\t\t\tgc.saveGame.depletedContinue = false;\n\t\t}\n\t\tClientSaveQuit();",
+    "new": "\t\tif (mustInvalidateSave)\n\t\t{\n\t\t\tgc.saveGame.Invalidate(gc.multiplayerMode);\n\t\t}\n\t\telse if (mustDepleteContinue)\n\t\t{\n\t\t\tgc.saveGame.DepleteContinue();\n\t\t\tgc.saveGame.depletedContinue = false;\n\t\t}\n\t\tif (!gc.multiplayerMode && gc.serverPlayer && gc.loadComplete && gc.levelType != \"HomeBase\" && gc.levelType != \"Tutorial\" && !gc.levelEditing && !gc.wasLevelEditing && gc.playerAgent != null && !mustInvalidateSave && !mustDepleteContinue)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\tgc.sessionData.Store(gc.playerAgent.playerColor, null, isLevelEnd: false);\n\t\t\t\tgc.saveGame.Save();\n\t\t\t\tDebug.Log(\"[OfflineSave] Autosave on return to main menu\");\n\t\t\t}\n\t\t\tcatch (Exception e)\n\t\t\t{\n\t\t\t\tDebug.Log(\"[OfflineSave] Autosave on quit skipped: \" + e.Message);\n\t\t\t}\n\t\t}\n\t\tClientSaveQuit();",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "lan_player_name_default",
+    "marker": "lanNameInput.text = OfflineSaveStore.GetDisplayName();",
+    "old": "\t\tGameObject.Find(\"LANClientAddressField\").GetComponent<InputField>().text = OfflineSaveStore.GetDefaultJoinAddress(gc.saveLoad.FindIPAddress());",
+    "new": "\t\tGameObject.Find(\"LANClientAddressField\").GetComponent<InputField>().text = OfflineSaveStore.GetDefaultJoinAddress(gc.saveLoad.FindIPAddress());\n\t\tGameObject lanNameField = GameObject.Find(\"LANPlayerNameField\");\n\t\tif (lanNameField != null)\n\t\t{\n\t\t\tInputField lanNameInput = lanNameField.GetComponent<InputField>();\n\t\t\tif (lanNameInput != null && string.IsNullOrEmpty(lanNameInput.text))\n\t\t\t{\n\t\t\t\tlanNameInput.text = OfflineSaveStore.GetDisplayName();\n\t\t\t}\n\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_hold_fields",
+    "marker": "holdServerConnectUntilReleased",
+    "old": "\tprotected bool clientLoadedScene;\n",
+    "new": "\tprotected bool clientLoadedScene;\n\n\t// P2P direct: hold Mirror scene/server-connect until the app-level version+mods handshake succeeds.\n\tpublic bool holdClientScene;\n\tprivate string heldClientSceneName;\n\tprivate SceneOperation heldClientSceneOperation;\n\tprivate bool heldClientSceneCustom;\n\tprivate bool hasHeldClientScene;\n\tpublic bool holdServerConnectUntilReleased;\n\tprivate readonly List<NetworkConnectionToClient> heldServerConnections = new List<NetworkConnectionToClient>();\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_hold_server_auth_and_release",
+    "marker": "ReleaseHeldServerConnection",
+    "old": "\tprivate void OnServerAuthenticated(NetworkConnectionToClient conn)\n\t{\n\t\tconn.isAuthenticated = true;\n\t\tif (networkSceneName != \"\" && networkSceneName != offlineScene)\n\t\t{\n\t\t\tSceneMessage message = new SceneMessage\n\t\t\t{\n\t\t\t\tsceneName = networkSceneName\n\t\t\t};\n\t\t\tconn.Send(message);\n\t\t}\n\t\tOnServerConnect(conn);\n\t}\n",
+    "new": "\tprivate void OnServerAuthenticated(NetworkConnectionToClient conn)\n\t{\n\t\tif (holdServerConnectUntilReleased && conn != NetworkServer.localConnection)\n\t\t{\n\t\t\theldServerConnections.Add(conn);\n\t\t\treturn;\n\t\t}\n\t\tconn.isAuthenticated = true;\n\t\tif (networkSceneName != \"\" && networkSceneName != offlineScene)\n\t\t{\n\t\t\tSceneMessage message = new SceneMessage\n\t\t\t{\n\t\t\t\tsceneName = networkSceneName\n\t\t\t};\n\t\t\tconn.Send(message);\n\t\t}\n\t\tOnServerConnect(conn);\n\t}\n\n\tpublic void ReleaseHeldServerConnection(NetworkConnectionToClient conn)\n\t{\n\t\tif (conn == null || !heldServerConnections.Remove(conn))\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tconn.isAuthenticated = true;\n\t\tif (networkSceneName != \"\" && networkSceneName != offlineScene)\n\t\t{\n\t\t\tSceneMessage message = new SceneMessage\n\t\t\t{\n\t\t\t\tsceneName = networkSceneName\n\t\t\t};\n\t\t\tconn.Send(message);\n\t\t}\n\t\tOnServerConnect(conn);\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_hold_client_scene",
+    "marker": "ResumeHeldClientScene",
+    "old": "\tprivate void OnClientSceneInternal(SceneMessage msg)\n\t{\n\t\tif (NetworkClient.isConnected)\n\t\t{\n\t\t\tClientChangeScene(msg.sceneName, msg.sceneOperation, msg.customHandling);\n\t\t}\n\t}\n",
+    "new": "\tprivate void OnClientSceneInternal(SceneMessage msg)\n\t{\n\t\tif (NetworkClient.isConnected)\n\t\t{\n\t\t\tif (holdClientScene)\n\t\t\t{\n\t\t\t\theldClientSceneName = msg.sceneName;\n\t\t\t\theldClientSceneOperation = msg.sceneOperation;\n\t\t\t\theldClientSceneCustom = msg.customHandling;\n\t\t\t\thasHeldClientScene = true;\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tClientChangeScene(msg.sceneName, msg.sceneOperation, msg.customHandling);\n\t\t}\n\t}\n\n\tpublic void ResumeHeldClientScene()\n\t{\n\t\tholdClientScene = false;\n\t\tif (hasHeldClientScene)\n\t\t{\n\t\t\thasHeldClientScene = false;\n\t\t\tstring sceneName = heldClientSceneName;\n\t\t\tSceneOperation operation = heldClientSceneOperation;\n\t\t\tbool customHandling = heldClientSceneCustom;\n\t\t\theldClientSceneName = null;\n\t\t\tClientChangeScene(sceneName, operation, customHandling);\n\t\t\treturn;\n\t\t}\n\t\t// Scene is already active (SoR loads gameplay inside MainGame): send Ready/AddPlayer now.\n\t\tif (NetworkClient.isConnected && NetworkClient.connection != null && NetworkClient.connection.isAuthenticated)\n\t\t{\n\t\t\tif (!NetworkClient.ready)\n\t\t\t{\n\t\t\t\tNetworkClient.Ready();\n\t\t\t}\n\t\t\tif (autoCreatePlayer)\n\t\t\t{\n\t\t\t\tNetworkClient.AddPlayer();\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_hold_client_ready",
+    "marker": "// P2P: hold Ready/AddPlayer until handshake + scene resume",
+    "old": "\tpublic virtual void OnClientConnect()\n\t{\n\t\tif (!clientLoadedScene)\n\t\t{\n\t\t\tif (!NetworkClient.ready)\n\t\t\t{\n\t\t\t\tNetworkClient.Ready();\n\t\t\t}\n\t\t\tif (autoCreatePlayer)\n\t\t\t{\n\t\t\t\tNetworkClient.AddPlayer();\n\t\t\t}\n\t\t}\n\t}\n",
+    "new": "\tpublic virtual void OnClientConnect()\n\t{\n\t\tif (!clientLoadedScene)\n\t\t{\n\t\t\t// P2P: hold Ready/AddPlayer until handshake + scene resume\n\t\t\tif (holdClientScene)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tif (!NetworkClient.ready)\n\t\t\t{\n\t\t\t\tNetworkClient.Ready();\n\t\t\t}\n\t\t\tif (autoCreatePlayer)\n\t\t\t{\n\t\t\t\tNetworkClient.AddPlayer();\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_server_ready_add_require_auth_flag",
+    "marker": "NetworkServer.ReplaceHandler<AddPlayerMessage>(OnServerAddPlayerInternal, requireAuthentication: false);",
+    "old": "\t\tNetworkServer.RegisterHandler<AddPlayerMessage>(OnServerAddPlayerInternal);\n\t\tNetworkServer.ReplaceHandler<ReadyMessage>(OnServerReadyMessageInternal);\n",
+    "new": "\t\tNetworkServer.ReplaceHandler<AddPlayerMessage>(OnServerAddPlayerInternal, requireAuthentication: false);\n\t\tNetworkServer.ReplaceHandler<ReadyMessage>(OnServerReadyMessageInternal, requireAuthentication: false);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_server_ignore_unauth_ready",
+    "marker": "if (!conn.isAuthenticated)",
+    "old": "\tprivate void OnServerReadyMessageInternal(NetworkConnectionToClient conn, ReadyMessage msg)\n\t{\n\t\tOnServerReady(conn);\n\t}\n",
+    "new": "\tprivate void OnServerReadyMessageInternal(NetworkConnectionToClient conn, ReadyMessage msg)\n\t{\n\t\tif (!conn.isAuthenticated)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tOnServerReady(conn);\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+    "name": "p2p_server_ignore_unauth_addplayer",
+    "marker": "P2P: ignore AddPlayer before authentication",
+    "old": "\tprivate void OnServerAddPlayerInternal(NetworkConnectionToClient conn, AddPlayerMessage msg)\n\t{\n\t\tNetworkIdentity component;\n",
+    "new": "\tprivate void OnServerAddPlayerInternal(NetworkConnectionToClient conn, AddPlayerMessage msg)\n\t{\n\t\t// P2P: ignore AddPlayer before authentication\n\t\tif (!conn.isAuthenticated)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tNetworkIdentity component;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/InteractionHelper.cs",
+    "name": "guard_update_interaction_helper_destroyed_agent",
+    "marker": "P2P: agent may be destroyed while client quits to main menu",
+    "old": "\tpublic void UpdateInteractionHelper()\n\t{\n\t\tbool flag = false;\n",
+    "new": "\tpublic void UpdateInteractionHelper()\n\t{\n\t\t// P2P: agent may be destroyed while client quits to main menu\n\t\tif (this.agent == null || this.agent.tr == null || this.tr == null || gc == null || gc.mainGUI == null || this.agent.mainGUI == null)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tbool flag = false;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Updater.cs",
+    "name": "guard_update_interface_destroyed_agent",
+    "marker": "// P2P: skip destroyed player agents during disconnect/menu transition",
+    "old": "\t\tfor (int i = 0; i < playerAgentList.Count; i++)\n\t\t{\n\t\t\tAgent agent = playerAgentList[i];\n\t\t\tif (agent.localPlayer)\n\t\t\t{\n\t\t\t\tagent.worldSpaceGUI.WorldSpaceGUIUpdate();\n\t\t\t\tagent.mainGUI.MainGUIUpdate();\n\t\t\t\tagent.interactionHelper.UpdateInteractionHelper();\n\t\t\t\tagent.healthBar.UpdateHealthBar();\n\t\t\t\tagent.skillBar.UpdateSkillBar();\n\t\t\t}\n\t\t}\n",
+    "new": "\t\tfor (int i = 0; i < playerAgentList.Count; i++)\n\t\t{\n\t\t\tAgent agent = playerAgentList[i];\n\t\t\t// P2P: skip destroyed player agents during disconnect/menu transition\n\t\t\tif (agent == null || agent.tr == null || !agent.localPlayer)\n\t\t\t{\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tif (agent.worldSpaceGUI != null)\n\t\t\t{\n\t\t\t\tagent.worldSpaceGUI.WorldSpaceGUIUpdate();\n\t\t\t}\n\t\t\tif (agent.mainGUI != null)\n\t\t\t{\n\t\t\t\tagent.mainGUI.MainGUIUpdate();\n\t\t\t}\n\t\t\tif (agent.interactionHelper != null)\n\t\t\t{\n\t\t\t\tagent.interactionHelper.UpdateInteractionHelper();\n\t\t\t}\n\t\t\tif (agent.healthBar != null)\n\t\t\t{\n\t\t\t\tagent.healthBar.UpdateHealthBar();\n\t\t\t}\n\t\t\tif (agent.skillBar != null)\n\t\t\t{\n\t\t\t\tagent.skillBar.UpdateSkillBar();\n\t\t\t}\n\t\t}\n",
+    "all": false,
+    "allow_partial_new": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Quests.cs",
+    "name": "reuse_bigquest_update_temp_arrays",
+    "marker": "// Offline: reuse BigQuestUpdate temp arrays (no per-frame allocation)",
+    "old": "\tpublic void BigQuestUpdate()\n\t{\n\t\tif (gc.loadCompleteEarly)\n\t\t{\n\t\t\tif (!determinedIfCanHaveBigQuests)\n\t\t\t{\n\t\t\t\tcanHaveBigQuestsAllPlayers = CanHaveBigQuest(null);\n\t\t\t\tdeterminedIfCanHaveBigQuests = true;\n\t\t\t\tif (!canHaveBigQuestsAllPlayers)\n\t\t\t\t{\n\t\t\t\t\treturn;\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (!canHaveBigQuestsAllPlayers)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t}\n\t\tbool[] array = new bool[gc.playerAgentList.Count];\n\t\tbool[] array2 = new bool[gc.playerAgentList.Count];\n",
+    "new": "\tprivate bool[] bigQuestUpdateFlags = new bool[0];\n\n\tprivate bool[] bigQuestUpdateFlagsTotal = new bool[0];\n\n\tpublic void BigQuestUpdate()\n\t{\n\t\t// Offline: reuse BigQuestUpdate temp arrays (no per-frame allocation)\n\t\tif (gc.loadCompleteEarly)\n\t\t{\n\t\t\tif (!determinedIfCanHaveBigQuests)\n\t\t\t{\n\t\t\t\tcanHaveBigQuestsAllPlayers = CanHaveBigQuest(null);\n\t\t\t\tdeterminedIfCanHaveBigQuests = true;\n\t\t\t\tif (!canHaveBigQuestsAllPlayers)\n\t\t\t\t{\n\t\t\t\t\treturn;\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (!canHaveBigQuestsAllPlayers)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t}\n\t\tint playerCount = gc.playerAgentList.Count;\n\t\tif (bigQuestUpdateFlags.Length != playerCount)\n\t\t{\n\t\t\tbigQuestUpdateFlags = new bool[playerCount];\n\t\t\tbigQuestUpdateFlagsTotal = new bool[playerCount];\n\t\t}\n\t\telse\n\t\t{\n\t\t\tSystem.Array.Clear(bigQuestUpdateFlags, 0, bigQuestUpdateFlags.Length);\n\t\t\tSystem.Array.Clear(bigQuestUpdateFlagsTotal, 0, bigQuestUpdateFlagsTotal.Length);\n\t\t}\n\t\tbool[] array = bigQuestUpdateFlags;\n\t\tbool[] array2 = bigQuestUpdateFlagsTotal;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "cache_waitforseconds_ai_offset_groups",
+    "marker": "// Offline: reuse WaitForSeconds once per level instead of allocating every tick",
+    "old": "\tprivate IEnumerator UpdateAIOffsetGroups()\n\t{\n\t\tint curGroup = 0;\n\t\tfloat waitTime = 0.01666667f;\n\t\tfor (int i = 0; i < 6; i++)\n\t\t{\n\t\t\tAIOffsetGroups[i] = new List<Agent>();\n\t\t}\n\t\twhile (true)\n\t\t{\n",
+    "new": "\tprivate IEnumerator UpdateAIOffsetGroups()\n\t{\n\t\tint curGroup = 0;\n\t\tfloat waitTime = 0.01666667f;\n\t\t// Offline: reuse WaitForSeconds once per level instead of allocating every tick\n\t\tWaitForSeconds wait = new WaitForSeconds(waitTime);\n\t\tfor (int i = 0; i < 6; i++)\n\t\t{\n\t\t\tAIOffsetGroups[i] = new List<Agent>();\n\t\t}\n\t\twhile (true)\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "cache_waitforseconds_ai_offset_groups_yield",
+    "marker": "// Offline: reuse WaitForSeconds once per level instead of allocating every tick",
+    "old": "\t\t\tyield return new WaitForSeconds(waitTime);\n\t\t\tcurGroup++;\n",
+    "new": "\t\t\tyield return wait;\n\t\t\tcurGroup++;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/ObjectInfo.cs",
+    "name": "cache_waitforseconds_objectinfo_checkdistance",
+    "marker": "// Offline: reuse WaitForSeconds in CheckDistance (no per-tick allocation)",
+    "old": "\tprivate IEnumerator CheckDistance()\n\t{\n\t\twhile (isActive)\n\t\t{\n\t\t\tyield return new WaitForSeconds(0.1f);\n",
+    "new": "\tprivate IEnumerator CheckDistance()\n\t{\n\t\t// Offline: reuse WaitForSeconds in CheckDistance (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\twhile (isActive)\n\t\t{\n\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/BrainUpdate.cs",
+    "name": "cache_waitforseconds_brain_nearbychecks_header",
+    "marker": "// Offline: reuse WaitForSeconds in NearbyChecks (no per-tick allocation)",
+    "old": "\tpublic IEnumerator NearbyChecks()\n\t{\n\t\twhile (true)\n\t\t{\n",
+    "new": "\tpublic IEnumerator NearbyChecks()\n\t{\n\t\t// Offline: reuse WaitForSeconds in NearbyChecks (no per-tick allocation)\n\t\tWaitForSeconds waitShort = new WaitForSeconds(0.1f);\n\t\tWaitForSeconds waitLong = new WaitForSeconds(0.4f);\n\t\twhile (true)\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/BrainUpdate.cs",
+    "name": "cache_waitforseconds_brain_nearbychecks_yields",
+    "marker": "yield return waitShort;",
+    "old": "\t\t\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tyield return new WaitForSeconds(0.4f);\n\t\t\t\t}\n",
+    "new": "\t\t\t\t\tyield return waitShort;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tyield return waitLong;\n\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Fire.cs",
+    "name": "cache_waitforseconds_fire_ownchecks",
+    "marker": "// Offline: reuse WaitForSeconds in own-check loops (no per-tick allocation)",
+    "old": "\tpublic IEnumerator DoOwnChecks()\n\t{\n\t\twhile (!destroying)\n\t\t{\n\t\t\tif (hasBurningObject && hasAgent && (!agent.firefighter || (numOwnChecks <= 4 && generation == 0 && numOwnChecks != 0)))\n\t\t\t{\n\t\t\t\tgc.OwnCheck(agent, burningObject, \"Fire\", 0, this);\n\t\t\t}\n\t\t\tnumOwnChecks++;\n\t\t\tyield return new WaitForSeconds(0.4f);\n\t\t}\n\t}\n\n\tpublic IEnumerator DoOwnCheckPositions()\n\t{\n\t\twhile (!destroying)\n\t\t{\n\t\t\tif (hasAgent && (!agent.firefighter || (numOwnChecks <= 4 && generation == 0 && numOwnChecks != 0)))\n\t\t\t{\n\t\t\t\tgc.OwnCheckPosition(objectAgent, curPosition, 0);\n\t\t\t}\n\t\t\tnumOwnChecks++;\n\t\t\tyield return new WaitForSeconds(0.4f);\n\t\t}\n\t}\n",
+    "new": "\tpublic IEnumerator DoOwnChecks()\n\t{\n\t\t// Offline: reuse WaitForSeconds in own-check loops (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.4f);\n\t\twhile (!destroying)\n\t\t{\n\t\t\tif (hasBurningObject && hasAgent && (!agent.firefighter || (numOwnChecks <= 4 && generation == 0 && numOwnChecks != 0)))\n\t\t\t{\n\t\t\t\tgc.OwnCheck(agent, burningObject, \"Fire\", 0, this);\n\t\t\t}\n\t\t\tnumOwnChecks++;\n\t\t\tyield return wait;\n\t\t}\n\t}\n\n\tpublic IEnumerator DoOwnCheckPositions()\n\t{\n\t\tWaitForSeconds wait = new WaitForSeconds(0.4f);\n\t\twhile (!destroying)\n\t\t{\n\t\t\tif (hasAgent && (!agent.firefighter || (numOwnChecks <= 4 && generation == 0 && numOwnChecks != 0)))\n\t\t\t{\n\t\t\t\tgc.OwnCheckPosition(objectAgent, curPosition, 0);\n\t\t\t}\n\t\t\tnumOwnChecks++;\n\t\t\tyield return wait;\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/HealthBar.cs",
+    "name": "cache_waitforseconds_healthbar_periodic",
+    "marker": "// Offline: reuse WaitForSeconds in HealthBarFlashPeriodic",
+    "old": "\tpublic IEnumerator HealthBarFlashPeriodic()\n\t{\n\t\twhile (healthBarFlashingPeriodic)\n\t\t{\n\t\t\tyield return new WaitForSeconds(1f);\n",
+    "new": "\tpublic IEnumerator HealthBarFlashPeriodic()\n\t{\n\t\t// Offline: reuse WaitForSeconds in HealthBarFlashPeriodic\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\twhile (healthBarFlashingPeriodic)\n\t\t{\n\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "cache_waitforseconds_item_recharge",
+    "marker": "// Offline: reuse WaitForSeconds in recharge coroutines",
+    "old": "\tprivate IEnumerator RechargeItem2()\n\t{\n\t\tdo\n\t\t{\n\t\t\tif (invItem.invItemCount > 1)\n\t\t\t{\n\t\t\t\tyield return new WaitForSeconds(1f);\n",
+    "new": "\tprivate IEnumerator RechargeItem2()\n\t{\n\t\t// Offline: reuse WaitForSeconds in recharge coroutines\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\tdo\n\t\t{\n\t\t\tif (invItem.invItemCount > 1)\n\t\t\t{\n\t\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "cache_waitforseconds_item_recharge_inverse",
+    "marker": "// Offline: reuse WaitForSeconds in RechargeItemInverse2",
+    "old": "\tprivate IEnumerator RechargeItemInverse2()\n\t{\n\t\tdo\n\t\t{\n\t\t\tif (invItem.invItemCount < invItem.rechargeAmountInverse)\n\t\t\t{\n\t\t\t\tyield return new WaitForSeconds(1f);\n",
+    "new": "\tprivate IEnumerator RechargeItemInverse2()\n\t{\n\t\t// Offline: reuse WaitForSeconds in RechargeItemInverse2\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\tdo\n\t\t{\n\t\t\tif (invItem.invItemCount < invItem.rechargeAmountInverse)\n\t\t\t{\n\t\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/DartTrap.cs",
+    "name": "cache_waitforseconds_darttrap",
+    "marker": "// Offline: reuse WaitForSeconds in FireAtIntervals",
+    "old": "\t\twhile (base.functional)\n\t\t{\n\t\t\tOperate(null);\n\t\t\tyield return new WaitForSeconds(1f);\n\t\t}\n",
+    "new": "\t\t// Offline: reuse WaitForSeconds in FireAtIntervals\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\twhile (base.functional)\n\t\t{\n\t\t\tOperate(null);\n\t\t\tyield return wait;\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Laser.cs",
+    "name": "cache_waitforseconds_laser_waitactive",
+    "marker": "// Offline: reuse WaitForSeconds in WaitForActive",
+    "old": "\tpublic IEnumerator WaitForActive()\n\t{\n\t\twhile (!activeObject)\n\t\t{\n\t\t\tyield return new WaitForSeconds(1f);\n\t\t}\n",
+    "new": "\tpublic IEnumerator WaitForActive()\n\t{\n\t\t// Offline: reuse WaitForSeconds in WaitForActive\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\twhile (!activeObject)\n\t\t{\n\t\t\tyield return wait;\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Laser.cs",
+    "name": "cache_waitforseconds_laser_findemitters",
+    "marker": "// Offline: reuse WaitForSeconds in FindLaserEmitters",
+    "old": "\tprivate IEnumerator FindLaserEmitters()\n\t{\n\t\tdo\n\t\t{\n",
+    "new": "\tprivate IEnumerator FindLaserEmitters()\n\t{\n\t\t// Offline: reuse WaitForSeconds in FindLaserEmitters\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\tdo\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Laser.cs",
+    "name": "cache_waitforseconds_laser_findemitters_yield",
+    "marker": "// Offline: reuse WaitForSeconds yield in FindLaserEmitters",
+    "old": "\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t}\n\t\twhile (laserEmitter == null || laserEmitter2 == null);\n",
+    "new": "\t\t\t// Offline: reuse WaitForSeconds yield in FindLaserEmitters\n\t\t\tyield return wait;\n\t\t}\n\t\twhile (laserEmitter == null || laserEmitter2 == null);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/FlameGrate.cs",
+    "name": "cache_waitforseconds_flamegrate",
+    "marker": "// Offline: reuse WaitForSeconds in FireCycle",
+    "old": "\tprivate IEnumerator FireCycle()\n\t{\n\t\twhile (base.functional)\n\t\t{\n\t\t\tif (activeObject)\n\t\t\t{\n\t\t\t\tstate = 1;\n\t\t\t\tOperate(null);\n\t\t\t\tyield return new WaitForSeconds(3f);\n\t\t\t\tstate = 0;\n\t\t\t\tStopFire();\n\t\t\t\tyield return new WaitForSeconds(3f);\n",
+    "new": "\tprivate IEnumerator FireCycle()\n\t{\n\t\t// Offline: reuse WaitForSeconds in FireCycle\n\t\tWaitForSeconds wait = new WaitForSeconds(3f);\n\t\twhile (base.functional)\n\t\t{\n\t\t\tif (activeObject)\n\t\t\t{\n\t\t\t\tstate = 1;\n\t\t\t\tOperate(null);\n\t\t\t\tyield return wait;\n\t\t\t\tstate = 0;\n\t\t\t\tStopFire();\n\t\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Movement.cs",
+    "name": "cache_waitforseconds_movement_collision",
+    "marker": "// Offline: reuse WaitForSeconds in TurnOnCollisionMult2",
+    "old": "\tprivate IEnumerator TurnOnCollisionMult2()\n\t{\n\t\tagent.turnOnCollisionMult2Running = true;\n\t\tdo\n\t\t{\n\t\t\tagent.turnOnCollisionMult2RunAgain = false;\n\t\t\tyield return new WaitForSeconds(1f);\n",
+    "new": "\tprivate IEnumerator TurnOnCollisionMult2()\n\t{\n\t\t// Offline: reuse WaitForSeconds in TurnOnCollisionMult2\n\t\tWaitForSeconds wait = new WaitForSeconds(1f);\n\t\tagent.turnOnCollisionMult2Running = true;\n\t\tdo\n\t\t{\n\t\t\tagent.turnOnCollisionMult2RunAgain = false;\n\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SecurityCam.cs",
+    "name": "cache_waitforseconds_securitycam_myupdate",
+    "marker": "// Offline: reuse WaitForSeconds in SecurityCam.MyUpdate (no per-tick allocation)",
+    "old": "\tprivate IEnumerator MyUpdate()\n\t{\n\t\twhile (true)\n\t\t{\n",
+    "new": "\tprivate IEnumerator MyUpdate()\n\t{\n\t\t// Offline: reuse WaitForSeconds in SecurityCam.MyUpdate (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\twhile (true)\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SecurityCam.cs",
+    "name": "cache_waitforseconds_securitycam_myupdate_yield",
+    "marker": "\t\t\tyield return wait;\n\t\t}\n\t}\n}\n",
+    "old": "\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t}\n\t}\n}\n",
+    "new": "\t\t\tyield return wait;\n\t\t}\n\t}\n}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/StatusEffects.cs",
+    "name": "cache_waitforseconds_specialability_check",
+    "marker": "// Offline: reuse WaitForSeconds in SpecialAbilityInterfaceCheck2 (no per-tick allocation)",
+    "old": "\tprivate IEnumerator SpecialAbilityInterfaceCheck2()\n\t{\n\t\tstartedSpecialAbilityInterfaceCheck = true;\n\t\tif (!startedSpecialAbilityInterfaceCheck)\n\t\t{\n\t\t\tyield break;\n\t\t}\n\t\tdo\n\t\t{\n",
+    "new": "\tprivate IEnumerator SpecialAbilityInterfaceCheck2()\n\t{\n\t\t// Offline: reuse WaitForSeconds in SpecialAbilityInterfaceCheck2 (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\tstartedSpecialAbilityInterfaceCheck = true;\n\t\tif (!startedSpecialAbilityInterfaceCheck)\n\t\t{\n\t\t\tyield break;\n\t\t}\n\t\tdo\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/StatusEffects.cs",
+    "name": "cache_waitforseconds_specialability_check_yield",
+    "marker": "\t\t\tyield return wait;\n\t\t}\n\t\twhile (startedSpecialAbilityInterfaceCheck);\n",
+    "old": "\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t}\n\t\twhile (startedSpecialAbilityInterfaceCheck);\n",
+    "new": "\t\t\tyield return wait;\n\t\t}\n\t\twhile (startedSpecialAbilityInterfaceCheck);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/QuestMarker.cs",
+    "name": "cache_waitforseconds_questmarker_checkseen",
+    "marker": "// Offline: reuse WaitForSeconds in CheckIfSeen2 (no per-tick allocation)",
+    "old": "\tprivate IEnumerator CheckIfSeen2()\n\t{\n\t\tbool firstCheck = false;\n\t\twhile (!playerSeen || !firstCheck)\n\t\t{\n\t\t\tfirstCheck = true;\n\t\t\tyield return new WaitForSeconds(0.1f);\n",
+    "new": "\tprivate IEnumerator CheckIfSeen2()\n\t{\n\t\t// Offline: reuse WaitForSeconds in CheckIfSeen2 (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\tbool firstCheck = false;\n\t\twhile (!playerSeen || !firstCheck)\n\t\t{\n\t\t\tfirstCheck = true;\n\t\t\tyield return wait;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/QuestMarkerSmall.cs",
+    "name": "cache_waitforseconds_questmarkersmall_wait",
+    "marker": "// Offline: reuse WaitForSeconds in ClientWaitToStart (no per-tick allocation)",
+    "old": "\tprivate IEnumerator ClientWaitToStart()\n\t{\n\t\tdo\n\t\t{\n\t\t\tif (questMarker == null)\n\t\t\t{\n\t\t\t\tGameObject objectFromNetID = gc.GetObjectFromNetID(questMarkerID);\n\t\t\t\tif (objectFromNetID != null)\n\t\t\t\t{\n\t\t\t\t\tquestMarker = objectFromNetID.GetComponent<QuestMarker>();\n\t\t\t\t}\n\t\t\t}\n\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t}\n\t\twhile (questMarker == null);\n",
+    "new": "\tprivate IEnumerator ClientWaitToStart()\n\t{\n\t\t// Offline: reuse WaitForSeconds in ClientWaitToStart (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\tdo\n\t\t{\n\t\t\tif (questMarker == null)\n\t\t\t{\n\t\t\t\tGameObject objectFromNetID = gc.GetObjectFromNetID(questMarkerID);\n\t\t\t\tif (objectFromNetID != null)\n\t\t\t\t{\n\t\t\t\t\tquestMarker = objectFromNetID.GetComponent<QuestMarker>();\n\t\t\t\t}\n\t\t\t}\n\t\t\tyield return wait;\n\t\t}\n\t\twhile (questMarker == null);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/QuestMarkerText.cs",
+    "name": "cache_waitforseconds_questmarkertext_wait",
+    "marker": "// Offline: reuse WaitForSeconds in ClientWaitToStart (no per-tick allocation)",
+    "old": "\tprivate IEnumerator ClientWaitToStart()\n\t{\n\t\tdo\n\t\t{\n\t\t\tif (questMarker == null)\n\t\t\t{\n\t\t\t\tGameObject objectFromNetID = gc.GetObjectFromNetID(questMarkerID);\n\t\t\t\tif (objectFromNetID != null)\n\t\t\t\t{\n\t\t\t\t\tquestMarker = objectFromNetID.GetComponent<QuestMarker>();\n\t\t\t\t}\n\t\t\t}\n\t\t\tyield return new WaitForSeconds(0.1f);\n\t\t}\n\t\twhile (questMarker == null);\n",
+    "new": "\tprivate IEnumerator ClientWaitToStart()\n\t{\n\t\t// Offline: reuse WaitForSeconds in ClientWaitToStart (no per-tick allocation)\n\t\tWaitForSeconds wait = new WaitForSeconds(0.1f);\n\t\tdo\n\t\t{\n\t\t\tif (questMarker == null)\n\t\t\t{\n\t\t\t\tGameObject objectFromNetID = gc.GetObjectFromNetID(questMarkerID);\n\t\t\t\tif (objectFromNetID != null)\n\t\t\t\t{\n\t\t\t\t\tquestMarker = objectFromNetID.GetComponent<QuestMarker>();\n\t\t\t\t}\n\t\t\t}\n\t\t\tyield return wait;\n\t\t}\n\t\twhile (questMarker == null);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_logical_and_custom_check",
+    "marker": "if (!(agent.agentName == \"Custom\" && flag))",
+    "old": "\t\t\t\tchooseSkinColor(agent.agentName);\n\t\t\t}\n\t\t\tif (!((agent.agentName == \"Custom\") & flag))\n\t\t\t{\n\t\t\t\tif (!agent.zombified || !(agent.agentOriginalName != \"Zombie\"))\n",
+    "new": "\t\t\t\tchooseSkinColor(agent.agentName);\n\t\t\t}\n\t\t\tif (!(agent.agentName == \"Custom\" && flag))\n\t\t\t{\n\t\t\t\tif (!agent.zombified || !(agent.agentOriginalName != \"Zombie\"))\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_facial_hair_cached",
+    "marker": "\t\t\t\tif (!facialHairClear)\n\t\t\t\t{\n\t\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(OfflineFast.Concat2(facialHairType, agent.playerDir)));\n\t\t\t\t\tfacialHairClear = true;\n\t\t\t\t}\n",
+    "old": "\t\t\t\tif (!facialHairClear)\n\t\t\t\t{\n\t\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(facialHairType + agent.playerDir));\n\t\t\t\t\tfacialHairClear = true;\n\t\t\t\t}\n",
+    "new": "\t\t\t\tif (!facialHairClear)\n\t\t\t\t{\n\t\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(OfflineFast.Concat2(facialHairType, agent.playerDir)));\n\t\t\t\t\tfacialHairClear = true;\n\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_facial_hair",
+    "marker": "\t\t\telse\n\t\t\t{\n\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(OfflineFast.Concat2(facialHairType, agent.playerDir)));\n\t\t\t\tfacialHairClear = false;\n\t\t\t}\n",
+    "old": "\t\t\telse\n\t\t\t{\n\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(facialHairType + agent.playerDir));\n\t\t\t\tfacialHairClear = false;\n\t\t\t}\n",
+    "new": "\t\t\telse\n\t\t\t{\n\t\t\t\tfacialHair.SetSprite(facialHair.GetSpriteIdByName(OfflineFast.Concat2(facialHairType, agent.playerDir)));\n\t\t\t\tfacialHairClear = false;\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_cop_headpiece",
+    "marker": "headPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat3(agent.inventory.defaultArmorHead.invItemName, \"_Chinese\", agent.playerDir)));",
+    "old": "\t\t\t\t\t\t\tif (agent.inventory.defaultArmorHead.invItemName == \"CopHat\" || agent.inventory.defaultArmorHead.invItemName == \"Cop2Hat\")\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(agent.inventory.defaultArmorHead.invItemName + \"_Chinese\" + agent.playerDir));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(agent.inventory.defaultArmorHead.invItemName + agent.playerDir));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(agent.inventory.defaultArmorHead.invItemName + agent.playerDir));\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (agent.inventory.defaultArmorHead.behindHair && !notHairStyle2)\n",
+    "new": "\t\t\t\t\t\t\tif (agent.inventory.defaultArmorHead.invItemName == \"CopHat\" || agent.inventory.defaultArmorHead.invItemName == \"Cop2Hat\")\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat3(agent.inventory.defaultArmorHead.invItemName, \"_Chinese\", agent.playerDir)));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.defaultArmorHead.invItemName, agent.playerDir)));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.defaultArmorHead.invItemName, agent.playerDir)));\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (agent.inventory.defaultArmorHead.behindHair && !notHairStyle2)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_hair_default",
+    "marker": "else if (headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.equippedArmorHead.invItemName, agent.playerDir)) == 0)",
+    "old": "\t\t\t\t\t\t\thairClear = false;\n\t\t\t\t\t\t\tflag = true;\n\t\t\t\t\t\t\tif (hair.GetSpriteIdByName(hairType + agent.playerDir + \"_U\") == 0)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(hairType + agent.playerDir));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(hairType + agent.playerDir + \"_U\"));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse if (headPiece.GetSpriteIdByName(agent.inventory.equippedArmorHead.invItemName + agent.playerDir) == 0)\n\t\t\t\t{\n\t\t\t\t\tif (!headpieceClear)\n",
+    "new": "\t\t\t\t\t\t\thairClear = false;\n\t\t\t\t\t\t\tflag = true;\n\t\t\t\t\t\t\tif (hair.GetSpriteIdByName(OfflineFast.Concat3(hairType, agent.playerDir, \"_U\")) == 0)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat2(hairType, agent.playerDir)));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat3(hairType, agent.playerDir, \"_U\")));\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse if (headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.equippedArmorHead.invItemName, agent.playerDir)) == 0)\n\t\t\t\t{\n\t\t\t\t\tif (!headpieceClear)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_equipped_headpiece_check",
+    "marker": "headPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.equippedArmorHead.invItemName, agent.playerDir)));",
+    "old": "\t\t\t\t{\n\t\t\t\t\theadpieceClear = false;\n\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(agent.inventory.equippedArmorHead.invItemName + agent.playerDir));\n\t\t\t\t\tif (agent.inventory.equippedArmorHead.behindHair && !notHairStyle2)\n\t\t\t\t\t{\n",
+    "new": "\t\t\t\t{\n\t\t\t\t\theadpieceClear = false;\n\t\t\t\t\theadPiece.SetSprite(headPiece.GetSpriteIdByName(OfflineFast.Concat2(agent.inventory.equippedArmorHead.invItemName, agent.playerDir)));\n\t\t\t\t\tif (agent.inventory.equippedArmorHead.behindHair && !notHairStyle2)\n\t\t\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_hair_equipped",
+    "marker": "\t\t\t\t\t\thairClear = false;\n\t\t\t\t\t\tflag = true;\n\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat3(hairType, agent.playerDir, \"_U\")));\n\t\t\t\t\t}\n\t\t\t\t}\n",
+    "old": "\t\t\t\t\t\thairClear = false;\n\t\t\t\t\t\tflag = true;\n\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(hairType + agent.playerDir + \"_U\"));\n\t\t\t\t\t}\n\t\t\t\t}\n",
+    "new": "\t\t\t\t\t\thairClear = false;\n\t\t\t\t\t\tflag = true;\n\t\t\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat3(hairType, agent.playerDir, \"_U\")));\n\t\t\t\t\t}\n\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_hair_unflagged",
+    "marker": "\t\t\tif (!flag)\n\t\t\t{\n\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat2(hairType, agent.playerDir)));\n\t\t\t}\n\t\t\tint index = 0;\n",
+    "old": "\t\t\tif (!flag)\n\t\t\t{\n\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(hairType + agent.playerDir));\n\t\t\t}\n\t\t\tint index = 0;\n",
+    "new": "\t\t\tif (!flag)\n\t\t\t{\n\t\t\t\thair.SetSprite(hair.GetSpriteIdByName(OfflineFast.Concat2(hairType, agent.playerDir)));\n\t\t\t}\n\t\t\tint index = 0;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "agent_hitbox_fast_concat_generic_debug_body",
+    "marker": "body.SetSprite(body.GetSpriteIdByName(OfflineFast.Concat2(\"Generic\", agent.playerDir)));",
+    "old": "\t\t\t\tif (gc.debugMode && agent.agentName.Contains(\"Playerr\"))\n\t\t\t\t{\n\t\t\t\t\tbody.SetSprite(body.GetSpriteIdByName(\"Generic\" + agent.playerDir));\n\t\t\t\t}\n\t\t\t\tChangeHitBox(\"Normal\");\n",
+    "new": "\t\t\t\tif (gc.debugMode && agent.agentName.Contains(\"Playerr\"))\n\t\t\t\t{\n\t\t\t\t\tbody.SetSprite(body.GetSpriteIdByName(OfflineFast.Concat2(\"Generic\", agent.playerDir)));\n\t\t\t\t}\n\t\t\t\tChangeHitBox(\"Normal\");\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/CameraScript.cs",
+    "name": "camera_script_camera_distance_zoom",
+    "marker": "originalCamera.orthographicSize = 5.4f * OfflineOptions.CameraDistance / actualCamera.ZoomFactor;",
+    "old": "\t\tactualCamera.ZoomFactor = Mathf.Lerp(actualCamera.ZoomFactor, zoomLevel, zoomSpeed * Time.deltaTime * 60f);\n\t\tworldSpaceCamera.ZoomFactor = actualCamera.ZoomFactor;\n\t\toriginalCamera.orthographicSize = 5.4f / actualCamera.ZoomFactor;\n\t\tcurPosition = tr.position;\n\t}\n",
+    "new": "\t\tactualCamera.ZoomFactor = Mathf.Lerp(actualCamera.ZoomFactor, zoomLevel, zoomSpeed * Time.deltaTime * 60f);\n\t\tworldSpaceCamera.ZoomFactor = actualCamera.ZoomFactor;\n\t\toriginalCamera.orthographicSize = 5.4f * OfflineOptions.CameraDistance / actualCamera.ZoomFactor;\n\t\tcurPosition = tr.position;\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_sprite_guard",
+    "marker": "if (itemImage.sprite != item.itemIcon)",
+    "old": "\t\t\t\titemImage.enabled = true;\n\t\t\t}\n\t\t\titemImage.sprite = item.itemIcon;\n\t\t\tif ((slotType == \"WeaponSlot\" && (item.itemType == \"WeaponProjectile\" || item.itemType == \"WeaponThrown\" || item.itemType == \"WeaponMelee\") && item.invItemName != \"Fist\") || (slotType == \"ArmorSlot\" && item.isArmor) || (slotType == \"ArmorHeadSlot\" && item.isArmorHead) || (slotType == \"SpecialAbilitySlot\" && item.stackable))\n\t\t\t{\n",
+    "new": "\t\t\t\titemImage.enabled = true;\n\t\t\t}\n\t\t\tif (itemImage.sprite != item.itemIcon)\n\t\t\t{\n\t\t\t\titemImage.sprite = item.itemIcon;\n\t\t\t}\n\t\t\tif ((slotType == \"WeaponSlot\" && (item.itemType == \"WeaponProjectile\" || item.itemType == \"WeaponThrown\" || item.itemType == \"WeaponMelee\") && item.invItemName != \"Fist\") || (slotType == \"ArmorSlot\" && item.isArmor) || (slotType == \"ArmorHeadSlot\" && item.isArmorHead) || (slotType == \"SpecialAbilitySlot\" && item.stackable))\n\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_empty_text_guard",
+    "marker": "if (countText.text.Length != 0)",
+    "old": "\t\t\t\tif (item.noCountText)\n\t\t\t\t{\n\t\t\t\t\tcountText.text = \"\";\n\t\t\t\t}\n\t\t\t\tif (!countText.enabled)\n",
+    "new": "\t\t\t\tif (item.noCountText)\n\t\t\t\t{\n\t\t\t\t\tif (countText.text.Length != 0)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.text = \"\";\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tif (!countText.enabled)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_red_count_guard",
+    "marker": "\t\t\t\t\tif (item.invItemCount > 1)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (countText.color != Color.red)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.2f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (item.invItemCount == item.rechargeAmount && item.rechargeAmount - 1 != previousCount)\n\t\t\t\t\t\t{\n",
+    "old": "\t\t\t\t\tif (item.invItemCount > 1)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\tif (item.invItemCount == item.rechargeAmount && item.rechargeAmount - 1 != previousCount)\n\t\t\t\t\t\t{\n",
+    "new": "\t\t\t\t\tif (item.invItemCount > 1)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (countText.color != Color.red)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.2f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (item.invItemCount == item.rechargeAmount && item.rechargeAmount - 1 != previousCount)\n\t\t\t\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_zero_scale_guard",
+    "marker": "countText.rectTransform.localScale = new Vector3(0f, 0f, 0f);",
+    "old": "\t\t\t\t\tif (slotType == \"SpecialAbilitySlot\" && item.invItemCount == 0 && item.itemType != \"WeaponProjectile\" && item.invItemName != \"ProtectiveShell\")\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0f, 0f, 0f);\n\t\t\t\t\t}\n\t\t\t\t\telse\n",
+    "new": "\t\t\t\t\tif (slotType == \"SpecialAbilitySlot\" && item.invItemCount == 0 && item.itemType != \"WeaponProjectile\" && item.invItemName != \"ProtectiveShell\")\n\t\t\t\t\t{\n\t\t\t\t\t\tif (countText.rectTransform.localScale.x != 0f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0f, 0f, 0f);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t\telse\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_red_low_count_guard",
+    "marker": "\t\t\t\t\t\tif (!flashing)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tif (countText.color != Color.red)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.2f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (item.invItemCount < previousCount && slotType != \"SpecialAbilitySlot\")\n\t\t\t\t\t\t{\n",
+    "old": "\t\t\t\t\t\tif (!flashing)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\t}\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\tif (item.invItemCount < previousCount && slotType != \"SpecialAbilitySlot\")\n\t\t\t\t\t\t{\n",
+    "new": "\t\t\t\t\t\tif (!flashing)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tif (countText.color != Color.red)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.2f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t\t}\n\t\t\t\t\t\tif (item.invItemCount < previousCount && slotType != \"SpecialAbilitySlot\")\n\t\t\t\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+    "name": "equipped_item_slot_white_count_guard",
+    "marker": "countText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);",
+    "old": "\t\t\t\t\tif (!flashing)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.color = Color.white;\n\t\t\t\t\t}\n\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);\n\t\t\t\t}\n\t\t\t}\n",
+    "new": "\t\t\t\t\tif (!flashing)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (countText.color != Color.white)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tcountText.color = Color.white;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.15f)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_logical_and_flag2",
+    "marker": "if (flag2 && flag)",
+    "old": "\t\t\treturn;\n\t\t}\n\t\tif (flag2 & flag)\n\t\t{\n\t\t\tDebug.LogError(\"Added item to failsafe list: \" + invItem.invItemName);\n",
+    "new": "\t\t\treturn;\n\t\t}\n\t\tif (flag2 && flag)\n\t\t{\n\t\t\tDebug.LogError(\"Added item to failsafe list: \" + invItem.invItemName);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_logical_and_dead_thrower",
+    "marker": "if (!component2.dead && flag)",
+    "old": "\t\t\t\tflag = thrower.DontHitAlignedCheck(component2);\n\t\t\t}\n\t\t\tif (!component2.dead & flag)\n\t\t\t{\n\t\t\t\tTouchMe(component2, \"AgentItemCollider\");\n",
+    "new": "\t\t\t\tflag = thrower.DontHitAlignedCheck(component2);\n\t\t\t}\n\t\t\tif (!component2.dead && flag)\n\t\t\t{\n\t\t\t\tTouchMe(component2, \"AgentItemCollider\");\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_logical_and_killerthrower",
+    "marker": "if (thrower != null && flag && thrower.statusEffects.hasStatusEffect(\"KillerThrower\") && !Explode())",
+    "old": "\t\t\t\t\tgc.audioHandler.Play(this, \"MeleeHitAgentSmallClients\");\n\t\t\t\t}\n\t\t\t\tif (((thrower != null) & flag) && thrower.statusEffects.hasStatusEffect(\"KillerThrower\") && !Explode())\n\t\t\t\t{\n\t\t\t\t\tgc.spawnerMain.SpawnParticleEffect(\"ObjectDestroyed\", tr.position, tr.eulerAngles.z);\n",
+    "new": "\t\t\t\t\tgc.audioHandler.Play(this, \"MeleeHitAgentSmallClients\");\n\t\t\t\t}\n\t\t\t\tif (thrower != null && flag && thrower.statusEffects.hasStatusEffect(\"KillerThrower\") && !Explode())\n\t\t\t\t{\n\t\t\t\t\tgc.spawnerMain.SpawnParticleEffect(\"ObjectDestroyed\", tr.position, tr.eulerAngles.z);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_update_shadow_cache_fields",
+    "marker": "private Vector3 lastShadowPos;",
+    "old": "\t}\n\n\tpublic void UpdateItem()\n\t{\n",
+    "new": "\t}\n\n\tprivate Vector3 lastShadowPos;\n\tprivate bool shadowPosCached;\n\n\tpublic void UpdateItem()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_update_item_image_rotation_guard",
+    "marker": "if (itemImageTransform.rotation != Quaternion.identity)",
+    "old": "\t\t\tcurTileDataLower = gc.tileInfo.GetTileData(new Vector3(curPosition.x, curPosition.y - 0.2f));\n\t\t}\n\t\titemImageTransform.rotation = Quaternion.identity;\n\t\tfloat magnitude = rb.velocity.magnitude;\n\t\tif (hasItemObject)\n",
+    "new": "\t\t\tcurTileDataLower = gc.tileInfo.GetTileData(new Vector3(curPosition.x, curPosition.y - 0.2f));\n\t\t}\n\t\tif (itemImageTransform.rotation != Quaternion.identity)\n\t\t{\n\t\t\titemImageTransform.rotation = Quaternion.identity;\n\t\t}\n\t\tfloat magnitude = rb.velocity.magnitude;\n\t\tif (hasItemObject)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_collision_detection_discrete",
+    "marker": "rb.collisionDetectionMode = CollisionDetectionMode2D.Discrete;",
+    "old": "\t\t\t\tthrowerReal = null;\n\t\t\t\titemHitbox.objectList.Clear();\n\t\t\t\trb.collisionDetectionMode = CollisionDetectionMode2D.None;\n\t\t\t}\n\t\t\tif (magnitude <= 0.5f)\n",
+    "new": "\t\t\t\tthrowerReal = null;\n\t\t\t\titemHitbox.objectList.Clear();\n\t\t\t\trb.collisionDetectionMode = CollisionDetectionMode2D.Discrete;\n\t\t\t}\n\t\t\tif (magnitude <= 0.5f)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "item_update_sprite_and_shadow_guards",
+    "marker": "Vector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);",
+    "old": "\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, 0f);\n\t\t}\n\t\tshadowTr.rotation = Quaternion.Euler(0f, 0f, 0f);\n\t\tshadowTr.position = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t}\n\n",
+    "new": "\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t}\n\t\telse if (spriteTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.identity;\n\t\t}\n\t\tif (shadowTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tshadowTr.rotation = Quaternion.identity;\n\t\t}\n\t\tVector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t\tif (!shadowPosCached || shadowTarget != lastShadowPos)\n\t\t{\n\t\t\tshadowTr.position = shadowTarget;\n\t\t\tlastShadowPos = shadowTarget;\n\t\t\tshadowPosCached = true;\n\t\t}\n\t}\n\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+    "name": "sound_helper_reset_position_cache",
+    "marker": "soundPosCached = false;",
+    "old": "\t\t\toriginalVol = 1f;\n\t\t\tdestroying = false;\n\t\t}\n\t}\n",
+    "new": "\t\t\toriginalVol = 1f;\n\t\t\tdestroying = false;\n\t\t\tsoundPosCached = false;\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+    "name": "sound_helper_position_cache_fields",
+    "marker": "private bool soundPosCached;",
+    "old": "\t}\n\n\tpublic void UpdateSoundHelper()\n\t{\n",
+    "new": "\t}\n\n\tprivate float lastSoundX;\n\tprivate float lastSoundY;\n\tprivate bool soundPosCached;\n\n\tpublic void UpdateSoundHelper()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+    "name": "sound_helper_position_cache_update",
+    "marker": "if (!soundPosCached || ppos.x != lastSoundX || ppos.y != lastSoundY)",
+    "old": "\t\tif (playfieldObject != null)\n\t\t{\n\t\t\ttr.position = new Vector3(playfieldObject.tr.position.x, playfieldObject.tr.position.y, 0f);\n\t\t\tif (gc.splitScreen)\n\t\t\t{\n",
+    "new": "\t\tif (playfieldObject != null)\n\t\t{\n\t\t\tVector3 ppos = playfieldObject.tr.position;\n\t\t\tif (!gc.splitScreen)\n\t\t\t{\n\t\t\t\tif (!soundPosCached || ppos.x != lastSoundX || ppos.y != lastSoundY)\n\t\t\t\t{\n\t\t\t\t\ttr.position = new Vector3(ppos.x, ppos.y, 0f);\n\t\t\t\t\tlastSoundX = ppos.x;\n\t\t\t\t\tlastSoundY = ppos.y;\n\t\t\t\t\tsoundPosCached = true;\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttr.position = new Vector3(ppos.x, ppos.y, 0f);\n\t\t\t}\n\t\t\tif (gc.splitScreen)\n\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+    "name": "steam_manager_initialized_guard",
+    "marker": "public static bool Initialized => s_instance != null && s_instance.m_bInitialized;",
+    "old": "\t}\n\n\tpublic static bool Initialized => Instance.m_bInitialized;\n\n\t[AOT.MonoPInvokeCallback(typeof(SteamAPIWarningMessageHook_t))]\n",
+    "new": "\t}\n\n\t// Rebuilt client: Steam is an optional backend, disabled by default.\n\t// Enable it explicitly with the environment variable SOR_ENABLE_STEAM=1.\n\tpublic static bool Initialized => s_instance != null && s_instance.m_bInitialized;\n\n\t[AOT.MonoPInvokeCallback(typeof(SteamAPIWarningMessageHook_t))]\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+    "name": "steam_manager_optional_init",
+    "marker": "Debug.Log(\"[Offline] Steam backend disabled (default). No Steam API init, no Steam socket, no Steam Cloud. Use SOR_ENABLE_STEAM=1 to opt in.\");",
+    "old": "\t\t}\n\t\ts_instance = this;\n\t\tif (s_EverInitialized)\n\t\t{\n\t\t\tthrow new Exception(\"Tried to Initialize the SteamAPI twice in one session!\");\n\t\t}\n\t\tUnityEngine.Object.DontDestroyOnLoad(base.gameObject);\n\t\tif (!Packsize.Test())\n\t\t{\n\t\t\tDebug.LogError(\"[Steamworks.NET] Packsize Test returned false, the wrong version of Steamworks.NET is being run in this platform.\", this);\n\t\t}\n\t\tif (!DllCheck.Test())\n\t\t{\n\t\t\tDebug.LogError(\"[Steamworks.NET] DllCheck Test returned false, One or more of the Steamworks binaries seems to be the wrong version.\", this);\n\t\t}\n\t\ttry\n\t\t{\n\t\t\tif (SteamAPI.RestartAppIfNecessary(AppId_t.Invalid))\n\t\t\t{\n\t\t\t\tDebug.Log(\"[Steamworks.NET] Shutting down because RestartAppIfNecessary returned true. Steam will restart the application.\");\n\t\t\t\tApplication.Quit();\n\t\t\t\treturn;\n\t\t\t}\n\t\t}\n\t\tcatch (DllNotFoundException ex)\n\t\t{\n\t\t\tDebug.LogError(\"[Steamworks.NET] Could not load [lib]steam_api.dll/so/dylib. It's likely not in the correct location. Refer to the README for more details.\\n\" + ex, this);\n\t\t\tApplication.Quit();\n\t\t\treturn;\n\t\t}\n\t\tm_bInitialized = SteamAPI.Init();\n\t\tif (!m_bInitialized)\n\t\t{\n\t\t\tDebug.LogError(\"[Steamworks.NET] SteamAPI_Init() failed. Refer to Valve's documentation or the comment above this line for more information.\", this);\n\t\t}\n\t\telse\n\t\t{\n\t\t\ts_EverInitialized = true;\n\t\t}\n\t}\n",
+    "new": "\t\t}\n\t\ts_instance = this;\n\t\tUnityEngine.Object.DontDestroyOnLoad(base.gameObject);\n\t\tstring enabled = Environment.GetEnvironmentVariable(\"SOR_ENABLE_STEAM\");\n\t\tif (enabled != \"1\" && enabled != \"true\" && enabled != \"TRUE\")\n\t\t{\n\t\t\tm_bInitialized = false;\n\t\t\tDebug.Log(\"[Offline] Steam backend disabled (default). No Steam API init, no Steam socket, no Steam Cloud. Use SOR_ENABLE_STEAM=1 to opt in.\");\n\t\t\treturn;\n\t\t}\n\t\tif (s_EverInitialized)\n\t\t{\n\t\t\tDebug.Log(\"[SteamBackend] Already initialized in this session; skipping duplicate init.\");\n\t\t\tm_bInitialized = s_instance != null && s_instance.m_bInitialized;\n\t\t\treturn;\n\t\t}\n\t\ttry\n\t\t{\n\t\t\tm_bInitialized = SteamAPI.Init();\n\t\t}\n\t\tcatch (Exception e)\n\t\t{\n\t\t\tm_bInitialized = false;\n\t\t\tDebug.Log(\"[SteamBackend] Optional Steam backend unavailable: \" + e.GetType().Name + \": \" + e.Message);\n\t\t\treturn;\n\t\t}\n\t\tif (!m_bInitialized)\n\t\t{\n\t\t\tDebug.Log(\"[SteamBackend] Optional Steam backend requested but Steam is not running; continuing offline.\");\n\t\t}\n\t\telse\n\t\t{\n\t\t\ts_EverInitialized = true;\n\t\t\tDebug.Log(\"[SteamBackend] Steam initialized (explicit opt-in).\");\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+    "name": "steam_manager_shutdown_guard",
+    "marker": "Debug.Log(\"[SteamBackend] Shutdown skipped: \" + e.Message);",
+    "old": "\t\t\tif (m_bInitialized)\n\t\t\t{\n\t\t\t\tSteamAPI.Shutdown();\n\t\t\t}\n\t\t}\n",
+    "new": "\t\t\tif (m_bInitialized)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tSteamAPI.Shutdown();\n\t\t\t\t}\n\t\t\t\tcatch (Exception e)\n\t\t\t\t{\n\t\t\t\t\tDebug.Log(\"[SteamBackend] Shutdown skipped: \" + e.Message);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+    "name": "steam_manager_callbacks_guard",
+    "marker": "Debug.Log(\"[SteamBackend] Callback loop stopped: \" + e.Message);",
+    "old": "\t\tif (m_bInitialized)\n\t\t{\n\t\t\tSteamAPI.RunCallbacks();\n\t\t}\n\t}\n",
+    "new": "\t\tif (m_bInitialized)\n\t\t{\n\t\t\ttry\n\t\t\t{\n\t\t\t\tSteamAPI.RunCallbacks();\n\t\t\t}\n\t\t\tcatch (Exception e)\n\t\t\t{\n\t\t\t\tm_bInitialized = false;\n\t\t\t\tDebug.Log(\"[SteamBackend] Callback loop stopped: \" + e.Message);\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+    "name": "weapon_slot_sprite_enabled_guard",
+    "marker": "if (itemImage.sprite != item.itemIcon)",
+    "old": "\t\t{\n\t\t\titem = database.equippedWeapon;\n\t\t\titemImage.enabled = true;\n\t\t\titemImage.sprite = item.itemIcon;\n\t\t\tif ((item.itemType == \"WeaponProjectile\" || item.itemType == \"WeaponThrown\" || item.itemType == \"WeaponMelee\") && item.invItemName != \"Fist\")\n\t\t\t{\n",
+    "new": "\t\t{\n\t\t\titem = database.equippedWeapon;\n\t\t\tif (!itemImage.enabled)\n\t\t\t{\n\t\t\t\titemImage.enabled = true;\n\t\t\t}\n\t\t\tif (itemImage.sprite != item.itemIcon)\n\t\t\t{\n\t\t\t\titemImage.sprite = item.itemIcon;\n\t\t\t}\n\t\t\tif ((item.itemType == \"WeaponProjectile\" || item.itemType == \"WeaponThrown\" || item.itemType == \"WeaponMelee\") && item.invItemName != \"Fist\")\n\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+    "name": "weapon_slot_count_enabled_guard",
+    "marker": "countText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);",
+    "old": "\t\t\t\t\tcountText.text = item.invItemCount.ToString();\n\t\t\t\t}\n\t\t\t\tcountText.enabled = true;\n\t\t\t\tif (item.lowCountThreshold >= item.invItemCount)\n\t\t\t\t{\n\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\tif (item.invItemCount < previousCount)\n\t\t\t\t\t{\n",
+    "new": "\t\t\t\t\tcountText.text = item.invItemCount.ToString();\n\t\t\t\t}\n\t\t\t\tif (!countText.enabled)\n\t\t\t\t{\n\t\t\t\t\tcountText.enabled = true;\n\t\t\t\t}\n\t\t\t\tif (item.lowCountThreshold >= item.invItemCount)\n\t\t\t\t{\n\t\t\t\t\tif (countText.color != Color.red)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.color = Color.red;\n\t\t\t\t\t}\n\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.2f)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.2f, 0.2f, 1f);\n\t\t\t\t\t}\n\t\t\t\t\tif (item.invItemCount < previousCount)\n\t\t\t\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+    "name": "weapon_slot_count_color_guard",
+    "marker": "countText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);",
+    "old": "\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tcountText.color = Color.white;\n\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tcountText.enabled = false;\n\t\t\t}\n\t\t\tpreviousCount = item.invItemCount;\n",
+    "new": "\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tif (countText.color != Color.white)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.color = Color.white;\n\t\t\t\t\t}\n\t\t\t\t\tif (countText.rectTransform.localScale.x != 0.15f)\n\t\t\t\t\t{\n\t\t\t\t\t\tcountText.rectTransform.localScale = new Vector3(0.15f, 0.15f, 1f);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tif (countText.enabled)\n\t\t\t{\n\t\t\t\tcountText.enabled = false;\n\t\t\t}\n\t\t\t}\n\t\t\tpreviousCount = item.invItemCount;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+    "name": "weapon_slot_count_disable_guards",
+    "marker": "\t\t\titem = null;\n\t\t\titemImage.enabled = false;\n\t\t\tif (countText.enabled)\n\t\t\t{\n\t\t\t\tcountText.enabled = false;\n\t\t\t}\n\t\t}\n\t}\n",
+    "old": "\t\t\titem = null;\n\t\t\titemImage.enabled = false;\n\t\t\tcountText.enabled = false;\n\t\t}\n\t}\n",
+    "new": "\t\t\titem = null;\n\t\t\titemImage.enabled = false;\n\t\t\tif (countText.enabled)\n\t\t\t{\n\t\t\t\tcountText.enabled = false;\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "offline_ai_init_in_awake",
+    "marker": "OfflineAI.EnsureInitialized();",
+    "old": "\t\tOfflineSaveStore.Initialize();\n\t\tDebug.Log(\"------- LOADED SCENE -------\");",
+    "new": "\t\tOfflineSaveStore.Initialize();\n\t\tOfflineAI.EnsureInitialized();\n\t\tDebug.Log(\"------- LOADED SCENE -------\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+    "name": "ai_curiosite_fields",
+    "marker": "private int cautiousPhase;",
+    "old": "\tpublic int waitCyclesThenStop;\n",
+    "new": "\tpublic int waitCyclesThenStop;\n\n\tprivate int cautiousPhase;\n\n\tprivate float cautiousNextCheck;\n\n\tprivate float cautiousTraceNextCheck;\n\n\tprivate Vector3 cautiousStopPosition;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+    "name": "ai_curiosite_activate_branch",
+    "marker": "bool flagCautiousHasLOS = base.agent.movement.HasLOSPosition360(noisePosition);",
+    "old": "\t\tif (!base.agent.movement.HasLOSPosition360(noisePosition))\n\t\t{\n",
+    "new": "\t\tbool flagCautiousOff = OfflineAI.Curiosite;\n\t\tbool flagCautiousHasLOS = base.agent.movement.HasLOSPosition360(noisePosition);\n\t\tbool flagCautiousInSight = flagCautiousOff && flagCautiousHasLOS;\n\t\tif (!flagCautiousHasLOS || flagCautiousOff)\n\t\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+    "name": "ai_curiosite_crime_guard",
+    "marker": "if (!flagCautiousInSight && flag6 &&",
+    "old": "\t\tif (flag6 && (!base.agent.dontLeavePost || noise.volume == 3f || noise.volume == 4f) && !flag5 && noise.searchAgentSource != null && !base.agent.haunted)\n",
+    "new": "\t\tif (!flagCautiousInSight && flag6 && (!base.agent.dontLeavePost || noise.volume == 3f || noise.volume == 4f) && !flag5 && noise.searchAgentSource != null && !base.agent.haunted)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+    "name": "ai_curiosite_goal_logic",
+    "marker": "OfflineCautiousPrepare();",
+    "old": "\t}\n\n\tpublic override void Process()\n\t{\n\t\tbase.Process();\n\t\tbrain.ProcessSubgoals(this);\n\t\tbrain.ReactivateIfFailed(this);\n\t\tif (noise.type != \"DoorHelper\" && noise.type != \"WindowHelper\" && Vector2.Distance(agent.tr.position, noisePosition) <= 4f && agent.movement.HasLOSPositionNormal(noisePosition) && noise.type != \"Joke\")\n",
+    "new": "\t\tOfflineCautiousPrepare();\n\t}\n\n\tprivate void OfflineCautiousPrepare()\n\t{\n\t\tcautiousPhase = 0;\n\t\tif (noise.type == \"Joke\")\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (!OfflineAI.Curiosite)\n\t\t{\n\t\t\tif (OfflineAI.TraceCuriosite)\n\t\t\t{\n\t\t\t\tfloat distOff = Vector2.Distance(agent.tr.position, noisePosition);\n\t\t\t\tDebug.Log(\"[OfflineCuriosite] react t=\" + Time.time.ToString(\"0.000\", System.Globalization.CultureInfo.InvariantCulture) + \" mode=off agent=\" + agent.agentName + \"#\" + agent.GetInstanceID() + \" pos=\" + OfflineCautiousFmt(agent.tr.position) + \" noise=\" + OfflineCautiousFmt(noisePosition) + \" dist=\" + distOff.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" los=\" + (OfflineCautiousSeesNoise(distOff) ? \"1\" : \"0\") + \" type=\" + noise.type + \" vol=\" + noise.volume.ToString(\"0.##\", System.Globalization.CultureInfo.InvariantCulture));\n\t\t\t}\n\t\t\treturn;\n\t\t}\n\t\tGoalCurious goalCurious = null;\n\t\tfor (int i = 0; i < SubGoals.Count; )\n\t\t{\n\t\t\tif (SubGoals[i].goalName == \"Curious\")\n\t\t\t{\n\t\t\t\tif (goalCurious == null)\n\t\t\t\t{\n\t\t\t\t\tgoalCurious = (GoalCurious)SubGoals[i];\n\t\t\t\t\ti++;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tSubGoals.RemoveAt(i);\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ti++;\n\t\t\t}\n\t\t}\n\t\tVector3 agentPos = agent.tr.position;\n\t\tfloat dist = Vector2.Distance(agentPos, noisePosition);\n\t\tif (goalCurious == null)\n\t\t{\n\t\t\tif (OfflineAI.TraceCuriosite)\n\t\t\t{\n\t\t\t\tDebug.Log(\"[OfflineCuriosite] react t=\" + Time.time.ToString(\"0.000\", System.Globalization.CultureInfo.InvariantCulture) + \" mode=on agent=\" + agent.agentName + \"#\" + agent.GetInstanceID() + \" pos=\" + OfflineCautiousFmt(agentPos) + \" noise=\" + OfflineCautiousFmt(noisePosition) + \" dist=\" + dist.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" los=\" + (OfflineCautiousSeesNoise(dist) ? \"1\" : \"0\") + \" curious=0 type=\" + noise.type + \" vol=\" + noise.volume.ToString(\"0.##\", System.Globalization.CultureInfo.InvariantCulture));\n\t\t\t}\n\t\t\treturn;\n\t\t}\n\t\tbool alreadySafe = dist <= OfflineAI.CuriositeSafeStopDistance;\n\t\tif (alreadySafe)\n\t\t{\n\t\t\tcautiousStopPosition = agentPos;\n\t\t\tfor (int i = SubGoals.Count - 1; i >= 0; i--)\n\t\t\t{\n\t\t\t\tif (SubGoals[i].goalName == \"Curious\")\n\t\t\t\t{\n\t\t\t\t\tSubGoals.RemoveAt(i);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\telse\n\t\t{\n\t\t\tVector2 noiseXY = noisePosition;\n\t\t\tVector2 agentXY = agentPos;\n\t\t\tVector2 dir = (agentXY - noiseXY).normalized;\n\t\t\tcautiousStopPosition = new Vector3(noiseXY.x + dir.x * OfflineAI.CuriositeSafeStopDistance, noiseXY.y + dir.y * OfflineAI.CuriositeSafeStopDistance, agentPos.z);\n\t\t\tgoalCurious.curiousPosition = cautiousStopPosition;\n\t\t}\n\t\tcautiousPhase = 1;\n\t\tcautiousNextCheck = 0f;\n\t\tif (OfflineAI.TraceCuriosite)\n\t\t{\n\t\t\tDebug.Log(\"[OfflineCuriosite] react t=\" + Time.time.ToString(\"0.000\", System.Globalization.CultureInfo.InvariantCulture) + \" mode=on agent=\" + agent.agentName + \"#\" + agent.GetInstanceID() + \" pos=\" + OfflineCautiousFmt(agentPos) + \" noise=\" + OfflineCautiousFmt(noisePosition) + \" dist=\" + dist.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" los=\" + (OfflineCautiousSeesNoise(dist) ? \"1\" : \"0\") + \" curious=1 stop=\" + OfflineCautiousFmt(cautiousStopPosition) + \" path=\" + (alreadySafe ? \"0\" : \"1\") + \" losrange=\" + agent.LOSRange.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" type=\" + noise.type + \" vol=\" + noise.volume.ToString(\"0.##\", System.Globalization.CultureInfo.InvariantCulture));\n\t\t}\n\t}\n\n\tprivate static string OfflineCautiousFmt(Vector3 p)\n\t{\n\t\treturn \"(\" + p.x.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \",\" + p.y.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \")\";\n\t}\n\n\tprivate bool OfflineCautiousSeesNoise(float dist)\n\t{\n\t\tif (dist > agent.LOSRange)\n\t\t{\n\t\t\treturn false;\n\t\t}\n\t\treturn agent.movement.HasLOSPositionNormal(noisePosition) || agent.movement.HasLOSPosition360(noisePosition);\n\t}\n\n\tprivate void OfflineCautiousProcess()\n\t{\n\t\tif (cautiousPhase == 1 && OfflineAI.RateReady(cautiousNextCheck))\n\t\t{\n\t\t\tcautiousNextCheck = OfflineAI.RateStamp(OfflineAI.CuriositeCheckInterval);\n\t\t\tif (SubGoals.Count > 0 && SubGoals[0].goalName == \"Pause\")\n\t\t\t{\n\t\t\t\tfloat dist = Vector2.Distance(agent.tr.position, noisePosition);\n\t\t\t\tbool visible = OfflineCautiousSeesNoise(dist);\n\t\t\t\tbool close = dist <= OfflineAI.CuriositeCloseSourceDistance;\n\t\t\t\tcautiousPhase = 2;\n\t\t\t\tif (OfflineAI.TraceCuriosite)\n\t\t\t\t{\n\t\t\t\t\tDebug.Log(\"[OfflineCuriosite] decide t=\" + Time.time.ToString(\"0.000\", System.Globalization.CultureInfo.InvariantCulture) + \" agent=\" + agent.agentName + \"#\" + agent.GetInstanceID() + \" pos=\" + OfflineCautiousFmt(agent.tr.position) + \" noise=\" + OfflineCautiousFmt(noisePosition) + \" dist=\" + dist.ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" los=\" + (visible ? \"1\" : \"0\") + \" close=\" + (close ? \"1\" : \"0\") + \" action=\" + ((visible || close) ? \"advance\" : \"standdown\"));\n\t\t\t\t}\n\t\t\t\tif (visible || close)\n\t\t\t\t{\n\t\t\t\t\tbrain.TerminateSubgoalType(this, \"Pause\");\n\t\t\t\t\tbrain.RemoveSubgoalType(this, \"Pause\");\n\t\t\t\t\tGoalCurious advanceGoal = new GoalCurious();\n\t\t\t\t\tadvanceGoal.curiousPosition = noisePosition;\n\t\t\t\t\tbrain.AddSubgoal(this, advanceGoal);\n\t\t\t\t\tGoalRotateToPosition advanceRotate = new GoalRotateToPosition();\n\t\t\t\t\tadvanceRotate.pos = noisePosition;\n\t\t\t\t\tbrain.AddSubgoal(this, advanceRotate);\n\t\t\t\t\tGoalPause advancePause = new GoalPause();\n\t\t\t\t\tadvancePause.pauseTime = UnityEngine.Random.Range(0.5f, 1.5f);\n\t\t\t\t\tbrain.AddSubgoal(this, advancePause);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (OfflineAI.TraceCuriosite && OfflineAI.RateReady(cautiousTraceNextCheck))\n\t\t{\n\t\t\tcautiousTraceNextCheck = OfflineAI.RateStamp(OfflineAI.CuriositeCheckInterval);\n\t\t\tstring goalNow = SubGoals.Count > 0 ? SubGoals[0].goalName : \"none\";\n\t\t\tDebug.Log(\"[OfflineCuriosite] sample t=\" + Time.time.ToString(\"0.000\", System.Globalization.CultureInfo.InvariantCulture) + \" agent=\" + agent.agentName + \"#\" + agent.GetInstanceID() + \" pos=\" + OfflineCautiousFmt(agent.tr.position) + \" noise=\" + OfflineCautiousFmt(noisePosition) + \" dist=\" + Vector2.Distance(agent.tr.position, noisePosition).ToString(\"0.00\", System.Globalization.CultureInfo.InvariantCulture) + \" goal=\" + goalNow + \" phase=\" + cautiousPhase + \" pathing=\" + agent.pathing + \" mode=\" + (OfflineAI.Curiosite ? \"on\" : \"off\"));\n\t\t}\n\t}\n\n\tpublic override void Process()\n\t{\n\t\tbase.Process();\n\t\tbrain.ProcessSubgoals(this);\n\t\tbrain.ReactivateIfFailed(this);\n\t\tOfflineCautiousProcess();\n\t\tif (cautiousPhase != 1 && noise.type != \"DoorHelper\" && noise.type != \"WindowHelper\" && Vector2.Distance(agent.tr.position, noisePosition) <= 4f && agent.movement.HasLOSPositionNormal(noisePosition) && noise.type != \"Joke\")\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Relationships.cs",
+    "name": "ai_temoignage_owncheck_crime",
+    "marker": "OfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);",
+    "old": "\t\t\telse if (strikes == 0)\n\t\t\t{\n\t\t\t\tif (this.agent.enforcer && flag11)\n\t\t\t\t{\n\t\t\t\t\tSetRel(otherAgent, \"Hateful\");\n\t\t\t\t}\n\t\t\t\tSetRelHate(otherAgent, 5);\n\t\t\t}",
+    "new": "\t\t\telse if (strikes == 0)\n\t\t\t{\n\t\t\t\tif (this.agent.enforcer && flag11)\n\t\t\t\t{\n\t\t\t\t\tSetRel(otherAgent, \"Hateful\");\n\t\t\t\t}\n\t\t\t\tSetRelHate(otherAgent, 5);\n\t\t\t\tif (OfflineAI.Temoignage)\n\t\t\t\t{\n\t\t\t\t\tOfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);\n\t\t\t\t}\n\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Relationships.cs",
+    "name": "ai_temoignage_owncheck_agent",
+    "marker": "OfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);",
+    "old": "\t\t\tif (flag9)\n\t\t\t{\n\t\t\t\tSetRelHate(otherAgent, 5);\n\t\t\t}\n\t\t\treturn;",
+    "new": "\t\t\tif (flag9)\n\t\t\t{\n\t\t\t\tSetRelHate(otherAgent, 5);\n\t\t\t\tif (OfflineAI.Temoignage)\n\t\t\t\t{\n\t\t\t\t\tOfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);\n\t\t\t\t}\n\t\t\t}\n\t\t\treturn;",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Relationships.cs",
+    "name": "ai_temoignage_protect_owned",
+    "marker": "OfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);",
+    "old": "\t\t\t\t\t\t\tif (this.agent.gangLeader)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tfor (int k = 0; k < this.agent.gangMembers.Count; k++)\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\tif (this.agent.gangMembers[k] != this.agent)\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tthis.agent.gangMembers[k].relationships.SetRelHate(otherAgent, 5);\n\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t\tthis.agent.gangMembers[k].hasMugged = true;\n\t\t\t\t\t\t\t\t}",
+    "new": "\t\t\t\t\t\t\tif (this.agent.gangLeader)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tif (OfflineAI.Temoignage)\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\tOfflineAI.TemoignageWitnessAlert(this.agent, otherAgent);\n\t\t\t\t\t\t\t\t\tfor (int k = 0; k < this.agent.gangMembers.Count; k++)\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tthis.agent.gangMembers[k].hasMugged = true;\n\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\tfor (int k = 0; k < this.agent.gangMembers.Count; k++)\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tif (this.agent.gangMembers[k] != this.agent)\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\tthis.agent.gangMembers[k].relationships.SetRelHate(otherAgent, 5);\n\t\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t\t\tthis.agent.gangMembers[k].hasMugged = true;\n\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Relationships.cs",
+    "name": "ai_temoignage_hurtfriend2",
+    "marker": "OfflineAI.TemoignageWitnessAlert(this.agent, battlingAgent);",
+    "old": "\tpublic void HurtFriendCheck2(Agent battlingAgent)\n\t{\n\t\tList<Agent> activeBrainAgentList = gc.activeBrainAgentList;\n\t\tif (battlingAgent.ghost || battlingAgent.invisible || battlingAgent.oma.bodyGuarded || (battlingAgent.challengedToFightAgentID == this.agent.UID && battlingAgent.challengedToFight == 2) || (this.agent.challengedToFightAgentID == battlingAgent.UID && this.agent.challengedToFight == 2))\n\t\t{\n\t\t\treturn;\n\t\t}",
+    "new": "\tpublic void HurtFriendCheck2(Agent battlingAgent)\n\t{\n\t\tList<Agent> activeBrainAgentList = gc.activeBrainAgentList;\n\t\tif (battlingAgent.ghost || battlingAgent.invisible || battlingAgent.oma.bodyGuarded || (battlingAgent.challengedToFightAgentID == this.agent.UID && battlingAgent.challengedToFight == 2) || (this.agent.challengedToFightAgentID == battlingAgent.UID && this.agent.challengedToFight == 2))\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (OfflineAI.Temoignage)\n\t\t{\n\t\t\tOfflineAI.TemoignageWitnessAlert(this.agent, battlingAgent);\n\t\t\treturn;\n\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Noise.cs",
+    "name": "ai_temoignage_noise_owncheck",
+    "marker": "OfflineAI.TemoignageWitnessAlert(noiseCrime.victim, noiseCrime.criminal);",
+    "old": "\t\t\t\t\t\tif (noiseCrime.victim.relationships.GetRelationship(noiseCrime.criminal).HasLOS(\"\") && noiseCrime.victim.movement.InVisionBoundsAgent(noiseCrime.criminal) && !noiseCrime.criminal.invisible)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tif (noiseCrime.strikes == 0)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tnoiseCrime.victim.relationships.SetRelHate(noiseCrime.criminal, 5);\n\t\t\t\t\t\t\t}",
+    "new": "\t\t\t\t\t\tif (noiseCrime.victim.relationships.GetRelationship(noiseCrime.criminal).HasLOS(\"\") && noiseCrime.victim.movement.InVisionBoundsAgent(noiseCrime.criminal) && !noiseCrime.criminal.invisible)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tif (noiseCrime.strikes == 0)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tnoiseCrime.victim.relationships.SetRelHate(noiseCrime.criminal, 5);\n\t\t\t\t\t\t\t\tif (OfflineAI.Temoignage)\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\tOfflineAI.TemoignageWitnessAlert(noiseCrime.victim, noiseCrime.criminal);\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Movement.cs",
+    "name": "ai_laisserpasser_movement",
+    "marker": "public bool OfflineYieldBlockedFromPath()",
+    "old": "\tpublic void PathStop()\n\t{\n",
+    "new": "\tpublic bool OfflineYieldBlockedFromPath()\n\t{\n\t\treturn OfflineAI.LaisserPasserBlocked(agent);\n\t}\n\n\tpublic void PathStop()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PathfindingAI.cs",
+    "name": "ai_laisserpasser_path_hold",
+    "marker": "OfflineYieldBlockedFromPath",
+    "old": "\t\tif (agent.pathing == 0 || agent.isBlockedByDoor || pathNull || agent.dontWalkGang)\n",
+    "new": "\t\tif (agent.isPlayer == 0 && agent.movement.OfflineYieldBlockedFromPath())\n\t\t{\n\t\t\thasPath = false;\n\t\t\tif (agent.walking && !agent.dizzy && !agent.oma.mindControlled)\n\t\t\t{\n\t\t\t\tagent.walking = false;\n\t\t\t}\n\t\t\treturn;\n\t\t}\n\t\tif (agent.pathing == 0 || agent.isBlockedByDoor || pathNull || agent.dontWalkGang)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "name": "ai_ambiance_tick",
+    "marker": "OfflineAI.AmbianceTick(this);",
+    "old": "\tpublic void AgentUpdate()\n\t{\n\t\tif (isPlayer > 0)\n",
+    "new": "\tpublic void AgentUpdate()\n\t{\n\t\tOfflineAI.AmbianceTick(this);\n\t\tif (isPlayer > 0)\n",
+    "all": false,
+    "allow_partial_new": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SpawnerMain.cs",
+    "name": "ai_ambiance_noise",
+    "marker": "OfflineAI.AmbianceNoteNoise(noisePos, noiseVolume);",
+    "old": "\tpublic Noise SpawnNoise(Vector3 noisePos, float noiseVolume, PlayfieldObject sourceObject, string noiseType, Agent searchAgentSource, bool dontAttract, Agent targetAgent)\n\t{\n",
+    "new": "\tpublic Noise SpawnNoise(Vector3 noisePos, float noiseVolume, PlayfieldObject sourceObject, string noiseType, Agent searchAgentSource, bool dontAttract, Agent targetAgent)\n\t{\n\t\tOfflineAI.AmbianceNoteNoise(noisePos, noiseVolume);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "name": "ai_chatter_tick",
+    "marker": "OfflineAI.ChatterTick(this);",
+    "old": "\tpublic void AgentUpdate()\n\t{\n\t\tOfflineAI.AmbianceTick(this);\n\t\tif (isPlayer > 0)\n",
+    "new": "\tpublic void AgentUpdate()\n\t{\n\t\tOfflineAI.AmbianceTick(this);\n\t\tOfflineAI.ChatterTick(this);\n\t\tif (isPlayer > 0)\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "name": "ai_errands_tick",
+    "marker": "OfflineErrands.Tick(this, OfflineAI.Errands);",
+    "old": "\t\tif (isPlayer > 0)\n\t\t{\n\t\t\t_ = gc.streamingWorld;\n\t\t}\n\t\tif (gc.multiplayerMode)\n",
+    "new": "\t\tif (isPlayer > 0)\n\t\t{\n\t\t\t_ = gc.streamingWorld;\n\t\t}\n\t\tOfflineErrands.Tick(this, OfflineAI.Errands);\n\t\tif (gc.multiplayerMode)\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalBodyguardedDesire.cs",
+    "name": "ai_errands_bodyguarded_employer",
+    "marker": "relCode2 = relStatus.Neutral;\n\t\t\tif (agent.employer != null || !OfflineErrands.IsActive(agent))",
+    "old": "\t\t\trelStatus relCode = agent.relationships.GetRelCode(agent.assignedAgent);\n\t\t\trelStatus relCode2 = agent.employer.relationships.GetRelCode(agent.assignedAgent);\n",
+    "new": "\t\t\trelStatus relCode = agent.relationships.GetRelCode(agent.assignedAgent);\n\t\t\trelStatus relCode2 = relStatus.Neutral;\n\t\t\tif (agent.employer != null || !OfflineErrands.IsActive(agent))\n\t\t\t{\n\t\t\t\trelCode2 = agent.employer.relationships.GetRelCode(agent.assignedAgent);\n\t\t\t}\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+    "name": "ai_errands_reach_object",
+    "marker": "OfflineErrands.IsActive(agent) ? 1.5f : 0.92f",
+    "old": "\t\t\t\tif (Vector2.Distance(agent.curPosition, playfieldObject.tr.position) <= 0.92f)\n",
+    "new": "\t\t\t\tif (Vector2.Distance((OfflineErrands.IsActive(agent) ? agent.tr.position : agent.curPosition), playfieldObject.tr.position) <= (OfflineErrands.IsActive(agent) ? 1.5f : 0.92f))\n",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+    "name": "ai_errands_reach_vendor",
+    "marker": "Vector2.Distance((OfflineErrands.IsActive(agent) ? agent.tr.position : agent.curPosition), playfieldObject.tr.position) <= 1.28f",
+    "old": "\t\t\t\tif (Vector2.Distance(agent.curPosition, playfieldObject.tr.position) <= 1.28f || Vector2.Distance(agent.curPosition, agent.assignedAgent.tr.position) <= 1.28f || (agent.assignedAgent.walking && Vector2.Distance(agent.curPosition, agent.assignedAgent.tr.position) <= 1.92f))\n",
+    "new": "\t\t\t\tif (Vector2.Distance((OfflineErrands.IsActive(agent) ? agent.tr.position : agent.curPosition), playfieldObject.tr.position) <= 1.28f || Vector2.Distance((OfflineErrands.IsActive(agent) ? agent.tr.position : agent.curPosition), agent.assignedAgent.tr.position) <= 1.28f || (agent.assignedAgent.walking && Vector2.Distance((OfflineErrands.IsActive(agent) ? agent.tr.position : agent.curPosition), agent.assignedAgent.tr.position) <= 1.92f))\n",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+    "name": "ai_errands_finish",
+    "marker": "OfflineErrands.Finished(agent);",
+    "old": "\t\tagent.bodyguardedDisobey = 0;\n\t\tagent.job = \"Follow\";\n\t\tagent.jobCode = jobType.Follow;\n\t\tagent.StartCoroutine(agent.ChangeJobBig(\"\"));\n\t\tgoalTimer = 9999f;\n\t\tgoalTimer2 = 5f;\n\t\tgotDesire = false;\n",
+    "new": "\t\tif (OfflineErrands.IsActive(agent))\n\t\t{\n\t\t\tOfflineErrands.Finished(agent);\n\t\t\tagent.bodyguardedDisobey = 0;\n\t\t\tagent.bodyguardedReward = 0;\n\t\t\tgoalTimer2 = 0f;\n\t\t\tgotDesire = false;\n\t\t\treturn;\n\t\t}\n\t\tagent.bodyguardedDisobey = 0;\n\t\tagent.job = \"Follow\";\n\t\tagent.jobCode = jobType.Follow;\n\t\tagent.StartCoroutine(agent.ChangeJobBig(\"\"));\n\t\tgoalTimer = 9999f;\n\t\tgoalTimer2 = 5f;\n\t\tgotDesire = false;\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "online_eos_refresh_guard",
+    "marker": "while (!EOSSDKComponent.Initialized && timeYielded < 60)",
+    "old": "\t\tint timeYielded = 0;\n\t\twhile (!EOSSDKComponent.Initialized)\n\t\t{\n\t\t\tyield return null;\n\t\t\ttimeYielded++;\n\t\t}\n\t\tyield return null;\n\t\tgc.networkManagerB.ListMatches();\n",
+    "new": "\t\tint timeYielded = 0;\n\t\twhile (!EOSSDKComponent.Initialized && timeYielded < 60)\n\t\t{\n\t\t\tyield return null;\n\t\t\ttimeYielded++;\n\t\t}\n\t\tif (!EOSSDKComponent.Initialized)\n\t\t{\n\t\t\tfindingMatches = false;\n\t\t\tgc.usingEosMatchmaking = false;\n\t\t\tif (gameBrowserMessage != null)\n\t\t\t{\n\t\t\t\tgameBrowserMessage.text = gc.nameDB.GetName(\"ListMatchesFailed\", \"Interface\");\n\t\t\t}\n\t\t\tyield break;\n\t\t}\n\t\tyield return null;\n\t\tgc.networkManagerB.ListMatches();\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "online_eos_host_guard",
+    "marker": "EOSSDK unavailable: internet host cancelled",
+    "old": "\t\tint timeYielded = 0;\n\t\twhile (!EOSSDKComponent.Initialized)\n\t\t{\n\t\t\tyield return null;\n\t\t\ttimeYielded++;\n\t\t}\n\t\tyield return null;\n\t\tgc.networkManagerB.CreateMatch(myHostName, myHostPlayerName, playerLimitSetting, myHostPassword, customCampaignName);\n",
+    "new": "\t\tint timeYielded = 0;\n\t\twhile (!EOSSDKComponent.Initialized && timeYielded < 60)\n\t\t{\n\t\t\tyield return null;\n\t\t\ttimeYielded++;\n\t\t}\n\t\tif (!EOSSDKComponent.Initialized)\n\t\t{\n\t\t\tstartingGame = false;\n\t\t\tgc.multiplayerMode = false;\n\t\t\tgc.usingEosMatchmaking = false;\n\t\t\tDebug.LogError(\"EOSSDK unavailable: internet host cancelled\");\n\t\t\tyield break;\n\t\t}\n\t\tyield return null;\n\t\tgc.networkManagerB.CreateMatch(myHostName, myHostPlayerName, playerLimitSetting, myHostPassword, customCampaignName);\n"
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "galaxy_offline_fallback_all_platforms",
+    "marker": "Debug.Log(\"Offline mode: Steam not initialized and GOG Galaxy SDK disabled\");",
+    "old": "\t\t\telse if (Application.platform == RuntimePlatform.LinuxPlayer)\n\t\t\t{\n\t\t\t\tDebug.Log(\"Linux: Steam not initialized and GOG Galaxy SDK is unavailable; offline mode\");\n\t\t\t\tusingGalaxy = false;\n\t\t\t\tusingGog = false;\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tDebug.Log(\"Using Galaxy\");\n\t\t\t\tusingGog = true;\n\t\t\t}\n",
+    "new": "\t\t\telse\n\t\t\t{\n\t\t\t\tDebug.Log(\"Offline mode: Steam not initialized and GOG Galaxy SDK disabled\");\n\t\t\t\tusingGalaxy = false;\n\t\t\t\tusingGog = false;\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "galaxy_always_disabled_all_platforms",
+    "marker": "// Offline rebuild: GOG Galaxy native SDK is unavailable on all shipped targets.",
+    "old": "\t\tif (Application.platform == RuntimePlatform.LinuxPlayer)\n\t\t{\n\t\t\tusingGalaxy = false;\n\t\t\tusingGog = false;\n\t\t}\n",
+    "new": "\t\t// Offline rebuild: GOG Galaxy native SDK is unavailable on all shipped targets.\n\t\tusingGalaxy = false;\n\t\tusingGog = false;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Rewired/Utils/ExternalTools.cs",
+    "name": "external_tools_linux_input_guard",
+    "marker": "#if UNITY_STANDALONE_LINUX || UNITY_EDITOR_LINUX",
+    "old": "\tpublic bool LinuxInput_IsJoystickPreconfigured(string name)\n\t{\n\t\treturn Input.IsJoystickPreconfigured(name);\n\t}\n",
+    "new": "\tpublic bool LinuxInput_IsJoystickPreconfigured(string name)\n\t{\n#if UNITY_STANDALONE_LINUX || UNITY_EDITOR_LINUX\n\t\treturn Input.IsJoystickPreconfigured(name);\n#else\n\t\treturn false;\n#endif\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "name": "steamgog_streaming_assets_dlc_lookup",
+    "marker": "\t\t\t\tApplication.streamingAssetsPath,\n",
+    "old": "\t\t\tstring[] array = new string[4]\n\t\t\t{\n\t\t\t\tPath.GetFullPath(\".\"),\n\t\t\t\tPath.GetDirectoryName(Application.dataPath),\n\t\t\t\tPath.Combine(Application.dataPath, \"StreamingAssets\"),\n\t\t\t\tAppDomain.CurrentDomain.BaseDirectory\n\t\t\t};",
+    "new": "\t\t\tstring[] array = new string[5]\n\t\t\t{\n\t\t\t\tPath.GetFullPath(\".\"),\n\t\t\t\tPath.GetDirectoryName(Application.dataPath),\n\t\t\t\tPath.Combine(Application.dataPath, \"StreamingAssets\"),\n\t\t\t\tApplication.streamingAssetsPath,\n\t\t\t\tAppDomain.CurrentDomain.BaseDirectory\n\t\t\t};",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "name": "steamgog_android_asset_dlc_lookup",
+    "marker": "Debug.Log(\"Loaded Character Pack DLC (Android asset)\")",
+    "old": "\t\t\tDebug.Log(\"Character Pack DLC not found\");",
+    "new": "#if UNITY_ANDROID && !UNITY_EDITOR\n\t\t\ttry\n\t\t\t{\n\t\t\t\tusing (AndroidJavaClass player = new AndroidJavaClass(\"com.unity3d.player.UnityPlayer\"))\n\t\t\t\tusing (AndroidJavaObject activity = player.GetStatic<AndroidJavaObject>(\"currentActivity\"))\n\t\t\t\tusing (AndroidJavaObject assets = activity.Call<AndroidJavaObject>(\"getAssets\"))\n\t\t\t\t{\n\t\t\t\t\tAndroidJavaObject stream = null;\n\t\t\t\t\ttry\n\t\t\t\t\t{\n\t\t\t\t\t\tstream = assets.Call<AndroidJavaObject>(\"open\", \"Character Pack/CharacterPack.dat\");\n\t\t\t\t\t\tif (stream != null)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tDebug.Log(\"Loaded Character Pack DLC (Android asset)\");\n\t\t\t\t\t\t\treturn true;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t\tfinally\n\t\t\t\t\t{\n\t\t\t\t\t\tif (stream != null)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\ttry\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tstream.Call(\"close\");\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tcatch (Exception)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tstream.Dispose();\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t\tcatch (Exception e)\n\t\t\t{\n\t\t\t\tDebug.Log(\"Character Pack DLC Android asset check failed: \" + e.Message);\n\t\t\t}\n#endif\n\t\t\tDebug.Log(\"Character Pack DLC not found\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "menu_mobile_native_resolution",
+    "marker": "Application.isMobilePlatform ? new Resolution[1]",
+    "old": "\t\tresolutions = Screen.resolutions;",
+    "new": "\t\tresolutions = (Application.isMobilePlatform ? new Resolution[1] { new Resolution { width = ((Screen.width > 0) ? Screen.width : 1600), height = ((Screen.height > 0) ? Screen.height : 720) } } : Screen.resolutions);",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "menu_skip_first_graphics_on_mobile",
+    "marker": "if (Application.isMobilePlatform)\n\t\t{\n\t\t\tresolutions = new Resolution[1]\n\t\t\t{\n\t\t\t\tnew Resolution\n\t\t\t\t{\n\t\t\t\t\twidth = ((Screen.width > 0) ? Screen.width : 1600),",
+    "old": "\tpublic void OpenFirstGraphicsSelect()\n\t{\n\t\tfirstGraphicsSelect.gameObject.SetActive(value: true);",
+    "new": "\tpublic void OpenFirstGraphicsSelect()\n\t{\n\t\tif (Application.isMobilePlatform)\n\t\t{\n\t\t\tresolutions = new Resolution[1]\n\t\t\t{\n\t\t\t\tnew Resolution\n\t\t\t\t{\n\t\t\t\t\twidth = ((Screen.width > 0) ? Screen.width : 1600),\n\t\t\t\t\theight = ((Screen.height > 0) ? Screen.height : 720)\n\t\t\t\t}\n\t\t\t};\n\t\t\tresNum = 0;\n\t\t\tgc.sessionDataBig.resNum = 0;\n\t\t\tgc.sessionDataBig.fullScreen = true;\n\t\t\tStartCoroutine(CloseFirstGraphicsSelect2());\n\t\t\treturn;\n\t\t}\n\t\tfirstGraphicsSelect.gameObject.SetActive(value: true);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "menu_mobile_skip_tutorial",
+    "marker": "if (Application.isMobilePlatform)\n\t\t{\n\t\t\tgc.sessionDataBig.finishedTutorial = true;\n\t\t}\n\t\tgc.saveLoad.SaveSettings();",
+    "old": "\tprivate IEnumerator CloseFirstGraphicsSelect2()\n\t{\n\t\tgc.saveLoad.SaveSettings();",
+    "new": "\tprivate IEnumerator CloseFirstGraphicsSelect2()\n\t{\n\t\tif (Application.isMobilePlatform)\n\t\t{\n\t\t\tgc.sessionDataBig.finishedTutorial = true;\n\t\t}\n\t\tgc.saveLoad.SaveSettings();",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "menu_mobile_setresolution_guard",
+    "marker": "if (Application.isMobilePlatform)\n\t\t{\n\t\t\tif (!gc.debugMode)\n\t\t\t{\n\t\t\t\tStartCoroutine(SetResolutionAspectWait());",
+    "old": "\tpublic void SetResolution(int width, int height, FullScreenMode fullScreen)\n\t{\n\t\tScreen.SetResolution(width, height, fullScreen);\n\t\tif (!gc.debugMode)",
+    "new": "\tpublic void SetResolution(int width, int height, FullScreenMode fullScreen)\n\t{\n\t\tif (Application.isMobilePlatform)\n\t\t{\n\t\t\tif (!gc.debugMode)\n\t\t\t{\n\t\t\t\tStartCoroutine(SetResolutionAspectWait());\n\t\t\t}\n\t\t\treturn;\n\t\t}\n\t\tScreen.SetResolution(width, height, fullScreen);\n\t\tif (!gc.debugMode)",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "menu_mobile_close_graphics_guard",
+    "marker": "!Application.isMobilePlatform && (resNum != gc.sessionDataBig.resNum",
+    "old": "\t\t\tif (resNum != gc.sessionDataBig.resNum || fullScreen != gc.sessionDataBig.fullScreenMode)\n\t\t\t{\n\t\t\t\tSetResolution(resolutions[resNum].width, resolutions[resNum].height, gc.sessionDataBig.fullScreenMode);\n\t\t\t}",
+    "new": "\t\t\tif (!Application.isMobilePlatform && (resNum != gc.sessionDataBig.resNum || fullScreen != gc.sessionDataBig.fullScreenMode))\n\t\t\t{\n\t\t\t\tSetResolution(resolutions[resNum].width, resolutions[resNum].height, gc.sessionDataBig.fullScreenMode);\n\t\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_fields",
+    "marker": "private bool hotItemImageRotationChecked;",
+    "old": "\tprivate Vector3 lastShadowPos;\n\tprivate bool shadowPosCached;\n\n\tpublic void UpdateItem()\n\t{\n",
+    "new": "\tprivate Vector3 lastShadowPos;\n\tprivate bool shadowPosCached;\n\tprivate bool hotItemImageRotationChecked;\n\tprivate bool hotSpriteRotationChecked;\n\tprivate bool hotShadowRotationChecked;\n\tprivate bool hotShadowBaseCached;\n\tprivate float hotShadowBaseX;\n\tprivate float hotShadowBaseY;\n\tprivate float hotShadowBaseZ;\n\tprivate bool hotItemImagePosCached;\n\tprivate Vector3 hotLastItemImagePos;\n\n\tpublic void UpdateItem()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_layer_read",
+    "marker": "Vector3 itemWorldPos = tr.position;",
+    "old": "\t\tcurPosition = tr.position;\n\t\tif (curPosition != previousPosTileDataCheck)\n",
+    "new": "\t\tVector3 itemWorldPos = tr.position;\n\t\tcurPosition = itemWorldPos;\n\t\tint hotLayer = OfflineOptions.HotPathItems ? go.layer : 0;\n\t\tif (curPosition != previousPosTileDataCheck)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_image_rotation",
+    "marker": "!hotItemImageRotationChecked",
+    "old": "\t\tif (itemImageTransform.rotation != Quaternion.identity)\n\t\t{\n\t\t\titemImageTransform.rotation = Quaternion.identity;\n\t\t}\n\t\tfloat magnitude = rb.velocity.magnitude;\n",
+    "new": "\t\tif (!OfflineOptions.HotPathItems || !hotItemImageRotationChecked)\n\t\t{\n\t\t\tif (itemImageTransform.rotation != Quaternion.identity)\n\t\t\t{\n\t\t\t\titemImageTransform.rotation = Quaternion.identity;\n\t\t\t}\n\t\t\thotItemImageRotationChecked = true;\n\t\t}\n\t\tfloat magnitude = rb.velocity.magnitude;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_specialdamage_guard",
+    "marker": "invItem.invItemName == \"TossItem\" || invItem.invItemName == \"Boombox\"",
+    "old": "\t\t\tif ((gc.serverPlayer && magnitude <= 8f && (!overHole || curTileData.conveyorBelt)) || (!gc.serverPlayer && (!overHole || curTileData.conveyorBelt)))\n\t\t\t{\n\t\t\t\tSpecialDamage(null);\n\t\t\t}\n",
+    "new": "\t\t\tif ((gc.serverPlayer && magnitude <= 8f && (!overHole || curTileData.conveyorBelt)) || (!gc.serverPlayer && (!overHole || curTileData.conveyorBelt)))\n\t\t\t{\n\t\t\t\tif (!OfflineOptions.HotPathItems || invItem.invItemName == \"TossItem\" || invItem.invItemName == \"Boombox\")\n\t\t\t\t{\n\t\t\t\t\tSpecialDamage(null);\n\t\t\t\t}\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_layer_ground_check",
+    "marker": "int curLayer = OfflineOptions.HotPathItems ? hotLayer : go.layer;",
+    "old": "\t\t\tif ((isRealItem && go.layer != 18) || (isWreckage && go.layer != 16))\n",
+    "new": "\t\t\tint curLayer = OfflineOptions.HotPathItems ? hotLayer : go.layer;\n\t\t\tif ((isRealItem && curLayer != 18) || (isWreckage && curLayer != 16))\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_layer_ground_set",
+    "marker": "hotLayer = 21;",
+    "old": "\t\t\t\t\tif (isFactoryItem)\n\t\t\t\t\t{\n\t\t\t\t\t\tgo.layer = 21;\n\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t{\n\t\t\t\t\t\tgo.layer = 18;\n\t\t\t\t\t}\n",
+    "new": "\t\t\t\t\tif (isFactoryItem)\n\t\t\t\t\t{\n\t\t\t\t\t\tgo.layer = 21;\n\t\t\t\t\t\thotLayer = 21;\n\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t{\n\t\t\t\t\t\tgo.layer = 18;\n\t\t\t\t\t\thotLayer = 18;\n\t\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_layer_wreckage_set",
+    "marker": "hotLayer = 16;",
+    "old": "\t\t\t\telse if (isWreckage)\n\t\t\t\t{\n\t\t\t\t\tgo.layer = 16;\n\t\t\t\t}\n",
+    "new": "\t\t\t\telse if (isWreckage)\n\t\t\t\t{\n\t\t\t\t\tgo.layer = 16;\n\t\t\t\t\thotLayer = 16;\n\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_layer_airborne",
+    "marker": "OfflineOptions.HotPathItems ? hotLayer : go.layer) != 19",
+    "old": "\t\t\tif (go.layer != 19)\n\t\t\t{\n\t\t\t\tgo.layer = 19;\n\t\t\t\trb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;\n\t\t\t}\n",
+    "new": "\t\t\tif ((OfflineOptions.HotPathItems ? hotLayer : go.layer) != 19)\n\t\t\t{\n\t\t\t\tgo.layer = 19;\n\t\t\t\thotLayer = 19;\n\t\t\t\trb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;\n\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_tail_nextframe",
+    "marker": "hotSpriteRotationChecked = false;",
+    "old": "\t\tif (go.layer == 19 && throwerReal != null)\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t}\n\t\telse if (spriteTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.identity;\n\t\t}\n\t\tif (shadowTr.rotation != Quaternion.identity)\n\t\t{\n\t\t\tshadowTr.rotation = Quaternion.identity;\n\t\t}\n\t\tVector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t\tif (!shadowPosCached || shadowTarget != lastShadowPos)\n\t\t{\n\t\t\tshadowTr.position = shadowTarget;\n\t\t\tlastShadowPos = shadowTarget;\n\t\t\tshadowPosCached = true;\n\t\t}\n\t}\n",
+    "new": "\t\tif ((OfflineOptions.HotPathItems ? hotLayer : go.layer) == 19 && throwerReal != null)\n\t\t{\n\t\t\tspriteTr.rotation = Quaternion.Euler(0f, 0f, spriteTr.eulerAngles.z + magnitude * 20f + 270f);\n\t\t\thotSpriteRotationChecked = false;\n\t\t}\n\t\telse if (!OfflineOptions.HotPathItems || !hotSpriteRotationChecked)\n\t\t{\n\t\t\tif (spriteTr.rotation != Quaternion.identity)\n\t\t\t{\n\t\t\t\tspriteTr.rotation = Quaternion.identity;\n\t\t\t}\n\t\t\thotSpriteRotationChecked = true;\n\t\t}\n\t\tif (!OfflineOptions.HotPathItems || !hotShadowRotationChecked)\n\t\t{\n\t\t\tif (shadowTr.rotation != Quaternion.identity)\n\t\t\t{\n\t\t\t\tshadowTr.rotation = Quaternion.identity;\n\t\t\t}\n\t\t\thotShadowRotationChecked = true;\n\t\t}\n\t\tif (OfflineOptions.HotPathItems)\n\t\t{\n\t\t\tfloat shadowBaseY = curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f;\n\t\t\tif (!hotShadowBaseCached || curPosition.x != hotShadowBaseX || shadowBaseY != hotShadowBaseY || itemWorldPos.z != hotShadowBaseZ)\n\t\t\t{\n\t\t\t\tshadowTr.position = new Vector3(curPosition.x, shadowBaseY, itemWorldPos.z);\n\t\t\t\thotShadowBaseX = curPosition.x;\n\t\t\t\thotShadowBaseY = shadowBaseY;\n\t\t\t\thotShadowBaseZ = itemWorldPos.z;\n\t\t\t\thotShadowBaseCached = true;\n\t\t\t}\n\t\t}\n\t\telse\n\t\t{\n\t\t\tVector3 shadowTarget = new Vector3(curPosition.x, curPosition.y + originalShadowPos + (float)invItem.shadowOffset * 0.04f, tr.position.z);\n\t\t\tif (!shadowPosCached || shadowTarget != lastShadowPos)\n\t\t\t{\n\t\t\t\tshadowTr.position = shadowTarget;\n\t\t\t\tlastShadowPos = shadowTarget;\n\t\t\t\tshadowPosCached = true;\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Item.cs",
+    "name": "hotpath_item_lateupdate_image_pos",
+    "marker": "hotItemImagePosCached || zero != hotLastItemImagePos",
+    "old": "\t\t\titemImageTransform.position = zero;\n\t\t}\n\t\twasAirborne = false;\n\t}\n}\n",
+    "new": "\t\t\tif (!OfflineOptions.HotPathItemLate || !hotItemImagePosCached || zero != hotLastItemImagePos)\n\t\t\t{\n\t\t\t\titemImageTransform.position = zero;\n\t\t\t\thotLastItemImagePos = zero;\n\t\t\t\thotItemImagePosCached = true;\n\t\t\t}\n\t\t}\n\t\twasAirborne = false;\n\t}\n}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "name": "hotpath_agent_late_fields",
+    "marker": "private bool hotAgentMouseScaleCached;",
+    "old": "\tpublic void AgentLateUpdate()\n\t{\n",
+    "new": "\tprivate bool hotAgentMouseScaleCached;\n\tprivate Vector3 hotAgentMouseLastScale;\n\n\tpublic void AgentLateUpdate()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "name": "hotpath_agent_late_oncamera",
+    "marker": "Vector3 spriteScale = agentSpriteTransform.localScale;",
+    "old": "\t\t\t\tfloat num2 = 0f;\n\t\t\t\tfloat num3 = 0f;\n\t\t\t\tif ((objectMult.chargingSpecialLunge || objectMult.gettingBitByAgent != null || aboutToCombust || electrocuted) && !flag && !zombified && !frozen && !hasGettingArrestedByAgent && Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\tnum2 = Random.Range(-0.04f, 0.04f);\n\t\t\t\t\tnum3 = Random.Range(-0.04f, 0.04f);\n\t\t\t\t}\n\t\t\t\tVector3 position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3 + (agentSpriteTransform.localScale.x / 3f - 0.33333f), -2f + (curPosLateUpdate.y - 0.08f) * 100f / 100000f);\n\t\t\t\tagentSpriteContainer.position = position;\n\t\t\t\tif (!gc.consoleVersion)\n\t\t\t\t{\n\t\t\t\t\tif (agentSpriteTransform.localScale.x > 1f)\n\t\t\t\t\t{\n\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3 + (agentSpriteTransform.localScale.x / 3f - 0.33333f), agentSpriteContainer.position.z - 0.02f);\n\t\t\t\t\t\tagentMouseBoxTr.localScale = agentSpriteTransform.localScale;\n\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t{\n\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3, agentSpriteContainer.position.z - 0.02f);\n\t\t\t\t\t\tagentMouseBoxTr.localScale = Vector3.one;\n\t\t\t\t\t}\n\t\t\t\t}\n",
+    "new": "\t\t\t\tfloat num2 = 0f;\n\t\t\t\tfloat num3 = 0f;\n\t\t\t\tif ((objectMult.chargingSpecialLunge || objectMult.gettingBitByAgent != null || aboutToCombust || electrocuted) && !flag && !zombified && !frozen && !hasGettingArrestedByAgent && Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\tnum2 = Random.Range(-0.04f, 0.04f);\n\t\t\t\t\tnum3 = Random.Range(-0.04f, 0.04f);\n\t\t\t\t}\n\t\t\t\tif (OfflineOptions.HotPathAgents)\n\t\t\t\t{\n\t\t\t\t\tVector3 spriteScale = agentSpriteTransform.localScale;\n\t\t\t\t\tfloat spriteYBase = curPosLateUpdate.y + 0.08f + num3;\n\t\t\t\t\tfloat spriteOffset = spriteScale.x / 3f - 0.33333f;\n\t\t\t\t\tVector3 position = new Vector3(curPosLateUpdate.x + num2, spriteYBase + spriteOffset, -2f + (curPosLateUpdate.y - 0.08f) * 100f / 100000f);\n\t\t\t\t\tagentSpriteContainer.position = position;\n\t\t\t\t\tif (!gc.consoleVersion)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (spriteScale.x > 1f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, spriteYBase + spriteOffset, position.z - 0.02f);\n\t\t\t\t\t\t\tif (!hotAgentMouseScaleCached || spriteScale != hotAgentMouseLastScale)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tagentMouseBoxTr.localScale = spriteScale;\n\t\t\t\t\t\t\t\thotAgentMouseLastScale = spriteScale;\n\t\t\t\t\t\t\t\thotAgentMouseScaleCached = true;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, spriteYBase, position.z - 0.02f);\n\t\t\t\t\t\t\tif (!hotAgentMouseScaleCached || hotAgentMouseLastScale != Vector3.one)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tagentMouseBoxTr.localScale = Vector3.one;\n\t\t\t\t\t\t\t\thotAgentMouseLastScale = Vector3.one;\n\t\t\t\t\t\t\t\thotAgentMouseScaleCached = true;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tVector3 position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3 + (agentSpriteTransform.localScale.x / 3f - 0.33333f), -2f + (curPosLateUpdate.y - 0.08f) * 100f / 100000f);\n\t\t\t\t\tagentSpriteContainer.position = position;\n\t\t\t\t\tif (!gc.consoleVersion)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (agentSpriteTransform.localScale.x > 1f)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3 + (agentSpriteTransform.localScale.x / 3f - 0.33333f), agentSpriteContainer.position.z - 0.02f);\n\t\t\t\t\t\t\tagentMouseBoxTr.localScale = agentSpriteTransform.localScale;\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tagentMouseBoxTr.position = new Vector3(curPosLateUpdate.x + num2, curPosLateUpdate.y + 0.08f + num3, agentSpriteContainer.position.z - 0.02f);\n\t\t\t\t\t\t\tagentMouseBoxTr.localScale = Vector3.one;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "hotpath_agent_hitbox_anim_fields",
+    "marker": "private void HotAnimResetCache()",
+    "old": "\tpublic void UpdateAnim()\n\t{\n",
+    "new": "\tprivate int hotAnimFlags;\n\tprivate bool hotArmsWalkingCache;\n\tprivate bool hotLegsWalkingCache;\n\tprivate bool hotHeadWalkingCache;\n\tprivate bool hotArmsOperatingCache;\n\tprivate float hotLegsDirCache;\n\tprivate int hotArmsDir2Cache;\n\tprivate float hotArmsSpeedCache;\n\tprivate float hotLegsSpeedCache;\n\tprivate float hotHeadSpeedCache;\n\tprivate float hotBodySpeedCache;\n\n\tprivate void HotAnimSetBool(Animator anim, string parameter, int bit, ref bool cache, bool value)\n\t{\n\t\tif (OfflineOptions.HotPathAnim)\n\t\t{\n\t\t\tif ((hotAnimFlags & bit) != 0 && cache == value)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tcache = value;\n\t\t\thotAnimFlags |= bit;\n\t\t}\n\t\tanim.SetBool(parameter, value);\n\t}\n\n\tprivate void HotAnimSetFloat(Animator anim, string parameter, int bit, ref float cache, float value)\n\t{\n\t\tif (OfflineOptions.HotPathAnim)\n\t\t{\n\t\t\tif ((hotAnimFlags & bit) != 0 && cache == value)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tcache = value;\n\t\t\thotAnimFlags |= bit;\n\t\t}\n\t\tanim.SetFloat(parameter, value);\n\t}\n\n\tprivate void HotAnimSetInt(Animator anim, string parameter, int bit, ref int cache, int value)\n\t{\n\t\tif (OfflineOptions.HotPathAnim)\n\t\t{\n\t\t\tif ((hotAnimFlags & bit) != 0 && cache == value)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tcache = value;\n\t\t\thotAnimFlags |= bit;\n\t\t}\n\t\tanim.SetInteger(parameter, value);\n\t}\n\n\tprivate void HotAnimSetSpeed(Animator anim, int bit, ref float cache, float value)\n\t{\n\t\tif (OfflineOptions.HotPathAnim)\n\t\t{\n\t\t\tif ((hotAnimFlags & bit) != 0 && cache == value)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tcache = value;\n\t\t\thotAnimFlags |= bit;\n\t\t}\n\t\tanim.speed = value;\n\t}\n\n\tprivate float HotAnimGetSpeed(Animator anim, int bit, ref float cache)\n\t{\n\t\tif (!OfflineOptions.HotPathAnim)\n\t\t{\n\t\t\treturn anim.speed;\n\t\t}\n\t\tif ((hotAnimFlags & bit) == 0)\n\t\t{\n\t\t\tcache = anim.speed;\n\t\t\thotAnimFlags |= bit;\n\t\t}\n\t\treturn cache;\n\t}\n\n\tprivate void HotAnimResetCache()\n\t{\n\t\thotAnimFlags = 0;\n\t}\n\n\tpublic void UpdateAnim()\n\t{\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "hotpath_agent_hitbox_anim_updateanim",
+    "marker": "HotAnimSetBool(armsAnim, \"Operating\", 8, ref hotArmsOperatingCache, value: false);",
+    "old": "\t\t\tlegsAnim.SetBool(\"Walking\", value: true);\n\t\t\theadAnim.SetBool(\"Walking\", value: true);\n\t\t\tif (!gotRollerSkating)\n\t\t\t{\n\t\t\t\tgotRollerSkating = true;\n\t\t\t\tif (agent.statusEffects.hasTrait(\"RollerSkates\") || agent.statusEffects.hasTrait(\"RollerSkates2\"))\n\t\t\t\t{\n\t\t\t\t\trollerSkating = true;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\trollerSkating = false;\n\t\t\t\t}\n\t\t\t}\n\t\t\tfloat walkSpeedAnim = GetWalkSpeedAnim();\n\t\t\tif (agent.isOperating)\n\t\t\t{\n\t\t\t\tarmsAnim.SetBool(\"Operating\", value: true);\n\t\t\t\tarmsAnim.SetBool(\"Walking\", value: false);\n\t\t\t\tarmsAnim.speed = 3f;\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tarmsAnim.SetBool(\"Operating\", value: false);\n\t\t\t\tarmsAnim.SetBool(\"Walking\", value: true);\n\t\t\t\tarmsAnim.speed = walkSpeedAnim;\n\t\t\t}\n\t\t\tlegsAnim.speed = walkSpeedAnim;\n\t\t\theadAnim.speed = walkSpeedAnim;\n\t\t\tfloat value = 0f;\n\t\t\tint value2 = 0;\n\t\t\tswitch (agent.playerDir)\n\t\t\t{\n\t\t\tcase \"E\":\n\t\t\t\tvalue = 0f;\n\t\t\t\tvalue2 = 1;\n\t\t\t\tbreak;\n\t\t\tcase \"SE\":\n\t\t\t\tvalue = 0.14285f;\n\t\t\t\tvalue2 = 2;\n\t\t\t\tbreak;\n\t\t\tcase \"S\":\n\t\t\t\tvalue = 0.28571f;\n\t\t\t\tvalue2 = 3;\n\t\t\t\tbreak;\n\t\t\tcase \"SW\":\n\t\t\t\tvalue = 0.42857f;\n\t\t\t\tvalue2 = 4;\n\t\t\t\tbreak;\n\t\t\tcase \"W\":\n\t\t\t\tvalue = 0.57142f;\n\t\t\t\tvalue2 = 5;\n\t\t\t\tbreak;\n\t\t\tcase \"NW\":\n\t\t\t\tvalue = 0.71428f;\n\t\t\t\tvalue2 = 6;\n\t\t\t\tbreak;\n\t\t\tcase \"N\":\n\t\t\t\tvalue = 0.85714f;\n\t\t\t\tvalue2 = 7;\n\t\t\t\tbreak;\n\t\t\tcase \"NE\":\n\t\t\t\tvalue = 1f;\n\t\t\t\tvalue2 = 8;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t\tlegsAnim.SetFloat(\"Dir\", value);\n\t\t\tarmsAnim.SetInteger(\"Dir2\", value2);\n\t\t\tChangeHitBox(\"Normal\");\n\t\t}\n\t\telse\n\t\t{\n\t\t\tif (wholeBodyMode == 1)\n\t\t\t{\n\t\t\t\twholeBodyMode = 2;\n\t\t\t\theadAnim.gameObject.SetActive(value: true);\n\t\t\t\tbodyAnim.gameObject.SetActive(value: true);\n\t\t\t\tarmsAnim.gameObject.SetActive(value: true);\n\t\t\t\tlegsAnim.gameObject.SetActive(value: true);\n\t\t\t\tbodyH.gameObject.SetActive(value: true);\n\t\t\t\twholeBodyGo.SetActive(value: false);\n\t\t\t}\n\t\t\tif (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tlegsAnim.SetBool(\"Walking\", value: false);\n\t\t\t\tarmsAnim.SetBool(\"Walking\", value: false);\n\t\t\t\theadAnim.SetBool(\"Walking\", value: false);\n\t\t\t}\n\t\t\tif (agent.objectMult.chargingSpecialCharge)\n\t\t\t{\n\t\t\t\tarmsAnim.SetBool(\"Walking\", value: true);\n\t\t\t\tarmsAnim.speed = 5f;\n\t\t\t\tlegsAnim.SetBool(\"Walking\", value: true);\n\t\t\t\tlegsAnim.speed = 5f;\n\t\t\t\theadAnim.SetBool(\"Walking\", value: true);\n\t\t\t\theadAnim.speed = 5f;\n\t\t\t}\n\t\t\telse if (agent.isOperating)\n\t\t\t{\n\t\t\t\tarmsAnim.SetBool(\"Operating\", value: true);\n\t\t\t\tarmsAnim.speed = 3f;\n\t\t\t}\n\t\t\telse if (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tarmsAnim.SetBool(\"Operating\", value: false);\n\t\t\t}\n\t\t\tif (agent.talkText != null && agent.talkText.go.activeSelf)\n\t\t\t{\n\t\t\t\theadAnim.SetBool(\"Walking\", value: true);\n\t\t\t\tif (Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\theadAnim.speed = 5f / Time.timeScale;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\theadAnim.speed = 5f;\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (gc.dialogueBox.talkingAgent == agent || agent.bitingAgent != null)\n\t\t\t{\n\t\t\t\theadAnim.SetBool(\"Walking\", value: true);\n\t\t\t\tif (Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\theadAnim.speed = 5f / Time.timeScale;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\theadAnim.speed = 5f;\n\t\t\t\t}\n\t\t\t}\n\t\t\tfloat value3 = 0f;\n\t\t\tint value4 = 0;\n\t\t\tswitch (agent.playerDir)\n\t\t\t{\n\t\t\tcase \"E\":\n\t\t\t\tvalue3 = 0f;\n\t\t\t\tvalue4 = 1;\n\t\t\t\tbreak;\n\t\t\tcase \"SE\":\n\t\t\t\tvalue3 = 0.14285f;\n\t\t\t\tvalue4 = 2;\n\t\t\t\tbreak;\n\t\t\tcase \"S\":\n\t\t\t\tvalue3 = 0.28571f;\n\t\t\t\tvalue4 = 3;\n\t\t\t\tbreak;\n\t\t\tcase \"SW\":\n\t\t\t\tvalue3 = 0.42857f;\n\t\t\t\tvalue4 = 4;\n\t\t\t\tbreak;\n\t\t\tcase \"W\":\n\t\t\t\tvalue3 = 0.57142f;\n\t\t\t\tvalue4 = 5;\n\t\t\t\tbreak;\n\t\t\tcase \"NW\":\n\t\t\t\tvalue3 = 0.71428f;\n\t\t\t\tvalue4 = 6;\n\t\t\t\tbreak;\n\t\t\tcase \"N\":\n\t\t\t\tvalue3 = 0.85714f;\n\t\t\t\tvalue4 = 7;\n\t\t\t\tbreak;\n\t\t\tcase \"NE\":\n\t\t\t\tvalue3 = 1f;\n\t\t\t\tvalue4 = 8;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t\tif (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tlegsAnim.SetFloat(\"Dir\", value3);\n\t\t\t\tarmsAnim.SetInteger(\"Dir2\", value4);\n\t\t\t}\n\t\t\tChangeHitBox(\"Normal\");\n\t\t}\n\t\tif (agent.frozen)\n\t\t{\n\t\t\theadAnim.speed = 0f;\n\t\t\tbodyAnim.speed = 0f;\n\t\t\tarmsAnim.speed = 0f;\n\t\t\tlegsAnim.speed = 0f;\n\t\t}\n\t\telse\n\t\t{\n\t\t\tif (armsAnim.speed == 0f)\n\t\t\t{\n\t\t\t\tarmsAnim.speed = 1f;\n\t\t\t}\n\t\t\tif (legsAnim.speed == 0f)\n\t\t\t{\n\t\t\t\tlegsAnim.speed = 1f;\n\t\t\t}\n\t\t\tif (headAnim.speed == 0f)\n\t\t\t{\n\t\t\t\theadAnim.speed = 1f;\n\t\t\t}\n\t\t\tif (bodyAnim.speed == 0f)\n\t\t\t{\n\t\t\t\tbodyAnim.speed = 1f;\n\t\t\t}\n\t\t}\n",
+    "new": "\t\t\tHotAnimSetBool(legsAnim, \"Walking\", 2, ref hotLegsWalkingCache, value: true);\n\t\t\tHotAnimSetBool(headAnim, \"Walking\", 4, ref hotHeadWalkingCache, value: true);\n\t\t\tif (!gotRollerSkating)\n\t\t\t{\n\t\t\t\tgotRollerSkating = true;\n\t\t\t\tif (agent.statusEffects.hasTrait(\"RollerSkates\") || agent.statusEffects.hasTrait(\"RollerSkates2\"))\n\t\t\t\t{\n\t\t\t\t\trollerSkating = true;\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\trollerSkating = false;\n\t\t\t\t}\n\t\t\t}\n\t\t\tfloat walkSpeedAnim = GetWalkSpeedAnim();\n\t\t\tif (agent.isOperating)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(armsAnim, \"Operating\", 8, ref hotArmsOperatingCache, value: true);\n\t\t\t\tHotAnimSetBool(armsAnim, \"Walking\", 1, ref hotArmsWalkingCache, value: false);\n\t\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, 3f);\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tHotAnimSetBool(armsAnim, \"Operating\", 8, ref hotArmsOperatingCache, value: false);\n\t\t\t\tHotAnimSetBool(armsAnim, \"Walking\", 1, ref hotArmsWalkingCache, value: true);\n\t\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, walkSpeedAnim);\n\t\t\t}\n\t\t\tHotAnimSetSpeed(legsAnim, 128, ref hotLegsSpeedCache, walkSpeedAnim);\n\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, walkSpeedAnim);\n\t\t\tfloat value = 0f;\n\t\t\tint value2 = 0;\n\t\t\tswitch (agent.playerDir)\n\t\t\t{\n\t\t\tcase \"E\":\n\t\t\t\tvalue = 0f;\n\t\t\t\tvalue2 = 1;\n\t\t\t\tbreak;\n\t\t\tcase \"SE\":\n\t\t\t\tvalue = 0.14285f;\n\t\t\t\tvalue2 = 2;\n\t\t\t\tbreak;\n\t\t\tcase \"S\":\n\t\t\t\tvalue = 0.28571f;\n\t\t\t\tvalue2 = 3;\n\t\t\t\tbreak;\n\t\t\tcase \"SW\":\n\t\t\t\tvalue = 0.42857f;\n\t\t\t\tvalue2 = 4;\n\t\t\t\tbreak;\n\t\t\tcase \"W\":\n\t\t\t\tvalue = 0.57142f;\n\t\t\t\tvalue2 = 5;\n\t\t\t\tbreak;\n\t\t\tcase \"NW\":\n\t\t\t\tvalue = 0.71428f;\n\t\t\t\tvalue2 = 6;\n\t\t\t\tbreak;\n\t\t\tcase \"N\":\n\t\t\t\tvalue = 0.85714f;\n\t\t\t\tvalue2 = 7;\n\t\t\t\tbreak;\n\t\t\tcase \"NE\":\n\t\t\t\tvalue = 1f;\n\t\t\t\tvalue2 = 8;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t\tHotAnimSetFloat(legsAnim, \"Dir\", 16, ref hotLegsDirCache, value);\n\t\t\tHotAnimSetInt(armsAnim, \"Dir2\", 32, ref hotArmsDir2Cache, value2);\n\t\t\tChangeHitBox(\"Normal\");\n\t\t}\n\t\telse\n\t\t{\n\t\t\tif (wholeBodyMode == 1)\n\t\t\t{\n\t\t\t\twholeBodyMode = 2;\n\t\t\t\theadAnim.gameObject.SetActive(value: true);\n\t\t\t\tbodyAnim.gameObject.SetActive(value: true);\n\t\t\t\tarmsAnim.gameObject.SetActive(value: true);\n\t\t\t\tlegsAnim.gameObject.SetActive(value: true);\n\t\t\t\tbodyH.gameObject.SetActive(value: true);\n\t\t\t\twholeBodyGo.SetActive(value: false);\n\t\t\t}\n\t\t\tif (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(legsAnim, \"Walking\", 2, ref hotLegsWalkingCache, value: false);\n\t\t\t\tHotAnimSetBool(armsAnim, \"Walking\", 1, ref hotArmsWalkingCache, value: false);\n\t\t\t\tHotAnimSetBool(headAnim, \"Walking\", 4, ref hotHeadWalkingCache, value: false);\n\t\t\t}\n\t\t\tif (agent.objectMult.chargingSpecialCharge)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(armsAnim, \"Walking\", 1, ref hotArmsWalkingCache, value: true);\n\t\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, 5f);\n\t\t\t\tHotAnimSetBool(legsAnim, \"Walking\", 2, ref hotLegsWalkingCache, value: true);\n\t\t\t\tHotAnimSetSpeed(legsAnim, 128, ref hotLegsSpeedCache, 5f);\n\t\t\t\tHotAnimSetBool(headAnim, \"Walking\", 4, ref hotHeadWalkingCache, value: true);\n\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 5f);\n\t\t\t}\n\t\t\telse if (agent.isOperating)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(armsAnim, \"Operating\", 8, ref hotArmsOperatingCache, value: true);\n\t\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, 3f);\n\t\t\t}\n\t\t\telse if (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(armsAnim, \"Operating\", 8, ref hotArmsOperatingCache, value: false);\n\t\t\t}\n\t\t\tif (agent.talkText != null && agent.talkText.go.activeSelf)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(headAnim, \"Walking\", 4, ref hotHeadWalkingCache, value: true);\n\t\t\t\tif (Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 5f / Time.timeScale);\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 5f);\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (gc.dialogueBox.talkingAgent == agent || agent.bitingAgent != null)\n\t\t\t{\n\t\t\t\tHotAnimSetBool(headAnim, \"Walking\", 4, ref hotHeadWalkingCache, value: true);\n\t\t\t\tif (Time.timeScale != 0f)\n\t\t\t\t{\n\t\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 5f / Time.timeScale);\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 5f);\n\t\t\t\t}\n\t\t\t}\n\t\t\tfloat value3 = 0f;\n\t\t\tint value4 = 0;\n\t\t\tswitch (agent.playerDir)\n\t\t\t{\n\t\t\tcase \"E\":\n\t\t\t\tvalue3 = 0f;\n\t\t\t\tvalue4 = 1;\n\t\t\t\tbreak;\n\t\t\tcase \"SE\":\n\t\t\t\tvalue3 = 0.14285f;\n\t\t\t\tvalue4 = 2;\n\t\t\t\tbreak;\n\t\t\tcase \"S\":\n\t\t\t\tvalue3 = 0.28571f;\n\t\t\t\tvalue4 = 3;\n\t\t\t\tbreak;\n\t\t\tcase \"SW\":\n\t\t\t\tvalue3 = 0.42857f;\n\t\t\t\tvalue4 = 4;\n\t\t\t\tbreak;\n\t\t\tcase \"W\":\n\t\t\t\tvalue3 = 0.57142f;\n\t\t\t\tvalue4 = 5;\n\t\t\t\tbreak;\n\t\t\tcase \"NW\":\n\t\t\t\tvalue3 = 0.71428f;\n\t\t\t\tvalue4 = 6;\n\t\t\t\tbreak;\n\t\t\tcase \"N\":\n\t\t\t\tvalue3 = 0.85714f;\n\t\t\t\tvalue4 = 7;\n\t\t\t\tbreak;\n\t\t\tcase \"NE\":\n\t\t\t\tvalue3 = 1f;\n\t\t\t\tvalue4 = 8;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t\tif (wholeBodyMode == 0)\n\t\t\t{\n\t\t\t\tHotAnimSetFloat(legsAnim, \"Dir\", 16, ref hotLegsDirCache, value3);\n\t\t\t\tHotAnimSetInt(armsAnim, \"Dir2\", 32, ref hotArmsDir2Cache, value4);\n\t\t\t}\n\t\t\tChangeHitBox(\"Normal\");\n\t\t}\n\t\tif (agent.frozen)\n\t\t{\n\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 0f);\n\t\t\tHotAnimSetSpeed(bodyAnim, 512, ref hotBodySpeedCache, 0f);\n\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, 0f);\n\t\t\tHotAnimSetSpeed(legsAnim, 128, ref hotLegsSpeedCache, 0f);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tif (HotAnimGetSpeed(armsAnim, 64, ref hotArmsSpeedCache) == 0f)\n\t\t\t{\n\t\t\t\tHotAnimSetSpeed(armsAnim, 64, ref hotArmsSpeedCache, 1f);\n\t\t\t}\n\t\t\tif (HotAnimGetSpeed(legsAnim, 128, ref hotLegsSpeedCache) == 0f)\n\t\t\t{\n\t\t\t\tHotAnimSetSpeed(legsAnim, 128, ref hotLegsSpeedCache, 1f);\n\t\t\t}\n\t\t\tif (HotAnimGetSpeed(headAnim, 256, ref hotHeadSpeedCache) == 0f)\n\t\t\t{\n\t\t\t\tHotAnimSetSpeed(headAnim, 256, ref hotHeadSpeedCache, 1f);\n\t\t\t}\n\t\t\tif (HotAnimGetSpeed(bodyAnim, 512, ref hotBodySpeedCache) == 0f)\n\t\t\t{\n\t\t\t\tHotAnimSetSpeed(bodyAnim, 512, ref hotBodySpeedCache, 1f);\n\t\t\t}\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+    "name": "hotpath_agent_hitbox_anim_reset",
+    "marker": "HotAnimResetCache();\n\t\tgotRollerSkating = false;",
+    "old": "\t\tarmsAnim.speed = 1f;\n\t\tlegsAnim.speed = 1f;\n\t\theadAnim.speed = 1f;\n\t\tbodyAnim.speed = 1f;\n\t\tgotRollerSkating = false;\n",
+    "new": "\t\tarmsAnim.speed = 1f;\n\t\tlegsAnim.speed = 1f;\n\t\theadAnim.speed = 1f;\n\t\tbodyAnim.speed = 1f;\n\t\tHotAnimResetCache();\n\t\tgotRollerSkating = false;\n",
+    "all": false
+  }
+]

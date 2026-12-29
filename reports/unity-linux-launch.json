@@ -1,0 +1,696 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-12-29T01:27:59Z",
+  "build_profile": "final",
+  "executable": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+  "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+  "argv": [
+    "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+    "-batchmode",
+    "-nographics",
+    "-logFile",
+    "/home/dadounipattate/SoR-RE/logs/unity-linux-launch.log"
+  ],
+  "cwd": "runtime/unity-project/linux-build",
+  "isolation": {
+    "home_mode": "temporary directory, removed after run",
+    "xdg_vars": [
+      "XDG_CONFIG_HOME",
+      "XDG_DATA_HOME",
+      "XDG_CACHE_HOME",
+      "XDG_STATE_HOME"
+    ],
+    "display_env_present": {
+      "DISPLAY": true,
+      "WAYLAND_DISPLAY": true
+    },
+    "display_env_note": "kept for Unity backend selection; -batchmode -nographics opens no window",
+    "live_save_dir_touched": false,
+    "temp_home_files": [
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/identity.ssvsave",
+        "bytes": 221
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.dat",
+        "bytes": 1311481
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Vendor Variety/Vendor Variety.dat",
+        "bytes": 5464811
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Streets of Variety 3/Streets of Variety 3.dat",
+        "bytes": 7511190
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Streets of Variety 2/Streets of Variety 2.dat",
+        "bytes": 6277816
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat",
+        "bytes": 747750
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/ManyNeatChunks/ManyNeatChunks.dat",
+        "bytes": 521473
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Mall Santa Minipack/Mall Santa Minipack.dat",
+        "bytes": 786821
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Lab_Expansion/Lab_Expansion.dat",
+        "bytes": 74099
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat",
+        "bytes": 2295438
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat",
+        "bytes": 7111151
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Flavor Pack Forgotten Corners/Flavor Pack Forgotten Corners.dat",
+        "bytes": 995612
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Flavor Pack Beautification/Flavor Pack Beautification.dat",
+        "bytes": 1957765
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Elevators of Variety 2/Elevators of Variety 2.dat",
+        "bytes": 285681
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Elevator Centers of Variety/Elevator Centers of Variety.dat",
+        "bytes": 181025
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads/Chunkmania/Chunkmania.dat",
+        "bytes": 772393
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The X-COM Operative/The X-COM Operative.dat",
+        "bytes": 1794
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Void Lord/The Void Lord.dat",
+        "bytes": 2006
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Trapper/The Trapper.dat",
+        "bytes": 1938
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Super Collider/The Super Collider.dat",
+        "bytes": 1807
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Riot Guard/The Riot Guard.dat",
+        "bytes": 1838
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Retributionist/The Retributionist.dat",
+        "bytes": 2088
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Pok\u00e9man\u2122 Trainer REMIXED/The Pok\u00e9man\u2122 Trainer REMIXED.dat",
+        "bytes": 2060
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Pok\u00e9man\u2122 Trainer/The Pok\u00e9man\u2122 Trainer.dat",
+        "bytes": 2099
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Overlord/The Overlord.dat",
+        "bytes": 1940
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Necrons/The Necrons.dat",
+        "bytes": 1995
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Monster Hunter/The Monster Hunter.dat",
+        "bytes": 1933
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Manager/The Manager.dat",
+        "bytes": 1770
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The LoyaIty Shopper/The LoyaIty Shopper.dat",
+        "bytes": 1871
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Heretic/The Heretic.dat",
+        "bytes": 2131
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Gourmet/The Gourmet.dat",
+        "bytes": 1795
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Ghost/The Ghost.dat",
+        "bytes": 1811
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Fellowship of the Rogue/The Fellowship of the Rogue.dat",
+        "bytes": 2009
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Diplomat/The Diplomat.dat",
+        "bytes": 1973
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Death Knight/The Death Knight.dat",
+        "bytes": 2088
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Co-Stars/The Co-Stars.dat",
+        "bytes": 1874
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/The Board of Investors/The Board of Investors.dat",
+        "bytes": 1916
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/CloudData/Characters/Dr. Robotnik (Eggman)/Dr. Robotnik (Eggman).dat",
+        "bytes": 1855
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+        "bytes": 279714
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+        "bytes": 1297
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+        "bytes": 3689
+      },
+      {
+        "path": ".config/pulse/cookie",
+        "bytes": 256
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/prefs",
+        "bytes": 472
+      }
+    ],
+    "temp_home_file_count": 43
+  },
+  "run": {
+    "elapsed_sec": 7.07,
+    "exit_code": 0,
+    "terminated_by_runner": true,
+    "stop_reason": "boot_markers_seen_and_settled",
+    "markers_seen_at_sec": 2.75,
+    "timed_out": false,
+    "timeout_sec": 60,
+    "settle_sec": 4.0
+  },
+  "log": "logs/unity-linux-launch.log",
+  "log_exists": true,
+  "log_bytes": 21335,
+  "log_sha256": "d589ac3e9d51b9c0645a92ff746c8d448ce23dfc68690c37092f638042f6bfb7",
+  "log_line_count": 466,
+  "boot_markers": {
+    "thread_log_initialized": true,
+    "scene_loaded_marker": true,
+    "scene_loaded_marker_count": 1,
+    "version_line_v99i": true,
+    "game_resources_instantiated": true,
+    "chunkload_instantiated": true,
+    "audio_handler_instantiated": true,
+    "load_tech_settings_line": [
+      "LOADTECHSETTINGS2: False",
+      "LOADTECHSETTINGS2: True"
+    ],
+    "load_settings_line": [
+      "LOADSETTINGS2: False",
+      "LOADSETTINGS2: True"
+    ],
+    "steam_init_blocked": false,
+    "using_galaxy_line": [],
+    "using_steam_line": [],
+    "offline_steam_disabled_lines": [
+      "[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required."
+    ],
+    "offline_save_lines": [
+      "[OfflineSave] New save root: /tmp/sor-unity-player-pkennlza/.local/share/StreetsOfRogue-Rebuild",
+      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-pkennlza/.config/unity3d/Streets of Rogue/Streets of Rogue",
+      "[OfflineSave] Local player identity: 63a0ce1a-8ade-47c7-bae7-7c584b1cda47 (no SteamID)",
+      "[OfflineSave] Autosave tech/TechSettings.ssvsave (1297 bytes) -> /tmp/sor-unity-player-pkennlza/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+      "[OfflineSave] Autosave settings/GameSettings.ssvsave (3689 bytes) -> /tmp/sor-unity-player-pkennlza/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+      "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (279714 bytes) -> /tmp/sor-unity-player-pkennlza/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave"
+    ],
+    "offline_legacy_source_line": [
+      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-pkennlza/.config/unity3d/Streets of Rogue/Streets of Rogue"
+    ],
+    "offline_p2p_lines": [
+      "[P2P] LAN discovery ready on UDP broadcast port 27016"
+    ],
+    "character_pack_dlc_lines": [
+      "Loaded Character Pack DLC (Folder)"
+    ],
+    "integrated_workshop_content_lines": [
+      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22"
+    ],
+    "native_plugins_preloaded": [
+      "libRakNet.so",
+      "libsteam_api.so"
+    ],
+    "window_gain_focus": true,
+    "main_menu_evidence": "GameController.Awake boot markers in first build scene MainGame (Assets/Scenes/MainGame.unity) and LOADSETTINGS2/LOADTECHSETTINGS2 line; process stayed alive until runner terminate"
+  },
+  "integrated_workshop_content": {
+    "log_lines": [
+      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22"
+    ],
+    "log_ready_counts": {
+      "chunk_packs_copied": 15,
+      "characters_copied": 22
+    },
+    "installed_in_isolated_home": {
+      "isolated_home_data_root": ".local/share/StreetsOfRogue-Rebuild",
+      "expected_entries": 37,
+      "verified_entries": 37,
+      "unexpected_files": [],
+      "expected_chunk_packs": 15,
+      "expected_characters": 22,
+      "manifest": {
+        "path": "scripts/integrated_workshop_content/manifest.json",
+        "exists": true,
+        "entries_count": 37,
+        "chunk_packs": 15,
+        "characters": 22,
+        "bytes": 36337097,
+        "declared_chunk_packs": 15,
+        "declared_characters": 22,
+        "errors": []
+      },
+      "files": [
+        {
+          "path": "ChunkPackDownloads/ManyNeatChunks/ManyNeatChunks.dat",
+          "present": true,
+          "bytes": 521473,
+          "sha256": "9df3b70c1e2a8c0be535b32f56c6dc45ea6dfc40259aee62f0d11a70cb423165",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Streets of Variety 2/Streets of Variety 2.dat",
+          "present": true,
+          "bytes": 6277816,
+          "sha256": "6a83372a0982b8ece8d7dafdc53179e070604ec6fdffd18a528d0adef06cdd78",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Streets of Variety 3/Streets of Variety 3.dat",
+          "present": true,
+          "bytes": 7511190,
+          "sha256": "0030f10c2c9ce1bf5c5d9c75c7fe3930fd74e9cdaede98c1116d1c4d0e78c8cc",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Chunkmania/Chunkmania.dat",
+          "present": true,
+          "bytes": 772393,
+          "sha256": "e705f052f514a10abcf954ac1783942c965c755c6f1f4897cd41d5c2ca2995d1",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat",
+          "present": true,
+          "bytes": 2295438,
+          "sha256": "3ea98d6a84c21070c0b1a088a137f68ee0597d7f883c6958edca4768a4483688",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat",
+          "present": true,
+          "bytes": 7111151,
+          "sha256": "6af8ba539121a755a9c751639a347063eea2aea6c2ab598e6f006de19bd96fdd",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Elevators of Variety 2/Elevators of Variety 2.dat",
+          "present": true,
+          "bytes": 285681,
+          "sha256": "04cd7ef0903767aad713df446362c5ad8926bfb2eb11e9d3913c5724badfa8c1",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Mall Santa Minipack/Mall Santa Minipack.dat",
+          "present": true,
+          "bytes": 786821,
+          "sha256": "539d09f1de5e3eb983e284857205084ae17746992f979153e573b15a503a5000",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Vendor Variety/Vendor Variety.dat",
+          "present": true,
+          "bytes": 5464811,
+          "sha256": "181a42d6478efcb3fe71771c1b46de6d7ce06ac9251d65f9b27fc31548941d49",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Elevator Centers of Variety/Elevator Centers of Variety.dat",
+          "present": true,
+          "bytes": 181025,
+          "sha256": "5312cafa2a94dc57e9276b7108011ad5abacfbdaff2d061858eeb83824254ad3",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Flavor Pack Forgotten Corners/Flavor Pack Forgotten Corners.dat",
+          "present": true,
+          "bytes": 995612,
+          "sha256": "b2c12509ebcd0fb2bb3615caf2f37d95c43d17ce1b03b03ebcb8309a2a89031e",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Flavor Pack Beautification/Flavor Pack Beautification.dat",
+          "present": true,
+          "bytes": 1957765,
+          "sha256": "e285b07222b186090304a852063667e4d90863acbd07197c688d53fb7a8d2471",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.dat",
+          "present": true,
+          "bytes": 1311481,
+          "sha256": "d8dae834f9b03ea64842decb6fe955c8ac466c0cbe3da72da4b53955aa6584bf",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Lab_Expansion/Lab_Expansion.dat",
+          "present": true,
+          "bytes": 74099,
+          "sha256": "ac9b89f84d5820a8658b823ca1a7f5771bfff31076c531c9d4ca259e9b864235",
+          "matches_manifest": true
+        },
+        {
+          "path": "ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat",
+          "present": true,
+          "bytes": 747750,
+          "sha256": "931e5bf001762e0f52d9bcb0bca6106589dd9ff000472a45b8f077b6b83760ed",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Heretic/The Heretic.dat",
+          "present": true,
+          "bytes": 2131,
+          "sha256": "7ab8adae9868208e7a961aa803b919517582c24955c7ca4c01918ff5a1935ced",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Ghost/The Ghost.dat",
+          "present": true,
+          "bytes": 1811,
+          "sha256": "fd7271720d39248a22228999d2a875e127c2a0f4ff8e224e44ab6ec8f152012f",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Riot Guard/The Riot Guard.dat",
+          "present": true,
+          "bytes": 1838,
+          "sha256": "142a397fe84f7664662c613f0620fd03aca70517d7e7d5e518e54d39f3ca5922",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Board of Investors/The Board of Investors.dat",
+          "present": true,
+          "bytes": 1916,
+          "sha256": "29edd64fb63879ecda6e59c11f735672f5b52ad70fba2a2fcb97a0b814115923",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Co-Stars/The Co-Stars.dat",
+          "present": true,
+          "bytes": 1874,
+          "sha256": "1127687a01c97b725b9241414bb73fd1941c8e2b06d223e7300c6bea2a64935d",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Death Knight/The Death Knight.dat",
+          "present": true,
+          "bytes": 2088,
+          "sha256": "434f15f7396f385cd74b35cf2c2b037231b8265b4e669d3e12427a14da6fd00c",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Diplomat/The Diplomat.dat",
+          "present": true,
+          "bytes": 1973,
+          "sha256": "a8558beb07faf33e312f47dfe72095046b04c7a0fe15397e7a152743896dce4b",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/Dr. Robotnik (Eggman)/Dr. Robotnik (Eggman).dat",
+          "present": true,
+          "bytes": 1855,
+          "sha256": "9127867ec7312dca71ddc0952f02ec04e8fb52c795532baf335bde68e9388ac0",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Fellowship of the Rogue/The Fellowship of the Rogue.dat",
+          "present": true,
+          "bytes": 2009,
+          "sha256": "5a2a945feae08f7624579c09de6d97eeccee843a59af8338c0856e7ec7bbd39c",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Gourmet/The Gourmet.dat",
+          "present": true,
+          "bytes": 1795,
+          "sha256": "af5dca1fb7759829fa5d5efe354ca10e208fd1fbf11a01a8ef7a57b1478ad7e2",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The LoyaIty Shopper/The LoyaIty Shopper.dat",
+          "present": true,
+          "bytes": 1871,
+          "sha256": "12fc0d6e8ea0a3eaf2f1a58b3f6cf77b1bc84aa1ee363bd87e5bda009eb016de",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Manager/The Manager.dat",
+          "present": true,
+          "bytes": 1770,
+          "sha256": "f3fd87ba54b66c9425028d2b24782ccaed47272070b3d54e864dfe3c930f1387",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Monster Hunter/The Monster Hunter.dat",
+          "present": true,
+          "bytes": 1933,
+          "sha256": "59687f40da5d6b633631e05ce52fcaa7b04ee96b701845f6733e9292f3d3bba7",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Necrons/The Necrons.dat",
+          "present": true,
+          "bytes": 1995,
+          "sha256": "638f35e23e1b9e5e0381f1f4465eff1a0958d2512365d4e818ccc5e277f67270",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Overlord/The Overlord.dat",
+          "present": true,
+          "bytes": 1940,
+          "sha256": "e8e06d6f6d0f689eec77937905028cb1ced8b99efa661fd5fda4f43cd66d9034",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Pok\u00e9man\u2122 Trainer/The Pok\u00e9man\u2122 Trainer.dat",
+          "present": true,
+          "bytes": 2099,
+          "sha256": "3dedb0fa167e44fb8a057b8fbd0debb24674ee9bec901b2d1b3a830d11ec1ce2",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Pok\u00e9man\u2122 Trainer REMIXED/The Pok\u00e9man\u2122 Trainer REMIXED.dat",
+          "present": true,
+          "bytes": 2060,
+          "sha256": "1a04861a8437fe22043419a70fc49fed575c6d26f2894ba4fa0861dd5b17b0c1",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Retributionist/The Retributionist.dat",
+          "present": true,
+          "bytes": 2088,
+          "sha256": "18254e5b5d9bb804c4c0e3d74c15781fa52592e6f307866400b60b5dfa417f9b",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Super Collider/The Super Collider.dat",
+          "present": true,
+          "bytes": 1807,
+          "sha256": "9ca577285609f87ef8d5fdd9fc586f3d43f36e0da72305c5869ab032e44d206c",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Trapper/The Trapper.dat",
+          "present": true,
+          "bytes": 1938,
+          "sha256": "265936eef346f321566b58780e91c11e4ceecb426734d37fac38b12e4b91887f",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The Void Lord/The Void Lord.dat",
+          "present": true,
+          "bytes": 2006,
+          "sha256": "64a5b11c14dc32c1166be4f20db5ec6ed31b96287aee14361e8db3f38d639dc5",
+          "matches_manifest": true
+        },
+        {
+          "path": "CloudData/Characters/The X-COM Operative/The X-COM Operative.dat",
+          "present": true,
+          "bytes": 1794,
+          "sha256": "298a24e60a2e61a42564eba8820f62ecb868323abc1d1b36e37571f85ddd27c2",
+          "matches_manifest": true
+        }
+      ],
+      "errors": []
+    },
+    "errors": []
+  },
+  "error_analysis": {
+    "galaxy_dllnotfound_exception_count": 0,
+    "other_exception_count": 0,
+    "other_exception_lines": [],
+    "fallback_library_failure_count": 0,
+    "fallback_library_failure_lines": [],
+    "forbidden_galaxy_lightfx_count": 0,
+    "forbidden_galaxy_lightfx_lines": [],
+    "crash_marker_lines": [],
+    "crash_marker_count": 0,
+    "error_lines_count": 57,
+    "error_lines": [
+      "ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Unilt Transparent Dual Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Ambient Light Computer shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/BlendVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Particles/Additive (Soft) shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Transparent/VertexLit shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Transparent/Diffuse shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/BlendAdditiveVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Fast Blur shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light Overlay shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/Depth Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 1 Point shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 20 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 30 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader GUI/Text Shader shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 60 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/LitBlendVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Obstacle Texture Post Porcessor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "Failed to Load GameUnlocks (File Not Found), Trying Backup",
+      "ERROR: Shader UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319"
+    ],
+    "benign_error_lines": [
+      "ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Unilt Transparent Dual Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Ambient Light Computer shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/BlendVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Particles/Additive (Soft) shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Transparent/VertexLit shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Legacy Shaders/Transparent/Diffuse shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/BlendAdditiveVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Fast Blur shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light Overlay shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/Depth Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 1 Point shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 20 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 30 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader GUI/Text Shader shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Light 60 Points shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader tk2d/LitBlendVertexColor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "ERROR: Shader Light2D/Obstacle Texture Post Porcessor shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "Failed to Load GameUnlocks (File Not Found), Trying Backup",
+      "ERROR: Shader UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319",
+      "Failed Allocations. Bucket layout:",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149929",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44213",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 59995",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255265",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22251",
+      "96B: 3 Subsections = 512 buckets. Failed count: 375930",
+      "112B: 2 Subsections = 292 buckets. Failed count: 5382",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69319",
+      "Failed Allocations. Bucket layout:"
+    ],
+    "benign_error_line_count": 57,
+    "unexpected_error_lines": [],
+    "unexpected_error_line_count": 0
+  },
+  "known_pre_existing_exception": {
+    "type": "DllNotFoundException",
+    "message": "GalaxyCSharpGlue assembly:<unknown assembly> type:<unknown type> member:(null)",
+    "count": 0,
+    "fatal": false,
+    "reason": "Shipped GameController scene data sets usingGalaxy=1 while the Linux build ships no GalaxyCSharpGlue native library (GOG does not provide its SDK for Linux), so the original-game copy baseline logs pre-existing DllNotFoundException spam. The rebuilt source disables Galaxy on LinuxPlayer in GameController and skips Dell Windows-only LightFX in AlienFX on LinuxPlayer, so this launch spawns no GalaxyManager, never attempts those missing native libraries, logs 0 exceptions and 0 fallback-library failures, and still reaches the MainGame boot/main menu markers.",
+    "original_game_copy_baseline": {
+      "log": "logs/original-player-vanilla-baseline.log",
+      "log_sha256": "535ae6f92f316200ad7afaf30e1e3f8d32fde5c9a12eeb81c5973325c5d3f8ed",
+      "log_bytes": 3369670,
+      "galaxy_dllnotfound_exception_count": 3742,
+      "scene_loaded_marker": true,
+      "using_galaxy": true,
+      "character_pack_dlc": [
+        "Loaded Character Pack DLC (Folder)"
+      ],
+      "note": "Vanilla launch of the existing original-game copy under runtime/bepinex-validation/game with the same isolated-HOME method; not the original game directory."
+    }
+  },
+  "errors": []
+}

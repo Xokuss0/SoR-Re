@@ -1,0 +1,13 @@
+START ui 13:21:24 load=3.89 5.03 5.67
+END ui exit=0 13:21:52 load=5.11 5.26 5.73
+START legacy 13:21:52 load=5.11 5.26 5.73
+END legacy exit=0 13:22:14 load=6.04 5.45 5.78
+START crime-on 13:22:14 load=6.04 5.45 5.78
+END crime-on exit=2 13:23:04 load=7.51 5.99 5.95
+START crime-off 13:23:04 load=7.51 5.99 5.95
+END crime-off exit=2 13:23:53 load=9.17 6.60 6.16
+START probe-on 13:23:53 load=9.17 6.60 6.16
+END probe-on exit=0 13:24:25 load=7.75 6.48 6.13
+START probe-off 13:24:25 load=7.75 6.48 6.13
+END probe-off exit=0 13:24:56 load=8.64 6.82 6.25
+ALLDONE

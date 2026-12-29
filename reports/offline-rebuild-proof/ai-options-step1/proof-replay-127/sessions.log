@@ -1,0 +1,9 @@
+=== s1-toggles 20:49:09 UTC
+rc=0 s1-toggles
+=== s2-persist-reset 20:49:42 UTC
+rc=0 s2-persist-reset
+=== s3-relaunch-after-reset 20:50:02 UTC
+rc=0 s3-relaunch-after-reset
+=== missing-texts 20:50:21 UTC
+rc=0 missing-texts (repliques.txt retire puis restaure, sha ca5dc936...)
+Note : chemins /tmp/replay14/... dans les JSON et journaux = sandbox supprime apres copie dans ce dossier.

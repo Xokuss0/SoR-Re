@@ -1,0 +1,515 @@
+Etape 7 - petites envies des civils (sor.ai.errands) - DOCUMENT GENERE depuis reports/offline-rebuild-proof.json (cle aiErrandsStep7) par reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py ; ne pas modifier a la main ; controle : python3 reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py --check
+Date : 2026-12-28 ; manifeste : 215 fichiers haches SHA256+MD5+taille + sessions.log genere ; 216 preuves (163 racine + 53 regression)
+Source de jeu : scripts/offline_rebuild/OfflineAI.cs sha256 8fb691a7a7d57e0afb8ceaa8a5f28b36cac67639c81d67e5fb4babf53a8482dc ; scripts/offline_rebuild/OfflineErrands.cs sha256 ee237376624b1cb3dc155b4ac27e9ffa1e18cd9d6db4ddc24346f8f3b9662c83 (module extrait, etat encapsule, CancelForDisabled) ; scripts/offline_rebuild/patches.json sha256 735ee8319be58272a225094a4108db7404da21b3d959d64a700fb1151930a89a (132 patches, 5 patches errands adaptes vers OfflineErrands)
+Harnais : reports/offline-rebuild-proof/ai-errands-step7/errands_harness.py sha256 29176e5ee16caddd34884c0d33306ea7353881117a21a9e8797c8fcbab1efe7a (option --cut-on-return ; passe 28 dec. 2026)
+Builds : final 2026-12-28T09:29:53Z DLL 2a75337b9de8d14f8cdd5697dfd3eccf6ac50b0573833337842fb95a95b70ef1 (39 err / 2842 warn)
+         mesure 2026-12-28T09:34:44Z DLL bac06eacba9f0424a2fa4ffe716a7ce7afb60dcf447b3dad7f706ad61400327f (39 err / 2874 warn)
+         cam 2026-12-28T09:39:05Z DLL 9261fbc389ff026641e973dabef4dc3e4258917e3d63afd26d5d3ef1d66057dc (39 err / 2842 warn ; sonde SOR_CAM_STATE, source OfflineCam.cs f0940042…)
+         cam precedent 2026-12-28T00:02:43Z DLL b5fc823934ecc1a4882effeb7f7573f48a8c0f1a7f2620c1335e00c961414598 (2842 warn, source f0940042… : passe precedente, remplace par le cam courant, meme source OfflineCam.cs)
+Sessions enregistrees dans /tmp/errands17/proof ; sandbox supprime apres copie dans proof/ ; les champs log des JSON et .out gardent ce chemin.
+Build des sessions errands-on / off / branches / regression : final (2a75337b…). Build de errands-on-follow : cam courant (9261fbc3…). Build de errands-off-on-return : cam courant avec sonde (9261fbc3…). Builds final, mesure et cam refaits le 28 dec. 2026 ; source OfflineAI.cs extraite vers OfflineErrands.cs et patches.json adapte (5 patches, 132).
+Couverture : 39 courses terminees (dont 38 avec trace home ; errands-off-on-return terminee par GoalIdle apres coupure, sans trace home) ; 0 return_timeout, 0 return_cut, 0 abort ; couverture details : UseToilet 5, GetDrink 6, GetSupplies 1, GetDrugs 2, UseATM_ATMMachine 2, UseATM_PawnShopMachine 1, UseATM_AmmoDispenser 1, UseATM_CloneMachine 2, UseATM_SlotMachine 5, UseATM_CapsuleMachine 7, UseATM_LoadoutMachine 1, UseATM_AugmentationBooth 1 ; 34 courses errandsOn + branches, +4 follow, +1 preuve !on = 39.
+
+=== errands-on (niveau 2 patche, triple curLevel 6->1, 150 s)
+rc=0 errands-on (24/24)
+niveau : LEVEL NUM: 2 - 2 (Endless) ; theme : Set Level Theme: 1 ; savePatchOffset : 6527 ; loadAtStart : [3.42724609375, 4.1474609375, 2.99267578125]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=5 uses=5 done=5 aborts=0 idle=5 home=5 return_timeout=0 return_cut=0 skip=1 move=9 lastCount=4
+courses (5) :
+  1. Hobo#-205618 GetDrugs -> DrugDealer#-192600 : start 26,067 d 6,40 ; use 28,265 d 0,92 ; done 30,337 ; idle 32,125 dHome 2,50 ; home 32,736 dHome 0,21 pathing 0 ; avance 5,590
+  2. Thief#-165170 UseATM -> ATMMachine#-348600 : start 57,275 d 4,88 ; use 58,584 d 0,40 ; done 60,667 ; idle 61,615 dHome 2,50 ; home 62,138 dHome 0,09 pathing 0 ; avance 4,495
+  3. Hobo#-167166 UseATM -> ATMMachine#-348600 : start 82,668 d 9,96 ; use 85,599 d 0,40 ; done 87,697 ; idle 90,011 dHome 2,50 ; home 90,631 dHome 0,16 pathing 0 ; avance 9,560
+  4. Hobo#-186746 UseATM -> AmmoDispenser#-348678 : start 116,172 d 7,51 ; use 118,959 d 0,50 ; done 120,989 ; idle 123,508 dHome 2,50 ; home 124,160 dHome 0,08 pathing 0 ; avance 7,308
+  5. Hobo#-205618 GetDrugs -> DrugDealer#-192600 : start 151,216 d 6,48 ; use 153,358 d 0,90 ; done 155,448 ; idle 157,259 dHome 2,50 ; home 157,867 dHome 0,21 pathing 0 ; avance 5,699
+ecarts globaux entre start : 31,208 / 25,393 / 33,504 / 35,044 s
+cooldown meme civil : Hobo#-205618 125,149 s
+useChecks : 5/5 useD <= 1,45 (0,40-0,92) ; 5/5 moved >= 0,20 (4,495-9,560) ; 5/5 done > use + 1,5 s
+skip : skip t=151,216, agent=GangbangerB#-198482 reason=no_target bestJob=GetDrugs bestDist=1,28
+branches observees : UseATM_ATMMachine, UseATM_AmmoDispenser, GetDrugs_DrugDealer
+captures : 12 (md5) :
+  11c47beff9628a55112aaa266c45e8fc : errands-on-01-start.png
+  8ca319ec9734c32c0a78fe958bd27ff5 x3 : errands-on-02-use.png, errands-on-03-done.png, errands-on-04-idle.png
+  a8c19188ceafdab5f8cb440bd67aa2a5 x8 : errands-on-05-start.png, errands-on-06-use.png, errands-on-07-done.png, errands-on-08-idle.png, errands-on-09-start.png, errands-on-10-use.png, errands-on-11-done.png, errands-on-12-idle.png
+screenshotsNote : 12 captures errands-on-01..12-{start,use,done,idle}.png, 3 md5 distincts (12 fichiers, 3 md5 : 1 unique, a8c19188… ×8, 8ca319ec… ×3) ; le
+  joueur reste au point de depart, aucune course n'est visible
+playerNote : le joueur reste au point de depart (56,96, 15,44) : clavier Rewired mort en headless ; preuve du trajet par la trace et les compteurs, pas par l
+  image
+log : proof/errands-on.game.log sha256 e5ce11967e36cfcd55fd2b8c9821e65ef1f42b0fea9f6fc93dde8c39a3a16206
+session : run --mode on (niveau 2 patche, triple curLevel 6->1, 150 s) ; run : /tmp/errands17/proof (sandbox supprime apres copie)
+
+=== errands-off (niveau 2 patche, 45 s)
+rc=0 errands-off (8/8)
+niveau : LEVEL NUM: 2 - 2 (Endless) ; theme : Set Level Theme: 1 ; savePatchOffset : 6527 ; loadAtStart : [11.5390625, 7.7958984375, 4.59814453125]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+boot : errands=0 ; errandLines : 0 ; courses : 0
+counts : starts=0 uses=0 done=0 aborts=0 idle=0 home=0 return_timeout=0 return_cut=0 skip=0 move=0 lastCount=0
+courses (0) : aucune
+ecarts globaux entre start : aucun (0 course)
+cooldown meme civil : aucun (0 course)
+useChecks : aucune course
+skip : aucun
+branches observees : aucune
+captures : 0
+note : 0 ligne [OfflineErrands], 0 course, aucun retour en cours a couper dans cette session OFF ; la branche !on est exercee en jeu par errandsOffOnReturn
+  (session errands-off-on-return) ; vanilla
+log : proof/errands-off.game.log sha256 2a5ff3d9b28519c1c944920846c20512749e98f1d1d0ffcd0e95bce5cf0731ef
+run : /tmp/errands17/proof (sandbox supprime apres copie)
+
+=== errands-on-branches-supplies (niveau 10, theme 3 Downtown, graine 13572468, 270 s, build final)
+rc=0 errands-on-branches-supplies (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [11.7705078125, 13.2646484375, 10.08203125]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=8 uses=8 done=8 aborts=0 idle=8 home=8 return_timeout=0 return_cut=0 skip=3 move=6 lastCount=7
+courses (8) :
+  1. GangbangerB#-187892 UseATM -> SlotMachine#-195136 : start 37,553 d 2,55 ; use 38,309 d 0,47 ; done 40,399 ; idle 40,713 dHome 2,08 ; home 41,338 dHome 0,10 pathing 0 ; avance 2,083
+  2. OfficeDrone#-193116 GetDrink -> Bartender#-179600 : start 64,864 d 6,40 ; use 67,163 d 0,79 ; done 69,233 ; idle 71,017 dHome 2,50 ; home 71,630 dHome 0,17 pathing 0 ; avance 6,249
+  3. GangbangerB#-199444 UseATM -> SlotMachine#-149426 : start 85,647 d 3,28 ; use 86,692 d 0,47 ; done 88,776 ; idle 89,039 dHome 2,50 ; home 89,612 dHome 0,29 pathing 0 ; avance 2,820
+  4. GangbangerB#-187892 UseATM -> SlotMachine#-195136 : start 145,193 d 2,70 ; use 146,041 d 0,48 ; done 148,137 ; idle 148,347 dHome 2,08 ; home 148,976 dHome 0,11 pathing 0 ; avance 2,221
+  5. GangbangerB#-199444 UseATM -> SlotMachine#-149426 : start 187,031 d 3,33 ; use 188,034 d 0,41 ; done 190,115 ; idle 190,394 dHome 2,50 ; home 191,057 dHome 0,06 pathing 0 ; avance 2,922
+  6. OfficeDrone#-193116 GetDrink -> Bartender#-179600 : start 218,100 d 6,48 ; use 220,467 d 0,88 ; done 222,543 ; idle 224,313 dHome 2,50 ; home 224,940 dHome 0,13 pathing 0 ; avance 6,338
+  7. GangbangerB#-187892 UseATM -> SlotMachine#-195136 : start 244,967 d 2,69 ; use 245,902 d 0,48 ; done 247,979 ; idle 248,194 dHome 2,08 ; home 248,816 dHome 0,12 pathing 0 ; avance 2,214
+  8. GangbangerB#-199444 GetSupplies -> Shopkeeper#-164366 : start 278,358 d 2,63 ; use 279,247 d 0,66 ; done 281,330 ; idle 281,540 dHome 2,25 ; home 282,265 dHome 0,16 pathing 0 ; avance 2,181
+ecarts globaux entre start : 27,311 / 20,783 / 59,546 / 41,838 / 31,069 / 26,867 / 33,391 s
+cooldown meme civil : GangbangerB#-187892 107,640 / 99,774 s ; OfficeDrone#-193116 153,236 s ; GangbangerB#-199444 101,384 / 91,327 s
+useChecks : 8/8 useD <= 1,45 (0,41-0,88) ; 8/8 moved >= 0,20 (2,083-6,338) ; 8/8 done > use + 1,5 s
+skip : skip t=32,044, agent=Doctor#-191628 reason=no_target bestJob=UseToilet bestDist=21,52
+skip : skip t=144,192, agent=Doctor#-191628 reason=no_target bestJob=UseToilet bestDist=21,52
+skip : skip t=271,850, agent=Doctor#-191628 reason=no_target bestJob=UseToilet bestDist=21,52
+branches observees : UseATM_SlotMachine, GetDrink_Bartender, GetSupplies_Shopkeeper
+captures : 12 (md5) :
+  2b885c5e801e118dc68eadbc8ab163f0 : errands-on-branches-supplies-01-start.png
+  033f28a6e61f5554d2233a0a90ee6389 : errands-on-branches-supplies-02-use.png
+  fda6752c6d672a6f7374d65e90eec437 : errands-on-branches-supplies-03-done.png
+  62eacf9c981326087436915539755cf3 : errands-on-branches-supplies-04-idle.png
+  ff8297eb12ce75fb96850aa4d8a1eef7 : errands-on-branches-supplies-05-start.png
+  f0244baefbd192deaf31ef380df6dfbf : errands-on-branches-supplies-06-use.png
+  83069a939a56a0dc46b9f9817e98720e : errands-on-branches-supplies-07-done.png
+  2c18b4e205167d55538df46d2c6f6aae : errands-on-branches-supplies-08-idle.png
+  2e534d053f3822ad47b4b11603e939ad : errands-on-branches-supplies-09-start.png
+  af41dc44c50b617d731377b330e30c5c : errands-on-branches-supplies-10-use.png
+  7b86dd0f40e29ac9ac48ab95784d669d : errands-on-branches-supplies-11-done.png
+  a3365bc38ce8c542f1a1de201967fcb2 : errands-on-branches-supplies-12-idle.png
+log : proof/errands-on-branches-supplies.game.log sha256 a8b1a33d39b683820ea5af66a1c9dc891de1dd729d6fe3e787fa30c4c8263a89
+options : run --mode on --level 10 --seed 13572468 --wait 270 --name errands-on-branches-supplies
+
+=== errands-on-branches-drink (niveau 10, theme 3 Downtown, graine 123456789, 270 s, build final)
+rc=0 errands-on-branches-drink (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [17.3837890625, 13.6787109375, 8.9033203125]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=7 uses=7 done=7 aborts=0 idle=7 home=7 return_timeout=0 return_cut=0 skip=2 move=12 lastCount=6
+courses (7) :
+  1. Hobo#-154506 UseToilet -> Toilet#-168938 : start 36,237 d 2,69 ; use 37,352 d 0,44 ; done 39,368 ; idle 39,706 dHome 2,50 ; home 40,530 dHome 0,07 pathing 0 ; avance 2,874
+  2. OfficeDrone#-188254 UseATM -> CloneMachine#-176480 : start 55,061 d 6,67 ; use 57,318 d 0,54 ; done 59,414 ; idle 61,257 dHome 2,50 ; home 61,851 dHome 0,28 pathing 0 ; avance 7,067
+  3. GangbangerB#-191804 GetDrink -> Bartender#-176978 : start 74,870 d 6,04 ; use 76,940 d 1,17 ; done 79,038 ; idle 80,205 dHome 2,49 ; home 80,950 dHome 0,17 pathing 0 ; avance 6,023
+  4. GangbangerB#-191804 GetDrink -> Bartender#-176978 : start 163,112 d 6,09 ; use 165,177 d 1,17 ; done 167,177 ; idle 168,454 dHome 2,50 ; home 169,187 dHome 0,20 pathing 0 ; avance 6,085
+  5. Hobo#-154506 UseToilet -> Toilet#-188172 : start 185,212 d 2,57 ; use 186,342 d 0,43 ; done 188,442 ; idle 188,966 dHome 2,27 ; home 189,911 dHome 0,19 pathing 0 ; avance 2,186
+  6. OfficeDrone#-188254 UseATM -> CloneMachine#-176480 : start 203,438 d 6,57 ; use 205,660 d 0,50 ; done 207,752 ; idle 209,714 dHome 2,49 ; home 210,394 dHome 0,09 pathing 0 ; avance 6,937
+  7. GangbangerB#-191804 GetDrink -> Bartender#-176978 : start 256,455 d 6,08 ; use 258,465 d 1,26 ; done 260,548 ; idle 261,811 dHome 2,50 ; home 262,429 dHome 0,10 pathing 0 ; avance 5,987
+ecarts globaux entre start : 18,824 / 19,809 / 88,242 / 22,100 / 18,226 / 53,017 s
+cooldown meme civil : Hobo#-154506 148,975 s ; OfficeDrone#-188254 148,377 s ; GangbangerB#-191804 88,242 / 93,343 s
+useChecks : 7/7 useD <= 1,45 (0,43-1,26) ; 7/7 moved >= 0,20 (2,186-7,067) ; 7/7 done > use + 1,5 s
+skip : skip t=98,491, agent=Hobo#-211710 reason=no_target bestJob=UseToilet bestDist=0,84
+skip : skip t=225,916, agent=Hobo#-211710 reason=no_target bestJob=UseToilet bestDist=0,84
+branches observees : UseToilet_Toilet, UseATM_CloneMachine, GetDrink_Bartender
+captures : 12 (md5) :
+  26debba54ffecd15f1ab4dbf8c7c7cd4 : errands-on-branches-drink-01-start.png
+  1ba67633295f715ee849678ef987cd2f x5 : errands-on-branches-drink-02-use.png, errands-on-branches-drink-05-start.png, errands-on-branches-drink-08-idle.png, errands-on-branches-drink-09-start.png, errands-on-branches-drink-12-idle.png
+  ff3c303aae818cd71635c586033b2783 : errands-on-branches-drink-03-done.png
+  005bc22af171192ea7e8cfcec7d4b925 : errands-on-branches-drink-04-idle.png
+  93d182aaef41f7c0b422e3821718bf9e : errands-on-branches-drink-06-use.png
+  3b5a77c3cfdef2b165dc3b20092d7f2a : errands-on-branches-drink-07-done.png
+  f46f00197189430a6c29cb0be560a67e : errands-on-branches-drink-10-use.png
+  db66bdf533edd32b7c34da4aec50c581 : errands-on-branches-drink-11-done.png
+log : proof/errands-on-branches-drink.game.log sha256 3f5f182d815f06160f6cfc13e6b9cee7296e7126db64780603d40028dfaa3fc6
+options : run --mode on --level 10 --seed 123456789 --wait 270 --name errands-on-branches-drink
+
+=== errands-on-branches-capsule (niveau 10, theme 3 Downtown, graine 5008, 270 s, build final)
+rc=0 errands-on-branches-capsule (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [11.41943359375, 11.54345703125, 10.1650390625]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=9 uses=9 done=9 aborts=0 idle=9 home=9 return_timeout=0 return_cut=0 skip=2 move=11 lastCount=8
+courses (9) :
+  1. GangbangerB#-204192 UseATM -> CapsuleMachine#-192628 : start 30,175 d 4,61 ; use 31,453 d 0,46 ; done 33,450 ; idle 34,465 dHome 2,49 ; home 35,045 dHome 0,24 pathing 0 ; avance 4,403
+  2. Doctor#-160204 UseATM -> CapsuleMachine#-192628 : start 59,586 d 2,82 ; use 60,510 d 0,54 ; done 62,606 ; idle 62,950 dHome 2,50 ; home 63,551 dHome 0,26 pathing 0 ; avance 2,585
+  3. OfficeDrone#-177546 UseToilet -> Toilet#-145626 : start 89,594 d 7,12 ; use 91,766 d 0,40 ; done 93,854 ; idle 95,605 dHome 2,50 ; home 96,173 dHome 0,26 pathing 0 ; avance 6,740
+  4. Hobo#-214828 UseATM -> CapsuleMachine#-192628 : start 117,200 d 7,13 ; use 119,217 d 0,49 ; done 121,307 ; idle 122,578 dHome 2,50 ; home 123,187 dHome 0,15 pathing 0 ; avance 6,653
+  5. GangbangerB#-204192 UseATM -> CapsuleMachine#-192628 : start 150,731 d 4,76 ; use 152,193 d 0,44 ; done 154,280 ; idle 155,044 dHome 2,50 ; home 155,641 dHome 0,19 pathing 0 ; avance 4,441
+  6. OfficeDrone#-177546 UseToilet -> Toilet#-145626 : start 173,171 d 7,22 ; use 175,284 d 0,41 ; done 177,366 ; idle 179,106 dHome 2,50 ; home 179,664 dHome 0,30 pathing 0 ; avance 6,847
+  7. Doctor#-160204 UseATM -> CapsuleMachine#-192628 : start 198,190 d 2,87 ; use 199,057 d 0,58 ; done 201,149 ; idle 201,434 dHome 2,50 ; home 202,092 dHome 0,15 pathing 0 ; avance 2,567
+  8. Hobo#-214828 UseATM -> CapsuleMachine#-192628 : start 232,638 d 7,21 ; use 234,721 d 0,50 ; done 236,808 ; idle 238,080 dHome 2,50 ; home 238,693 dHome 0,15 pathing 0 ; avance 6,771
+  9. GangbangerB#-204192 UseATM -> CapsuleMachine#-192628 : start 258,220 d 4,77 ; use 259,583 d 0,45 ; done 261,666 ; idle 262,436 dHome 2,50 ; home 263,025 dHome 0,22 pathing 0 ; avance 4,484
+ecarts globaux entre start : 29,411 / 30,008 / 27,606 / 33,531 / 22,440 / 25,019 / 34,448 / 25,582 s
+cooldown meme civil : GangbangerB#-204192 120,556 / 107,489 s ; Doctor#-160204 138,604 s ; OfficeDrone#-177546 83,577 s ; Hobo#-214828 115,438 s
+useChecks : 9/9 useD <= 1,45 (0,40-0,58) ; 9/9 moved >= 0,20 (2,567-6,847) ; 9/9 done > use + 1,5 s
+skip : skip t=117,200, agent=GangbangerB#-187262 reason=no_target bestJob=UseToilet bestDist=10,09
+skip : skip t=252,209, agent=UpperCruster#-224310 reason=no_target bestJob=UseATM bestDist=11,98
+branches observees : UseToilet_Toilet, UseATM_CapsuleMachine
+captures : 12 (md5) :
+  b8839f352767b7c17a320042613ef391 : errands-on-branches-capsule-01-start.png
+  cf2b03fc28442e114360283f30cf3410 : errands-on-branches-capsule-02-use.png
+  4205a3ed31af32e0fd6ba65961baed96 : errands-on-branches-capsule-03-done.png
+  0e2d3c3366518d7bf255982c09736710 : errands-on-branches-capsule-04-idle.png
+  1e48a4eb7df9f96aae0570dc4003cae1 : errands-on-branches-capsule-05-start.png
+  e9a7f9897808d7504e06be1ba1391623 : errands-on-branches-capsule-06-use.png
+  e1c274ac7847eb50698a2bc24a4ad95c : errands-on-branches-capsule-07-done.png
+  a016dc7e7515fa81736ab146365f9c1b : errands-on-branches-capsule-08-idle.png
+  794a7a2c9b8ce8612e1a8f81ee010fab : errands-on-branches-capsule-09-start.png
+  3debc8d49d58b06cc9158f84066a05e2 : errands-on-branches-capsule-10-use.png
+  0468b1816c8cbac8fedb1f84fec1f55e : errands-on-branches-capsule-11-done.png
+  1cfb829046d13d2cea65d71fe399c9cf : errands-on-branches-capsule-12-idle.png
+log : proof/errands-on-branches-capsule.game.log sha256 578832bd07a5a5a61fada1c026f7a212df18b869b47bd5d00aa293c9b512e94c
+options : run --mode on --level 10 --seed 5008 --wait 270 --name errands-on-branches-capsule
+
+=== errands-on-branches-loadout (niveau 10, theme 3 Downtown, graine 5048, 70 s, build final)
+rc=0 errands-on-branches-loadout (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [10.04150390625, 9.462890625, 6.376953125]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=1 uses=1 done=1 aborts=0 idle=1 home=1 return_timeout=0 return_cut=0 skip=0 move=4 lastCount=0
+courses (1) :
+  1. Doctor#-192668 UseATM -> LoadoutMachine#-350334 : start 42,347 d 2,84 ; use 47,022 d 0,50 ; done 49,044 ; idle 53,194 dHome 2,50 ; home 53,788 dHome 0,16 pathing 0 ; avance 3,237
+ecarts globaux entre start : aucun (une seule course)
+cooldown meme civil : aucun (un seul episode par civil)
+useChecks : 1/1 useD <= 1,45 (0,50-0,50) ; 1/1 moved >= 0,20 (3,237-3,237) ; 1/1 done > use + 1,5 s
+skip : aucun
+branches observees : UseATM_LoadoutMachine
+captures : 4 (md5) :
+  d5c09bbd1e191e6398183726634808f7 : errands-on-branches-loadout-01-start.png
+  1823bde69b7af4041f9e9f52afa617ca x3 : errands-on-branches-loadout-02-use.png, errands-on-branches-loadout-03-done.png, errands-on-branches-loadout-04-idle.png
+log : proof/errands-on-branches-loadout.game.log sha256 9c3b593cd0615f54603a6cebd8294e6cdbfb35a05a44e07adeface5ba15a8165
+options : run --mode on --level 10 --seed 5048 --wait 70 --name errands-on-branches-loadout
+
+=== errands-on-branches-augmentation (niveau 10, theme 3 Downtown, graine 5031, 70 s, build final)
+rc=0 errands-on-branches-augmentation (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [10.509765625, 10.86767578125, 10.21484375]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=1 uses=1 done=1 aborts=0 idle=1 home=1 return_timeout=0 return_cut=0 skip=0 move=6 lastCount=0
+courses (1) :
+  1. Hobo#-170366 UseATM -> AugmentationBooth#-324278 : start 46,340 d 3,86 ; use 52,883 d 0,36 ; done 54,960 ; idle 57,412 dHome 2,50 ; home 61,629 dHome 0,23 pathing 0 ; avance 3,813
+ecarts globaux entre start : aucun (une seule course)
+cooldown meme civil : aucun (un seul episode par civil)
+useChecks : 1/1 useD <= 1,45 (0,36-0,36) ; 1/1 moved >= 0,20 (3,813-3,813) ; 1/1 done > use + 1,5 s
+skip : aucun
+branches observees : UseATM_AugmentationBooth
+captures : 4 (md5) :
+  804675e5a66f8bd3252fad67826eb00a : errands-on-branches-augmentation-01-start.png
+  1d6e0a00f3ea76b43c763a72ca17f653 : errands-on-branches-augmentation-02-use.png
+  70c86508918fcb9dc4073fb2994740be : errands-on-branches-augmentation-03-done.png
+  cf971a3c1e7dfe4e0cd4247b14fcec73 : errands-on-branches-augmentation-04-idle.png
+log : proof/errands-on-branches-augmentation.game.log sha256 799500a6b1bc2cb5dd8194b073decc053d03e795d006b8fecc892f961f51fb02
+options : run --mode on --level 10 --seed 5031 --wait 70 --name errands-on-branches-augmentation
+
+=== errands-on-branches-shopkeeper (niveau 10, theme 3 Downtown, graine 13572474, 100 s, build final)
+rc=0 errands-on-branches-shopkeeper (24/24)
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [9.173828125, 10.3857421875, 10.10107421875]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=3 uses=3 done=3 aborts=0 idle=3 home=3 return_timeout=0 return_cut=0 skip=1 move=5 lastCount=2
+courses (3) :
+  1. GangbangerB#-168384 UseToilet -> Toilet#-161908 : start 30,524 d 6,27 ; use 32,594 d 0,46 ; done 34,678 ; idle 35,932 dHome 2,50 ; home 36,575 dHome 0,21 pathing 0 ; avance 5,916
+  2. GangbangerB#-179240 UseATM -> PawnShopMachine#-207310 : start 61,107 d 3,13 ; use 62,139 d 0,61 ; done 64,227 ; idle 64,473 dHome 2,50 ; home 65,065 dHome 0,29 pathing 0 ; avance 2,764
+  3. Scientist#-190444 GetDrink -> Bartender#-186976 : start 89,099 d 5,16 ; use 91,506 d 0,85 ; done 93,584 ; idle 95,422 dHome 2,50 ; home 96,093 dHome 0,13 pathing 0 ; avance 5,591
+ecarts globaux entre start : 30,583 / 27,992 s
+cooldown meme civil : aucun (un seul episode par civil)
+useChecks : 3/3 useD <= 1,45 (0,46-0,85) ; 3/3 moved >= 0,20 (2,764-5,916) ; 3/3 done > use + 1,5 s
+skip : skip t=61,107, agent=Scientist#-151024 reason=no_target bestJob=GetDrink bestDist=17,92
+branches observees : UseToilet_Toilet, UseATM_PawnShopMachine, GetDrink_Bartender
+captures : 12 (md5) :
+  027f34f04c87963e11c49cb4c5a82346 : errands-on-branches-shopkeeper-01-start.png
+  735c837888d82df47a2ec881a844fed9 x2 : errands-on-branches-shopkeeper-02-use.png, errands-on-branches-shopkeeper-03-done.png
+  6aa7050cfcc8db2a471574a185d1a43f : errands-on-branches-shopkeeper-04-idle.png
+  f93b15a96622749cca4caddb389378e9 x6 : errands-on-branches-shopkeeper-05-start.png, errands-on-branches-shopkeeper-07-done.png, errands-on-branches-shopkeeper-08-idle.png, errands-on-branches-shopkeeper-09-start.png, errands-on-branches-shopkeeper-10-use.png, errands-on-branches-shopkeeper-11-done.png
+  b0a7404c0cf55b1663a191a58746d8fe : errands-on-branches-shopkeeper-06-use.png
+  eae1b0737584fa3aabb997b0a5c6ee7d : errands-on-branches-shopkeeper-12-idle.png
+log : proof/errands-on-branches-shopkeeper.game.log sha256 8a98a414d8f9340de949e661d97abb0cd1432d5659d5aedacfd1c471450494d7
+options : run --mode on --level 10 --seed 13572474 --wait 100 --name errands-on-branches-shopkeeper
+
+=== errands-on-follow (profil cam (Hobo suivi), niveau 10, graine 123456789, 170 s, build cam courant)
+rc=0 errands-on-follow (28/28)
+commande : SOR_ERRANDS_PROOF=<dir> python3 reports/offline-rebuild-proof/ai-errands-step7/errands_harness.py --session run --mode on --level 10 --seed 123456789 --wait 170 --name errands-on-follow --build cam --cam-agent Hobo --cam-home 15.36,26.88 --kinds start,move,use,done,idle,home --max-shots 40 --pre-shot 8
+niveau : LEVEL NUM: 10 - 10 (Endless) ; theme : Set Level Theme: 3 ; savePatchOffset : 6527 ; loadAtStart : [13.23388671875, 10.5859375, 7.056640625]
+prefs : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+counts : starts=4 uses=4 done=4 aborts=0 idle=4 home=4 return_timeout=0 return_cut=0 skip=1 move=4 lastCount=3
+courses (4) :
+  1. Hobo#-154512 UseToilet -> Toilet#-169348 : start 36,347 d 2,69 ; use 37,488 d 0,51 ; done 39,572 ; idle 39,802 dHome 2,47 ; home 40,670 dHome 0,04 pathing 0 ; avance 2,631
+  2. OfficeDrone#-188260 UseToilet -> Toilet#-188178 : start 66,229 d 2,69 ; use 67,317 d 0,44 ; done 69,359 ; idle 69,701 dHome 2,49 ; home 70,458 dHome 0,25 pathing 0 ; avance 2,895
+  3. GangbangerB#-192352 UseATM -> AmmoDispenser#-189840 : start 98,021 d 5,04 ; use 99,440 d 0,59 ; done 101,464 ; idle 102,441 dHome 2,49 ; home 103,097 dHome 0,02 pathing 0 ; avance 4,625
+  4. Hobo#-154512 UseToilet -> Toilet#-188178 : start 148,695 d 2,57 ; use 149,820 d 0,41 ; done 151,880 ; idle 151,988 dHome 2,27 ; home 152,962 dHome 0,24 pathing 0 ; avance 2,193
+ecarts globaux entre start : 29,882 / 31,792 / 50,674 s
+cooldown meme civil : Hobo#-154512 112,348 s
+useChecks : 4/4 useD <= 1,45 (0,41-0,59) ; 4/4 moved >= 0,20 (2,193-4,625) ; 4/4 done > use + 1,5 s
+skip : skip t=121,133, agent=Hobo#-211996 reason=no_target bestJob=UseToilet bestDist=0,84
+branches observees : UseToilet_Toilet, UseATM_AmmoDispenser
+captures : 25 (md5) :
+  f76c4d199d46edce3b43e847c6f3389f : errands-on-follow-01-post.png
+  5ece58b42d8242dcc128f0c223874081 : errands-on-follow-02-start.png
+  7d4168a21ace17b6b6faf95e16ed9f25 : errands-on-follow-03-move.png
+  2416ee9281f70c2c7bb94b1973c16ba9 : errands-on-follow-04-use.png
+  4ea9082eceb69d25fea1ac53ea7824b0 : errands-on-follow-05-done.png
+  d3ab788ca5fdd2f1a10b57024bf280f9 : errands-on-follow-06-idle.png
+  e7e3d8c4099410b6edf4d82afee90d17 : errands-on-follow-07-home.png
+  73508640be8dc94d5a229f598086b28e : errands-on-follow-08-start.png
+  8b7b722d44327f106ddadfe36c2680e4 : errands-on-follow-09-move.png
+  a96379c36a35a4ba61fa6aa675a97780 : errands-on-follow-10-use.png
+  b039cea54e34083f6c920eb1739c057f : errands-on-follow-11-done.png
+  ee4f024ff13cf98dc4e0229f9b02f426 : errands-on-follow-12-idle.png
+  c7a84ff62d760d2422a70f2fe71bf4da : errands-on-follow-13-home.png
+  6d7e03fabcb7ee77eb90f4015ae1f779 x6 : errands-on-follow-14-start.png, errands-on-follow-15-move.png, errands-on-follow-16-use.png, errands-on-follow-17-done.png, errands-on-follow-18-idle.png, errands-on-follow-19-home.png
+  b50e42d54c36b62ee304e7aaf4bf647e : errands-on-follow-20-start.png
+  5396fbd08b9d875ad249a33ff1dad03e : errands-on-follow-21-move.png
+  7f9cb5ce7cd9c7955c4e2b321b046bfa : errands-on-follow-22-use.png
+  5bc43a6e83eeaf5d722f7fd1d0d78204 : errands-on-follow-23-done.png
+  e2d1f8b63e1c5373c8ce317d5164dd6e : errands-on-follow-24-idle.png
+  dacfa85fec09be11a276692b6a70d40d : errands-on-follow-25-home.png
+note : copies proof/errands-on-follow.* (JSON, game.log, gamescope.log, out) et 25 captures errands-on-follow-01-... a 25-... ; 20 md5 distincts : 6d7e03fa...
+  x6 19 uniques ; champ log des JSON de session = /tmp/errands17/proof/errands-on-follow.game.log (sandbox supprime apres copie ; follow reussi au 1er essai)
+log : proof/errands-on-follow.game.log sha256 a30bfe48aeb605ed407992facf03120e4bca14b0fb32b9b677bcd99fcfefcd92
+profil cam : source scripts/offline_rebuild/cam/OfflineCam.cs sha256 f09400423281eab8c970a45dab233533ad869a3d5b4f9db90615a0a32e5979dd (meme source que la passe precedente, sha256 f09400423281eab8c970a45dab233533ad869a3d5b4f9db90615a0a32e5979dd) ; build cam courant DLL 9261fbc3… ; suivi Hobo#-154512 ; [RuntimeInitializeOnLoadMethod(AfterSceneLoad)] : si SOR_CAM_AGENT non vide, GameObject + composant ; LateUpdate : gc.cameraScript.containerTr.position = (civil.x, civil.y, cameraZPos) ; civil = agent de gc.agentList avec agentName == SOR_CAM_AGENT, non joueur, non mort, a <= 1,5 u de SOR_CAM_HOME (si fourni) ; aucune ecriture de jeu, aucune allocation par image, tout sous try/catch (1 log d erreur) ; inactif sans SOR_CAM_AGENT
+
+=== errands-off-on-return (profil cam avec sonde SOR_CAM_STATE, niveau 10, graine 5048, 70 s ; LEVEL NUM: 10 - 10 (Endless) ; Set Level Theme: 3 ; coupure F1 ligne 5 pendant le retour actif)
+commande : SOR_ERRANDS_PROOF=<dir> python3 reports/offline-rebuild-proof/ai-errands-step7/errands_harness.py --session run --mode on --level 10 --seed 5048 --wait 70 --name errands-off-on-return --build cam --cam-agent Doctor --cam-home 68.48,76.8 --cut-on-return
+build : cam 132 patches + OfflineCam.cs sonde SOR_CAM_STATE (linux-build-cam, DLL 9261fbc389ff026641e973dabef4dc3e4258917e3d63afd26d5d3ef1d66057dc, profil non livre) ; final 132 patches DLL 2a75337b… et mesure DLL bac06eac… refaits dans la meme passe ; prefs boot classic=0 errands=1
+rc=0 errands-off-on-return (36/36)
+prefs boot : [OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+prefs apres coupure : sor.ai.classic=0 sor.ai.errands=0 ; ligne log : [OfflineOptions] sor.ai.errands=0 (occurrences : 1)
+counts proof : starts=1 uses=1 done=1 aborts=0 idle=0 home=0 return_timeout=0 return_cut=0 skip=0 move=4 lastCount=0
+  1. Doctor#-192020 UseATM -> LoadoutMachine#-350340 : start 42,213 d 2,84 ; use 46,835 d 0,50 ; done 48,882 ; retour GoalIdle apres coupure (pas de trace idle/home) ; avance 3,245
+etat avant bascule : t=49,006 pos=68.22,73.52 dHome=3,29 u goal=DoJob pathing=0 agentActive=1 brain=1 errands=1
+premier etat apres bascule : t=49,207 pos=68.22,73.52 dHome=3,29 u goal=DoJob pathing=0 agentActive=1 brain=1 errands=0
+GoalIdle marche : t=49,408 pos=68.10,73.54 dHome=3,29 u goal=Idle pathing=1 agentActive=0 brain=1 errands=0
+GoalIdle terminal : t=54,032 pos=68.55,76.79 dHome=0,08 u goal=Idle pathing=0 agentActive=0 brain=0 errands=0
+etat final : t=82,816 dHome=0,08 u goal=Idle pathing=0 agentActive=0 brain=0 errands=0 ; stable 28,78 s (168 etats apres bascule)
+trace apres coupure : 0 ligne [OfflineErrands] ; kinds apres : [] ; total lignes : 7
+idle avant bascule : False ; home : False ; return_timeout : False ; return_cut : False
+checks offcut : offcut_toggle_logged=true, offcut_pref_off=true, offcut_after_done=true, offcut_during_active_return=true, offcut_no_trace_after=true,
+  offcut_goal_idle_walks=true, offcut_goal_idle_pathing_0_agent_inactive=true, offcut_stable_at_home=true, offcut_agent_alive=true
+captures : 4 (sha256 + md5 + taille dans le JSON) :
+  6fec4138bb3faa5ca12321aca9e9d56785cb4910f3313eb3caf78a1f6e1da4f5  md5 43c757db08a5ee4d33fa570204c9f77b  904681 o  errands-off-on-return-01-ia-on.png
+  7f6fa902e3cde940f5eb1e82552ddf8e868843e8c3f10863a1111440e6b8dcb0  md5 be849ae08f5a0b3714b9802b27d4ed1e  816942 o  errands-off-on-return-02-ia-off.png
+  49dd0958bc5395a960e24cd55ce9bbbe53129e72f9f4233a422ca31a7593bb56  md5 003f2934352ddebb180abd2b952f7bb0  797094 o  errands-off-on-return-03-return.png
+  ef77dae6883f36abf73b82b9c99cd0664cf7a25d869e054cf1fe11a04db8fcbc  md5 4994d9b07515b6b9feaf9d6b33e0d68e  880261 o  errands-off-on-return-04-home.png
+log : proof/errands-off-on-return.game.log sha256 9cb5740af72a90dfca59b6dad7039f1fe3e36d4b98c8ef724d5ba23caeb95c32
+out : proof/errands-off-on-return.out sha256 ea800dc1cb3db437658a3e635e49abdee443db9a48950fd729e2ad5ca1dd9594 ; gamescope : proof/errands-off-on-return.gamescope.log sha256 f871aecd18a35d345efa8aec13b12eafc862bb9b4acb21b4fbfaceca408305ba
+rc : 0 ; .out avec ligne rc=0 (outHasRcLine=true) ; 36/36 checks du JSON de session tous vrais
+essai ecarte : passe precedente (avant extraction OfflineErrands) — preuve branche !on (28 dec. 2026, meme graine 5048) : premier essai 33/36 checks, rc=2 — le
+  controle offcut_goal_idle_walks exigeait agentActive=1 pendant la marche GoalIdle, alors que le vanilla BrainUpdate le passe a 0 avec le goal Idle ; controle
+  corrige (goal=Idle && pathing=1 && brain=1) et session rejouee a l identique.
+note : copies proof/errands-off-on-return.* (JSON, game.log, gamescope.log, out) et 4 captures ; session errands-off-on-return du 28 dec. 2026 (build cam,
+  OfflineCam.cs sha256 f0940042...) ; Doctor#-192020 UseATM -> LoadoutMachine#-350340 : done a t=48,882 (retour actif, dHome 3,29 u, agentActive=1, brain=1,
+  errands=1) ; bascule F1 ligne 5 a t=49,207 (sor.ai.errands=0) ; 0 ligne [OfflineErrands] apres la bascule (7 lignes avant : start/move/use/done) ; premier
+  etat apres : goal=DoJob pathing=0 agentActive=1 brain=1 errands=0 ; GoalIdle marche puis se termine : dHome 0,08 u a t=54,032, pathing=0, agentActive=0,
+  brain=0 ; etat stable 28,78 s (168 etats apres bascule, prefs sor.ai.errands=0) ; 36/36 checks, rc=0
+
+=== PerfProbe (build measurement, 15 s par mode)
+OFF probe7-errands-off : fpsAvg 586.798 ; fps1Low 243.495 ; frames 8804 ; frameMsAvg 1.693 p50 1.587 p95 2.468 p99 3.182 worst 16.156 ; gcAllocBytesPerFrame 23.855 ; gcPauseCount 0 ; sceneStable True ; errandLines 0 ; log proof/probe7-errands-off.game.log sha256 2809dacf07e7c9b7927f7dd6a51e372a175a8b6d17c306a05ea0230c511997f8
+  loadStart [13.607421875, 11.84228515625, 10.73291015625] ; loadEnd [12.6904296875, 11.79248046875, 10.75146484375] ; prefs off/on verifies
+  readyRealtime 12.404 s ; titleExitToReadyMs 2696.701 ms ; playerHP [74, 74] ; level [7, 7]
+ON probe7-errands-on : fpsAvg 556.937 ; fps1Low 239.496 ; frames 8355 ; frameMsAvg 1.784 p50 1.666 p95 2.685 p99 3.497 worst 6.53 ; gcAllocBytesPerFrame 23.484 ; gcPauseCount 0 ; sceneStable True ; errandLines 0 ; log proof/probe7-errands-on.game.log sha256 db9f71aedb85faebb5ad05d2dd24ca3c6937a09df854cb6aa55f2c293030f50b
+  loadStart [12.6904296875, 11.79248046875, 10.75146484375] ; loadEnd [11.0185546875, 11.45068359375, 10.6689453125] ; prefs off/on verifies
+  readyRealtime 12.346 s ; titleExitToReadyMs 2672.260 ms ; playerHP [74, 74] ; level [7, 7]
+ecart ON/OFF : -5,09 % (586.798 -> 556.937 FPS) ; 0 GC et 0 pause dans les deux modes
+note : un seul essai de 15 s par mode, build mesure ; ecart ON/OFF -5.09 % (586.798 -> 556.937 FPS) ; 0 GC et 0 pause dans les deux modes ; loadAtStart OFF
+  [13,61, 11,84, 10,73] / ON [12,69, 11,79, 10,75], loadAtEnd OFF [12,69, 11,79, 10,75] / ON [11,02, 11,45, 10,67] (moyennes 1, 5, 15 min) ; chiffres indicatifs
+
+=== Regression etapes 6 et 5 (build final 132 patches, DLL 2a75337b… ; final 132 patches (meme DLL 2a75337b… que errands-on/off/branches))
+step6 ui (ui) : 13/13 rc=0 ; log proof/regression/ui.game.log sha256 9516ee9338ec1687444c46f49f7b15afed9db5fc09cec775aa97ed344bf98c81
+step6 legacy (legacy) : 4/4 rc=0 ; log proof/regression/legacy.game.log sha256 4cfdd0fb7b0f32264cec4b9b62672bb3f4dc278172b4e0001c94682b3a06a2b7
+step6 greetOn (greet-on) : 12/12 rc=0 ; log proof/regression/greet-on.game.log sha256 d2246a29c34444fe757b3503143d41c74ac670ffba80d60e4e344932e66c54e0
+step6 greetOff (greet-off) : 5/5 rc=0 ; log proof/regression/greet-off.game.log sha256 ede4302e4db624eefe501dd921587ffe312303d4ecf0075b7a80716005118b0e
+step6 ambianceOn (ambiance-on) : 12/12 rc=0 ; log proof/regression/ambiance-on.game.log sha256 34012c0a8472654dddf38489ce5c4ba5a28af89284b467e694e126c53b50c408
+step6 ambianceOff (ambiance-off) : 5/5 rc=0 ; log proof/regression/ambiance-off.game.log sha256 291b216fa6af94ee178edfe74ea4f66be201f75643d8140ce296f4bb4ee2262a
+step5 corridorOn (corridor-on) : 8/8 rc=0 ; log proof/regression/corridor-on.game.log sha256 e583c97059e7debcf9c0729f6534078a06643f2e3df16f110b9d79402af9ae93
+step5 corridorOff (corridor-off) : 8/8 rc=0 ; log proof/regression/corridor-off.game.log sha256 22bd2998bb786bb5ce2c93781e115ff0de5022ac85d3d38a1d153749afda8fd7
+exceptions : 0 ; note : regressions rejouees le 28 dec. 2026 en sequentiel sur le build final 132 patches (OfflineErrands inclus) : step6 ui/legacy/greet/ambiance et step5 corridor ; 0 exception ; etat joueur : ui=n/a, legacy=n/a, greet-on=vivant, greet-off=vivant, ambiance-on=vivant, ambiance-off=vivant, corridor-on=tue, corridor-off=tue ; les sessions ui et legacy ne portent pas de champ joueur ; preuves proof/regression/*
+
+=== Branche !on (code et preuve en jeu, 27-28 dec. 2026)
+code : logique errands extraite dans scripts/offline_rebuild/OfflineErrands.cs (classe statique, etat encapsule dans une instance privee State) ; unique methode
+  d annulation du cas !on : CancelForDisabled() (course active abandonnee disabled, retour relache, ReturnLogged = false, sans toucher agentActive ni tracer) ;
+  GoalIdle termine le retour (brain=1, goal Idle, pathing=1), BrainUpdate vanilla passe agentActive a 0 avec le goal Idle ; etat final pathing=0, agentActive=0,
+  brain=0.
+preuve en jeu : errands-off-on-return (28 dec. 2026) ; 1 clic ligne 5 Oui -> Non a t=49,006 pendant un retour actif (dHome=3,29 u, agentActive=1, brain=1,
+  errands=1) ; 0 ligne [OfflineErrands] apres la coupure ; GoalIdle marche des t=49,408 (pathing=1, brain=1, agentActive=0) ; terminal t=54,032 dHome=0,08 u
+  pathing=0 agentActive=0 brain=0 ; stable 28,78 s (168 etats) ; 36/36 checks, rc=0.
+comportement OFF et !on : OFF (0), sor.ai.classic=1, !gc.serverPlayer ou gc.multiplayerMode : OfflineErrands.Tick(caller, OfflineAI.Errands) retourne apres la
+  lecture du drapeau ; si le drapeau est faux, il appelle l'unique methode d'annulation CancelForDisabled() : si une course est active, Abort(Active,
+  "disabled") la termine et declenche le retour (trace abort reason=disabled seulement si SOR_AI_TRACE=1) puis la reference de retour est relachee (Returning =
+  null, ReturnLogged = false) sans toucher agentActive et sans tracer le retour ; dans la preuve en jeu (coupure pendant le retour, aucune course active), 0
+  ligne [OfflineErrands] apres la coupure ; GoalIdle prend le relais (goal Idle, brain=1, pathing=1), le trajet vers startingPosition se termine seul et l'etat
+  final est goal Idle, pathing=0, agentActive=0, brain=0 (BrainUpdate vanilla passe agentActive a 0 avec le goal Idle ; la sonde montre brain=1 pendant la
+  marche). Prouve en jeu le 28 dec. 2026 (errandsOffOnReturn, session errands-off-on-return) : coupure F1 ligne 5 a t=49,207 (retour actif, dHome 3,29 u,
+  agentActive=1, brain=1, errands=1), 0 ligne [OfflineErrands] apres, arrivee dHome 0,08 u a t=54,032, stable 28,78 s, 36/36 checks. Getter OfflineAI.Errands
+  faux si classic=1, cle a 0 ou gc.multiplayerMode ; gc.serverPlayer est verifie dans OfflineErrands.Tick.
+retour joueur : Aucun message ni bulle propre, aucun changement d'humeur ou de relation : seule la replique vanilla de la course s'affiche (ex. « Ahhhhhhh, much
+  better! » aux toilettes, capture 04-use de errands-on-follow).
+info : Commande des branches : `SOR_ERRANDS_PROOF=<dir> python3 reports/offline-rebuild-proof/ai-errands-step7/errands_harness.py --session run --mode on
+  --level 10 --seed S --wait W --name NAME (gabarit ; W=270 pour supplies/drink/capsule, 70 pour loadout/augmentation, 100 pour shopkeeper avec --max-shots 40 ;
+  exemple shopkeeper : --seed 13572474 --wait 100 --max-shots 40 --name errands-on-branches-shopkeeper)`.
+info : Ligne 5 de la page IA : ligne 5 de la page IA exercee en jeu le 28 dec. 2026 (session errands-off-on-return) : F1 -> onglet IA, ligne 5 « Petites envies
+  des civils » Oui -> Non (1 clic pendant un retour actif), log [OfflineOptions] sor.ai.errands=0, prefs sor.ai.errands=0 ; captures
+  errands-off-on-return-01-ia-on.png / -02-ia-off.png ; option, libelle et miroir inchanges depuis l'etape 1 (preuve s1-toggles : Oui -> sor.ai.errands=1).
+info : Distributeurs (`VendingMachine`) : supported=`true` ; OfflineErrands.cs : tableau prive UseAtmObjects (classe State) verifie par ObjectNameAllowed
+  (UseATM) ; SlotMachine ne pose pas ObjectReal.vendingMachine (flag vanilla utilise par Quests.cs l.8458) donc le flag n est pas utilise ; ObjectJob/UseATM
+  dans OfflineErrands.
+info : Distributeurs — fait 1 : aucun prefab VendingMachine ni classe ; GameResources.objectPrefabDic sans cle VendingMachine.
+info : Distributeurs — fait 2 : BasicObject.cs l.415 : component.objectName = objectRealName (nom resolu).
+info : Distributeurs — fait 3 : GameResources.objectPrefabDic : cles ATMMachine, PawnShopMachine, AmmoDispenser, CloneMachine, SlotMachine, CapsuleMachine,
+  LoadoutMachine, AugmentationBooth (prefabs du jeu).
+info : Distributeurs — fait 4 : ReadChunks.cs l.102 (branche SpawnerObject) : spawnerBasic4.spawnerName = child.name (GameObject enfant nomme VendingMachine,
+  tagge Spawner, avec SpawnerObject, ex. Bar_010.prefab) ; BasicSpawn.cs l.305 : type = spawnerName.
+info : Distributeurs — fait 5 : BasicSpawn.cs l.406 : rnd.RandomSelect(type, "Basic") ; RandomObjects.cs l.17-23 : "VendingMachine" -> PawnShopMachine,
+  AmmoDispenser, CloneMachine, SlotMachine, CapsuleMachine, LoadoutMachine.
+info : Distributeurs — fait 6 : LoadLevel.cs l.3821+ Loading Vending Machines : PawnShopMachine, AmmoDispenser, CloneMachine, CapsuleMachine, ATMMachine,
+  AugmentationBooth, LoadoutMachine (seed randomSeedNum + curLevelEndless + 12, 1 par chunk, >= 2 u du joueur).
+info : Distributeurs — fait 7 : ObjectReal.vendingMachine = true pose par ATMMachine, PawnShopMachine, AmmoDispenser, CloneMachine, CapsuleMachine,
+  LoadoutMachine, AugmentationBooth ; PAS par SlotMachine (flag vanilla utilise par Quests.cs l.8458) : liste explicite par objectName, SlotMachine incluse.
+info : Distributeurs — fait 8 : Agent.cs l.12176 (text2) et l.12284 (text4) : UseATM vanilla ne cherche que ATMMachine ; le desire vanilla
+  GoalBodyguardedDesire/GoalDetails.BodyguardedDesireReal ne relit pas objectName (distance seule) : aucune autre modification necessaire.
+info : Distributeurs — observé en jeu : cette passe (sessions ON : errands-on, branches, errands-on-follow, preuve !on) : ATMMachine x2, PawnShopMachine x1,
+  AmmoDispenser x2, CloneMachine x2, SlotMachine x5, CapsuleMachine x7, LoadoutMachine x2, AugmentationBooth x1 ; soit 22 courses UseATM terminees ; les 8
+  cibles de la liste blanche sont observees ; detail par branche : UseATM_ATMMachine 2, UseATM_PawnShopMachine 1, UseATM_AmmoDispenser 1, UseATM_CloneMachine 2,
+  UseATM_SlotMachine 5, UseATM_CapsuleMachine 7, UseATM_LoadoutMachine 1, UseATM_AugmentationBooth 1.
+info : Distributeurs — harnais : JOB_TARGETS['UseATM'] du harnais = ATMMachine + les 7 distributeurs (VENDING_MACHINES) ; branches : 12 booleens (8 UseATM_<nom>
+  + 4 autres) ; VendingMachine absent.
+essai ecarte : passe precedente (avant extraction OfflineErrands) — preuve branche !on (28 dec. 2026, meme graine 5048) : premier essai 33/36 checks, rc=2 — le
+  controle offcut_goal_idle_walks exigeait agentActive=1 pendant la marche GoalIdle, alors que le vanilla BrainUpdate le passe a 0 avec le goal Idle ; controle
+  corrige (goal=Idle && pathing=1 && brain=1) et session rejouee a l identique.
+
+=== Generateur de documents (generate_docs.py)
+source : reports/offline-rebuild-proof.json (cle aiErrandsStep7) ; script : reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py
+commandes : ecriture = python3 reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py ; verification = python3 reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py --check ; manifeste = python3 reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py --refresh-manifest
+sorties : reports/offline-rebuild-proof/ai-errands-step7/README.md ; OPTIM_LOG.md (section Etape 17) ; reports/offline-rebuild-proof/ai-errands-step7/proof/sessions.log
+manifeste proof/ : 215 fichiers haches (SHA256 + MD5 + taille) + sessions.log genere ; total 216 fichiers (163 racine + 53 regression) ; 118 png, 50 log, 28 json, 20 out ; 62 134 568 octets
+verification : 0 erreur ; 10 sessions errands (240/240 checks), 8 sessions regression (67/67 checks), 39 courses terminees dont 38 avec trace home, 0 return_timeout, 0 return_cut, 0 abort
+controles :
+  - manifeste proof/ : presence, SHA256, MD5 et taille des 215 fichiers haches (216 fichiers avec sessions.log) ; sessions.log genere compare par regeneration
+  - sources et builds : SHA256/taille de OfflineAI.cs, OfflineErrands.cs, patches.json, errands_harness.py, OfflineCam.cs, DLL final/mesure/cam, rapports de
+    build et lancement, rapports unity-repairs
+  - sessions : logs re-analyses (evenements, episodes, ecarts, skips, compteurs, checks, captures, .out identique au JSON)
+  - preuve branche !on : CancelForDisabled, etats avant/apres coupure, 0 trace [OfflineErrands] apres, retour GoalIdle (pathing=0, agentActive=0, brain=0),
+    dwell stable
+  - probes et regression : valeurs, hashes de logs, checks ; agregats 39 courses, 38 avec trace home, 0 return_timeout, 0 return_cut, 0 abort
+  - documents : references proof/ existantes, marqueur de generation, absence de mentions perimees (anciens totaux, ancien hash de harnais, ligne 5 declaree non
+    rejouee, dette de generateur non resolue)
+  - coherence prose/faits : les 8 cibles UseATM de la liste blanche sont couvertes par errands-on + branches + follow + preuve !on et citees dans coverageNote
+    et vendingMachine.observed ; errandsOnBranches.scope cite les metiers et cibles reels des sessions de branches ; essai ecarte !on etiquete passe precedente
+  - agregats derives (generate_proof_aggregates.py) : scope, command, coverage, coverageNote, vendingMachine.observed, sessions de branches, resumes
+    errands-on/follow/preuve !on/off, totaux, prose des limites (limits[0,1,2,3,5,7,8,9,14]), controles docsGenerator.checks (manifeste et agregats) et md5
+    captures recalcules depuis les JSON de session ; reproduction du JSON et des 3 documents (README.md, OPTIM_LOG.md Etape 17, proof/sessions.log) verifiee par
+    --check ; generate_docs.py --check execute aussi ce controle
+marqueur de generation : generate_docs.py
+
+=== Divers
+Audit : Audit unique (freebuff_auditor) de la passe extraction OfflineErrands du 28 dec. 2026 : module scripts/offline_rebuild/OfflineErrands.cs (classe
+  statique, State prive encapsule, API Tick/IsActive/Finished/CancelForDisabled, CancelForDisabled unique chemin !on sans toucher agentActive ; preuve en jeu :
+  0 ligne [OfflineErrands] apres coupure, GoalIdle termine), OfflineAI.cs reduit a PrefErrands/Errands/Reload, 5 patches errands vers OfflineErrands,
+  complete_unity_project.py avec OfflineErrands.cs + .meta ; builds final 2a75337b / mesure bac06eac / cam 9261fbc3, lancement cam 09:40:20Z, repairs cam 10
+  fichiers puis retour final 9 fichiers verifies ; preuves recomptees independamment : 216 fichiers, 215 hashes, 10 sessions 240/240 checks, 39 courses dont 38
+  avec trace home, 0 return_timeout/return_cut/abort, 2 probes 3/3, 8 regressions 67/67 rc=0 ; generate_docs.py --check rc=0 et idempotent (3 documents
+  regeneres sans ecart). Scores initiaux : SPEC 8/10, DESIGN 7/10, CORRECTNESS 6/10, QUALITY 7/10. Ecarts factuels signales et corriges apres audit : couverture
+  UseATM limitee aux branches dans la prose (desormais 8/8 cibles sur errands-on + branches + follow + preuve !on), resume de la session shopkeeper herite de la
+  passe precedente (desormais derive des 6 sessions reelles), essai ecarte !on etiquete passe precedente, graine 13572474 ajoutee a levelBranch, formulation du
+  chemin actif de CancelForDisabled precisee (trace abort seulement si SOR_AI_TRACE=1), placeholder d'audit remplace, __pycache__ supprime, controles
+  semantiques ajoutes au generateur. Suggestion de decoupage interne supplementaire de State non appliquee (pas de changement de comportement ni de rebuild dans
+  cette passe).
+Fichier modifie : scripts/offline_rebuild/OfflineErrands.cs (nouveau : module errands, classe statique, etat encapsule dans State, API Tick(caller, enabled),
+  IsActive(agent), Finished(agent), CancelForDisabled())
+Fichier modifie : scripts/offline_rebuild/OfflineAI.cs (logique errands retiree ; sha256 8fb691a7a7d57e0afb8ceaa8a5f28b36cac67639c81d67e5fb4babf53a8482dc ;
+  garde PrefErrands, Errands, Reload)
+Fichier modifie : scripts/offline_rebuild/patches.json (5 patches errands adaptes vers OfflineErrands, 132 patches ; sha256
+  735ee8319be58272a225094a4108db7404da21b3d959d64a700fb1151930a89a)
+Fichier modifie : scripts/complete_unity_project.py (OfflineErrands.cs ajoute aux fichiers offline du projet et a la liste .meta ; profils final/mesure/cam)
+Fichier modifie : reports/unity-linux-build.json, reports/unity-linux-build-measure.json, reports/unity-linux-build-cam.json,
+  reports/unity-linux-launch-cam.json, reports/unity-repairs-cam.json, reports/unity-repairs.json (rapports de la passe 28 dec. 2026)
+Fichier modifie : reports/offline-rebuild-proof.json : cle aiErrandsStep7 mise a jour (sourceSha256 avec OfflineErrands.cs,
+  builds/launch/repairs/completeUnityProject de la passe, 10 sessions, 2 probes, 8 regressions, limites, docsGenerator)
+Fichier modifie : reports/offline-rebuild-proof/ai-errands-step7/generate_docs.py (adapte a OfflineErrands.cs, aux nouveaux builds et aux compteurs de la passe
+  ; verification dynamique des totaux et des captures ; controle des agregats derives via generate_proof_aggregates.py)
+Fichier modifie : reports/offline-rebuild-proof/ai-errands-step7/generate_proof_aggregates.py (nouveau : derive les agregats et tableaux de preuve depuis les
+  JSON de session — resumes, scope, command, coverage, coverageNote, vendingMachine.observed, sessions, limites, totaux, md5, manifeste ; --check verifie le
+  JSON et les 3 documents ; --write met a jour les champs derives, regenere les documents et restaure le JSON si generate_docs echoue ; --tables affiche les
+  tableaux Markdown)
+Fichier modifie : reports/offline-rebuild-proof/ai-errands-step7/proof/ (10 sessions errands, 2 probes, 8 regressions, rapports de build et de lancement, logs
+  de complete ; sessions.log regenere)
+Fichier modifie : reports/offline-rebuild-proof/ai-errands-step7/README.md (regenere par generate_docs.py)
+Fichier modifie : OPTIM_LOG.md (section Etape 17 regeneree par generate_docs.py ; sections anterieures preservees)
+Fichier modifie : reports/offline-rebuild-proof/ai-errands-step7/proof/sessions.log (regenere par generate_docs.py)
+Limite : Campagne de la passe extraction OfflineErrands (28 dec. 2026) : 10 sessions errands (errands-on 24/24, errands-off 8/8, errands-on-branches-supplies
+  24/24, errands-on-branches-drink 24/24, errands-on-branches-capsule 24/24, errands-on-branches-loadout 24/24, errands-on-branches-augmentation 24/24,
+  errands-on-branches-shopkeeper 24/24, errands-on-follow 28/28, errands-off-on-return 36/36), 2 probes, 8 regressions, 3 builds (final, mesure, cam) et retour
+  final ; sessions headless lancees une par une (plusieurs gamescope headless en parallele font echouer le boot : RuntimeError main menu marker missing, session
+  rejetee) ; les preuves des passes precedentes sont remplacees par celles de cette passe (meme harnais, memes seeds quand ils restent stables ; un essai drink
+  rejoue apres joueur tue par Melee).
+Limite : Captures des sessions ON : errands-on : 12 captures, 3 md5 distincts : 1 unique (01), a8c19188... x8 (05, 06, 07, 08, 09, 10, 11, 12), 8ca319ec... x3
+  (02, 03, 04) ; supplies : 12 captures, 12 md5 distincts : 12 uniques (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12) ; drink : 12 captures, 8 md5 distincts :
+  7 uniques (01, 03, 04, 06, 07, 10, 11), 1ba67633... x5 (02, 05, 08, 09, 12) ; capsule : 12 captures, 12 md5 distincts : 12 uniques (01, 02, 03, 04, 05, 06,
+  07, 08, 09, 10, 11, 12) ; loadout : 4 captures, 2 md5 distincts : 1 unique (01), 1823bde6... x3 (02, 03, 04) ; augmentation : 4 captures, 4 md5 distincts : 4
+  uniques (01, 02, 03, 04) ; shopkeeper : 12 captures, 6 md5 distincts : 4 uniques (01, 04, 06, 12), f93b15a9... x6 (05, 07, 08, 09, 10, 11), 735c8378... x2
+  (02, 03) ; total 68 captures hors follow et preuve !on ; la preuve du trajet reste la trace et les compteurs ; la preuve visuelle par camera sur le civil est
+  errands-on-follow.
+Limite : Totaux des runs finaux de la passe extraction OfflineErrands : 38 courses terminees hors preuve branche !on (errandsOn + branches = 34, follow = 4) + 1
+  course de la preuve !on = 39 courses terminees, dont 38 avec trace home ; 0 return_timeout, 0 return_cut, 0 abort.
+Limite : les 38 courses terminees hors preuve !on (38 courses) sont rentrees normalement (trace home, pathing 0, dHome <= 0,75 u) ; les helpers
+  ai_errands_reach_object / ai_errands_reach_vendor / ai_errands_finish et les coupes ReturnCutReason vivent dans OfflineErrands.cs ; agents hors course
+  inchanges par les patches (IsActive faux -> chemin vanilla).
+Limite : Preuve !on en jeu (errands-off-on-return, 28 dec. 2026) : 1 clic F1 ligne 5 Oui -> Non a t=49,207 pendant un retour actif (dHome 3,29 u, agentActive=1,
+  brain=1, errands=1, done t=48,882) ; CancelForDisabled() dans OfflineErrands.cs (course abandonnee disabled, retour relache, ReturnLogged = false, sans
+  toucher agentActive ni tracer) ; 0 ligne [OfflineErrands] apres la coupure ; GoalIdle marche (pathing=1, brain=1, agentActive=0) puis terminal a dHome 0,08 u
+  (pathing=0, agentActive=0, brain=0) ; etat stable 28,78 s (168 etats apres bascule) ; 36/36 checks, rc=0 (out .out avec ligne rc=0).
+Limite : Couverture des branches en jeu (courses terminees) : UseToilet 5, GetDrink 6, GetSupplies 1, GetDrugs 2, UseATM_ATMMachine 2, UseATM_PawnShopMachine 1,
+  UseATM_AmmoDispenser 1, UseATM_CloneMachine 2, UseATM_SlotMachine 5, UseATM_CapsuleMachine 7, UseATM_LoadoutMachine 1, UseATM_AugmentationBooth 1 = 34 courses
+  ; plus errands-on-follow (profil cam) : UseToilet x3, UseATM_AmmoDispenser x1 = 4 courses ; total 38 courses (dont 38 avec trace home) ; plus
+  errands-off-on-return = 39 courses terminees, dont 38 avec trace home. Les metiers exerces en jeu cette passe sont : GetDrink, GetDrugs, GetSupplies, UseATM,
+  UseToilet ; la branche GetSupplies_Shopkeeper est exercee en jeu (GangbangerB#-199444 -> Shopkeeper#-164366) ; les 8 distributeurs/cibles UseATM de la liste
+  blanche sont observes en jeu dans les sessions ON (ATMMachine x2, PawnShopMachine x1, AmmoDispenser x2, CloneMachine x2, SlotMachine x5, CapsuleMachine x7,
+  LoadoutMachine x2, AugmentationBooth x1) ; total 22 courses UseATM terminees ; helpers d atteinte exerces : ai_errands_reach_object (UseToilet, UseATM) et
+  ai_errands_reach_vendor (GetDrink, GetSupplies, GetDrugs) ; ai_errands_finish exerce.
+Limite : Extension UseATM : la liste blanche est le tableau prive UseAtmObjects de State, verifiee par ObjectNameAllowed ; SlotMachine ne pose pas
+  ObjectReal.vendingMachine (flag vanilla utilise par Quests.cs l.8458) donc le flag n est pas utilise ; GoalBodyguardedDesire /
+  GoalDetails.BodyguardedDesireReal (le desir vanilla) ne verifie pas le nom de la cible : aucun patch supplementaire, patches.json reste a 132 ; les
+  distributeurs sont choisis comme cible la plus proche a 2,5-10 u (meme regle que ATMMachine).
+Limite : Skips observes (tous no_target) : errands-on : skip t=151,216, agent=GangbangerB#-198482 reason=no_target bestJob=GetDrugs bestDist=1,28 | supplies :
+  skip t=32,044, agent=Doctor#-191628 reason=no_target bestJob=UseToilet bestDist=21,52 ; skip t=144,192, agent=Doctor#-191628 reason=no_target
+  bestJob=UseToilet bestDist=21,52 ; skip t=271,850, agent=Doctor#-191628 reason=no_target bestJob=UseToilet bestDist=21,52 | drink : skip t=98,491,
+  agent=Hobo#-211710 reason=no_target bestJob=UseToilet bestDist=0,84 ; skip t=225,916, agent=Hobo#-211710 reason=no_target bestJob=UseToilet bestDist=0,84 |
+  capsule : skip t=117,200, agent=GangbangerB#-187262 reason=no_target bestJob=UseToilet bestDist=10,09 ; skip t=252,209, agent=UpperCruster#-224310
+  reason=no_target bestJob=UseATM bestDist=11,98 | shopkeeper : skip t=61,107, agent=Scientist#-151024 reason=no_target bestJob=GetDrink bestDist=17,92 |
+  errands-on-follow : skip t=121,133, agent=Hobo#-211996 reason=no_target bestJob=UseToilet bestDist=0,84 = 10 skips ; confirment le plancher de 2,5 u et le
+  plafond de 10 u.
+Limite : Follow : toutes les courses observees sont terminees (completedEpisodes = 4, 4 avec trace home) ; captures 01-post a 25-home.
+Limite : Captures des sessions de branches : supplies : 12 captures, 12 md5 distincts : 12 uniques (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12) ; drink : 12
+  captures, 8 md5 distincts : 7 uniques (01, 03, 04, 06, 07, 10, 11), 1ba67633... x5 (02, 05, 08, 09, 12) ; capsule : 12 captures, 12 md5 distincts : 12 uniques
+  (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12) ; loadout : 4 captures, 2 md5 distincts : 1 unique (01), 1823bde6... x3 (02, 03, 04) ; augmentation : 4
+  captures, 4 md5 distincts : 4 uniques (01, 02, 03, 04) ; shopkeeper : 12 captures, 6 md5 distincts : 4 uniques (01, 04, 06, 12), f93b15a9... x6 (05, 07, 08,
+  09, 10, 11), 735c8378... x2 (02, 03) ; la preuve du trajet reste la trace et les compteurs ; la preuve visuelle par camera sur le civil est errands-on-follow.
+Limite : Preuve visuelle (errands-on-follow) : la camera de rendu suit le civil (profil cam, OfflineCam.cs, build linux-build-cam non livre), le joueur reste au
+  point de depart du niveau 10 hors champ ; le jeu n est pas modifie autrement (patches.json 132) ; le build cam est reconstruit dans la passe extraction
+  OfflineErrands (OfflineErrands.cs, DLL 9261fbc3…). 25 captures, 20 md5 distincts : 6d7e03fa... x6 ; logs [OfflineCam] boot agent=Hobo home=15.36,26.88 et
+  [OfflineCam] follow agent=Hobo#-154512 pos=15.36,26.88 ; 0 erreur [OfflineCam].
+Limite : Profil cam : la preuve porte sur un build dedie (132 patches + OfflineCam.cs) ; il ne remplace pas les builds final/mesure ; capture post = 8 s apres
+  le chargement (kind post, hors kinds) ; les captures montrent le Hobo a son poste pendant les courses des autres civils ; build cam reconstruit et lance
+  (proof/unity-linux-launch-cam.json 2026-12-28T09:40:20Z).
+Limite : Ligne 5 de la page IA : exercee en jeu le 28 dec. 2026 par la preuve branche !on (session errands-off-on-return : F1 -> onglet IA -> ligne 5 « Petites
+  envies des civils » Oui -> Non pendant un retour actif, 1 clic ; captures errands-off-on-return-01-ia-on.png et errands-off-on-return-02-ia-off.png) ; option,
+  libelle et miroir inchanges depuis l'etape 1 (preuve s1-toggles : passage a Oui -> sor.ai.errands=1) ; la session ui de regression etape 6 couvre la page IA
+  (lignes 7 et 9, reset, IA classique).
+Limite : PerfProbe : un seul essai de 15 s par mode, sur le build mesure ; chiffres indicatifs. OFF 586,798 FPS, ON 556,937 FPS, ecart ON/OFF -5,09 %, 0 GC et 0
+  pause dans les deux modes ; loadAtStart OFF [13,61, 11,84, 10,73] / ON [12,69, 11,79, 10,75], loadAtEnd OFF [12,69, 11,79, 10,75] / ON [11,02, 11,45, 10,67]
+  (moyennes 1, 5, 15 min). Les FPS absolus dependent de la charge de la machine ; l ecart relatif seul est indicatif.
+Limite : Champ log des JSON de session et des .out = chemin d origine (/tmp/errands17/proof/... pour toutes les sessions de cette passe ; sandbox supprime apres
+  copie) ; copies dans proof/<nom>.game.log (meme sha256) ; sessions de branches nommees errands-on-branches-supplies / -drink / -capsule / -loadout /
+  -augmentation / -shopkeeper ; suivies : errands-on, errands-off, errands-on-follow, errands-off-on-return ; essai ecarte de cette passe :
+  errands-on-branches-drink graine 123456789 270 s (7 courses terminees, joueur tue par Melee, player_alive et ssvsave_intact faux, rc=2), rejoue ; essais
+  ecartes historiques des passes precedentes conserves dans failedAttempts de errandsOffOnReturn.
+Limite : Relecture (passes precedentes, conservees) : ai_errands_bodyguarded_employer ne s ecarte du vanilla que pour un agent en course ;
+  ai_errands_reach_object, ai_errands_reach_vendor et ai_errands_finish ne changent rien pour un agent hors course ; ai_errands_tick retourne immediatement si
+  caller.isPlayer == 0. Etat des errands simplifie (18 champs, references d objets au lieu d ids, ErrandUpdate(agent), ErrandBeginReturn(agent), ErrandAbort
+  unifie). Passe return_cut : ErrandReturnCutReason et bloc de coupe dans ErrandReturnTick. Passe fusion TryStart : une seule boucle (objets, vendeurs) sans
+  allocation. Passe branche !on : CancelForDisabled() relache le retour sans toucher agentActive. Passe extraction OfflineErrands (28 dec. 2026) : logique
+  errands sortie dans OfflineErrands.cs (classe statique, State prive encapsule, API Tick/IsActive/Finished/CancelForDisabled) ; OfflineAI.cs garde
+  PrefErrands/Errands/Reload ; 5 patches errands adaptes vers OfflineErrands ; complete_unity_project.py ajoute OfflineErrands.cs aux fichiers des profils et
+  .meta ; comportement identique (harnais inchange, memes seeds).
+Limite : buildProfiles de reports/offline-rebuild-proof.json non mis a jour depuis l etape 5 (reste 125/125), comme aux etapes 5 et 6 ; builds de cette etape
+  dans aiErrandsStep7.builds.
+Limite : Compteur d avertissements Unity : 2842 (final, 28 dec.), 2874 (mesure, 28 dec.), 2842 (cam, 28 dec.) ; cam precedent 2842 (28 dec., passe precedente) ;
+  le compteur n est pas reproductible d une compilation a l autre (memes sources, avertissements variables selon l ordre de compilation).
+Limite : rc de errands-off-on-return : le .out de la session porte la ligne rc=0 (comme les autres .out) et son JSON est identique a errands-off-on-return.json
+  ; les 36 checks du JSON de session sont tous vrais (36/36).
+FIN DU JOURNAL GENERE - generate_docs.py --check doit renvoyer 0

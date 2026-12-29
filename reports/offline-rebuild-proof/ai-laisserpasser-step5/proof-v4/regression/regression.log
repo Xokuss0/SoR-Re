@@ -1,0 +1,24 @@
+Regression etapes 1, 2, 4, 6 sur le build final 126 patches (dll c012637e70a12929272bae354a5e4cf6cf984e968125253dc888701f94d96973), 23 dec. 2026 (UTC).
+But : verifier que le retrait du patch mort ai_laisserpasser_no_push et la simplification LaisserPasserBlocked(agent) ne cassent pas les options IA des etapes 1, 2, 4, 6 (memes pages F1, memes cles sor.ai.*, memes miroirs, harnais inchanges).
+
+Commandes (depuis la racine du depot) :
+  SOR_STEP1_PROOF=/tmp/step5/regression/s1 python3 reports/offline-rebuild-proof/ai-options-step1/harness/step1_ui_harness.py --session 1|2|3
+  SOR_CURIO_PROOF=/tmp/step5/regression/s2 python3 reports/offline-rebuild-proof/ai-curiosite-step2/harness/ai_curio_harness.py --session ui1
+  SOR_CURIO_PROOF=/tmp/step5/regression/s2 python3 reports/offline-rebuild-proof/ai-curiosite-step2/harness/ai_curio_harness.py --session ui2   (lance aussi legacy)
+  SOR_TEMO_PROOF=/tmp/step5/regression/s4 python3 reports/offline-rebuild-proof/ai-temoignage-step4/step4_harness.py --session ui
+  SOR_TEMO_PROOF=/tmp/step5/regression/s4 python3 reports/offline-rebuild-proof/ai-temoignage-step4/step4_harness.py --session legacy
+  SOR_AMBIANCE_PROOF=/tmp/step5/regression/s6 python3 reports/offline-rebuild-proof/ai-salutations-step6/step6_harness.py --session ui
+  SOR_AMBIANCE_PROOF=/tmp/step5/regression/s6 python3 reports/offline-rebuild-proof/ai-salutations-step6/step6_harness.py --session legacy
+
+Resultats :
+  etape 1  s1-toggles (session 1)                rc=0  9/9 checks (boot classic=1, classic off, 7 interrupteurs + miroirs, chatter, textes 40/16, rechargement, FADE11)
+  etape 1  s1-persist-reset (session 2)          rc=0  3/3 checks (boot classic=0 tout a 1, bouton IA classique, FADE11)
+  etape 1  s1-relaunch (session 3)               rc=0  2/2 checks (boot classic=1 tout a 0, FADE11)
+  etape 2  s2-ui1 (session ui1)                  rc=2  13/15 checks ; 2 faux attendus connus du harnais : ssvsave_unchanged_since_seed=false (autosaves normaux du boot) et ssvsave_contains_sor_ai=false (check brut de presence, aucune cle sor.ai dans .ssvsave ; 13/15 identique au rejeu proof-replay-127)
+  etape 2  s2-ui2 + legacy                      rc=0  ui2 1/1 (boot classic=0 curiosite=1 apres ui1) ; legacy 3/3 (repli sor.ai.curiosity=1, miroir ecrit 0 puis 1)
+  etape 4  s4-ui                                 rc=0  10/10 checks (temoignage : defauts, classic off, on/off + miroirs, reset, final on, 0 Exception)
+  etape 4  s4-legacy                             rc=0  4/4 checks (repli sor.ai.gangAlert=1, miroirs 0 puis 1, 0 Exception)
+  etape 6  s6-ui                                 rc=0  13/13 checks (salutations + ambiance : defauts, classic off, on/off + miroirs, reset, final on, 0 Exception)
+  etape 6  s6-legacy                             rc=0  4/4 checks (repli sor.ai.greetings/ambient=1, miroirs 0 puis 1, 0 Exception)
+
+Limite : ces sessions de regression couvrent les pages F1 et les replis de cles (UI/legacy) ; les sessions fonctionnelles en jeu des etapes 1, 2, 4 et 6 n'ont pas ete rejouees sur le build 126 patches (elles l'avaient ete sur le build 127 patches, voir aiSteps1to4Replay et aiSalutationsStep6 ; le seul code retire est le bloc ai_laisserpasser_no_push de AgentHitbox.TriggerStay, sans appelant ni reference hors de l'etape 5).

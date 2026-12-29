@@ -1,0 +1,6 @@
+status=passed
+game source assemblies: 24/24; source files: 4774; namespace conversions: 4544; csc.rsp: 3; compatibility fixes: 1; game DLLs remaining: 0; support DLLs unchanged: 32
+MonoScript refs: 17 mappings, 898 present refs, 0 old DLL refs remaining; script source files: 3018/3018
+native plugins: 4 (57369192 bytes, 4 metas); CharacterPack targets: 2; WAV headers repaired: 358; cursor meta: 0
+unresolved offline gaps: {"dummy_shaders": 35, "missing_script_reference_files": 7, "missing_script_references": 20}
+wrote reports/unity-staging.json

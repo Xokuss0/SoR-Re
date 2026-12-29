@@ -1,0 +1,44 @@
+{
+  "session": "ui2",
+  "loadAtStart": [
+    5.47314453125,
+    4.15966796875,
+    3.78662109375
+  ],
+  "samplesHash": {
+    "files": 14,
+    "sha256": "aed359b453f738d400a193d452ec39ab8d97e1b71560574cc9e8da792c108378"
+  },
+  "log": "/tmp/sor-curio-proof/ui2.game.log",
+  "log_sha256": "2529abc88c6ddf711c6d9c5ede76b4cb48ed4e8fa53323cdfefada9a23229469",
+  "home": "/tmp/sor-curio-proof/home-ui1",
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=1 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=1",
+  "shots": {
+    "ui2-01-persist-ia": {
+      "file": "ui2-01-persist-ia.png",
+      "bytes": 410682,
+      "sha256": "eb456481c17c01cfb4e70f28aa6452e0cefec7c2a2988b374411400f18b345ec"
+    }
+  },
+  "checks": {
+    "boot_has_classic0_curiosite1": true
+  },
+  "exception_count": 0,
+  "exception_lines": [],
+  "prefs": {
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.yield": "0"
+  },
+  "loadAtEnd": [
+    6.66650390625,
+    4.4814453125,
+    3.8994140625
+  ]
+}

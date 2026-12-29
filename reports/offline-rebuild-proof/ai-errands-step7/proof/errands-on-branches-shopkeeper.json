@@ -1,0 +1,1018 @@
+{
+  "session": "errands-on-branches-shopkeeper",
+  "mode": "on",
+  "level": 10,
+  "seed": 13572474,
+  "theme": null,
+  "build": "final",
+  "waitSeconds": 100.0,
+  "kinds": [
+    "start",
+    "use",
+    "done",
+    "idle"
+  ],
+  "maxShots": 40,
+  "camAgent": null,
+  "camHome": null,
+  "cutOnReturn": false,
+  "shots": [
+    {
+      "n": 1,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-01-start.png",
+      "line": "[OfflineErrands] start t=30.524 sinceLoad=30.52 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=21.12,67.84 targetPos=17.28,62.88 d=6.27 count=0 starts=1 uses=0 aborts=0"
+    },
+    {
+      "n": 2,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-02-use.png",
+      "line": "[OfflineErrands] use t=32.594 sinceLoad=32.59 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=17.28,63.34 targetPos=17.28,62.88 d=0.46 count=0 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 3,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-03-done.png",
+      "line": "[OfflineErrands] done t=34.678 sinceLoad=34.68 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=17.28,63.33 targetPos=17.28,62.88 d=0.45 count=1 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 4,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-04-idle.png",
+      "line": "[OfflineErrands] idle t=35.932 sinceLoad=35.93 agent=GangbangerB#-168384 pos=18.84,66.83 home=21.12,67.84 dHome=2.50 count=1"
+    },
+    {
+      "n": 5,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-05-start.png",
+      "line": "[OfflineErrands] start t=61.107 sinceLoad=61.11 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.92,68.48 targetPos=66.12,65.36 d=3.13 count=1 starts=2 uses=1 aborts=0"
+    },
+    {
+      "n": 6,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-06-use.png",
+      "line": "[OfflineErrands] use t=62.139 sinceLoad=62.14 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.64,65.73 targetPos=66.12,65.36 d=0.61 count=1 starts=2 uses=2 aborts=0"
+    },
+    {
+      "n": 7,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-07-done.png",
+      "line": "[OfflineErrands] done t=64.227 sinceLoad=64.23 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.62,65.69 targetPos=66.12,65.36 d=0.59 count=2 starts=2 uses=2 aborts=0"
+    },
+    {
+      "n": 8,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-08-idle.png",
+      "line": "[OfflineErrands] idle t=64.473 sinceLoad=64.47 agent=GangbangerB#-179240 pos=65.59,66.00 home=65.92,68.48 dHome=2.50 count=2"
+    },
+    {
+      "n": 9,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-09-start.png",
+      "line": "[OfflineErrands] start t=89.099 sinceLoad=89.10 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=19.20,64.00 targetPos=19.84,69.12 d=5.16 count=2 starts=3 uses=2 aborts=0"
+    },
+    {
+      "n": 10,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-10-use.png",
+      "line": "[OfflineErrands] use t=91.506 sinceLoad=91.51 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=20.65,69.40 targetPos=19.84,69.12 d=0.85 count=2 starts=3 uses=3 aborts=0"
+    },
+    {
+      "n": 11,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-11-done.png",
+      "line": "[OfflineErrands] done t=93.584 sinceLoad=93.58 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=20.60,69.39 targetPos=19.84,69.12 d=0.80 count=3 starts=3 uses=3 aborts=0"
+    },
+    {
+      "n": 12,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-branches-shopkeeper-12-idle.png",
+      "line": "[OfflineErrands] idle t=95.422 sinceLoad=95.42 agent=Scientist#-190444 pos=20.81,65.91 home=19.20,64.00 dHome=2.50 count=3"
+    }
+  ],
+  "loadAtStart": [
+    9.173828125,
+    10.3857421875,
+    10.10107421875
+  ],
+  "savePatchOffset": 6527,
+  "saveSeedOffset": 5875,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "e7a91f74d32082d8409bc92e7637dc6093676a8ef3ea572e42185fc816686a1d",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c58993a8cccd36dc93649854ac1539ea2fbfe182f8e7554d6d827d28a557e30d",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "76b9e637ffe3f4d285109ea6ad56bd9dabe31713a912416998e2b6b0ca4a84e5",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "fbcc69ea4e812204b6179cfb4f80d5bad5bc1165cf6f0a0713c9faa332402c54",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "7dedf328233dcd1f9591a95d59c8849ba9bc15581f99e18bf0c60f2b27e11412",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "9abd41c19457b25c05a6ad0433f44960c82bd4c0268088068690c519583404c7",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": null,
+  "errandLines": [
+    "[OfflineErrands] start t=30.524 sinceLoad=30.52 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=21.12,67.84 targetPos=17.28,62.88 d=6.27 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=31.525 sinceLoad=31.52 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=18.50,66.50 targetPos=17.28,62.88 d=3.82 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=32.525 sinceLoad=32.53 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=17.28,63.38 targetPos=17.28,62.88 d=0.50 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] use t=32.594 sinceLoad=32.59 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=17.28,63.34 targetPos=17.28,62.88 d=0.46 count=0 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] done t=34.678 sinceLoad=34.68 agent=GangbangerB#-168384 job=UseToilet target=Toilet#-161908 pos=17.28,63.33 targetPos=17.28,62.88 d=0.45 count=1 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] idle t=35.932 sinceLoad=35.93 agent=GangbangerB#-168384 pos=18.84,66.83 home=21.12,67.84 dHome=2.50 count=1",
+    "[OfflineErrands] home t=36.575 sinceLoad=36.58 agent=GangbangerB#-168384 pos=20.93,67.76 home=21.12,67.84 dHome=0.21 pathing=0 count=1",
+    "[OfflineErrands] skip t=61.107 agent=Scientist#-151024 reason=no_target bestJob=GetDrink bestDist=17.92",
+    "[OfflineErrands] start t=61.107 sinceLoad=61.11 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.92,68.48 targetPos=66.12,65.36 d=3.13 count=1 starts=2 uses=1 aborts=0",
+    "[OfflineErrands] move t=62.107 sinceLoad=62.11 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.65,65.75 targetPos=66.12,65.36 d=0.61 count=1 starts=2 uses=1 aborts=0",
+    "[OfflineErrands] use t=62.139 sinceLoad=62.14 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.64,65.73 targetPos=66.12,65.36 d=0.61 count=1 starts=2 uses=2 aborts=0",
+    "[OfflineErrands] done t=64.227 sinceLoad=64.23 agent=GangbangerB#-179240 job=UseATM target=PawnShopMachine#-207310 pos=65.62,65.69 targetPos=66.12,65.36 d=0.59 count=2 starts=2 uses=2 aborts=0",
+    "[OfflineErrands] idle t=64.473 sinceLoad=64.47 agent=GangbangerB#-179240 pos=65.59,66.00 home=65.92,68.48 dHome=2.50 count=2",
+    "[OfflineErrands] home t=65.065 sinceLoad=65.06 agent=GangbangerB#-179240 pos=65.80,68.21 home=65.92,68.48 dHome=0.29 pathing=0 count=2",
+    "[OfflineErrands] start t=89.099 sinceLoad=89.10 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=19.20,64.00 targetPos=19.84,69.12 d=5.16 count=2 starts=3 uses=2 aborts=0",
+    "[OfflineErrands] move t=90.099 sinceLoad=90.10 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=21.19,66.71 targetPos=19.84,69.12 d=2.76 count=2 starts=3 uses=2 aborts=0",
+    "[OfflineErrands] move t=91.100 sinceLoad=91.10 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=21.68,69.50 targetPos=19.84,69.12 d=1.88 count=2 starts=3 uses=2 aborts=0",
+    "[OfflineErrands] use t=91.506 sinceLoad=91.51 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=20.65,69.40 targetPos=19.84,69.12 d=0.85 count=2 starts=3 uses=3 aborts=0",
+    "[OfflineErrands] done t=93.584 sinceLoad=93.58 agent=Scientist#-190444 job=GetDrink target=Bartender#-186976 pos=20.60,69.39 targetPos=19.84,69.12 d=0.80 count=3 starts=3 uses=3 aborts=0",
+    "[OfflineErrands] idle t=95.422 sinceLoad=95.42 agent=Scientist#-190444 pos=20.81,65.91 home=19.20,64.00 dHome=2.50 count=3",
+    "[OfflineErrands] home t=96.093 sinceLoad=96.09 agent=Scientist#-190444 pos=19.29,64.10 home=19.20,64.00 dHome=0.13 pathing=0 count=3"
+  ],
+  "events": [
+    {
+      "kind": "start",
+      "t": 30.524,
+      "sinceLoad": 30.52,
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "pos": "21.12,67.84",
+      "targetPos": "17.28,62.88",
+      "d": 6.27,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 21.12,
+      "pos_y": 67.84,
+      "targetPos_x": 17.28,
+      "targetPos_y": 62.88
+    },
+    {
+      "kind": "move",
+      "t": 31.525,
+      "sinceLoad": 31.52,
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "pos": "18.50,66.50",
+      "targetPos": "17.28,62.88",
+      "d": 3.82,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 18.5,
+      "pos_y": 66.5,
+      "targetPos_x": 17.28,
+      "targetPos_y": 62.88
+    },
+    {
+      "kind": "move",
+      "t": 32.525,
+      "sinceLoad": 32.53,
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "pos": "17.28,63.38",
+      "targetPos": "17.28,62.88",
+      "d": 0.5,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 17.28,
+      "pos_y": 63.38,
+      "targetPos_x": 17.28,
+      "targetPos_y": 62.88
+    },
+    {
+      "kind": "use",
+      "t": 32.594,
+      "sinceLoad": 32.59,
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "pos": "17.28,63.34",
+      "targetPos": "17.28,62.88",
+      "d": 0.46,
+      "count": 0,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 17.28,
+      "pos_y": 63.34,
+      "targetPos_x": 17.28,
+      "targetPos_y": 62.88
+    },
+    {
+      "kind": "done",
+      "t": 34.678,
+      "sinceLoad": 34.68,
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "pos": "17.28,63.33",
+      "targetPos": "17.28,62.88",
+      "d": 0.45,
+      "count": 1,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 17.28,
+      "pos_y": 63.33,
+      "targetPos_x": 17.28,
+      "targetPos_y": 62.88
+    },
+    {
+      "kind": "idle",
+      "t": 35.932,
+      "sinceLoad": 35.93,
+      "agent": "GangbangerB#-168384",
+      "pos": "18.84,66.83",
+      "count": 1,
+      "home": "21.12,67.84",
+      "dHome": 2.5,
+      "pos_x": 18.84,
+      "pos_y": 66.83,
+      "home_x": 21.12,
+      "home_y": 67.84
+    },
+    {
+      "kind": "home",
+      "t": 36.575,
+      "sinceLoad": 36.58,
+      "agent": "GangbangerB#-168384",
+      "pos": "20.93,67.76",
+      "count": 1,
+      "home": "21.12,67.84",
+      "dHome": 0.21,
+      "pathing": 0,
+      "pos_x": 20.93,
+      "pos_y": 67.76,
+      "home_x": 21.12,
+      "home_y": 67.84
+    },
+    {
+      "reason": "no_target bestJob=GetDrink bestDist=17.92",
+      "kind": "skip",
+      "t": 61.107,
+      "agent": "Scientist#-151024"
+    },
+    {
+      "kind": "start",
+      "t": 61.107,
+      "sinceLoad": 61.11,
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "pos": "65.92,68.48",
+      "targetPos": "66.12,65.36",
+      "d": 3.13,
+      "count": 1,
+      "starts": 2,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 65.92,
+      "pos_y": 68.48,
+      "targetPos_x": 66.12,
+      "targetPos_y": 65.36
+    },
+    {
+      "kind": "move",
+      "t": 62.107,
+      "sinceLoad": 62.11,
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "pos": "65.65,65.75",
+      "targetPos": "66.12,65.36",
+      "d": 0.61,
+      "count": 1,
+      "starts": 2,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 65.65,
+      "pos_y": 65.75,
+      "targetPos_x": 66.12,
+      "targetPos_y": 65.36
+    },
+    {
+      "kind": "use",
+      "t": 62.139,
+      "sinceLoad": 62.14,
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "pos": "65.64,65.73",
+      "targetPos": "66.12,65.36",
+      "d": 0.61,
+      "count": 1,
+      "starts": 2,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 65.64,
+      "pos_y": 65.73,
+      "targetPos_x": 66.12,
+      "targetPos_y": 65.36
+    },
+    {
+      "kind": "done",
+      "t": 64.227,
+      "sinceLoad": 64.23,
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "pos": "65.62,65.69",
+      "targetPos": "66.12,65.36",
+      "d": 0.59,
+      "count": 2,
+      "starts": 2,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 65.62,
+      "pos_y": 65.69,
+      "targetPos_x": 66.12,
+      "targetPos_y": 65.36
+    },
+    {
+      "kind": "idle",
+      "t": 64.473,
+      "sinceLoad": 64.47,
+      "agent": "GangbangerB#-179240",
+      "pos": "65.59,66.00",
+      "count": 2,
+      "home": "65.92,68.48",
+      "dHome": 2.5,
+      "pos_x": 65.59,
+      "pos_y": 66.0,
+      "home_x": 65.92,
+      "home_y": 68.48
+    },
+    {
+      "kind": "home",
+      "t": 65.065,
+      "sinceLoad": 65.06,
+      "agent": "GangbangerB#-179240",
+      "pos": "65.80,68.21",
+      "count": 2,
+      "home": "65.92,68.48",
+      "dHome": 0.29,
+      "pathing": 0,
+      "pos_x": 65.8,
+      "pos_y": 68.21,
+      "home_x": 65.92,
+      "home_y": 68.48
+    },
+    {
+      "kind": "start",
+      "t": 89.099,
+      "sinceLoad": 89.1,
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "pos": "19.20,64.00",
+      "targetPos": "19.84,69.12",
+      "d": 5.16,
+      "count": 2,
+      "starts": 3,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 19.2,
+      "pos_y": 64.0,
+      "targetPos_x": 19.84,
+      "targetPos_y": 69.12
+    },
+    {
+      "kind": "move",
+      "t": 90.099,
+      "sinceLoad": 90.1,
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "pos": "21.19,66.71",
+      "targetPos": "19.84,69.12",
+      "d": 2.76,
+      "count": 2,
+      "starts": 3,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 21.19,
+      "pos_y": 66.71,
+      "targetPos_x": 19.84,
+      "targetPos_y": 69.12
+    },
+    {
+      "kind": "move",
+      "t": 91.1,
+      "sinceLoad": 91.1,
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "pos": "21.68,69.50",
+      "targetPos": "19.84,69.12",
+      "d": 1.88,
+      "count": 2,
+      "starts": 3,
+      "uses": 2,
+      "aborts": 0,
+      "pos_x": 21.68,
+      "pos_y": 69.5,
+      "targetPos_x": 19.84,
+      "targetPos_y": 69.12
+    },
+    {
+      "kind": "use",
+      "t": 91.506,
+      "sinceLoad": 91.51,
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "pos": "20.65,69.40",
+      "targetPos": "19.84,69.12",
+      "d": 0.85,
+      "count": 2,
+      "starts": 3,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 20.65,
+      "pos_y": 69.4,
+      "targetPos_x": 19.84,
+      "targetPos_y": 69.12
+    },
+    {
+      "kind": "done",
+      "t": 93.584,
+      "sinceLoad": 93.58,
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "pos": "20.60,69.39",
+      "targetPos": "19.84,69.12",
+      "d": 0.8,
+      "count": 3,
+      "starts": 3,
+      "uses": 3,
+      "aborts": 0,
+      "pos_x": 20.6,
+      "pos_y": 69.39,
+      "targetPos_x": 19.84,
+      "targetPos_y": 69.12
+    },
+    {
+      "kind": "idle",
+      "t": 95.422,
+      "sinceLoad": 95.42,
+      "agent": "Scientist#-190444",
+      "pos": "20.81,65.91",
+      "count": 3,
+      "home": "19.20,64.00",
+      "dHome": 2.5,
+      "pos_x": 20.81,
+      "pos_y": 65.91,
+      "home_x": 19.2,
+      "home_y": 64.0
+    },
+    {
+      "kind": "home",
+      "t": 96.093,
+      "sinceLoad": 96.09,
+      "agent": "Scientist#-190444",
+      "pos": "19.29,64.10",
+      "count": 3,
+      "home": "19.20,64.00",
+      "dHome": 0.13,
+      "pathing": 0,
+      "pos_x": 19.29,
+      "pos_y": 64.1,
+      "home_x": 19.2,
+      "home_y": 64.0
+    }
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "e7a91f74d32082d8409bc92e7637dc6093676a8ef3ea572e42185fc816686a1d",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c58993a8cccd36dc93649854ac1539ea2fbfe182f8e7554d6d827d28a557e30d",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "76b9e637ffe3f4d285109ea6ad56bd9dabe31713a912416998e2b6b0ca4a84e5",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "fbcc69ea4e812204b6179cfb4f80d5bad5bc1165cf6f0a0713c9faa332402c54",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "7dedf328233dcd1f9591a95d59c8849ba9bc15581f99e18bf0c60f2b27e11412",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "9abd41c19457b25c05a6ad0433f44960c82bd4c0268088068690c519583404c7",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "theme_line": "Set Level Theme: 3",
+  "level_line": "LEVEL NUM: 10 - 10 (Endless)",
+  "counts": {
+    "starts": 3,
+    "uses": 3,
+    "done": 3,
+    "aborts": 0,
+    "idle": 3,
+    "home": 3,
+    "returnTimeouts": 0,
+    "returnCuts": 0,
+    "skips": 1,
+    "moves": 5,
+    "lastCount": 2
+  },
+  "overlaps": [],
+  "strayEvents": 0,
+  "episodes": [
+    {
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "startT": 30.524,
+      "startD": 6.27,
+      "startPos": [
+        21.12,
+        67.84
+      ],
+      "targetPos": [
+        17.28,
+        62.88
+      ],
+      "useT": 32.594,
+      "useD": 0.46,
+      "usePos": [
+        17.28,
+        63.34
+      ],
+      "doneT": 34.678,
+      "doneD": 0.45,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 31.525,
+          "d": 3.82,
+          "pos": [
+            18.5,
+            66.5
+          ]
+        },
+        {
+          "t": 32.525,
+          "d": 0.5,
+          "pos": [
+            17.28,
+            63.38
+          ]
+        }
+      ],
+      "moved": 5.916,
+      "dDrop": 5.81,
+      "idleT": 35.932,
+      "idleDHome": 2.5,
+      "homeT": 36.575,
+      "homeDHome": 0.21,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "startT": 61.107,
+      "startD": 3.13,
+      "startPos": [
+        65.92,
+        68.48
+      ],
+      "targetPos": [
+        66.12,
+        65.36
+      ],
+      "useT": 62.139,
+      "useD": 0.61,
+      "usePos": [
+        65.64,
+        65.73
+      ],
+      "doneT": 64.227,
+      "doneD": 0.59,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 62.107,
+          "d": 0.61,
+          "pos": [
+            65.65,
+            65.75
+          ]
+        }
+      ],
+      "moved": 2.764,
+      "dDrop": 2.52,
+      "idleT": 64.473,
+      "idleDHome": 2.5,
+      "homeT": 65.065,
+      "homeDHome": 0.29,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "startT": 89.099,
+      "startD": 5.16,
+      "startPos": [
+        19.2,
+        64.0
+      ],
+      "targetPos": [
+        19.84,
+        69.12
+      ],
+      "useT": 91.506,
+      "useD": 0.85,
+      "usePos": [
+        20.65,
+        69.4
+      ],
+      "doneT": 93.584,
+      "doneD": 0.8,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 90.099,
+          "d": 2.76,
+          "pos": [
+            21.19,
+            66.71
+          ]
+        },
+        {
+          "t": 91.1,
+          "d": 1.88,
+          "pos": [
+            21.68,
+            69.5
+          ]
+        }
+      ],
+      "moved": 5.591,
+      "dDrop": 4.31,
+      "idleT": 95.422,
+      "idleDHome": 2.5,
+      "homeT": 96.093,
+      "homeDHome": 0.13,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "completedEpisodes": 3,
+  "globalGaps": [
+    30.583,
+    27.992
+  ],
+  "agentGaps": {},
+  "jobs": [
+    "GetDrink",
+    "UseATM",
+    "UseToilet"
+  ],
+  "targets": [
+    "Bartender#-186976",
+    "PawnShopMachine#-207310",
+    "Toilet#-161908"
+  ],
+  "agents": [
+    "GangbangerB#-168384",
+    "GangbangerB#-179240",
+    "Scientist#-190444"
+  ],
+  "branches": {
+    "UseToilet_Toilet": true,
+    "UseATM_ATMMachine": false,
+    "UseATM_PawnShopMachine": true,
+    "UseATM_AmmoDispenser": false,
+    "UseATM_CloneMachine": false,
+    "UseATM_SlotMachine": false,
+    "UseATM_CapsuleMachine": false,
+    "UseATM_LoadoutMachine": false,
+    "UseATM_AugmentationBooth": false,
+    "GetDrink_Bartender": true,
+    "GetSupplies_Shopkeeper": false,
+    "GetDrugs_DrugDealer": false
+  },
+  "abortReasons": [],
+  "badJobs": [],
+  "badTargets": [],
+  "badRadius": [],
+  "useChecks": [
+    {
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "startD": 6.27,
+      "useD": 0.46,
+      "moved": 5.916,
+      "dDrop": 5.81,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    },
+    {
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "startD": 3.13,
+      "useD": 0.61,
+      "moved": 2.764,
+      "dDrop": 2.52,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    },
+    {
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "startD": 5.16,
+      "useD": 0.85,
+      "moved": 5.591,
+      "dDrop": 4.31,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    }
+  ],
+  "returnCuts": [],
+  "idleReturns": [
+    {
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "target": "Toilet#-161908",
+      "startT": 30.524,
+      "startD": 6.27,
+      "startPos": [
+        21.12,
+        67.84
+      ],
+      "targetPos": [
+        17.28,
+        62.88
+      ],
+      "useT": 32.594,
+      "useD": 0.46,
+      "usePos": [
+        17.28,
+        63.34
+      ],
+      "doneT": 34.678,
+      "doneD": 0.45,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 31.525,
+          "d": 3.82,
+          "pos": [
+            18.5,
+            66.5
+          ]
+        },
+        {
+          "t": 32.525,
+          "d": 0.5,
+          "pos": [
+            17.28,
+            63.38
+          ]
+        }
+      ],
+      "moved": 5.916,
+      "dDrop": 5.81,
+      "idleT": 35.932,
+      "idleDHome": 2.5,
+      "homeT": 36.575,
+      "homeDHome": 0.21,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "target": "PawnShopMachine#-207310",
+      "startT": 61.107,
+      "startD": 3.13,
+      "startPos": [
+        65.92,
+        68.48
+      ],
+      "targetPos": [
+        66.12,
+        65.36
+      ],
+      "useT": 62.139,
+      "useD": 0.61,
+      "usePos": [
+        65.64,
+        65.73
+      ],
+      "doneT": 64.227,
+      "doneD": 0.59,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 62.107,
+          "d": 0.61,
+          "pos": [
+            65.65,
+            65.75
+          ]
+        }
+      ],
+      "moved": 2.764,
+      "dDrop": 2.52,
+      "idleT": 64.473,
+      "idleDHome": 2.5,
+      "homeT": 65.065,
+      "homeDHome": 0.29,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "target": "Bartender#-186976",
+      "startT": 89.099,
+      "startD": 5.16,
+      "startPos": [
+        19.2,
+        64.0
+      ],
+      "targetPos": [
+        19.84,
+        69.12
+      ],
+      "useT": 91.506,
+      "useD": 0.85,
+      "usePos": [
+        20.65,
+        69.4
+      ],
+      "doneT": 93.584,
+      "doneD": 0.8,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 90.099,
+          "d": 2.76,
+          "pos": [
+            21.19,
+            66.71
+          ]
+        },
+        {
+          "t": 91.1,
+          "d": 1.88,
+          "pos": [
+            21.68,
+            69.5
+          ]
+        }
+      ],
+      "moved": 5.591,
+      "dDrop": 4.31,
+      "idleT": 95.422,
+      "idleDHome": 2.5,
+      "homeT": 96.093,
+      "homeDHome": 0.13,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "homeReturns": [
+    {
+      "agent": "GangbangerB#-168384",
+      "job": "UseToilet",
+      "doneT": 34.678,
+      "idleT": 35.932,
+      "homeT": 36.575,
+      "homeDHome": 0.21,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "GangbangerB#-179240",
+      "job": "UseATM",
+      "doneT": 64.227,
+      "idleT": 64.473,
+      "homeT": 65.065,
+      "homeDHome": 0.29,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    },
+    {
+      "agent": "Scientist#-190444",
+      "job": "GetDrink",
+      "doneT": 93.584,
+      "idleT": 95.422,
+      "homeT": 96.093,
+      "homeDHome": 0.13,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "checks": {
+    "level_loaded_10": true,
+    "boot_errands_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "player_alive": true,
+    "errand_started": true,
+    "errand_used": true,
+    "errand_done": true,
+    "course_count_ge_1": true,
+    "vanilla_jobs_only": true,
+    "vanilla_targets_only": true,
+    "start_distance_in_radius": true,
+    "single_errand_at_a_time": true,
+    "no_stray_events": true,
+    "use_near_target": true,
+    "civilian_moved_to_target": true,
+    "use_then_business_then_done": true,
+    "returned_to_idle": true,
+    "returned_home_before_sleep": true,
+    "no_return_timeout": true,
+    "global_gap_ge_18s": true,
+    "same_agent_cooldown_ge_70s": true,
+    "screenshots_start_use_done": true
+  },
+  "log": "/tmp/errands17/proof/errands-on-branches-shopkeeper.game.log",
+  "log_sha256": "8a98a414d8f9340de949e661d97abb0cd1432d5659d5aedacfd1c471450494d7"
+}

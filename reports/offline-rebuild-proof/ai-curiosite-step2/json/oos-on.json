@@ -1,0 +1,492 @@
+{
+  "session": "oos-on",
+  "loadAtStart": [
+    2.236328125,
+    3.36865234375,
+    3.8759765625
+  ],
+  "samplesHash": {
+    "files": 14,
+    "sha256": "aed359b453f738d400a193d452ec39ab8d97e1b71560574cc9e8da792c108378"
+  },
+  "log": "/tmp/sor-curio-proof/oos-on.game.log",
+  "log_sha256": "9b011e761bdef8d58694f9f35b19cb84c9fe1bd0d4ff0895da3ff5ffb412d878",
+  "home": "/tmp/sor-curio-proof/home-oos-on",
+  "shots": {
+    "door-menu": {
+      "file": "oos-on-01-door-menu.png",
+      "bytes": 517719,
+      "sha256": "10f8e93a507cae8a1b71bea464336e43f21f16ea49d9e623d9de504e29063563"
+    },
+    "placed": {
+      "file": "oos-on-02-placed.png",
+      "bytes": 529014,
+      "sha256": "bcb82f85ebde4a77e29d691b970b03d974d88fa257918b21365c511bf8a1a0cc"
+    },
+    "away": {
+      "file": "oos-on-03-away.png",
+      "bytes": 105925,
+      "sha256": "89dba36db711e282298e0d9d4806b524dfcc0aa4250424507f71ab9635d236f0"
+    },
+    "react": {
+      "file": "oos-on-04-react.png",
+      "bytes": 121290,
+      "sha256": "af49a2024d6d867385b050536db89567aab8bf8460f5c7d9043c8736215190a8"
+    },
+    "decide": {
+      "file": "oos-on-05-decide.png",
+      "bytes": 107208,
+      "sha256": "d2612725910b5821c4a50ebb482db6b4ac73bbe0a6a4f736dc55ce960d100da7"
+    },
+    "after": {
+      "file": "oos-on-06-after.png",
+      "bytes": 326016,
+      "sha256": "decf4fa3c8944163605d4edbecc6fe115ded7cb4a1f6ce4786c2d319f0bbd81d"
+    }
+  },
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "00b68a4de914faed92e99fa247be4c07d41fab9d6ff4caab75897221ab0cfa3d",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "38790333a3ebc012f3b0b1f393d07184ed6901b4f11915cbf492e77e0d8e6877",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "60375caa102ecefdc80b875f84f4c9aa6760e17aded031f7cc4f7f6bb62a3169",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "a40f9cd76bc31cc2aefea7a233b75ef3fe0469fe620f42fc0a344d984e407543",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "e889c4ba93109a490cc410f8ca545ff0f77420a363459e47f7f786aa7c6d24b0",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "85f50437c37e8c142fe7c392a57829b5bd8454221ac4bd2cbdd4e279c544c84c",
+      "contains_sor_ai": false
+    }
+  },
+  "prefs_boot": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1"
+  },
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=1 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=1",
+  "react_seen": true,
+  "decide_seen": true,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "00b68a4de914faed92e99fa247be4c07d41fab9d6ff4caab75897221ab0cfa3d",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "38790333a3ebc012f3b0b1f393d07184ed6901b4f11915cbf492e77e0d8e6877",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "60375caa102ecefdc80b875f84f4c9aa6760e17aded031f7cc4f7f6bb62a3169",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "a40f9cd76bc31cc2aefea7a233b75ef3fe0469fe620f42fc0a344d984e407543",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "e889c4ba93109a490cc410f8ca545ff0f77420a363459e47f7f786aa7c6d24b0",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "85f50437c37e8c142fe7c392a57829b5bd8454221ac4bd2cbdd4e279c544c84c",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_unchanged": true,
+  "traceReact": [
+    "[OfflineCuriosite] react t=28.423 mode=on agent=Guard#-174392 pos=(47.67,30.95) noise=(47.36,21.76) dist=9.20 los=0 curious=1 stop=(47.56,27.76) path=1 losrange=13.44 type= vol=3"
+  ],
+  "traceDecide": [
+    "[OfflineCuriosite] decide t=31.243 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 los=0 close=0 action=standdown"
+  ],
+  "traceSamples": [
+    {
+      "raw": "[OfflineCuriosite] sample t=28.423 agent=Guard#-174392 pos=(47.67,30.95) noise=(47.36,21.76) dist=9.20 goal=Curious phase=1 pathing=1 mode=on",
+      "t": 28.423,
+      "agent": "Guard",
+      "pos": [
+        47.67,
+        30.95
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 9.2,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 1,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=28.731 agent=Guard#-174392 pos=(47.66,30.10) noise=(47.36,21.76) dist=8.34 goal=Curious phase=1 pathing=1 mode=on",
+      "t": 28.731,
+      "agent": "Guard",
+      "pos": [
+        47.66,
+        30.1
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 8.34,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 1,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=29.038 agent=Guard#-174392 pos=(47.66,28.89) noise=(47.36,21.76) dist=7.14 goal=Curious phase=1 pathing=1 mode=on",
+      "t": 29.038,
+      "agent": "Guard",
+      "pos": [
+        47.66,
+        28.89
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 7.14,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 1,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=29.354 agent=Guard#-174392 pos=(47.60,27.78) noise=(47.36,21.76) dist=6.03 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 29.354,
+      "agent": "Guard",
+      "pos": [
+        47.6,
+        27.78
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 6.03,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=29.670 agent=Guard#-174392 pos=(47.58,27.64) noise=(47.36,21.76) dist=5.88 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 29.67,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.64
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.88,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=29.987 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 29.987,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=30.302 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 30.302,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=30.614 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 30.614,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=30.927 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 30.927,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=31.243 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Pause phase=2 pathing=0 mode=on",
+      "t": 31.243,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Pause",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=31.554 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Pause phase=2 pathing=0 mode=on",
+      "t": 31.554,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Pause",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=31.864 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Pause phase=2 pathing=0 mode=on",
+      "t": 31.864,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Pause",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=32.178 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=Pause phase=2 pathing=0 mode=on",
+      "t": 32.178,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "Pause",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    },
+    {
+      "raw": "[OfflineCuriosite] sample t=32.494 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=none phase=2 pathing=0 mode=on",
+      "t": 32.494,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "none",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    }
+  ],
+  "guard_summary": {
+    "react": [
+      {
+        "raw": "[OfflineCuriosite] react t=28.423 mode=on agent=Guard#-174392 pos=(47.67,30.95) noise=(47.36,21.76) dist=9.20 los=0 curious=1 stop=(47.56,27.76) path=1 losrange=13.44 type= vol=3",
+        "t": 28.423,
+        "mode": "on",
+        "agent": "Guard",
+        "pos": [
+          47.67,
+          30.95
+        ],
+        "noise": [
+          47.36,
+          21.76
+        ],
+        "dist": 9.2,
+        "los": 0,
+        "curious": 1,
+        "stop": [
+          47.56,
+          27.76
+        ],
+        "path": 1,
+        "losrange": 13.44,
+        "type": "",
+        "vol": 3.0
+      }
+    ],
+    "decide": [
+      {
+        "raw": "[OfflineCuriosite] decide t=31.243 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 los=0 close=0 action=standdown",
+        "t": 31.243,
+        "agent": "Guard",
+        "pos": [
+          47.58,
+          27.63
+        ],
+        "noise": [
+          47.36,
+          21.76
+        ],
+        "dist": 5.87,
+        "los": 0,
+        "close": 0,
+        "action": "standdown"
+      }
+    ],
+    "sampleCount": 14,
+    "minDist": 5.87,
+    "maxDist": 9.2,
+    "firstStop": {
+      "raw": "[OfflineCuriosite] sample t=29.354 agent=Guard#-174392 pos=(47.60,27.78) noise=(47.36,21.76) dist=6.03 goal=Curious phase=1 pathing=0 mode=on",
+      "t": 29.354,
+      "agent": "Guard",
+      "pos": [
+        47.6,
+        27.78
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 6.03,
+      "goal": "Curious",
+      "phase": 1,
+      "pathing": 0,
+      "mode": "on"
+    },
+    "lastSample": {
+      "raw": "[OfflineCuriosite] sample t=32.494 agent=Guard#-174392 pos=(47.58,27.63) noise=(47.36,21.76) dist=5.87 goal=none phase=2 pathing=0 mode=on",
+      "t": 32.494,
+      "agent": "Guard",
+      "pos": [
+        47.58,
+        27.63
+      ],
+      "noise": [
+        47.36,
+        21.76
+      ],
+      "dist": 5.87,
+      "goal": "none",
+      "phase": 2,
+      "pathing": 0,
+      "mode": "on"
+    }
+  },
+  "checks": {
+    "boot_curiosite_1": true,
+    "guard_react_seen": true,
+    "trace_mode_on": true,
+    "react_curious1": true,
+    "react_stop_set": true,
+    "decide_standdown": true,
+    "stopped_near_6f": true,
+    "never_below_5f": true,
+    "react_ends_after_decide": true,
+    "ssvsave_unchanged": true,
+    "ssvsave_no_sor_ai": true,
+    "player_alive": true,
+    "zero_exceptions": true
+  },
+  "exception_count": 0,
+  "exception_lines": [],
+  "prefs": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1"
+  },
+  "loadAtEnd": [
+    7.08447265625,
+    4.369140625,
+    4.1865234375
+  ]
+}

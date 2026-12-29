@@ -1,0 +1,227 @@
+{
+  "session": "1-toggles",
+  "shots": {
+    "01-main-menu": {
+      "file": "01-main-menu.png",
+      "bytes": 58134,
+      "sha256": "60f1afff4bcd5386f446b605e76576e819045264c7972fe9c428f62d3c3dbaf5"
+    },
+    "02-level7": {
+      "file": "02-level7.png",
+      "bytes": 199349,
+      "sha256": "c02c622f79be0c43c05bd60cc4ac5f073e28c05348651bfcb02d1d34c2320b58"
+    },
+    "03-f1-affichage": {
+      "file": "03-f1-affichage.png",
+      "bytes": 238073,
+      "sha256": "c76ca72aca7aac83f1a22576b49cccfd8cad9e836ec191dc3e08b8a56fcb5907"
+    },
+    "04-ia-defaults": {
+      "file": "04-ia-defaults.png",
+      "bytes": 411320,
+      "sha256": "c3fce12f459aff78ef73f39aa553bb3afc903941b58da165b156f1e6ff94a348"
+    },
+    "05-ia-classic-off": {
+      "file": "05-ia-classic-off.png",
+      "bytes": 237247,
+      "sha256": "a57f65b4864ba86ae11294db568f00745a13e1b5b370cd21921752d3fc48c877"
+    },
+    "06-ia-all-on": {
+      "file": "06-ia-all-on.png",
+      "bytes": 281994,
+      "sha256": "c70225779beb4ebf06217d316c37234812a91c86f64801301e081fc2a881c7cc"
+    },
+    "07-ambiance-all-on": {
+      "file": "07-ambiance-all-on.png",
+      "bytes": 413229,
+      "sha256": "c7c498a1b0ade9fb834ee8a74b61c522a736a339036fc7114fe52afe6443a736"
+    },
+    "08-ambiance-chatter-off": {
+      "file": "08-ambiance-chatter-off.png",
+      "bytes": 415019,
+      "sha256": "87be2686e5806ca55c437ea8342531e29d4df0775631086cfaaaf870f303d6f8"
+    },
+    "09-ambiance-reloaded": {
+      "file": "09-ambiance-reloaded.png",
+      "bytes": 360177,
+      "sha256": "0006efc03b28db001be25c2d28bd904f02bf5b997a55f9a08d88a67dee30dc9b"
+    }
+  },
+  "ssvsave_before_f1": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "33c6c174a66d28cd6290bd1091f5c9cf875af9ee6f7faea41ced7fe5dd470d67",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "abe6dbf33835525251a83db62b2b44f004b8525265c00575ceeaa7828f2b24c4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "03ad88a753ce2851cf223c6f9ceef8bfe1bf2b66586edcf763069eed18a09da5",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "898680937a3399dbbc268509e036ed9d5af8b32d03b6d1855ce19e9c02f30035",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "4bbd72b8562bf4930a6da10d0087464a54c384d46ce28539ca326967c2c68408",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "6b4c2667c62a2152958b1598e68de40edfc557522ad78a237d53f4ca06e6161b",
+      "contains_sor_ai": false
+    }
+  },
+  "prefs_after_ai_all_on": {
+    "sor.ai.ambiance": "1",
+    "sor.ai.ambient": "1",
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1",
+    "sor.ai.errands": "1",
+    "sor.ai.gangAlert": "1",
+    "sor.ai.greetings": "1",
+    "sor.ai.laisserpasser": "1",
+    "sor.ai.salutations": "1",
+    "sor.ai.temoignage": "1",
+    "sor.ai.yield": "1"
+  },
+  "prefs_after_chatter_off": {
+    "sor.ai.ambiance": "1",
+    "sor.ai.ambient": "1",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1",
+    "sor.ai.errands": "1",
+    "sor.ai.gangAlert": "1",
+    "sor.ai.greetings": "1",
+    "sor.ai.laisserpasser": "1",
+    "sor.ai.salutations": "1",
+    "sor.ai.temoignage": "1",
+    "sor.ai.yield": "1"
+  },
+  "prefs_after_reload": {
+    "sor.ai.ambiance": "1",
+    "sor.ai.ambient": "1",
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1",
+    "sor.ai.errands": "1",
+    "sor.ai.gangAlert": "1",
+    "sor.ai.greetings": "1",
+    "sor.ai.laisserpasser": "1",
+    "sor.ai.salutations": "1",
+    "sor.ai.temoignage": "1",
+    "sor.ai.yield": "1"
+  },
+  "ssvsave_after_f1": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "33c6c174a66d28cd6290bd1091f5c9cf875af9ee6f7faea41ced7fe5dd470d67",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "abe6dbf33835525251a83db62b2b44f004b8525265c00575ceeaa7828f2b24c4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "03ad88a753ce2851cf223c6f9ceef8bfe1bf2b66586edcf763069eed18a09da5",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "898680937a3399dbbc268509e036ed9d5af8b32d03b6d1855ce19e9c02f30035",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "4bbd72b8562bf4930a6da10d0087464a54c384d46ce28539ca326967c2c68408",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "6b4c2667c62a2152958b1598e68de40edfc557522ad78a237d53f4ca06e6161b",
+      "contains_sor_ai": false
+    }
+  },
+  "boot_prefs_line": "[OfflineAI] prefs classic=1 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "checks": {
+    "boot_defaults_classic_1": true,
+    "classic_off_logged": true,
+    "all_feature_on_logged": true,
+    "mirrors_written": true,
+    "chatter_off_logged": true,
+    "chatter_on_again_logged": true,
+    "texts_loaded_40_16": true,
+    "texts_reloaded_logged": true,
+    "fade11": true
+  },
+  "ssvsave_unchanged": true,
+  "ssvsave_contains_sor_ai": false,
+  "exception_lines": [],
+  "exception_count": 0,
+  "log": "/tmp/step5/regression/s1/ui/s1.game.log",
+  "log_bytes": 22494,
+  "log_sha256": "7cb822bffbf340d899e76b6c2fc3a6f22d43455abb6426a548e621130204a8f4",
+  "gamescope_log": "/tmp/step5/regression/s1/ui/s1.gamescope.log",
+  "prefs": {
+    "sor.ai.ambiance": "1",
+    "sor.ai.ambient": "1",
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1",
+    "sor.ai.errands": "1",
+    "sor.ai.gangAlert": "1",
+    "sor.ai.greetings": "1",
+    "sor.ai.laisserpasser": "1",
+    "sor.ai.salutations": "1",
+    "sor.ai.temoignage": "1",
+    "sor.ai.yield": "1"
+  },
+  "prefs_sha256": "ae82a68d7198db697be7c2257fce6abdc4ff31f8ef341a44a1d496f4866c0538",
+  "ssvsave": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "33c6c174a66d28cd6290bd1091f5c9cf875af9ee6f7faea41ced7fe5dd470d67",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "abe6dbf33835525251a83db62b2b44f004b8525265c00575ceeaa7828f2b24c4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "03ad88a753ce2851cf223c6f9ceef8bfe1bf2b66586edcf763069eed18a09da5",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "898680937a3399dbbc268509e036ed9d5af8b32d03b6d1855ce19e9c02f30035",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "4bbd72b8562bf4930a6da10d0087464a54c384d46ce28539ca326967c2c68408",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "6b4c2667c62a2152958b1598e68de40edfc557522ad78a237d53f4ca06e6161b",
+      "contains_sor_ai": false
+    }
+  }
+}

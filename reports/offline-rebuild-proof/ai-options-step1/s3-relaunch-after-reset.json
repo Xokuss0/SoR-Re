@@ -1,0 +1,74 @@
+{
+  "session": "3-relaunch-after-reset",
+  "boot_prefs_line": "[OfflineAI] prefs classic=1 curiosity=0 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0",
+  "prefs_at_boot": {
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "1",
+    "sor.ai.curiosity": "0",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.yield": "0"
+  },
+  "shots": {
+    "12-persist-relaunch-classic": {
+      "file": "12-persist-relaunch-classic.png",
+      "bytes": 410846,
+      "sha256": "0f3a323ed0ed61936a3e9060199a5d3e0f30bb64238f44a23ea9816a5e2ff5ca"
+    }
+  },
+  "checks": {
+    "boot_has_classic_1_all_off": true,
+    "fade11": true
+  },
+  "exception_lines": [],
+  "exception_count": 0,
+  "log": "/tmp/sor-step1-proof/ui/s3.game.log",
+  "log_bytes": 18328,
+  "log_sha256": "6918e7cf29bfbb589a0bb7b0f7be73c35cea4fbefb9b7c1be4ac800cce7562a5",
+  "gamescope_log": "/tmp/sor-step1-proof/ui/s3.gamescope.log",
+  "prefs": {
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "1",
+    "sor.ai.curiosity": "0",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.yield": "0"
+  },
+  "prefs_sha256": "de38bb9092f6cb7a78521d78fee30dc3336ec0f5c79409107bd65789492dcfd0",
+  "ssvsave": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "246450aa2d593a391e5f04f3641c0abb62e4ee4ebe75bca0945b642c5ebc554e",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "7fec17af5d667e6ee5fdebef95d0e4ad60af5f2339c29425b8e38c118037255d",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "d70f6a0b08a80d17a3d7e9db2f73be8e5d741daf3eda3b72e93401da2e9db386",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e667bf1ead980b465ded42fc0bbddc22e02124b1322cbf3ab2f78560683237d3",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "7dfcd3c6b0820f6c3f95d0dd245337512ad9cc44adf57bd84717bfa3bf14fb91",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "76b9b429e5872349e8cd1d6326ef833a708bf4760ea8cf44046a5f286d3df127",
+      "contains_sor_ai": false
+    }
+  }
+}

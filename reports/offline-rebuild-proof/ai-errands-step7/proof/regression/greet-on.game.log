@@ -1,0 +1,566 @@
+Mono path[0] = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Managed'
+Mono config path = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/etc'
+Preloaded 'libEOSSDK-Linux-Shipping.so'
+Preloaded 'libRakNet.so'
+Preloaded 'libsteam_api.so'
+Unable to preload the following plugins:
+	libEOSSDK-LinuxArm64-Shipping.so
+Input System module state changed to: Initialized.
+Display 0 'gamescope': 1280x800 (primary device).
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Desktop is 1280 x 800 @ 60 Hz
+Initialize engine version: 2022.3.60f1 (5f63fdee6d95)
+[Subsystems] Discovering subsystems at path /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Renderer: NVIDIA GeForce GTX 1650/PCIe/SSE2
+Vendor:   NVIDIA Corporation
+Version:  4.5.0 NVIDIA 620.85.02
+GLES:     0
+ GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragmen
+t_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoki
+ng_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_EXT_shader_realtime_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL
+_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_fee
+dback_overflow_query GL_ARB_transpose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 G
+L_EXT_gpu_program_parameters GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture
+_integer GL_EXT_texture_lod GL_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_x11_sync_object GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_b
+lend_equation_advanced GL_NV_blend_equation_advanced_coherent GL_NVX_blend_equation_advanced_multi_draw_buffers GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_clip_space_w_scaling GL_NV_command_list GL_NV_compute_program5 GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_conservative_raster_pre_snap GL_NV_conservative_raster_pre_snap_triangles GL_NV_conservative_raster_underestimation GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_barycentric GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geomet
+ry_shader4 GL_NV_geometry_shader_passthrough GL_NV_gpu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_mesh_shader GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_pixel_data_range GL_NV_point_sprite GL_NV_primitive_restart GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_representative_fragment_test GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_scissor_exclusive GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_float64 GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_NV_shader_storage_buffer_obje
+ct GL_NV_shader_subgroup_partitioned GL_NV_shader_texture_footprint GL_NV_shading_rate_image GL_NV_stereo_view_rendering GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vdpau_interop GL_NV_vdpau_interop2 GL_NV_vertex_array_range GL_NV_vertex_array_range2 GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_shader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR
+_blend_equation_advanced_coherent GL_OVR_multiview GL_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle 532379192
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+Forced to initialize FMOD to to the device driver's system output rate 48000, this may impact performance and/or give inconsistent experiences compared to selected sample rate 48000
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+FMOD failed to initialize any audio devices, running on emulated software output with no sound. Please check your audio drivers and/or hardware for malfunction.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.064 seconds
+- Finished resetting the current domain, in  0.001 seconds
+OnLevelWasLoaded was found on LeanTween
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Default vsync count 1
+requesting resize 1280 x 800
+resizing window to 1280 x 800
+Desktop is 1280 x 800 @ 60 Hz
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Brain.Goals
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Goal.SubGoals
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+UnloadTime: 0.613210 ms
+[OfflineSave] New save root: /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild
+[OfflineSave] Steam save folder (read-only, never written): /tmp/errands17/proof/regression/home-greet-on/.config/unity3d/Streets of Rogue/Streets of Rogue
+[OfflineSave] Local player identity: f121e48f-58cc-453d-8fab-1e9d23239e92 (no SteamID)
+[OfflineSave] Autosave game/SavedGame.ssvsave (522359 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/regression/home-greet-on/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/SavedGame.dat -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/regression/home-greet-on/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (282175 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/regression/home-greet-on/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/regression/home-greet-on/.config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Legacy migration complete: 4 file(s) copied to new format (Steam save folder untouched)
+[OfflineSave] Migration accepted via environment: 4 file(s) copied
+[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=1 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=1 ambiance=0
+[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt)
+[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0
+[P2P] LAN discovery ready on UDP broadcast port 27016
+ThreadLog initialized.
+------- LOADED SCENE -------
+v99i
+Instantiate GameResources
+Instantiate ChunkLoadBasic
+Instantiate ChunkLoad
+Instantiate AudioHandler
+[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.
+Linux: Steam not initialized and GOG Galaxy SDK is unavailable; offline mode
+LOADTECHSETTINGS2: True
+LOADSETTINGS2: True
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+Window Gain Focus
+Checking folder for DLC: /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/Character Pack/: True
+Loaded Character Pack DLC (Folder)
+GC Network Manager Setup
+screen-fullscreen 0
+ResNum: 0
+640 - 480
+WaitForRealStart
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+Rewired: [WARNING] The Action "ChatJ" does not exist. You can create Actions in the editor.
+WaitForRealStart 2
+WaitForRealStart 3 False
+CURLEVEL_20: 6
+CURLEVEL_10: 7
+25%
+CURLEVEL_2: 7
+STARTING GAME
+CreateMultPlayerAgent Agent(Clone) (UnityEngine.GameObject) - 1
+37%
+GC RealAwake
+AwakenObjects
+WorldSpaceGUI Awake: Playerr (Agent) - 
+HideInventory Sound Debug: False - False - False - False - False - False
+LoadStuff2
+Letter Seed: xhbwcmkz
+Num Seed: -1710104706
+HEEERE4
+RANDOM SEED: xhbwcmkz - -1710104706
+LEVEL NUM: 7 - 7 (Endless)
+RANDOM NUMBER: 193 - False
+Set Level Theme: 2
+CREATING INITIAL MAP WITH SEED NUM: -1710104706 - UsedChunks Count: 85
+LEVEL SIZE: 24
+Random Number After CreateInitialMap: 974
+Player Info: Playerr (Agent) - Playerr - 0 - True -  - 1044
+RetrieveStats3: Playerr (Agent) - 1 - 
+Set BigQuest from SessionData: 1 - Playerr (Agent) - Hacker
+RetrieveStatusEffects3: Playerr (Agent) - 1 - 
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+RetrieveInventory3: Playerr (Agent) - 1 - 
+Money Test: Playerr (Agent) - 362
+Money Test 2: Playerr (Agent) - 0
+RetrieveStatusEffects4: 1 -  - Playerr (Agent)
+RetrievedAllData: Playerr (Agent) - 
+Set Level Theme: 2
+RANDOM NUMBER 1.4: 193
+RANDOM NUMBER 1.5: 846
+Spawners Length: 389
+RANDOM NUMBER 1.6: 954
+RANDOM NUMBER 2: 193
+RANDOM NUMBER 2.5: 193 - 154 - 0
+RANDOM NUMBER 3.5: 193
+RANDOM NUMBER 4: 193
+RANDOM NUMBER 4.5: 193
+RANDOM NUMBER 5: 509
+RANDOM NUMBER 6: 961
+RANDOM NUMBER 7: 565
+50% - RANDOM NUMBER 8: 73
+Hang Test 1 - True
+62% - SETUPMORE2
+Set Door Prison: Door (1097) (Door) - 22
+Set Agent Prisoner: Scientist (1152) (Agent) - 22
+75% - SETUPMORE3
+1 True - True - True
+SETUPMORE3 2 True - True - True
+87% - SETUPMORE3_2
+Loading Lakes
+Loading Slime Barrels
+Loading Vending Machines
+Loading Trash Cans
+Loading Vendor Carts
+Loading Flaming Barrels
+Loading Barbecues
+Loading Trees
+Loading Boulders
+Loading Bushes
+[OfflineAmbiance] mute t=7.010 agent=Cannibal#-299830 reason=state goal=None inCombat=0 state=hidden
+Loading Mines
+Loading Bear Traps
+[OfflineAmbiance] mute t=7.039 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=7.039 agent=Cannibal#-303502 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=7.039 agent=Cannibal#-304946 reason=state goal=None inCombat=0 state=hidden
+Loading Lamps
+Loading Ambient Objects
+Loading Slum Dwellers
+Loading Roving Gangs
+Loading Object Agents
+Loading Recycled Agents: 10
+100% - SETUPMORE4
+SETUPMORE4_1 True
+SETUPMORE4_1.5
+CREATE: Destroy - QuestTarget - SlimeBarrel (1158) (SlimeBarrel)
+Set up quest
+CREATE: Kill - QuestTarget - Gorilla (1143) (Agent)
+Set up quest
+Couldn't set up all quests
+SETUPMORE4_2
+FillChestAfterQuestAssigned: ChestBasic (1094) (ChestBasic) - FirstAidKit
+FillChestAfterQuestAssigned2: ChestBasic (1094) (ChestBasic) - Money
+SETUPMORE4_3
+SETUPMORE4_4
+SETUPMORE4_5
+SETUPMORE4_6
+SETUPMORE4_7
+SETUPMORE4_8
+SETUPMORE4_9
+SETUPMORE4_10
+SETUPMORE4_10.5
+SETUPMORE4_11
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 266084.
+Total: 223.410879 ms (FindLiveObjects: 17.483035 ms CreateObjectMapping: 5.560171 ms MarkObjects: 199.996263 ms  DeleteObjects: 0.370880 ms)
+
+SETUPMORE4_13 False
+SETUPMORE5
+FADE
+SetBigQuestStatus Playerr (Agent) - True - QuestFailed - 7 - 0
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/regression/home-greet-on/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+Rewired: [WARNING] The Action "ChatAK" does not exist. You can create Actions in the editor.
+FADE2
+FADE5
+FADE6
+FADE7
+FADE9
+FADE10
+FADE11
+Money Test 3: Playerr (Agent) - 362
+[OfflineAmbiance] mute t=12.776 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=14.781 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+HideInventory Sound Debug: False - False - False - False - False - False
+[OfflineAmbiance] mute t=16.789 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=18.797 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] say t=19.827 agent=DrugDealer#-151114 kind=salutation cat=salutation_neutre rel=Neutral d=2.07 text=Bonne journee.
+[OfflineLaisserPasser] near t=20.043 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.143 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.18 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.260 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.377 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.493 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.593 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.693 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=20.793 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+[OfflineAmbiance] mute t=20.806 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=20.893 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.45 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00
+ItemHitbox DestroyMe True - False
+[OfflineAmbiance] mute t=22.818 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+ItemHitbox DestroyMe True - False
+[OfflineAmbiance] mute t=24.825 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=26.836 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+ItemHitbox DestroyMe True - False
+[OfflineAmbiance] mute t=28.843 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+ItemHitbox DestroyMe True - False
+[OfflineAmbiance] mute t=30.849 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineAmbiance] mute t=32.859 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+ItemHitbox DestroyMe True - False
+HideInventory Sound Debug: True - False - False - False - False - False
+[OfflineAmbiance] mute t=34.867 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineCuriosite] react t=35.758 mode=off agent=DrugDealer#-151114 pos=(46.72,26.88) noise=(48.84,25.88) dist=2.34 los=0 type= vol=1
+[OfflineCuriosite] sample t=35.758 agent=DrugDealer#-151114 pos=(46.72,26.88) noise=(48.84,25.88) dist=2.34 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] react t=35.795 mode=off agent=Thief#-167266 pos=(42.24,23.68) noise=(48.84,25.88) dist=6.95 los=0 type= vol=1
+[OfflineCuriosite] sample t=35.795 agent=Thief#-167266 pos=(42.24,23.68) noise=(48.84,25.88) dist=6.95 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] sample t=36.079 agent=DrugDealer#-151114 pos=(46.70,27.99) noise=(48.84,25.88) dist=3.01 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] sample t=36.117 agent=Thief#-167266 pos=(43.36,23.66) noise=(48.84,25.88) dist=5.90 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] sample t=36.409 agent=DrugDealer#-151114 pos=(46.70,29.64) noise=(48.84,25.88) dist=4.32 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] react t=36.518 mode=off agent=DrugDealer#-151114 pos=(46.65,30.12) noise=(48.84,25.88) dist=4.78 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=36.518 agent=DrugDealer#-151114 pos=(46.65,30.12) noise=(48.84,25.88) dist=4.78 goal=Curious phase=0 pathing=1 mode=off
+ItemHitbox DestroyMe True - False
+[OfflineCuriosite] sample t=36.843 agent=DrugDealer#-151114 pos=(45.41,30.79) noise=(48.84,25.88) dist=5.99 goal=Curious phase=0 pathing=1 mode=off
+[OfflineAmbiance] mute t=36.880 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineCuriosite] react t=36.948 mode=off agent=DrugDealer#-151114 pos=(44.97,30.71) noise=(48.84,25.88) dist=6.19 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=36.948 agent=DrugDealer#-151114 pos=(44.97,30.71) noise=(48.84,25.88) dist=6.19 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=37.053 agent=Thief#-167266 pos=47.41,25.23 d=1.57 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=Follow fdp=1 vel=4.36,2.36
+[OfflineLaisserPasser] near t=37.153 agent=Thief#-167266 pos=47.82,25.44 d=1.10 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=2.78,1.43
+[OfflineLaisserPasser] near t=37.170 agent=Thief#-167266 pos=47.86,25.46 d=1.06 dot=1.00 dest=48.74,25.93 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=2.38,1.23
+[OfflineLaisserPasser] near t=37.270 agent=Thief#-167266 pos=47.98,25.52 d=0.93 dot=1.00 dest=48.86,25.99 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.95,0.49
+[OfflineCuriosite] sample t=37.273 agent=DrugDealer#-151114 pos=(43.77,29.71) noise=(48.84,25.88) dist=6.36 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=37.370 agent=Thief#-167266 pos=48.03,25.54 d=0.87 dot=0.99 dest=48.91,26.02 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.38,0.19
+[OfflineCuriosite] react t=37.381 mode=off agent=DrugDealer#-151114 pos=(43.40,29.38) noise=(48.84,25.88) dist=6.46 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=37.381 agent=DrugDealer#-151114 pos=(43.40,29.38) noise=(48.84,25.88) dist=6.46 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=37.453 agent=Thief#-167266 pos=48.05,25.55 d=0.85 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.17,0.09
+[OfflineLaisserPasser] near t=37.553 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.07,0.04
+[OfflineLaisserPasser] near t=37.653 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.03,0.01
+[OfflineCuriosite] sample t=37.700 agent=DrugDealer#-151114 pos=(42.09,28.61) noise=(48.84,25.88) dist=7.28 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=37.753 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.01
+[OfflineLaisserPasser] near t=37.853 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=37.953 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=38.020 agent=DrugDealer#-151114 pos=(41.09,27.59) noise=(48.84,25.88) dist=7.93 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=38.053 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.153 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.253 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=38.342 agent=DrugDealer#-151114 pos=(40.19,26.50) noise=(48.84,25.88) dist=8.67 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=38.353 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.453 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.553 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.653 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=38.661 agent=DrugDealer#-151114 pos=(40.94,25.84) noise=(48.84,25.88) dist=7.90 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=38.753 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=38.853 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineAmbiance] mute t=38.893 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=38.953 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=38.982 agent=DrugDealer#-151114 pos=(42.45,25.87) noise=(48.84,25.88) dist=6.39 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.053 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=39.086 mode=off agent=DrugDealer#-151114 pos=(42.94,25.85) noise=(48.84,25.88) dist=5.90 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.086 agent=DrugDealer#-151114 pos=(42.94,25.85) noise=(48.84,25.88) dist=5.90 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] react t=39.086 mode=off agent=Guard#-174392 pos=(47.34,32.79) noise=(48.84,25.88) dist=7.07 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.086 agent=Guard#-174392 pos=(47.34,32.79) noise=(48.84,25.88) dist=7.07 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.153 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=39.253 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=39.353 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=39.410 agent=DrugDealer#-151114 pos=(44.28,25.24) noise=(48.84,25.88) dist=4.60 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] sample t=39.410 agent=Guard#-174392 pos=(46.53,32.15) noise=(48.84,25.88) dist=6.69 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.453 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineAmbiance] say t=39.460 agent=Thief#-167266 kind=salutation cat=salutation_hostile rel=Annoyed d=0.84 text=Je te surveille.
+[OfflineCuriosite] react t=39.514 mode=off agent=DrugDealer#-151114 pos=(44.56,24.85) noise=(48.84,25.88) dist=4.40 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.514 agent=DrugDealer#-151114 pos=(44.56,24.85) noise=(48.84,25.88) dist=4.40 goal=Curious phase=0 pathing=1 mode=off
+[OfflineCuriosite] react t=39.514 mode=off agent=Guard#-174392 pos=(46.25,31.90) noise=(48.84,25.88) dist=6.55 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.514 agent=Guard#-174392 pos=(46.25,31.90) noise=(48.84,25.88) dist=6.55 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.553 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+ItemHitbox DestroyMe True - False
+[OfflineLaisserPasser] near t=39.653 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=39.727 mode=off agent=Guard#-174392 pos=(45.67,31.27) noise=(48.84,25.88) dist=6.26 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.727 agent=Guard#-174392 pos=(45.67,31.27) noise=(48.84,25.88) dist=6.26 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.753 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=39.853 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=39.944 mode=off agent=Guard#-174392 pos=(45.03,30.70) noise=(48.84,25.88) dist=6.14 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=39.944 agent=Guard#-174392 pos=(45.03,30.70) noise=(48.84,25.88) dist=6.14 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=39.953 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=40.053 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=40.153 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=40.154 mode=off agent=Guard#-174392 pos=(44.30,30.26) noise=(48.84,25.88) dist=6.31 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=40.154 agent=Guard#-174392 pos=(44.30,30.26) noise=(48.84,25.88) dist=6.31 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=40.187 agent=DrugDealer#-151114 pos=47.45,25.22 d=1.53 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=Follow fdp=1 vel=4.34,2.39
+[OfflineLaisserPasser] near t=40.253 agent=Thief#-167266 pos=48.06,25.56 d=0.84 dot=0.99 dest=48.94,26.03 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.26,0.15
+[OfflineLaisserPasser] near t=40.287 agent=DrugDealer#-151114 pos=47.93,25.49 d=0.98 dot=0.99 dest=48.80,25.99 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=3.62,2.05
+[OfflineLaisserPasser] near t=40.303 agent=Thief#-167266 pos=48.07,25.57 d=0.82 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.17,0.09
+[OfflineCuriosite] react t=40.367 mode=off agent=Guard#-174392 pos=(43.75,29.70) noise=(48.84,25.88) dist=6.37 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=40.367 agent=Guard#-174392 pos=(43.75,29.70) noise=(48.84,25.88) dist=6.37 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=40.387 agent=DrugDealer#-151114 pos=48.11,25.59 d=0.77 dot=0.99 dest=48.98,26.09 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.43,0.81
+[OfflineLaisserPasser] near t=40.403 agent=Thief#-167266 pos=48.08,25.57 d=0.81 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.07,0.04
+[OfflineLaisserPasser] near t=40.470 agent=Thief#-167266 pos=48.08,25.57 d=0.81 dot=0.99 dest=48.97,26.05 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.22,-0.14
+[OfflineLaisserPasser] near t=40.487 agent=DrugDealer#-151114 pos=48.19,25.63 d=0.69 dot=0.99 dest=49.05,26.13 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.03,0.60
+[OfflineLaisserPasser] near t=40.503 agent=Thief#-167266 pos=48.08,25.57 d=0.82 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.16,-0.10
+[OfflineCuriosite] react t=40.577 mode=off agent=Guard#-174392 pos=(43.05,29.21) noise=(48.84,25.88) dist=6.68 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=40.577 agent=Guard#-174392 pos=(43.05,29.21) noise=(48.84,25.88) dist=6.68 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=40.587 agent=DrugDealer#-151114 pos=48.28,25.69 d=0.59 dot=0.98 dest=49.14,26.19 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.95,0.57
+[OfflineLaisserPasser] near t=40.603 agent=Thief#-167266 pos=48.07,25.56 d=0.83 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.06,-0.04
+[OfflineLaisserPasser] near t=40.687 agent=DrugDealer#-151114 pos=48.35,25.73 d=0.51 dot=0.97 dest=49.22,26.23 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.18,0.71
+[OfflineLaisserPasser] near t=40.687 agent=Thief#-167266 pos=48.06,25.56 d=0.83 dot=0.99 dest=48.95,26.03 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.29,-0.17
+[OfflineLaisserPasser] near t=40.753 agent=Thief#-167266 pos=48.05,25.55 d=0.85 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.16,-0.09
+[OfflineLaisserPasser] near t=40.787 agent=DrugDealer#-151114 pos=48.46,25.80 d=0.38 dot=0.95 dest=49.33,26.30 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.01,0.61
+[OfflineCuriosite] react t=40.792 mode=off agent=Guard#-174392 pos=(42.40,28.71) noise=(48.84,25.88) dist=7.03 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=40.792 agent=Guard#-174392 pos=(42.40,28.71) noise=(48.84,25.88) dist=7.03 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=40.853 agent=Thief#-167266 pos=48.04,25.55 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.06,-0.04
+[OfflineLaisserPasser] near t=40.887 agent=DrugDealer#-151114 pos=48.54,25.85 d=0.29 dot=0.91 dest=49.41,26.34 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.94,0.57
+[OfflineAmbiance] mute t=40.902 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=40.953 agent=Thief#-167266 pos=48.04,25.55 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.02,-0.01
+[OfflineLaisserPasser] near t=40.987 agent=DrugDealer#-151114 pos=48.59,25.88 d=0.24 dot=0.86 dest=49.46,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.37,0.22
+[OfflineLaisserPasser] near t=41.053 agent=Thief#-167266 pos=48.04,25.55 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,-0.01
+[OfflineLaisserPasser] near t=41.070 agent=DrugDealer#-151114 pos=48.61,25.87 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.17,0.00
+[OfflineCuriosite] sample t=41.110 agent=Guard#-174392 pos=(41.54,28.08) noise=(48.84,25.88) dist=7.62 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=41.153 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.170 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.07,0.00
+[OfflineLaisserPasser] near t=41.253 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.270 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.03,0.00
+[OfflineLaisserPasser] near t=41.353 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.370 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.00
+[OfflineCuriosite] sample t=41.428 agent=Guard#-174392 pos=(40.81,27.29) noise=(48.84,25.88) dist=8.15 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=41.453 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.470 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.553 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.570 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.653 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.670 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=41.749 agent=Guard#-174392 pos=(40.21,26.48) noise=(48.84,25.88) dist=8.65 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=41.753 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.770 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.853 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.870 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.953 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=41.970 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.053 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=42.064 agent=Guard#-174392 pos=(40.78,25.87) noise=(48.84,25.88) dist=8.05 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=42.070 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.153 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.170 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.253 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.270 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=42.276 mode=off agent=Guard#-174392 pos=(41.60,25.87) noise=(48.84,25.88) dist=7.23 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=42.276 agent=Guard#-174392 pos=(41.60,25.87) noise=(48.84,25.88) dist=7.23 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=42.353 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.370 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.453 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.470 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=42.485 mode=off agent=Guard#-174392 pos=(42.39,25.87) noise=(48.84,25.88) dist=6.44 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=42.485 agent=Guard#-174392 pos=(42.39,25.87) noise=(48.84,25.88) dist=6.44 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=42.553 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.570 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+ItemHitbox DestroyMe True - False
+[OfflineLaisserPasser] near t=42.653 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.670 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=42.696 mode=off agent=Guard#-174392 pos=(43.26,25.87) noise=(48.84,25.88) dist=5.58 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=42.696 agent=Guard#-174392 pos=(43.26,25.87) noise=(48.84,25.88) dist=5.58 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=42.753 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.770 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.853 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.870 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=42.909 mode=off agent=Guard#-174392 pos=(43.99,25.53) noise=(48.84,25.88) dist=4.86 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=42.909 agent=Guard#-174392 pos=(43.99,25.53) noise=(48.84,25.88) dist=4.86 goal=Curious phase=0 pathing=1 mode=off
+[OfflineAmbiance] mute t=42.911 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=42.953 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=42.970 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.053 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.070 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=43.124 mode=off agent=Guard#-174392 pos=(44.66,25.02) noise=(48.84,25.88) dist=4.26 los=0 type=Trespassing vol=1
+[OfflineCuriosite] sample t=43.124 agent=Guard#-174392 pos=(44.66,25.02) noise=(48.84,25.88) dist=4.26 goal=Curious phase=0 pathing=1 mode=off
+[OfflineLaisserPasser] near t=43.153 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.170 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.253 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.270 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.353 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.370 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.453 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.470 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.553 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.570 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.653 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.670 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.753 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.770 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineAmbiance] say t=43.843 agent=Guard#-174392 kind=salutation cat=salutation_hostile rel=Annoyed d=1.91 text=T'as rien a faire ici.
+[OfflineLaisserPasser] near t=43.853 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.870 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.937 agent=Guard#-174392 pos=47.40,25.21 d=1.58 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=Follow fdp=1 vel=3.51,1.87
+[OfflineLaisserPasser] near t=43.953 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=43.970 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=44.020 agent=Thief#-167266 pos=48.04,25.54 d=0.86 dot=1.00 dest=48.92,26.02 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.40,0.21
+[OfflineLaisserPasser] near t=44.037 agent=Guard#-174392 pos=47.73,25.38 d=1.21 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=2.00,1.02
+[OfflineLaisserPasser] near t=44.070 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=44.120 agent=Thief#-167266 pos=48.09,25.57 d=0.80 dot=0.99 dest=48.97,26.05 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.72,0.38
+[OfflineLaisserPasser] near t=44.137 agent=Guard#-174392 pos=47.84,25.43 d=1.09 dot=1.00 dest=48.73,25.88 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.80,0.41
+[OfflineLaisserPasser] near t=44.170 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=44.203 agent=DrugDealer#-151114 pos=48.62,25.87 d=0.21 dot=0.87 dest=49.49,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.26,0.15
+[OfflineLaisserPasser] near t=44.220 agent=Thief#-167266 pos=48.15,25.61 d=0.74 dot=0.99 dest=49.03,26.08 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.37,0.19
+[OfflineLaisserPasser] near t=44.237 agent=DrugDealer#-151114 pos=48.63,25.87 d=0.20 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.19,0.00
+[OfflineLaisserPasser] near t=44.237 agent=Guard#-174392 pos=47.87,25.45 d=1.05 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.05,0.01
+[OfflineLaisserPasser] near t=44.320 agent=Thief#-167266 pos=48.22,25.64 d=0.66 dot=0.99 dest=49.10,26.11 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.82,0.45
+[OfflineLaisserPasser] near t=44.337 agent=DrugDealer#-151114 pos=48.64,25.87 d=0.19 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.08,0.00
+[OfflineLaisserPasser] near t=44.337 agent=Guard#-174392 pos=47.88,25.45 d=1.05 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.02,0.01
+[OfflineLaisserPasser] near t=44.420 agent=DrugDealer#-151114 pos=48.64,25.87 d=0.19 dot=0.87 dest=49.51,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.30,0.14
+[OfflineLaisserPasser] near t=44.420 agent=Thief#-167266 pos=48.28,25.68 d=0.59 dot=0.99 dest=49.16,26.15 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.75,0.42
+[OfflineLaisserPasser] near t=44.420 agent=Guard#-174392 pos=47.88,25.45 d=1.05 dot=1.00 dest=48.77,25.90 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.25,-0.14
+[OfflineLaisserPasser] near t=44.470 agent=DrugDealer#-151114 pos=48.66,25.87 d=0.18 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.19,0.00
+[OfflineLaisserPasser] near t=44.520 agent=Thief#-167266 pos=48.37,25.73 d=0.49 dot=0.98 dest=49.25,26.20 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.93,0.52
+[OfflineLaisserPasser] near t=44.520 agent=Guard#-174392 pos=47.85,25.44 d=1.08 dot=1.00 dest=48.75,25.88 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.24,-0.14
+[OfflineLaisserPasser] near t=44.570 agent=DrugDealer#-151114 pos=48.67,25.87 d=0.17 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.07,0.00
+[OfflineLaisserPasser] near t=44.570 agent=Guard#-174392 pos=47.84,25.43 d=1.09 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.15,-0.09
+[OfflineLaisserPasser] near t=44.620 agent=Thief#-167266 pos=48.44,25.77 d=0.41 dot=0.97 dest=49.33,26.24 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.92,0.52
+[OfflineLaisserPasser] near t=44.637 agent=DrugDealer#-151114 pos=48.67,25.87 d=0.16 dot=0.87 dest=49.54,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.45,0.19
+[OfflineLaisserPasser] near t=44.670 agent=Thief#-167266 pos=48.46,25.78 d=0.39 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.10,0.12
+[OfflineLaisserPasser] near t=44.670 agent=Guard#-174392 pos=47.83,25.43 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.06,-0.03
+[OfflineLaisserPasser] near t=44.737 agent=DrugDealer#-151114 pos=48.75,25.87 d=0.09 dot=0.87 dest=49.62,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.91,0.06
+[OfflineLaisserPasser] near t=44.770 agent=Thief#-167266 pos=48.46,25.78 d=0.38 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.04,0.05
+[OfflineLaisserPasser] near t=44.770 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.02,-0.01
+[OfflineLaisserPasser] near t=44.837 agent=DrugDealer#-151114 pos=48.82,25.87 d=0.02 dot=0.91 dest=49.69,26.37 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.94,0.06
+[OfflineLaisserPasser] near t=44.853 agent=Thief#-167266 pos=48.46,25.79 d=0.38 dot=0.97 dest=49.35,26.26 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.27,-0.05
+[OfflineLaisserPasser] near t=44.870 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,-0.01
+[OfflineLaisserPasser] near t=44.903 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.01 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.03
+[OfflineAmbiance] mute t=44.918 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=44.937 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.01 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=0 null=0 goal=Follow fdp=1 vel=0.15,0.03
+[OfflineLaisserPasser] near t=44.953 agent=Thief#-167266 pos=48.43,25.78 d=0.42 dot=0.97 dest=49.31,26.25 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.27,-0.06
+[OfflineLaisserPasser] near t=44.970 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=44.987 agent=Thief#-167266 pos=48.42,25.78 d=0.42 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.20,-0.04
+[OfflineLaisserPasser] near t=45.037 agent=DrugDealer#-151114 pos=48.83,25.87 d=0.01 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=0 null=1 goal=Follow fdp=1 vel=0.35,0.03
+[OfflineLaisserPasser] near t=45.070 agent=Thief#-167266 pos=48.42,25.78 d=0.43 dot=0.97 dest=49.30,26.25 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.38,-0.09
+[OfflineLaisserPasser] near t=45.070 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.087 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.03
+[OfflineLaisserPasser] near t=45.103 agent=DrugDealer#-151114 pos=48.83,25.87 d=0.00 dot=-0.36 dest=47.83,25.89 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.44,0.10
+[OfflineLaisserPasser] near t=45.120 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.03
+[OfflineLaisserPasser] near t=45.153 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=0 null=0 goal=Follow fdp=1 vel=0.15,0.03
+[OfflineLaisserPasser] near t=45.170 agent=Thief#-167266 pos=48.38,25.77 d=0.47 dot=0.97 dest=49.26,26.24 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.31,-0.07
+[OfflineLaisserPasser] near t=45.170 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.220 agent=Thief#-167266 pos=48.37,25.77 d=0.48 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.19,-0.04
+[OfflineLaisserPasser] near t=45.253 agent=DrugDealer#-151114 pos=48.82,25.87 d=0.01 dot=-0.99 dest=47.82,25.90 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.34,0.03
+[OfflineLaisserPasser] near t=45.270 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.287 agent=Thief#-167266 pos=48.36,25.76 d=0.49 dot=0.97 dest=49.24,26.24 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.40,-0.09
+[OfflineLaisserPasser] near t=45.320 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.01 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.353 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.89 dest=47.84,25.90 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.44,0.10
+[OfflineLaisserPasser] near t=45.370 agent=Guard#-174392 pos=47.83,25.42 d=1.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.387 agent=Thief#-167266 pos=48.32,25.76 d=0.53 dot=0.97 dest=49.20,26.23 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.37,-0.09
+[OfflineLaisserPasser] near t=45.453 agent=DrugDealer#-151114 pos=48.82,25.87 d=0.01 dot=1.00 dest=48.84,25.88 moving=1 pathing=1 has=0 null=1 goal=Follow fdp=1 vel=0.23,0.03
+[OfflineLaisserPasser] near t=45.470 agent=Guard#-174392 pos=47.82,25.42 d=1.12 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.16,-0.11
+[OfflineLaisserPasser] near t=45.487 agent=Thief#-167266 pos=48.34,25.77 d=0.51 dot=0.96 dest=49.22,26.25 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.46,0.37
+[OfflineLaisserPasser] near t=45.520 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.03
+[OfflineLaisserPasser] near t=45.553 agent=Thief#-167266 pos=48.34,25.79 d=0.50 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.06,0.16
+ItemHitbox DestroyMe True - False
+[OfflineLaisserPasser] near t=45.570 agent=DrugDealer#-151114 pos=48.83,25.87 d=0.00 dot=-0.61 dest=47.83,25.90 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.44,0.08
+[OfflineLaisserPasser] near t=45.570 agent=Thief#-167266 pos=48.34,25.79 d=0.50 dot=0.95 dest=49.23,26.26 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.24,0.09
+[OfflineLaisserPasser] near t=45.570 agent=Guard#-174392 pos=47.81,25.41 d=1.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.06,-0.04
+[OfflineLaisserPasser] near t=45.603 agent=Thief#-167266 pos=48.33,25.79 d=0.51 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.18,0.06
+[OfflineLaisserPasser] near t=45.637 agent=Thief#-167266 pos=48.33,25.79 d=0.51 dot=0.95 dest=49.21,26.26 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.43,0.00
+[OfflineLaisserPasser] near t=45.670 agent=DrugDealer#-151114 pos=48.83,25.87 d=0.01 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=0 null=1 goal=Follow fdp=1 vel=0.46,0.03
+[OfflineLaisserPasser] near t=45.670 agent=Guard#-174392 pos=47.80,25.41 d=1.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.02,-0.02
+[OfflineLaisserPasser] near t=45.720 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.720 agent=Thief#-167266 pos=48.31,25.79 d=0.53 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.20,0.00
+[OfflineLaisserPasser] near t=45.770 agent=Guard#-174392 pos=47.80,25.41 d=1.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,-0.01
+[OfflineLaisserPasser] near t=45.820 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.820 agent=Thief#-167266 pos=48.30,25.79 d=0.54 dot=0.94 dest=49.18,26.26 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.28,0.27
+[OfflineLaisserPasser] near t=45.870 agent=Guard#-174392 pos=47.79,25.40 d=1.15 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.15,-0.12
+[OfflineLaisserPasser] near t=45.920 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=45.920 agent=Thief#-167266 pos=48.32,25.81 d=0.51 dot=0.93 dest=49.21,26.29 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.17,0.15
+[OfflineLaisserPasser] near t=45.937 agent=Thief#-167266 pos=48.32,25.81 d=0.51 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.14,0.13
+[OfflineLaisserPasser] near t=45.970 agent=Guard#-174392 pos=47.78,25.39 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.06,-0.05
+[OfflineLaisserPasser] near t=46.020 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.037 agent=Thief#-167266 pos=48.33,25.82 d=0.51 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.06,0.05
+[OfflineLaisserPasser] near t=46.070 agent=Guard#-174392 pos=47.78,25.39 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.02,-0.02
+[OfflineLaisserPasser] near t=46.120 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.137 agent=Thief#-167266 pos=48.34,25.83 d=0.50 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.02,0.02
+[OfflineLaisserPasser] near t=46.153 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.03 dest=47.84,25.90 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.45,0.04
+[OfflineLaisserPasser] near t=46.153 agent=Thief#-167266 pos=48.34,25.83 d=0.50 dot=0.92 dest=49.22,26.30 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.43,-0.03
+[OfflineLaisserPasser] near t=46.170 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.01
+[OfflineLaisserPasser] near t=46.170 agent=Guard#-174392 pos=47.78,25.39 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,-0.01
+[OfflineLaisserPasser] near t=46.253 agent=Thief#-167266 pos=48.28,25.82 d=0.56 dot=0.92 dest=49.16,26.29 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.80,-0.07
+[OfflineLaisserPasser] near t=46.270 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.01
+[OfflineLaisserPasser] near t=46.270 agent=Guard#-174392 pos=47.78,25.39 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.353 agent=Thief#-167266 pos=48.25,25.84 d=0.58 dot=0.91 dest=49.13,26.32 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.15,0.45
+[OfflineLaisserPasser] near t=46.370 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.370 agent=Guard#-174392 pos=47.77,25.38 d=1.18 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.32,-0.30
+[OfflineLaisserPasser] near t=46.453 agent=Thief#-167266 pos=48.27,25.87 d=0.56 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.16,0.00
+[OfflineLaisserPasser] near t=46.470 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.470 agent=Guard#-174392 pos=47.74,25.36 d=1.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.13,-0.12
+[OfflineLaisserPasser] near t=46.553 agent=Thief#-167266 pos=48.28,25.87 d=0.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.06,0.00
+[OfflineLaisserPasser] near t=46.570 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.570 agent=Guard#-174392 pos=47.74,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.05,-0.05
+[OfflineLaisserPasser] near t=46.653 agent=Thief#-167266 pos=48.29,25.87 d=0.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.03,0.00
+[OfflineLaisserPasser] near t=46.670 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.670 agent=Guard#-174392 pos=47.74,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.02,-0.02
+[OfflineLaisserPasser] near t=46.753 agent=Thief#-167266 pos=48.29,25.87 d=0.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.00
+[OfflineLaisserPasser] near t=46.770 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.770 agent=Guard#-174392 pos=47.73,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,-0.01
+[OfflineLaisserPasser] near t=46.853 agent=Thief#-167266 pos=48.29,25.87 d=0.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.870 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.870 agent=Guard#-174392 pos=47.73,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineAmbiance] mute t=46.928 agent=Cannibal#-302058 reason=state goal=None inCombat=0 state=hidden
+[OfflineLaisserPasser] near t=46.953 agent=Thief#-167266 pos=48.29,25.87 d=0.55 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.970 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=46.970 agent=Guard#-174392 pos=47.73,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+SETRELHATE: Thief (1199) (Agent) - Playerr (Agent)
+[OfflineAmbiance] mute t=46.999 agent=Thief#-167266 reason=state goal=Battle inCombat=1 state=inCombat
+[OfflineLaisserPasser] near t=47.070 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=47.070 agent=Guard#-174392 pos=47.73,25.35 d=1.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+SETRELHATE: Guard (1235) (Agent) - Playerr (Agent)
+[OfflineLaisserPasser] near t=47.170 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=47.270 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] react t=47.338 mode=off agent=Bartender#-278306 pos=(57.44,27.30) noise=(47.55,25.26) dist=10.10 los=0 type= vol=2
+[OfflineCuriosite] sample t=47.338 agent=Bartender#-278306 pos=(57.44,27.30) noise=(47.55,25.26) dist=10.10 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineAmbiance] mute t=47.361 agent=Guard#-174392 reason=state goal=Battle inCombat=1 state=inCombat
+[OfflineLaisserPasser] near t=47.370 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=47.470 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=47.570 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineCuriosite] sample t=47.655 agent=Bartender#-278306 pos=(57.44,27.30) noise=(47.55,25.26) dist=10.10 goal=Pause phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=47.670 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00
+[OfflineLaisserPasser] near t=47.770 agent=DrugDealer#-151114 pos=48.84,25.87 d=0.00 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00

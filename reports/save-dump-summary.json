@@ -1,0 +1,128 @@
+{
+  "elapsed_sec": 0.84,
+  "total": 12,
+  "ok": 12,
+  "failed": 0,
+  "results": [
+    {
+      "source": "samples/saves/CloudData/SavedGame.dat",
+      "output_json": "data/saves/SavedGame.json",
+      "output_txt": "data/saves/SavedGame.txt",
+      "exit_code": 0,
+      "root_type": "SaveGameData",
+      "json_bytes": 1068414,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/CloudData/SavedGame.dat -> /home/dadounipattate/SoR-RE/data/saves/SavedGame.json root=SaveGameData bytes=1068414",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/CloudData/GameUnlocks.dat",
+      "output_json": "data/saves/GameUnlocks.json",
+      "output_txt": "data/saves/GameUnlocks.txt",
+      "exit_code": 0,
+      "root_type": "UnlockSaveData",
+      "json_bytes": 370835,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/CloudData/GameUnlocks.dat -> /home/dadounipattate/SoR-RE/data/saves/GameUnlocks.json root=UnlockSaveData bytes=370835",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/CloudData/GameSettings.dat",
+      "output_json": "data/saves/GameSettings.json",
+      "output_txt": "data/saves/GameSettings.txt",
+      "exit_code": 0,
+      "root_type": "SettingsSaveData",
+      "json_bytes": 2315,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/CloudData/GameSettings.dat -> /home/dadounipattate/SoR-RE/data/saves/GameSettings.json root=SettingsSaveData bytes=2315",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/TechSettings.dat",
+      "output_json": "data/saves/TechSettings.json",
+      "output_txt": "data/saves/TechSettings.txt",
+      "exit_code": 0,
+      "root_type": "TechSettingsSaveData",
+      "json_bytes": 3208,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/TechSettings.dat -> /home/dadounipattate/SoR-RE/data/saves/TechSettings.json root=TechSettingsSaveData bytes=3208",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupSavedGame.dat",
+      "output_json": "data/saves/BackupSavedGame.json",
+      "output_txt": "data/saves/BackupSavedGame.txt",
+      "exit_code": 0,
+      "root_type": "SaveGameData",
+      "json_bytes": 1060363,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupSavedGame.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupSavedGame.json root=SaveGameData bytes=1060363",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupSavedGame2.dat",
+      "output_json": "data/saves/BackupSavedGame2.json",
+      "output_txt": "data/saves/BackupSavedGame2.txt",
+      "exit_code": 0,
+      "root_type": "SaveGameData",
+      "json_bytes": 1076752,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupSavedGame2.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupSavedGame2.json root=SaveGameData bytes=1076752",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupGameUnlocks.dat",
+      "output_json": "data/saves/BackupGameUnlocks.json",
+      "output_txt": "data/saves/BackupGameUnlocks.txt",
+      "exit_code": 0,
+      "root_type": "UnlockSaveData",
+      "json_bytes": 370842,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupGameUnlocks.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupGameUnlocks.json root=UnlockSaveData bytes=370842",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupGameUnlocks2.dat",
+      "output_json": "data/saves/BackupGameUnlocks2.json",
+      "output_txt": "data/saves/BackupGameUnlocks2.txt",
+      "exit_code": 0,
+      "root_type": "UnlockSaveData",
+      "json_bytes": 370837,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupGameUnlocks2.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupGameUnlocks2.json root=UnlockSaveData bytes=370837",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupGameSettings.dat",
+      "output_json": "data/saves/BackupGameSettings.json",
+      "output_txt": "data/saves/BackupGameSettings.txt",
+      "exit_code": 0,
+      "root_type": "SettingsSaveData",
+      "json_bytes": 2322,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupGameSettings.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupGameSettings.json root=SettingsSaveData bytes=2322",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupGameSettings2.dat",
+      "output_json": "data/saves/BackupGameSettings2.json",
+      "output_txt": "data/saves/BackupGameSettings2.txt",
+      "exit_code": 0,
+      "root_type": "SettingsSaveData",
+      "json_bytes": 2323,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupGameSettings2.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupGameSettings2.json root=SettingsSaveData bytes=2323",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupTechSettings.dat",
+      "output_json": "data/saves/BackupTechSettings.json",
+      "output_txt": "data/saves/BackupTechSettings.txt",
+      "exit_code": 0,
+      "root_type": "TechSettingsSaveData",
+      "json_bytes": 3225,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupTechSettings.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupTechSettings.json root=TechSettingsSaveData bytes=3225",
+      "stderr_tail": ""
+    },
+    {
+      "source": "samples/saves/BackupData/BackupTechSettings2.dat",
+      "output_json": "data/saves/BackupTechSettings2.json",
+      "output_txt": "data/saves/BackupTechSettings2.txt",
+      "exit_code": 0,
+      "root_type": "TechSettingsSaveData",
+      "json_bytes": 3226,
+      "stdout_tail": "mono_thread_internal_set_priority: unknown policy 5\nOK /home/dadounipattate/SoR-RE/samples/saves/BackupData/BackupTechSettings2.dat -> /home/dadounipattate/SoR-RE/data/saves/BackupTechSettings2.json root=TechSettingsSaveData bytes=3226",
+      "stderr_tail": ""
+    }
+  ]
+}

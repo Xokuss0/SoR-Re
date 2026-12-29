@@ -1,0 +1,219 @@
+--------- beginning of main
+12-29 00:49:17.117 I/mtkpower_client(  993): perf_lock_acq, hdl:4099, dur:8000, num:14, pid:993, tid:21686
+12-29 00:49:17.118 I/mtkpower_client(  993): ret_hdl:50790
+12-29 00:49:17.119 I/mtkpower_client(  993): perf_lock_acq, hdl:13252, dur:1500, num:8, pid:993, tid:21686
+12-29 00:49:17.119 I/libPowerHal( 1000): cmdSetting - unknown cmd:1c3c000, scmd:(null) ,param_1:1
+12-29 00:49:17.120 I/libPowerHal( 1000): [perfLockAcq] idx:1 hdl:50790 hint:-1 pid:993 tid:21686 duration:8000 lock_user:binder:993_2 => ret_hdl:50790
+12-29 00:49:17.120 I/libPowerHal( 1000): [setGPUFreq] binder:993_2 user set gpu freq min:10, max:-1
+12-29 00:49:17.120 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 00:49:17.120 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 00:49:17.120 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (10, 0); Hard min/max = (24, 0)
+12-29 00:49:17.120 I/libPowerHal( 1000): [setGPUFreq] final min/max = (10, 0)
+12-29 00:49:17.120 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 00:49:17.120 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 00:49:17.121 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:1408300, param:100, pr:3
+12-29 00:49:17.121 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:10007000, param:1, pr:3
+12-29 00:49:17.122 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:40c000 param:1700000 pr:3
+12-29 00:49:17.122 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:40c100 param:2000000 pr:3
+12-29 00:49:17.122 I/libPowerHal( 1000): [setDvfsrcDevFreqOpp] opp:0, freq:3600000000
+12-29 00:49:17.122 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:1000000 param:0 pr:3
+12-29 00:49:17.122 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): -1 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 00:49:17.122 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50790
+12-29 00:49:17.123 I/mtkpower_client(  993): ret_hdl:50791
+12-29 00:49:17.123 I/libPowerHal( 1000): [perfLockAcq] idx:2 hdl:50791 hint:-1 pid:993 tid:21686 duration:1500 lock_user:binder:993_2 => ret_hdl:50791
+12-29 00:49:17.123 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:408000 param:1700000 pr:3
+12-29 00:49:17.124 I/libPowerHal( 1000): [PE] binder:993_2 update cmd:408100 param:2000000 pr:3
+12-29 00:49:17.124 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): 1700000 max(binder:993_2): -1 cluster[1] min(binder:993_2): 2000000 max(binder:993_2): -1
+12-29 00:49:17.124 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50791
+12-29 00:49:17.138 I/mtkpower@impl( 1000): [setMode] type:5, enabled:1
+12-29 00:49:17.139 I/libPowerHal( 1000): [perfLockAcq] idx:3 hdl:50792 hint:77 pid:1000 tid:1000 duration:30000 lock_user:vendor.mediatek => ret_hdl:50792
+12-29 00:49:17.139 I/libPowerHal( 1000): [PE] LAUNCH update cmd:400000 param:3000000 pr:3
+12-29 00:49:17.140 I/libPowerHal( 1000): [PE] LAUNCH update cmd:400100 param:3000000 pr:3
+12-29 00:49:17.140 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(LAUNCH): 1700000 max(binder:993_2): -1 cluster[1] min(LAUNCH): 2000000 max(binder:993_2): -1
+12-29 00:49:17.140 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50792
+12-29 00:49:17.207 I/mtkpower@impl( 1000): [setMode] type:5, enabled:0
+12-29 00:49:17.210 I/libPowerHal( 1000): [perfLockRel] hdl:50792, idx:3
+12-29 00:49:17.210 I/libPowerHal( 1000): [PD] LAUNCH update cmd:400000 param:500000 pr:3
+12-29 00:49:17.210 I/libPowerHal( 1000): [PD] LAUNCH update cmd:400100 param:850000 pr:3
+12-29 00:49:17.211 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): 1700000 max(binder:993_2): -1 cluster[1] min(binder:993_2): 2000000 max(binder:993_2): -1
+12-29 00:49:17.211 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50792
+12-29 00:49:17.250 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=13283 activityId:94367940 state:1
+12-29 00:49:17.250 I/MTK_APPList(  979): [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=13283, activityId=94367940, uid=10051, state:RESUMED, fps:-1, win:0
+12-29 00:49:17.250 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 00:49:17.250 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13283, activityId:94367940, fps:-1, isMultiWindow:0
+12-29 00:49:17.250 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:17.250 I/MTK_APPList(  979): [notifyAPPstate] foreground:com.streetsofrogue.offline, pid:13283, activityId:94367940, uid:10051
+12-29 00:49:17.250 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:17.252 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=13283 activityId:94367940 state:0
+12-29 00:49:17.252 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:17.253 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:17.253 I/MTK_APPList(  979): [notifyAPPstate] pc:0, com.genymobile.gnirehtet => com.streetsofrogue.offline
+12-29 00:49:17.255 I/MTK_APPList(  979): [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=13283, activityId=94367940, uid=10051, state:PAUSED, fps:-1, win:0
+12-29 00:49:17.255 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:17.256 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:17.256 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:17.257 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:17.259 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:17.328 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:0, num:16, pid:1372, tid:9414
+12-29 00:49:17.330 I/mtkpower_client( 1372): ret_hdl:50793
+12-29 00:49:17.331 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:1000, num:2, pid:1372, tid:9414
+12-29 00:49:17.333 I/mtkpower_client( 1372): ret_hdl:50794
+12-29 00:49:17.333 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:0, num:2, pid:1372, tid:9414
+12-29 00:49:17.334 I/mtkpower_client( 1372): ret_hdl:50795
+12-29 00:49:17.342 I/libPowerHal( 1000): [perfLockAcq] idx:3 hdl:50793 hint:-1 pid:1372 tid:9414 duration:0 lock_user:binder:1372_4 => ret_hdl:50793
+12-29 00:49:17.343 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:1404100, param:1, pr:3
+12-29 00:49:17.343 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:1404300, param:1, pr:3
+12-29 00:49:17.345 I/libPowerHal( 1000): [PE] (more) /sys/kernel/cm_mgr/dbg_cm_mgr set +prefix:cm_mgr_camera_enable 1;
+12-29 00:49:17.348 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:2044000, param:80, pr:3
+12-29 00:49:17.351 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:2044100, param:0, pr:3
+12-29 00:49:17.352 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:2064400, param:1, pr:3
+12-29 00:49:17.353 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:2004300, param:1, pr:3
+12-29 00:49:17.354 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:2004600, param:1, pr:3
+12-29 00:49:17.354 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50793
+12-29 00:49:17.355 I/libPowerHal( 1000): [perfLockAcq] idx:4 hdl:50794 hint:-1 pid:1372 tid:9414 duration:1000 lock_user:binder:1372_4 => ret_hdl:50794
+12-29 00:49:17.355 I/libPowerHal( 1000): [setClusterCores] scn:binder:1372_4 set cpu core[0] min:6 max:-1
+12-29 00:49:17.355 I/libPowerHal( 1000): [setClusterCores] scn:binder:1372_4 set cpu core[1] min:2 max:-1
+12-29 00:49:17.356 E/libPowerHal( 1000): Could not open '/proc/ppm/policy/userlimit_cpu_core'
+12-29 00:49:17.356 E/libPowerHal( 1000): error : 2, No such file or directory
+12-29 00:49:17.356 I/libPowerHal( 1000): binder:1372_4: ppmall set cpu core: 6 -1 2 -1
+12-29 00:49:17.356 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50794
+12-29 00:49:17.357 I/libPowerHal( 1000): [perfLockAcq] idx:5 hdl:50795 hint:-1 pid:1372 tid:9414 duration:0 lock_user:binder:1372_4 => ret_hdl:50795
+12-29 00:49:17.358 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=13283 activityId:94367940 state:0
+12-29 00:49:17.358 I/MTK_APPList(  979): [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=13283, activityId=94367940, uid=10051, state:PAUSED, fps:-1, win:0
+12-29 00:49:17.358 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:240c000, param:100, pr:3
+12-29 00:49:17.358 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:17.358 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:17.358 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:17.358 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50795
+12-29 00:49:17.363 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:17.363 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:17.511 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:0, num:0, pid:1372, tid:9414
+12-29 00:49:17.511 E/libPowerHal( 1000): [perfLockAcquire] wrong data size:0
+12-29 00:49:17.512 E/mtkpower@impl( 1000): [libpowerhal_LockAcq] wrong data size:0
+12-29 00:49:17.512 I/mtkpower_client( 1372): ret_hdl:0
+12-29 00:49:17.512 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:1000, num:6, pid:1372, tid:9414
+12-29 00:49:17.513 I/mtkpower_client( 1372): ret_hdl:50796
+12-29 00:49:17.513 I/libPowerHal( 1000): [perfLockAcq] idx:6 hdl:50796 hint:-1 pid:1372 tid:9414 duration:1000 lock_user:binder:1372_4 => ret_hdl:50796
+12-29 00:49:17.513 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:400000 param:3000000 pr:3
+12-29 00:49:17.513 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:400100 param:3000000 pr:3
+12-29 00:49:17.513 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:1372_4): 1700000 max(binder:993_2): -1 cluster[1] min(binder:1372_4): 2000000 max(binder:993_2): -1
+12-29 00:49:17.513 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50796
+12-29 00:49:17.717 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:0, num:4, pid:1372, tid:9414
+12-29 00:49:17.718 I/mtkpower_client( 1372): ret_hdl:50797
+12-29 00:49:17.719 I/libPowerHal( 1000): cmdSetting - unknown cmd:2020000, scmd:(null) ,param_1:1
+12-29 00:49:17.719 I/libPowerHal( 1000): cmdSetting - unknown cmd:2040100, scmd:(null) ,param_1:5
+12-29 00:49:17.719 I/libPowerHal( 1000): [perfLockAcq] idx:7 hdl:50797 hint:-1 pid:1372 tid:9414 duration:0 lock_user:binder:1372_4 => ret_hdl:50797
+12-29 00:49:17.719 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50797
+12-29 00:49:17.807 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.rkpdapp/com.android.rkpdapp pid=8698 activityId:8698 state:3
+12-29 00:49:17.813 I/MTK_APPList(  979): [notifyAPPstate] com.android.rkpdapp/com.android.rkpdapp, pid=8698, activityId=8698, uid=10166, state:DEAD, fps:-1, win:0
+12-29 00:49:17.813 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:17.813 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:17.813 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.rkpdapp, pid:8698, STATE_DEAD
+12-29 00:49:17.813 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:17.814 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:17.815 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:17.937 I/mtkpower_client( 1372): perf_lock_rel, hdl:50796, tid:13354
+12-29 00:49:17.938 I/libPowerHal( 1000): [perfLockRel] hdl:50796, idx:6
+12-29 00:49:17.939 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:400000 param:500000 pr:3
+12-29 00:49:17.939 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:400100 param:850000 pr:3
+12-29 00:49:17.940 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): 1700000 max(binder:993_2): -1 cluster[1] min(binder:993_2): 2000000 max(binder:993_2): -1
+12-29 00:49:17.940 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50796
+12-29 00:49:18.357 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:50794
+12-29 00:49:18.357 I/libPowerHal( 1000): [perfLockRel] hdl:50794, idx:4
+12-29 00:49:18.357 E/libPowerHal( 1000): Could not open '/proc/ppm/policy/userlimit_cpu_core'
+12-29 00:49:18.357 E/libPowerHal( 1000): error : 2, No such file or directory
+12-29 00:49:18.357 I/libPowerHal( 1000): binder:1372_4: ppmall set cpu core: -1 -1 -1 -1
+12-29 00:49:18.358 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50794
+12-29 00:49:18.624 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:50791
+12-29 00:49:18.624 I/libPowerHal( 1000): [perfLockRel] hdl:50791, idx:2
+12-29 00:49:18.625 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:408000 param:-1 pr:6
+12-29 00:49:18.625 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:408100 param:-1 pr:6
+12-29 00:49:18.626 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): -1 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 00:49:18.626 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50791
+12-29 00:49:19.103 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=13283 activityId:94367940 state:0
+12-29 00:49:19.103 I/MTK_APPList(  979): [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=13283, activityId=94367940, uid=10051, state:PAUSED, fps:-1, win:0
+12-29 00:49:19.103 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:19.103 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:19.103 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:19.104 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:19.105 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:20.758 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:1000, num:6, pid:1372, tid:9414
+12-29 00:49:20.759 I/mtkpower_client( 1372): ret_hdl:50798
+12-29 00:49:20.759 I/libPowerHal( 1000): [perfLockAcq] idx:2 hdl:50798 hint:-1 pid:1372 tid:9414 duration:1000 lock_user:binder:1372_4 => ret_hdl:50798
+12-29 00:49:20.760 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:400000 param:3000000 pr:3
+12-29 00:49:20.760 I/libPowerHal( 1000): [PE] binder:1372_4 update cmd:400100 param:3000000 pr:3
+12-29 00:49:20.760 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:1372_4): 1700000 max(binder:993_2): -1 cluster[1] min(binder:1372_4): 2000000 max(binder:993_2): -1
+12-29 00:49:20.760 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50798
+12-29 00:49:20.789 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:1000, num:6, pid:1372, tid:9414
+12-29 00:49:20.789 I/mtkpower_client( 1372): ret_hdl:50799
+12-29 00:49:20.790 I/libPowerHal( 1000): [perfLockAcq] idx:4 hdl:50799 hint:-1 pid:1372 tid:9414 duration:1000 lock_user:binder:1372_4 => ret_hdl:50799
+12-29 00:49:20.790 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50799
+12-29 00:49:20.791 I/mtkpower_client( 1372): perf_lock_acq, hdl:0, dur:1000, num:6, pid:1372, tid:9414
+12-29 00:49:20.792 I/mtkpower_client( 1372): ret_hdl:50800
+12-29 00:49:20.792 I/libPowerHal( 1000): [perfLockAcq] idx:6 hdl:50800 hint:-1 pid:1372 tid:9414 duration:1000 lock_user:binder:1372_4 => ret_hdl:50800
+12-29 00:49:20.792 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 50800
+12-29 00:49:20.794 I/mtkpower_client( 1372): perf_lock_rel, hdl:50797, tid:9414
+12-29 00:49:20.795 I/libPowerHal( 1000): [perfLockRel] hdl:50797, idx:7
+12-29 00:49:20.796 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50797
+12-29 00:49:20.852 I/mtkpower_client( 1372): perf_lock_rel, hdl:50800, tid:9414
+12-29 00:49:20.853 I/mtkpower_client( 1372): perf_lock_rel, hdl:50793, tid:9414
+12-29 00:49:20.853 I/libPowerHal( 1000): [perfLockRel] hdl:50800, idx:6
+12-29 00:49:20.854 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50800
+12-29 00:49:20.854 I/mtkpower_client( 1372): perf_lock_rel, hdl:50795, tid:9414
+12-29 00:49:20.854 I/libPowerHal( 1000): [perfLockRel] hdl:50793, idx:3
+12-29 00:49:20.854 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:1404100 param:0, pr:6
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:1404300 param:0, pr:6
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:1010100 param:0, pr:6
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] (more) /sys/kernel/cm_mgr/dbg_cm_mgr set +prefix:cm_mgr_camera_enable 0;
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:2044000 param:0, pr:6
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:2044100, param:0, pr:6
+12-29 00:49:20.855 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:2064400 param:1, pr:6
+12-29 00:49:20.856 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:2004300 param:0, pr:6
+12-29 00:49:20.856 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:2004600 param:0, pr:6
+12-29 00:49:20.856 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50793
+12-29 00:49:20.857 I/libPowerHal( 1000): [perfLockRel] hdl:50795, idx:5
+12-29 00:49:20.857 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:240c000 param:50, pr:6
+12-29 00:49:20.858 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50795
+12-29 00:49:20.868 I/mtkpower_client(  993): perf_lock_rel, hdl:50791, tid:21686
+12-29 00:49:20.869 I/libPowerHal( 1000): [perfLockRel] hdl:50791, idx:-1
+12-29 00:49:21.762 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:50798
+12-29 00:49:21.762 I/libPowerHal( 1000): [perfLockRel] hdl:50798, idx:2
+12-29 00:49:21.763 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50798
+12-29 00:49:21.790 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:50799
+12-29 00:49:21.790 I/libPowerHal( 1000): [perfLockRel] hdl:50799, idx:4
+12-29 00:49:21.790 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:400000 param:500000 pr:3
+12-29 00:49:21.790 I/libPowerHal( 1000): [PD] binder:1372_4 update cmd:400100 param:850000 pr:3
+12-29 00:49:21.791 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): -1 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 00:49:21.791 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50799
+12-29 00:49:25.126 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:50790
+12-29 00:49:25.126 I/libPowerHal( 1000): [perfLockRel] hdl:50790, idx:1
+12-29 00:49:25.126 I/libPowerHal( 1000): [unsetGPUFreq] current min:10, max:0; scn_gpu_min:10, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-29 00:49:25.126 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 24
+12-29 00:49:25.127 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 00:49:25.128 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (24, 0); Hard min/max = (24, 0)
+12-29 00:49:25.128 I/libPowerHal( 1000): [setGPUFreq] final min/max = (24, 0)
+12-29 00:49:25.128 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 24
+12-29 00:49:25.128 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 00:49:25.129 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:1408300 param:0, pr:6
+12-29 00:49:25.130 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:10007000 param:0, pr:6
+12-29 00:49:25.131 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:40c000 param:-1 pr:6
+12-29 00:49:25.132 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:40c100 param:-1 pr:6
+12-29 00:49:25.133 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:1000000 param:-1 pr:6
+12-29 00:49:25.135 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): -1 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 00:49:25.135 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 50790
+12-29 00:49:31.804 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.vending/com.android.vending pid=7028 activityId:7028 state:3
+12-29 00:49:31.804 I/MTK_APPList(  979): [notifyAPPstate] com.android.vending/com.android.vending, pid=7028, activityId=7028, uid=10138, state:DEAD, fps:-1, win:0
+12-29 00:49:31.805 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:31.805 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:31.805 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.vending, pid:7028, STATE_DEAD
+12-29 00:49:31.805 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:31.807 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:31.808 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283
+12-29 00:49:38.371 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.swiftkey.swiftkeyconfigurator/com.swiftkey.swiftkeyconfigurator pid=10824 activityId:10824 state:3
+12-29 00:49:38.372 I/MTK_APPList(  979): [notifyAPPstate] com.swiftkey.swiftkeyconfigurator/com.swiftkey.swiftkeyconfigurator, pid=10824, activityId=10824, uid=10184, state:DEAD, fps:-1, win:0
+12-29 00:49:38.372 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 00:49:38.372 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 00:49:38.372 I/MTK_APPList(  979): [notifyAPPstate] pack:com.swiftkey.swiftkeyconfigurator, pid:10824, STATE_DEAD
+12-29 00:49:38.372 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 00:49:38.373 I/MTK_APPList(  979): [notifyPID] 13283
+12-29 00:49:38.374 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 13283

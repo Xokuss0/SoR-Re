@@ -1,0 +1,267 @@
+{
+  "session": "crime-on",
+  "mode": "on",
+  "shots": {
+    "room": {
+      "file": "crime-on-01-room.png",
+      "bytes": 671243,
+      "sha256": "015255174abd3460a1d183d76d58b677e019a99ab46ca6a0def0eacb63e24609"
+    },
+    "path": {
+      "file": "crime-on-02-path.png",
+      "bytes": 708647,
+      "sha256": "3129360487347ef0c0440f5e1e859be0c6e0aebbc669c3d1465b8318e41452f3"
+    },
+    "swing": {
+      "file": "crime-on-03-swing.png",
+      "bytes": 706601,
+      "sha256": "c2301d5171a9421935766d629ef10ce6ce5c1ca479e7b5cc74fc8bb24ab15343"
+    },
+    "after1": {
+      "file": "crime-on-04-after1.png",
+      "bytes": 600448,
+      "sha256": "8e239ec6fe7f620cf3571efa46ab4d7b03b1d39d61f8af124590e8845d7bf606"
+    },
+    "after2": {
+      "file": "crime-on-04-after2.png",
+      "bytes": 636621,
+      "sha256": "5a13785d2091dd8e2c65c24faa4314dcf71b34a12a34556ca8535ce468fe8b8e"
+    }
+  },
+  "loadAtStart": [
+    7.75146484375,
+    6.740234375,
+    4.65673828125
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=1 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=1 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "56de61d533b5d6f5a2f3d29a59626c60b4c0b75d8e63a8322bb979e49702bfc5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b0c87d136109d46fe959b3b354a8339d475624075a44b2351812964029193549",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "9b03a9b8ba8cdc4b938687e9f79c42e70fc2e09509443eb8977154bde3717386",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "153e81a9bc9be8d42a6c5d396393a9d5628cf63c97cb78990c7f2e9072cfcc3f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "22e58268cd7821721670004046dcddc5093f33f3064ddfc941895a9e7cddc856",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "fdd3ce761b97edadbd1e33acb001f7d3e9fa19362e0f5c076bfbfc94d4cc9ba1",
+      "contains_sor_ai": false
+    }
+  },
+  "fixedPath": "entry gap (48.78,25.35) -> west wall / EW window 45.44,24.60 : hold A 2.00 s",
+  "swingLog": [
+    [
+      0,
+      "SW",
+      0,
+      0
+    ],
+    [
+      1,
+      "S",
+      1,
+      2
+    ],
+    [
+      2,
+      "W",
+      1,
+      2
+    ],
+    [
+      3,
+      "SE",
+      1,
+      2
+    ],
+    [
+      4,
+      "NW",
+      2,
+      3
+    ],
+    [
+      5,
+      "N",
+      2,
+      3
+    ],
+    [
+      6,
+      "E",
+      2,
+      3
+    ],
+    [
+      7,
+      "NE",
+      2,
+      3
+    ],
+    [
+      8,
+      "SW",
+      2,
+      3
+    ],
+    [
+      9,
+      "S",
+      2,
+      3
+    ],
+    [
+      10,
+      "W",
+      2,
+      3
+    ],
+    [
+      11,
+      "SE",
+      2,
+      3
+    ],
+    [
+      12,
+      "NW",
+      3,
+      4
+    ],
+    [
+      13,
+      "N",
+      3,
+      7
+    ]
+  ],
+  "swingCount": 14,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "56de61d533b5d6f5a2f3d29a59626c60b4c0b75d8e63a8322bb979e49702bfc5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b0c87d136109d46fe959b3b354a8339d475624075a44b2351812964029193549",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "9b03a9b8ba8cdc4b938687e9f79c42e70fc2e09509443eb8977154bde3717386",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "153e81a9bc9be8d42a6c5d396393a9d5628cf63c97cb78990c7f2e9072cfcc3f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "22e58268cd7821721670004046dcddc5093f33f3064ddfc941895a9e7cddc856",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "918f2ead63f7c6f7676247611b79ad16b538f3f82a7b16ad55818c5451425a8b",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_before_death": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "56de61d533b5d6f5a2f3d29a59626c60b4c0b75d8e63a8322bb979e49702bfc5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b0c87d136109d46fe959b3b354a8339d475624075a44b2351812964029193549",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "9b03a9b8ba8cdc4b938687e9f79c42e70fc2e09509443eb8977154bde3717386",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "153e81a9bc9be8d42a6c5d396393a9d5628cf63c97cb78990c7f2e9072cfcc3f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "22e58268cd7821721670004046dcddc5093f33f3064ddfc941895a9e7cddc856",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "fdd3ce761b97edadbd1e33acb001f7d3e9fa19362e0f5c076bfbfc94d4cc9ba1",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_samples_alive": 105,
+  "ssvsave_intact": true,
+  "ssvsave_after_death_changes": [
+    "saves/game/SavedGame.ssvsave"
+  ],
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "player_dead": true,
+  "hates": [
+    "SETRELHATE: Thief (1199) (Agent) - Playerr (Agent)",
+    "SETRELHATE: DrugDealer (1126) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: Guard (1235) (Agent) - Playerr (Agent)"
+  ],
+  "hatedNames": [
+    "Thief",
+    "DrugDealer",
+    "Guard"
+  ],
+  "temoignageLines": [
+    "[OfflineTemoignage] witness t=26.956 witness=Thief#-167266 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] skip t=27.018 witness=Thief#-167266 criminal=Hacker reason=cooldown",
+    "[OfflineTemoignage] witness t=29.105 witness=DrugDealer#-151114 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=34.168 witness=Guard#-174420 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=34.737 witness=Thief#-167266 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] skip t=34.737 witness=Guard#-174420 criminal=Hacker reason=cooldown",
+    "[OfflineTemoignage] skip t=34.838 witness=Thief#-167266 criminal=Hacker reason=cooldown"
+  ],
+  "temoignageAlerts": [],
+  "temoignageMembers": [],
+  "temoignageWitness": [
+    "[OfflineTemoignage] witness t=26.956 witness=Thief#-167266 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=29.105 witness=DrugDealer#-151114 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=34.168 witness=Guard#-174420 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=34.737 witness=Thief#-167266 gang=0 criminal=Hacker candidates=0 alerted=0"
+  ],
+  "hateFriendLines": [],
+  "tresspassReact": [],
+  "checks": {
+    "boot_temoignage_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "witness_alert_logged": true
+  },
+  "log": "/tmp/replay14/s4/crime-on.game.log",
+  "log_sha256": "e5638a5ab9cbd725053c620f4d3238f63f0578c3b5f41b17c50cc59c5eb32543"
+}

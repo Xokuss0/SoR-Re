@@ -1,0 +1,3 @@
+crime-on exit=0 18:14:28 dur=44s
+crime-off exit=0 18:08:38 dur=45s
+DONE 18:14:28 (OFF du 18:08:38 non rejoue apres suppression du check crimes_seen, branche ON seulement)

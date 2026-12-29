@@ -1,0 +1,303 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-12-18T17:16:18Z",
+  "runner": "scripts/unity_main_menu_probe.py",
+  "executable": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+  "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+  "display": {
+    "backend": "gamescope --backend headless",
+    "xwayland_display": ":1",
+    "window_title": "Streets of Rogue",
+    "window_id": 4194314,
+    "window_size": [
+      1280,
+      800
+    ]
+  },
+  "seed": {
+    "source": "samples/saves",
+    "files": [
+      {
+        "path": "prefs",
+        "sample": "samples/saves/prefs",
+        "bytes": 49311,
+        "sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc"
+      },
+      {
+        "path": "TechSettings.dat",
+        "sample": "samples/saves/TechSettings.dat",
+        "bytes": 2275,
+        "sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b"
+      },
+      {
+        "path": "CloudData/GameSettings.dat",
+        "sample": "samples/saves/CloudData/GameSettings.dat",
+        "bytes": 2391,
+        "sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d"
+      },
+      {
+        "path": "CloudData/GameUnlocks.dat",
+        "sample": "samples/saves/CloudData/GameUnlocks.dat",
+        "bytes": 211262,
+        "sha256": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4"
+      }
+    ],
+    "note": "Workspace sample profile files copied into the isolated temporary HOME so the built player boots as an existing profile directly into the main menu; no SavedGame.dat is copied and the live save directory is not used.",
+    "samples_unchanged": true
+  },
+  "isolation": {
+    "home_mode": "temporary directory, removed after run",
+    "live_save_dir_touched": false,
+    "temp_home_files": [
+      {
+        "path": ".config/pulse/cookie",
+        "bytes": 256
+      },
+      {
+        "path": ".config/unity3d/unknown/unknown/prefs",
+        "bytes": 975
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat",
+        "bytes": 2275
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/prefs",
+        "bytes": 49311
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/BackupData/BackupTechSettings.dat",
+        "bytes": 2275
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/BackupData/BackupTechSettings2.dat",
+        "bytes": 2275
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat",
+        "bytes": 2391
+      },
+      {
+        "path": ".config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat",
+        "bytes": 211262
+      }
+    ],
+    "temp_home_file_count": 8,
+    "note": "Isolated temporary HOME/XDG seeded with workspace sample settings/unlocks; live save directory not used by the probe.",
+    "temp_home_removed": true
+  },
+  "run": {
+    "markers_seen_at_sec": 5.01,
+    "frame_samples": [
+      {
+        "elapsed_sec": 5.06,
+        "unique_colors": 1,
+        "nonblack_pixels": 1024000,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 5.59,
+        "unique_colors": 59,
+        "nonblack_pixels": 131,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 6.12,
+        "unique_colors": 1,
+        "nonblack_pixels": 0,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 6.64,
+        "unique_colors": 19,
+        "nonblack_pixels": 169387,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 7.17,
+        "unique_colors": 19,
+        "nonblack_pixels": 74600,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 7.69,
+        "unique_colors": 19,
+        "nonblack_pixels": 74600,
+        "stable": 0
+      },
+      {
+        "elapsed_sec": 8.23,
+        "unique_colors": 1374,
+        "nonblack_pixels": 273094,
+        "stable": 1
+      },
+      {
+        "elapsed_sec": 8.76,
+        "unique_colors": 1399,
+        "nonblack_pixels": 273062,
+        "stable": 1
+      },
+      {
+        "elapsed_sec": 9.29,
+        "unique_colors": 1399,
+        "nonblack_pixels": 273062,
+        "stable": 2
+      }
+    ],
+    "main_menu_frame_at_sec": 8.23,
+    "elapsed_sec": 9.38,
+    "exit_code": -9,
+    "terminated_by_runner": true,
+    "stop_reason": "captured_stable_main_menu",
+    "terminate_signal": "SIGKILL",
+    "terminate_note": "SIGKILL is used to stop the offscreen gamescope player cleanly; SIGTERM during the offscreen NVIDIA GL teardown produced a post-shutdown SIGSEGV in the probe logs."
+  },
+  "main_menu": {
+    "captured": true,
+    "screenshot": "logs/unity-linux-main-menu.png",
+    "screenshot_bytes": 56979,
+    "screenshot_sha256": "edcf4ff27b6c5270aabc7b248276acc74ad2226b457615ce3000cf04527db344",
+    "width": 1280,
+    "height": 800,
+    "unique_colors": 1399,
+    "nonblack_pixels": 273062,
+    "nonblack_bbox": [
+      3,
+      81,
+      1262,
+      757
+    ],
+    "dominant_nonblack_colors": [
+      {
+        "count": 86222,
+        "rgb": [
+          10,
+          0,
+          41
+        ]
+      },
+      {
+        "count": 21466,
+        "rgb": [
+          14,
+          0,
+          121
+        ]
+      },
+      {
+        "count": 14421,
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "count": 13604,
+        "rgb": [
+          91,
+          48,
+          132
+        ]
+      },
+      {
+        "count": 9106,
+        "rgb": [
+          255,
+          231,
+          36
+        ]
+      },
+      {
+        "count": 8118,
+        "rgb": [
+          111,
+          113,
+          255
+        ]
+      },
+      {
+        "count": 7344,
+        "rgb": [
+          255,
+          233,
+          0
+        ]
+      },
+      {
+        "count": 5425,
+        "rgb": [
+          44,
+          0,
+          121
+        ]
+      }
+    ],
+    "stable_frames": 2,
+    "stable_interval_sec": 0.5,
+    "min_menu_colors": 800,
+    "content_description": "Rendered Streets of Rogue main menu: title logo, Resume Save, Start Game, Settings, Credits, Give Feedback and Quit buttons, website/social buttons, and v99i build label"
+  },
+  "boot_markers": {
+    "scene_loaded_marker": true,
+    "scene_loaded_marker_count": 1,
+    "version_line_v99i": true,
+    "game_resources_instantiated": true,
+    "chunkload_instantiated": true,
+    "audio_handler_instantiated": true,
+    "load_tech_settings_line": [
+      "LOADTECHSETTINGS2: True"
+    ],
+    "load_settings_line": [
+      "LOADSETTINGS2: True"
+    ],
+    "window_gain_focus": true,
+    "character_pack_dlc_lines": [
+      "Loaded Character Pack DLC (Folder)"
+    ],
+    "loaded_character_pack_dlc_folder": true,
+    "native_plugins_preloaded": [
+      "libEOSSDK-Linux-Shipping.so",
+      "libRakNet.so",
+      "libsteam_api.so"
+    ],
+    "graphics_device": "OpenGL 4.5",
+    "galaxy_dllnotfound_count": 0,
+    "fallback_library_failure_count": 0,
+    "forbidden_galaxy_lightfx_count": 0,
+    "crash_marker_count": 0
+  },
+  "log": "logs/unity-linux-main-menu.log",
+  "log_exists": true,
+  "log_bytes": 14054,
+  "log_sha256": "9e4cb32dea10500044df915c48cbb28f0ee93156bd2516c8e9fd7ce2a4bcecc5",
+  "log_line_count": 101,
+  "gamescope_log": "logs/unity-linux-main-menu-gamescope.log",
+  "gamescope_log_exists": true,
+  "gamescope_log_bytes": 8134,
+  "gamescope_log_sha256": "baa81817e952ae5f132c230d90fc855e3c3ef425476562cf52ff586cc67b5960",
+  "errors": [],
+  "argv": [
+    "gamescope",
+    "--backend",
+    "headless",
+    "-W",
+    "1280",
+    "-H",
+    "800",
+    "-w",
+    "1280",
+    "-h",
+    "800",
+    "--",
+    "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+    "-screen-fullscreen",
+    "0",
+    "-screen-width",
+    "1280",
+    "-screen-height",
+    "800",
+    "-logFile",
+    "/home/dadounipattate/SoR-RE/logs/unity-linux-main-menu.log"
+  ]
+}

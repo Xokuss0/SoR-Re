@@ -1,0 +1,247 @@
+{
+  "elapsed_sec": 2.35,
+  "counts": {
+    "Texture2D": 1118,
+    "Sprite": 1082,
+    "TextAsset": 31,
+    "Texture2D_unreadable_placeholder": 14,
+    "Font": 14
+  },
+  "errors": [],
+  "unreadable_textures": [
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 81,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 123,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 223,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 258,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 357,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 408,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 567,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 596,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 713,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 725,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 732,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 738,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 809,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 896,
+      "name": "Font Texture",
+      "width": 0,
+      "height": 0,
+      "complete_image_size": 0,
+      "stream_size": 0
+    }
+  ],
+  "audio_note": "AudioClips are extracted by scripts/extract_audio.py",
+  "fonts": [
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1669,
+      "name": "joystix monospace",
+      "fontdata_bytes": 57596,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1670,
+      "name": "basis33",
+      "fontdata_bytes": 39488,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1671,
+      "name": "Munro_RU",
+      "fontdata_bytes": 21476,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1672,
+      "name": "square_pixel-7",
+      "fontdata_bytes": 19524,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1673,
+      "name": "Pic0 1.110",
+      "fontdata_bytes": 40488,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1674,
+      "name": "MunroNarrow",
+      "fontdata_bytes": 27684,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1675,
+      "name": "aansa",
+      "fontdata_bytes": 14816,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1676,
+      "name": "editundo",
+      "fontdata_bytes": 17168,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1677,
+      "name": "Volter__28Goldfish_29",
+      "fontdata_bytes": 55580,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1678,
+      "name": "munro2",
+      "fontdata_bytes": 16104,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1679,
+      "name": "munro-expanded",
+      "fontdata_bytes": 31968,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1680,
+      "name": "Munro",
+      "fontdata_bytes": 28168,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1681,
+      "name": "ClearSans-Regular",
+      "fontdata_bytes": 304516,
+      "ext": "ttf"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1682,
+      "name": "BitDaylong11(sRB)",
+      "fontdata_bytes": 18484,
+      "ext": "ttf"
+    }
+  ],
+  "output_dirs": {
+    "textures": 1118,
+    "sprites": 1082,
+    "audio": 419,
+    "text": 31,
+    "fonts": 14
+  }
+}

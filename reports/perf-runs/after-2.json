@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "label": "final",
+  "build": "final-opt2",
+  "scene": "resume_save_level_7_scripted_60s",
+  "durationSeconds": 60.005,
+  "frames": 22816,
+  "fpsAvg": 380.234,
+  "fps1Low": 114.478,
+  "frameMsAvg": 2.63,
+  "frameMsP50": 2.37,
+  "frameMsP95": 4.434,
+  "frameMsP99": 6.654,
+  "frameMsWorst": 21.54,
+  "gcAllocTotalBytes": 3201104,
+  "gcAllocCounter": "GC_get_total_bytes",
+  "gcCounterStartBytes": 528846628,
+  "gcCounterEndBytes": 532047732,
+  "sceneStable": true,
+  "gcAllocBytesPerFrame": 140.301,
+  "gcAllocFrames": 22816,
+  "gcAllocMaxBytesInFrame": 29712,
+  "gcCollections": {
+    "gen0": 0,
+    "gen1": 0,
+    "gen2": 0
+  },
+  "gcPauseCount": 0,
+  "gcPauseMsTotal": 0,
+  "gcPauseMsMax": 0,
+  "ramRssStartKb": 1485968,
+  "ramRssEndKb": 1478160,
+  "ramRssPeakKb": 1502988,
+  "monoUsedStartBytes": "333557760",
+  "monoUsedEndBytes": "336318464",
+  "monoReservedEndBytes": "756899840",
+  "unityAllocatedEndBytes": "572204383",
+  "load": {
+    "titleExitToReadyMs": 3064.11,
+    "transitionToReadyMs": -1,
+    "readyRealtime": 14.773
+  },
+  "game": {
+    "start": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 15,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    },
+    "end": {
+      "curLevel": 7,
+      "agents": 44,
+      "objectsUpdate": 47,
+      "items": 19,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 42.508,
+      "playerY": 19.228,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    }
+  },
+  "topTimings": [
+    {
+      "name": "UpdateItems.UpdateItem",
+      "ms": 716.443,
+      "calls": 430454,
+      "usPerCall": 1.664
+    },
+    {
+      "name": "LateUpdateAgents.AgentLateUpdate",
+      "ms": 444.859,
+      "calls": 228783,
+      "usPerCall": 1.944
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectSpriteLateUpdate",
+      "ms": 407.24,
+      "calls": 588120,
+      "usPerCall": 0.692
+    },
+    {
+      "name": "UpdateOther.UpdateSoundHelper",
+      "ms": 364.27,
+      "calls": 652782,
+      "usPerCall": 0.558
+    },
+    {
+      "name": "UpdateObjectReals.ObjectUpdate",
+      "ms": 341.856,
+      "calls": 1072352,
+      "usPerCall": 0.319
+    },
+    {
+      "name": "UpdateAgents.UpdateAnim",
+      "ms": 278.778,
+      "calls": 47860,
+      "usPerCall": 5.825
+    },
+    {
+      "name": "UpdateAgents.StatusEffectsUpdate",
+      "ms": 270.001,
+      "calls": 912640,
+      "usPerCall": 0.296
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectRealOnCamera",
+      "ms": 223.393,
+      "calls": 1359700,
+      "usPerCall": 0.164
+    },
+    {
+      "name": "FixedUpdateAgents.AgentFixedUpdate",
+      "ms": 210.323,
+      "calls": 24835,
+      "usPerCall": 8.469
+    },
+    {
+      "name": "LateUpdateAgents.MeleeLateUpdate",
+      "ms": 206.863,
+      "calls": 47860,
+      "usPerCall": 4.322
+    },
+    {
+      "name": "UpdateAgents.AgentUpdate",
+      "ms": 202.695,
+      "calls": 157269,
+      "usPerCall": 1.289
+    },
+    {
+      "name": "UpdateAgents.AgentOnCamera",
+      "ms": 145.3,
+      "calls": 456320,
+      "usPerCall": 0.318
+    },
+    {
+      "name": "LateUpdateItems.ItemLateUpdate",
+      "ms": 121.095,
+      "calls": 430438,
+      "usPerCall": 0.281
+    },
+    {
+      "name": "LateUpdateInterface.WorldSpaceGUILateUpdate",
+      "ms": 107.979,
+      "calls": 22816,
+      "usPerCall": 4.733
+    },
+    {
+      "name": "UpdateAgents.GunUpdate",
+      "ms": 83.463,
+      "calls": 157269,
+      "usPerCall": 0.531
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectLateUpdate",
+      "ms": 81.014,
+      "calls": 547584,
+      "usPerCall": 0.148
+    },
+    {
+      "name": "LateUpdateInterface.LateUpdateEquippedItemSlot",
+      "ms": 80.029,
+      "calls": 45632,
+      "usPerCall": 1.754
+    },
+    {
+      "name": "LateUpdateItems.LateUpdateMovement",
+      "ms": 75.096,
+      "calls": 430438,
+      "usPerCall": 0.174
+    },
+    {
+      "name": "UpdateItems.ItemOnCamera",
+      "ms": 62.638,
+      "calls": 430454,
+      "usPerCall": 0.146
+    },
+    {
+      "name": "UpdateAgents.MeleeHitboxUpdate",
+      "ms": 49.909,
+      "calls": 157269,
+      "usPerCall": 0.317
+    },
+    {
+      "name": "UpdateInterface.UpdateWeaponSelectImage",
+      "ms": 45.794,
+      "calls": 205344,
+      "usPerCall": 0.223
+    },
+    {
+      "name": "LateUpdateAgents.ObjectSpriteLateUpdate",
+      "ms": 42.337,
+      "calls": 47860,
+      "usPerCall": 0.885
+    },
+    {
+      "name": "LateUpdateAgents.LateUpdateCombat",
+      "ms": 40.084,
+      "calls": 47860,
+      "usPerCall": 0.838
+    },
+    {
+      "name": "FixedUpdateAgents.FixedUpdatePathfindingAI",
+      "ms": 34.728,
+      "calls": 24835,
+      "usPerCall": 1.398
+    }
+  ],
+  "driver": {
+    "name": "after-2",
+    "home": "/tmp/sor-bench-run-after-2",
+    "log": "/home/dadounipattate/SoR-RE/reports/perf-runs/after-2.game.log",
+    "scriptLog": "/home/dadounipattate/SoR-RE/reports/perf-runs/after-2.script.log",
+    "clickToProbeStartSec": 6.409,
+    "menuWaitSec": 11.5
+  }
+}

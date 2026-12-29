@@ -1,0 +1,614 @@
+{
+  "session": "errands-on-branches-augmentation",
+  "mode": "on",
+  "level": 10,
+  "seed": 5031,
+  "theme": null,
+  "build": "final",
+  "waitSeconds": 70.0,
+  "kinds": [
+    "start",
+    "use",
+    "done",
+    "idle"
+  ],
+  "maxShots": 12,
+  "camAgent": null,
+  "camHome": null,
+  "cutOnReturn": false,
+  "shots": [
+    {
+      "n": 1,
+      "kind": "start",
+      "path": "/tmp/errands17/proof/errands-on-branches-augmentation-01-start.png",
+      "line": "[OfflineErrands] start t=46.340 sinceLoad=46.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=46.72,78.72 targetPos=50.36,77.44 d=3.86 count=0 starts=1 uses=0 aborts=0"
+    },
+    {
+      "n": 2,
+      "kind": "use",
+      "path": "/tmp/errands17/proof/errands-on-branches-augmentation-02-use.png",
+      "line": "[OfflineErrands] use t=52.883 sinceLoad=52.88 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=50.42,77.80 targetPos=50.36,77.44 d=0.36 count=0 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 3,
+      "kind": "done",
+      "path": "/tmp/errands17/proof/errands-on-branches-augmentation-03-done.png",
+      "line": "[OfflineErrands] done t=54.960 sinceLoad=54.96 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=50.37,77.80 targetPos=50.36,77.44 d=0.37 count=1 starts=1 uses=1 aborts=0"
+    },
+    {
+      "n": 4,
+      "kind": "idle",
+      "path": "/tmp/errands17/proof/errands-on-branches-augmentation-04-idle.png",
+      "line": "[OfflineErrands] idle t=57.412 sinceLoad=57.41 agent=Hobo#-170366 pos=46.81,81.22 home=46.72,78.72 dHome=2.50 count=1"
+    }
+  ],
+  "loadAtStart": [
+    10.509765625,
+    10.86767578125,
+    10.21484375
+  ],
+  "savePatchOffset": 6527,
+  "saveSeedOffset": 5875,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "f916609ad260197a384beb37b6ae73e08889e5e6ab3f4e7051db037b22cd29ff",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "910813d2d30ce047959b9b00ab64c9dcd7d56c1060bb999288f41e50ce66c963",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "5a672e8bc71b5f8b06b9c1fe34b8a166f2f942655cf71f029f99998b8845abfa",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "6d4e68db7b85af5941fdef17c0f4de0550c32f3557deb410d745435373ee7fd0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "0359d3c596977a70420ea9119decd111ec31237e6dd8184893775b5e201a4b9a",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "d67c22b2559869ef4b042631f2c59dc2ac5455e0a2af93f0177a67ce00d59e72",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": null,
+  "errandLines": [
+    "[OfflineErrands] start t=46.340 sinceLoad=46.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=46.72,78.72 targetPos=50.36,77.44 d=3.86 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=47.340 sinceLoad=47.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=44.30,77.75 targetPos=50.36,77.44 d=6.07 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=48.341 sinceLoad=48.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=40.86,77.43 targetPos=50.36,77.44 d=9.50 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=49.342 sinceLoad=49.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=41.09,81.24 targetPos=50.36,77.44 d=10.02 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=50.342 sinceLoad=50.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=44.89,81.26 targetPos=50.36,77.44 d=6.68 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=51.342 sinceLoad=51.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=48.89,81.26 targetPos=50.36,77.44 d=4.09 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=52.343 sinceLoad=52.34 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=50.85,79.33 targetPos=50.36,77.44 d=1.95 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] use t=52.883 sinceLoad=52.88 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=50.42,77.80 targetPos=50.36,77.44 d=0.36 count=0 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] done t=54.960 sinceLoad=54.96 agent=Hobo#-170366 job=UseATM target=AugmentationBooth#-324278 pos=50.37,77.80 targetPos=50.36,77.44 d=0.37 count=1 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] idle t=57.412 sinceLoad=57.41 agent=Hobo#-170366 pos=46.81,81.22 home=46.72,78.72 dHome=2.50 count=1",
+    "[OfflineErrands] home t=61.629 sinceLoad=61.63 agent=Hobo#-170366 pos=46.73,78.49 home=46.72,78.72 dHome=0.23 pathing=0 count=1"
+  ],
+  "events": [
+    {
+      "kind": "start",
+      "t": 46.34,
+      "sinceLoad": 46.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "46.72,78.72",
+      "targetPos": "50.36,77.44",
+      "d": 3.86,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 46.72,
+      "pos_y": 78.72,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 47.34,
+      "sinceLoad": 47.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "44.30,77.75",
+      "targetPos": "50.36,77.44",
+      "d": 6.07,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 44.3,
+      "pos_y": 77.75,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 48.341,
+      "sinceLoad": 48.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "40.86,77.43",
+      "targetPos": "50.36,77.44",
+      "d": 9.5,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 40.86,
+      "pos_y": 77.43,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 49.342,
+      "sinceLoad": 49.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "41.09,81.24",
+      "targetPos": "50.36,77.44",
+      "d": 10.02,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 41.09,
+      "pos_y": 81.24,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 50.342,
+      "sinceLoad": 50.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "44.89,81.26",
+      "targetPos": "50.36,77.44",
+      "d": 6.68,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 44.89,
+      "pos_y": 81.26,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 51.342,
+      "sinceLoad": 51.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "48.89,81.26",
+      "targetPos": "50.36,77.44",
+      "d": 4.09,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 48.89,
+      "pos_y": 81.26,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "move",
+      "t": 52.343,
+      "sinceLoad": 52.34,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "50.85,79.33",
+      "targetPos": "50.36,77.44",
+      "d": 1.95,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 50.85,
+      "pos_y": 79.33,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "use",
+      "t": 52.883,
+      "sinceLoad": 52.88,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "50.42,77.80",
+      "targetPos": "50.36,77.44",
+      "d": 0.36,
+      "count": 0,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 50.42,
+      "pos_y": 77.8,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "done",
+      "t": 54.96,
+      "sinceLoad": 54.96,
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "pos": "50.37,77.80",
+      "targetPos": "50.36,77.44",
+      "d": 0.37,
+      "count": 1,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 50.37,
+      "pos_y": 77.8,
+      "targetPos_x": 50.36,
+      "targetPos_y": 77.44
+    },
+    {
+      "kind": "idle",
+      "t": 57.412,
+      "sinceLoad": 57.41,
+      "agent": "Hobo#-170366",
+      "pos": "46.81,81.22",
+      "count": 1,
+      "home": "46.72,78.72",
+      "dHome": 2.5,
+      "pos_x": 46.81,
+      "pos_y": 81.22,
+      "home_x": 46.72,
+      "home_y": 78.72
+    },
+    {
+      "kind": "home",
+      "t": 61.629,
+      "sinceLoad": 61.63,
+      "agent": "Hobo#-170366",
+      "pos": "46.73,78.49",
+      "count": 1,
+      "home": "46.72,78.72",
+      "dHome": 0.23,
+      "pathing": 0,
+      "pos_x": 46.73,
+      "pos_y": 78.49,
+      "home_x": 46.72,
+      "home_y": 78.72
+    }
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "f916609ad260197a384beb37b6ae73e08889e5e6ab3f4e7051db037b22cd29ff",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "910813d2d30ce047959b9b00ab64c9dcd7d56c1060bb999288f41e50ce66c963",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "5a672e8bc71b5f8b06b9c1fe34b8a166f2f942655cf71f029f99998b8845abfa",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "6d4e68db7b85af5941fdef17c0f4de0550c32f3557deb410d745435373ee7fd0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "0359d3c596977a70420ea9119decd111ec31237e6dd8184893775b5e201a4b9a",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "d67c22b2559869ef4b042631f2c59dc2ac5455e0a2af93f0177a67ce00d59e72",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "theme_line": "Set Level Theme: 3",
+  "level_line": "LEVEL NUM: 10 - 10 (Endless)",
+  "counts": {
+    "starts": 1,
+    "uses": 1,
+    "done": 1,
+    "aborts": 0,
+    "idle": 1,
+    "home": 1,
+    "returnTimeouts": 0,
+    "returnCuts": 0,
+    "skips": 0,
+    "moves": 6,
+    "lastCount": 0
+  },
+  "overlaps": [],
+  "strayEvents": 0,
+  "episodes": [
+    {
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "startT": 46.34,
+      "startD": 3.86,
+      "startPos": [
+        46.72,
+        78.72
+      ],
+      "targetPos": [
+        50.36,
+        77.44
+      ],
+      "useT": 52.883,
+      "useD": 0.36,
+      "usePos": [
+        50.42,
+        77.8
+      ],
+      "doneT": 54.96,
+      "doneD": 0.37,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 47.34,
+          "d": 6.07,
+          "pos": [
+            44.3,
+            77.75
+          ]
+        },
+        {
+          "t": 48.341,
+          "d": 9.5,
+          "pos": [
+            40.86,
+            77.43
+          ]
+        },
+        {
+          "t": 49.342,
+          "d": 10.02,
+          "pos": [
+            41.09,
+            81.24
+          ]
+        },
+        {
+          "t": 50.342,
+          "d": 6.68,
+          "pos": [
+            44.89,
+            81.26
+          ]
+        },
+        {
+          "t": 51.342,
+          "d": 4.09,
+          "pos": [
+            48.89,
+            81.26
+          ]
+        },
+        {
+          "t": 52.343,
+          "d": 1.95,
+          "pos": [
+            50.85,
+            79.33
+          ]
+        }
+      ],
+      "moved": 3.813,
+      "dDrop": 3.5,
+      "idleT": 57.412,
+      "idleDHome": 2.5,
+      "homeT": 61.629,
+      "homeDHome": 0.23,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "completedEpisodes": 1,
+  "globalGaps": [],
+  "agentGaps": {},
+  "jobs": [
+    "UseATM"
+  ],
+  "targets": [
+    "AugmentationBooth#-324278"
+  ],
+  "agents": [
+    "Hobo#-170366"
+  ],
+  "branches": {
+    "UseToilet_Toilet": false,
+    "UseATM_ATMMachine": false,
+    "UseATM_PawnShopMachine": false,
+    "UseATM_AmmoDispenser": false,
+    "UseATM_CloneMachine": false,
+    "UseATM_SlotMachine": false,
+    "UseATM_CapsuleMachine": false,
+    "UseATM_LoadoutMachine": false,
+    "UseATM_AugmentationBooth": true,
+    "GetDrink_Bartender": false,
+    "GetSupplies_Shopkeeper": false,
+    "GetDrugs_DrugDealer": false
+  },
+  "abortReasons": [],
+  "badJobs": [],
+  "badTargets": [],
+  "badRadius": [],
+  "useChecks": [
+    {
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "startD": 3.86,
+      "useD": 0.36,
+      "moved": 3.813,
+      "dDrop": 3.5,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    }
+  ],
+  "returnCuts": [],
+  "idleReturns": [
+    {
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "target": "AugmentationBooth#-324278",
+      "startT": 46.34,
+      "startD": 3.86,
+      "startPos": [
+        46.72,
+        78.72
+      ],
+      "targetPos": [
+        50.36,
+        77.44
+      ],
+      "useT": 52.883,
+      "useD": 0.36,
+      "usePos": [
+        50.42,
+        77.8
+      ],
+      "doneT": 54.96,
+      "doneD": 0.37,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 47.34,
+          "d": 6.07,
+          "pos": [
+            44.3,
+            77.75
+          ]
+        },
+        {
+          "t": 48.341,
+          "d": 9.5,
+          "pos": [
+            40.86,
+            77.43
+          ]
+        },
+        {
+          "t": 49.342,
+          "d": 10.02,
+          "pos": [
+            41.09,
+            81.24
+          ]
+        },
+        {
+          "t": 50.342,
+          "d": 6.68,
+          "pos": [
+            44.89,
+            81.26
+          ]
+        },
+        {
+          "t": 51.342,
+          "d": 4.09,
+          "pos": [
+            48.89,
+            81.26
+          ]
+        },
+        {
+          "t": 52.343,
+          "d": 1.95,
+          "pos": [
+            50.85,
+            79.33
+          ]
+        }
+      ],
+      "moved": 3.813,
+      "dDrop": 3.5,
+      "idleT": 57.412,
+      "idleDHome": 2.5,
+      "homeT": 61.629,
+      "homeDHome": 0.23,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "homeReturns": [
+    {
+      "agent": "Hobo#-170366",
+      "job": "UseATM",
+      "doneT": 54.96,
+      "idleT": 57.412,
+      "homeT": 61.629,
+      "homeDHome": 0.23,
+      "homePathing": 0,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "checks": {
+    "level_loaded_10": true,
+    "boot_errands_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "player_alive": true,
+    "errand_started": true,
+    "errand_used": true,
+    "errand_done": true,
+    "course_count_ge_1": true,
+    "vanilla_jobs_only": true,
+    "vanilla_targets_only": true,
+    "start_distance_in_radius": true,
+    "single_errand_at_a_time": true,
+    "no_stray_events": true,
+    "use_near_target": true,
+    "civilian_moved_to_target": true,
+    "use_then_business_then_done": true,
+    "returned_to_idle": true,
+    "returned_home_before_sleep": true,
+    "no_return_timeout": true,
+    "global_gap_ge_18s": true,
+    "same_agent_cooldown_ge_70s": true,
+    "screenshots_start_use_done": true
+  },
+  "log": "/tmp/errands17/proof/errands-on-branches-augmentation.game.log",
+  "log_sha256": "799500a6b1bc2cb5dd8194b073decc053d03e795d006b8fecc892f961f51fb02"
+}

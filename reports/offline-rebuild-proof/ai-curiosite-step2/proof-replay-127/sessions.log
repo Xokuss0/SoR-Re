@@ -1,0 +1,9 @@
+=== ui1 20:50:51 UTC
+rc=2 ui1 (13/15 checks vrais ; 2 faux attendus : ssvsave_unchanged_since_seed=false = autosaves normaux du boot/chargement ; ssvsave_contains_sor_ai=false = check brut de presence, aucune cle sor.ai dans .ssvsave ; unchanged_since_load=true)
+=== ui2 20:51:20 UTC
+rc=0 ui2 (puis legacy dans la meme commande : rc=0)
+=== noise-oos on 20:52:01 UTC
+rc=0 oos-on
+=== noise-oos off 20:52:44 UTC
+rc=0 oos-off
+Note : chemins /tmp/replay14/... dans les JSON et journaux = sandbox supprime apres copie dans ce dossier.

@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-12-29T01:06:57Z",
+  "platform": "macos",
+  "label": "macOS (.app, Mono)",
+  "status": "passed",
+  "editor_build_status": "passed",
+  "editor_build_result": "Succeeded",
+  "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/macos-build/StreetsOfRogue.app",
+  "output_bytes_kind": "app_bundle_tree_bytes",
+  "output_exists": true,
+  "checks": [
+    {
+      "name": "app_bundle_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app"
+    },
+    {
+      "name": "info_plist_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Info.plist"
+    },
+    {
+      "name": "info_plist_bundle_id",
+      "ok": true,
+      "detail": "com.streetsofrogue.offline"
+    },
+    {
+      "name": "app_executable_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/MacOS/Streets of Rogue"
+    },
+    {
+      "name": "app_executable_is_macho",
+      "ok": true,
+      "detail": "macho_fat ['x86_64', 'arm64']"
+    },
+    {
+      "name": "app_executable_has_arm64_or_universal",
+      "ok": true,
+      "detail": "macho_fat ['x86_64', 'arm64']"
+    },
+    {
+      "name": "data_directory_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Resources/Data"
+    },
+    {
+      "name": "managed_assembly_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+    },
+    {
+      "name": "managed_assembly_matches_build_report",
+      "ok": true,
+      "detail": "a2fd3df367b990931653894b48ee043ce6513a657af26e600575b7c2fabd469a"
+    },
+    {
+      "name": "unityplayer_dylib_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Frameworks/UnityPlayer.dylib"
+    },
+    {
+      "name": "unityplayer_dylib_is_macho",
+      "ok": true,
+      "detail": "macho_fat ['x86_64', 'arm64']"
+    },
+    {
+      "name": "macos_streaming_assets_dir",
+      "ok": true,
+      "detail": "/home/dadounipattate/SoR-RE/runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Resources/Data/StreamingAssets/IntegratedWorkshopContent"
+    },
+    {
+      "name": "macos_entries_37_decompressed_sha256",
+      "ok": true,
+      "detail": "matched=37/37 missing=[] mismatched=[]"
+    },
+    {
+      "name": "macos_character_pack",
+      "ok": true,
+      "detail": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Resources/Data/StreamingAssets/Character Pack/CharacterPack.dat"
+    },
+    {
+      "name": "no_eos_native_plugin",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "editor_log_batchmode_clean_exit",
+      "ok": true,
+      "detail": "log=logs/unity-macos-build.log bytes=4265692"
+    },
+    {
+      "name": "editor_log_no_script_errors",
+      "ok": true,
+      "detail": "error CS count=0"
+    }
+  ],
+  "check_count": 17,
+  "checks_passed": 17,
+  "details": {
+    "bundle_id": "com.streetsofrogue.offline",
+    "architectures": [
+      "x86_64",
+      "arm64"
+    ],
+    "macho_magic": "macho_fat",
+    "data_directory": "runtime/unity-project/macos-build/StreetsOfRogue.app/Contents/Resources/Data",
+    "iwc": {
+      "matched": 37,
+      "expected": 37,
+      "missing": [],
+      "mismatched": []
+    },
+    "editor_log_sha256": "3d882494680dde0023fba86fceff4a82b4ba79a04f0b24f0fd3c61b52c698984"
+  },
+  "build_report": "reports/unity-macos-build.json",
+  "build_log": "logs/unity-macos-build.log",
+  "runtime_tested": false,
+  "runtime_evidence": null,
+  "runtime_scope": null,
+  "runtime_note": "Bundle .app Mach-O vérifié statiquement ; lancement réel impossible sur Linux (pas de macOS)."
+}

@@ -1,0 +1,17 @@
+# Final build P2P join test, display :2, isolated HOME /tmp/sor-p2p-test/c
+[OfflineSave] Legacy migration complete: 3 file(s) copied to new format (Steam save folder untouched)
+[OfflineSave] Migration accepted via environment: 3 file(s) copied
+[P2P] LAN discovery ready on UDP broadcast port 27016
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))
+[P2P] LAN discovery found host 127.0.0.1:27015 (HoteTest - v99i, compatible=True)
+[P2P] Join requested: 127.0.0.1:27015
+[P2P] Joining host at 127.0.0.1:27015 (version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35)
+[P2P] Client connected to host; handshake hello sent (version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35)
+[P2P] Transport connected; waiting for game version/mods handshake
+[P2P] Handshake result: accepted=True, reason=OK, hostVersion=v99i, hostMods=mods-v1:a05bfda85ae77868...
+[P2P] Handshake OK; joining match
+InitialCharacterSelect
+InitialCharacterSelect2
+InitialCharacterSelect3 Normal
+FADE11

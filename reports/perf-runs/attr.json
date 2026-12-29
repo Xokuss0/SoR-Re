@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "label": "attrib",
+  "build": "attr",
+  "scene": "resume_save_level_7_scripted_60s",
+  "durationSeconds": 20.003,
+  "frames": 4275,
+  "fpsAvg": 213.722,
+  "fps1Low": 72.804,
+  "frameMsAvg": 4.678,
+  "frameMsP50": 4.372,
+  "frameMsP95": 7.687,
+  "frameMsP99": 10.714,
+  "frameMsWorst": 24.295,
+  "gcAllocTotalBytes": 2560704,
+  "gcAllocCounter": "GC_get_total_bytes",
+  "gcCounterStartBytes": 530945276,
+  "gcCounterEndBytes": 533505980,
+  "sceneStable": true,
+  "gcAllocBytesPerFrame": 598.995,
+  "gcAllocFrames": 4275,
+  "gcAllocMaxBytesInFrame": 44448,
+  "gcCollections": {
+    "gen0": 0,
+    "gen1": 0,
+    "gen2": 0
+  },
+  "gcPauseCount": 0,
+  "gcPauseMsTotal": 0,
+  "gcPauseMsMax": 0,
+  "ramRssStartKb": 1501028,
+  "ramRssEndKb": 1501224,
+  "ramRssPeakKb": 1517752,
+  "monoUsedStartBytes": "334921728",
+  "monoUsedEndBytes": "336752640",
+  "monoReservedEndBytes": "742215680",
+  "unityAllocatedEndBytes": "571084454",
+  "load": {
+    "titleExitToReadyMs": 2623.653,
+    "transitionToReadyMs": -1,
+    "readyRealtime": 14.326
+  },
+  "game": {
+    "start": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 16,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    },
+    "end": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 19,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 42.007,
+      "playerY": 16.702,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    }
+  },
+  "instrumentedAllocBytes": 23072,
+  "uninstrumentedAllocBytes": 2537632,
+  "allocHotspots": [
+    {
+      "name": "UpdateAgents.UpdateAnim",
+      "allocBytes": 22784,
+      "calls": 8084
+    },
+    {
+      "name": "FixedUpdateAgents.AgentFixedUpdate",
+      "allocBytes": 160,
+      "calls": 8603
+    },
+    {
+      "name": "UpdateObjectReals.ObjectUpdate",
+      "allocBytes": 128,
+      "calls": 200925
+    }
+  ],
+  "topTimings": [
+    {
+      "name": "UpdateItems.UpdateItem",
+      "ms": 128.615,
+      "calls": 78858,
+      "usPerCall": 1.631,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateOther.UpdateSoundHelper",
+      "ms": 98.418,
+      "calls": 121627,
+      "usPerCall": 0.809,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateAgents.AgentLateUpdate",
+      "ms": 82.359,
+      "calls": 43958,
+      "usPerCall": 1.874,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectSpriteLateUpdate",
+      "ms": 80.143,
+      "calls": 101723,
+      "usPerCall": 0.788,
+      "allocBytes": 0
+    },
+    {
+      "name": "FixedUpdateAgents.AgentFixedUpdate",
+      "ms": 75.728,
+      "calls": 8603,
+      "usPerCall": 8.803,
+      "allocBytes": 160
+    },
+    {
+      "name": "UpdateObjectReals.ObjectUpdate",
+      "ms": 57.613,
+      "calls": 200925,
+      "usPerCall": 0.287,
+      "allocBytes": 128
+    },
+    {
+      "name": "UpdateAgents.UpdateAnim",
+      "ms": 54.38,
+      "calls": 8084,
+      "usPerCall": 6.727,
+      "allocBytes": 22784
+    },
+    {
+      "name": "UpdateAgents.StatusEffectsUpdate",
+      "ms": 49.933,
+      "calls": 171000,
+      "usPerCall": 0.292,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectRealOnCamera",
+      "ms": 42.179,
+      "calls": 253086,
+      "usPerCall": 0.167,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateAgents.AgentUpdate",
+      "ms": 37.331,
+      "calls": 31134,
+      "usPerCall": 1.199,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateAgents.MeleeLateUpdate",
+      "ms": 35.372,
+      "calls": 8084,
+      "usPerCall": 4.376,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateItems.ItemLateUpdate",
+      "ms": 30.325,
+      "calls": 78854,
+      "usPerCall": 0.385,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateAgents.AgentOnCamera",
+      "ms": 28.911,
+      "calls": 85520,
+      "usPerCall": 0.338,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateInterface.WorldSpaceGUILateUpdate",
+      "ms": 19.358,
+      "calls": 4275,
+      "usPerCall": 4.528,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectLateUpdate",
+      "ms": 18.167,
+      "calls": 102600,
+      "usPerCall": 0.177,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateItems.LateUpdateMovement",
+      "ms": 17.288,
+      "calls": 78854,
+      "usPerCall": 0.219,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateAgents.GunUpdate",
+      "ms": 15.853,
+      "calls": 31134,
+      "usPerCall": 0.509,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateInterface.LateUpdateEquippedItemSlot",
+      "ms": 15.809,
+      "calls": 8550,
+      "usPerCall": 1.849,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateItems.ItemOnCamera",
+      "ms": 12.005,
+      "calls": 78858,
+      "usPerCall": 0.152,
+      "allocBytes": 0
+    },
+    {
+      "name": "FixedUpdateAgents.FixedUpdatePathfindingAI",
+      "ms": 11.59,
+      "calls": 8603,
+      "usPerCall": 1.347,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateAgents.MeleeHitboxUpdate",
+      "ms": 9.861,
+      "calls": 31134,
+      "usPerCall": 0.317,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateAgents.ObjectSpriteLateUpdate",
+      "ms": 8.857,
+      "calls": 8084,
+      "usPerCall": 1.096,
+      "allocBytes": 0
+    },
+    {
+      "name": "LateUpdateAgents.LateUpdateCombat",
+      "ms": 7.704,
+      "calls": 8084,
+      "usPerCall": 0.953,
+      "allocBytes": 0
+    },
+    {
+      "name": "UpdateInterface.UpdateWeaponSelectImage",
+      "ms": 7.365,
+      "calls": 38475,
+      "usPerCall": 0.191,
+      "allocBytes": 0
+    }
+  ],
+  "driver": {
+    "name": "attr",
+    "home": "/tmp/sor-bench-run-attr",
+    "log": "/tmp/sor-bench-test/attr.game.log",
+    "scriptLog": "/tmp/sor-bench-test/attr.script.log",
+    "clickToProbeStartSec": 6.006,
+    "menuWaitSec": 11.5
+  }
+}

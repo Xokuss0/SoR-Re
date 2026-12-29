@@ -1,0 +1,202 @@
+{
+  "session": "chatter-on",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 2,
+      "path": "/tmp/step7/c6/chatter-on-02-bubble.png",
+      "line": "[OfflineBavardage] say t=51.669 sinceLoad=51.67 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.38 text=Temps bizarre aujourd'hui, non ?"
+    },
+    {
+      "n": 3,
+      "path": "/tmp/step7/c6/chatter-on-03-bubble.png",
+      "line": "[OfflineBavardage] say t=52.923 sinceLoad=52.92 agent=Gangbanger#-331862 partner=Gangbanger#-328974 kind=reponse cat=bavardage_reponse d=0.68 text=J'ai rien vu, moi."
+    },
+    {
+      "n": 4,
+      "path": "/tmp/step7/c6/chatter-on-04-bubble.png",
+      "line": "[OfflineBavardage] say t=100.167 sinceLoad=100.17 agent=Gangbanger#-330418 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.37 text=Il parait que ca bouge dans le coin."
+    }
+  ],
+  "loadAtStart": [
+    18.486328125,
+    14.7099609375,
+    11.5263671875
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=1 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "8c8a3d5461aff972561d72ea3effc5294ba0d2adb6ca914129074072aea90bcc",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "cf4eaef11a9b3886a716502e8bf0295576c6323b421e2389600b95bbda3c4e2e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "ef29401a21f098f2085a223f9176bb1da99dd47be17eb0ecb102d871d0f3a0fb",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e284a04d8b7780436d5e12bea5a79da1778a258575730e63a96ae885dec49b8f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "d91ab5f1eec0eb3dd33ffe1f81f8b30395709ce0b9c4114f11e9b4123aa7252b",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "274fa99f39145cfb79bad6e8fd45352a78510f8c26c735d4b75bca6d1d79ece3",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "bavLines": [
+    "[OfflineBavardage] pair t=20.479 a=Gangbanger#-328974 b=Gangbanger#-331862 d=0.10 next=16.63",
+    "[OfflineBavardage] say t=20.735 sinceLoad=20.74 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.22 text=Il parait que ca bouge dans le coin.",
+    "[OfflineBavardage] cancel t=21.993 agent=Gangbanger#-331862 reason=state",
+    "[OfflineBavardage] say t=51.669 sinceLoad=51.67 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.38 text=Temps bizarre aujourd'hui, non ?",
+    "[OfflineBavardage] say t=52.923 sinceLoad=52.92 agent=Gangbanger#-331862 partner=Gangbanger#-328974 kind=reponse cat=bavardage_reponse d=0.68 text=J'ai rien vu, moi.",
+    "[OfflineBavardage] pair t=99.915 a=Gangbanger#-330418 b=Gangbanger#-331862 d=0.34 next=15.13",
+    "[OfflineBavardage] say t=100.167 sinceLoad=100.17 agent=Gangbanger#-330418 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.37 text=Il parait que ca bouge dans le coin.",
+    "[OfflineBavardage] cancel t=101.428 agent=Gangbanger#-331862 reason=state"
+  ],
+  "pairLines": [
+    "[OfflineBavardage] pair t=20.479 a=Gangbanger#-328974 b=Gangbanger#-331862 d=0.10 next=16.63",
+    "[OfflineBavardage] pair t=99.915 a=Gangbanger#-330418 b=Gangbanger#-331862 d=0.34 next=15.13"
+  ],
+  "says": [
+    {
+      "text": "Il parait que ca bouge dans le coin.",
+      "t": 20.735,
+      "sinceLoad": 20.74,
+      "agent": "Gangbanger#-328974",
+      "partner": "Gangbanger#-331862",
+      "kind": "ouverture",
+      "cat": "bavardage_ouverture",
+      "d": 0.22,
+      "next": null
+    },
+    {
+      "text": "Temps bizarre aujourd'hui, non ?",
+      "t": 51.669,
+      "sinceLoad": 51.67,
+      "agent": "Gangbanger#-328974",
+      "partner": "Gangbanger#-331862",
+      "kind": "ouverture",
+      "cat": "bavardage_ouverture",
+      "d": 0.38,
+      "next": null
+    },
+    {
+      "text": "J'ai rien vu, moi.",
+      "t": 52.923,
+      "sinceLoad": 52.92,
+      "agent": "Gangbanger#-331862",
+      "partner": "Gangbanger#-328974",
+      "kind": "reponse",
+      "cat": "bavardage_reponse",
+      "d": 0.68,
+      "next": null
+    },
+    {
+      "text": "Il parait que ca bouge dans le coin.",
+      "t": 100.167,
+      "sinceLoad": 100.17,
+      "agent": "Gangbanger#-330418",
+      "partner": "Gangbanger#-331862",
+      "kind": "ouverture",
+      "cat": "bavardage_ouverture",
+      "d": 0.37,
+      "next": null
+    }
+  ],
+  "sayCount": 4,
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "8c8a3d5461aff972561d72ea3effc5294ba0d2adb6ca914129074072aea90bcc",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "cf4eaef11a9b3886a716502e8bf0295576c6323b421e2389600b95bbda3c4e2e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "ef29401a21f098f2085a223f9176bb1da99dd47be17eb0ecb102d871d0f3a0fb",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e284a04d8b7780436d5e12bea5a79da1778a258575730e63a96ae885dec49b8f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "d91ab5f1eec0eb3dd33ffe1f81f8b30395709ce0b9c4114f11e9b4123aa7252b",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "274fa99f39145cfb79bad6e8fd45352a78510f8c26c735d4b75bca6d1d79ece3",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "ouvertureCount": 3,
+  "reponseCount": 1,
+  "unmatchedReplies": [],
+  "exchangeGaps": [
+    30.934,
+    48.498
+  ],
+  "pairGaps": {
+    "Gangbanger#-328974+Gangbanger#-331862": 30.934
+  },
+  "minGapPerAgent": {
+    "Gangbanger#-328974": 30.934
+  },
+  "sameNpcUnderBubble": [],
+  "outOfRange": [],
+  "firstSinceLoad": 20.74,
+  "kinds": [
+    "ouverture",
+    "reponse"
+  ],
+  "cats": [
+    "bavardage_ouverture",
+    "bavardage_reponse"
+  ],
+  "badCats": [],
+  "checks": {
+    "boot_chatter_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "exchange_opening_then_reply": true,
+    "within_3u": true,
+    "first_exchange_ge_8s": true,
+    "global_gap_ge_6s": true,
+    "same_pair_cooldown_ge_30s": true,
+    "one_bubble_per_npc": true,
+    "only_chatter_categories": true,
+    "bubble_screenshots": true,
+    "player_alive": true
+  },
+  "log": "/tmp/step7/c6/chatter-on.game.log",
+  "log_sha256": "6c64f12465c7d54f6bf0735c6c1263facb3ef50226b336364a49403709e9ca1e"
+}

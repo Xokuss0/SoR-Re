@@ -1,0 +1,59 @@
+{
+  "platform": "android",
+  "device": "HONOR NLA-LX1 (NLA_LX1), Android 15 (SDK 35), arm64-v8a",
+  "serial": "A5XBBB5B19100099",
+  "apk": "runtime/unity-project/android-build/StreetsOfRogue.apk",
+  "installed": true,
+  "install_command_exit": 0,
+  "launch_component": "com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity",
+  "activity_started": true,
+  "process_alive_after_launch": true,
+  "resumed_then_paused": true,
+  "blocker": null,
+  "unity_runtime_log_captured": false,
+  "iwc_runtime_verified": true,
+  "screenshot_captured": true,
+  "screenshot_error": "Failed to take screenshot. Status: -1",
+  "runtime_tested": true,
+  "limits": [
+    "Installation APK et demarrage de l'activite confirmes par adb sur l'appareil.",
+    "Le jeu n'a pas tourne au premier plan : ecran de verrouillage securise.",
+    "Journal Unity, installation du contenu Workshop, profil mobile et FPS non verifies sur l'appareil.",
+    "Aucun test tactile n'a ete fait."
+  ],
+  "evidence": [
+    "reports/multiplatform/android-main-menu.png",
+    "reports/multiplatform/android-settings-graphics-1600x720.png",
+    "reports/multiplatform/android-main-menu-after-settings.png",
+    "reports/multiplatform/android-character-select-32.png",
+    "reports/multiplatform/android-device-logcat.log"
+  ],
+  "device_unlocked_second_pass": true,
+  "fresh_state_test": "adb shell pm clear com.streetsofrogue.offline (donnees effacees) puis lancement froid",
+  "cold_launch_total_time_ms": 843,
+  "main_menu_reached": true,
+  "main_menu_observed": "Menu principal rendu en paysage 1600x720, 0 exception visible, dialogue graphique PC de premier lancement ignore",
+  "settings_touch_tested": true,
+  "graphics_resolution_display": "1600x720 (au lieu de 720x1600 avant correctif)",
+  "graphics_done_no_rotation_prompt": true,
+  "settings_back_to_menu": true,
+  "quickstart_1player_character_select_reached": true,
+  "character_select_icons_count": 32,
+  "character_select_note": "32 personnages affiches = 26 de base + 6 du Character Pack DLC (Bouncer, Courier, Alien, Guard, Demolitionist, MechPilot), donc DlcInstalled() via AssetManager Android a retourne vrai",
+  "iwc_installed_dat_count": 37,
+  "iwc_data_root": "/sdcard/Android/data/com.streetsofrogue.offline/files/StreetsOfRogue-Rebuild",
+  "save_files_created": [
+    "saves/settings/GameSettings.ssvsave",
+    "saves/tech/TechSettings.ssvsave",
+    "saves/game/SavedGame.ssvsave"
+  ],
+  "unity_log_note": "Aucune ligne de log Unity dans logcat sur ce build release ; preuve par captures et fichiers.",
+  "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
+  "previous_locked_attempt": "Premier essai: appareil verrouille par code, activite PAUSED, capture refusee; voir android-device-logcat-locked-attempt.log.",
+  "screenshots_sha256": {
+    "android-main-menu.png": "c4ddcb03a1edd4e3dd969d8ec5615089bf74a0a902752bd39728be7308f5880e",
+    "android-settings-graphics-1600x720.png": "c3389f480882ab3dd6e14f07bbb2198c994ba00da8fc6c33d25bcb99ee56990e",
+    "android-main-menu-after-settings.png": "c4ddcb03a1edd4e3dd969d8ec5615089bf74a0a902752bd39728be7308f5880e",
+    "android-character-select-32.png": "231747ceeb10ca115e7ec723c13ffff85515d8da184a298f71778af79d0a59f0"
+  }
+}

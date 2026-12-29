@@ -1,0 +1,1061 @@
+{
+  "generated_at_utc": "2026-12-29T01:07:37Z",
+  "elapsed_sec": 38.93,
+  "checks_total": 26,
+  "checks_passed": 20,
+  "checks_failed": 6,
+  "all_passed": false,
+  "hs_manifests": {
+    "game_after": "analysis/hashes-after-game.sha256",
+    "saves_after": "analysis/hashes-after-saves.sha256"
+  },
+  "checks": [
+    {
+      "name": "deliverables",
+      "ok": true,
+      "seconds": 0.12,
+      "detail": {
+        "required_docs_checked": 21,
+        "missing": [],
+        "missing_dirs": [],
+        "aliases": {
+          "analysis/02-code-index.jsonl": {
+            "exists": true,
+            "matches_canonical": true
+          },
+          "analysis/03-assets-inventory.csv": {
+            "exists": true,
+            "matches_canonical": true
+          }
+        }
+      }
+    },
+    {
+      "name": "docs_consistency",
+      "ok": true,
+      "seconds": 0.01,
+      "detail": {
+        "docs_checked": 18,
+        "stale_hits": {},
+        "missing_required_terms": {},
+        "actual_inventory_sources": [
+          "globalgamemanagers",
+          "globalgamemanagers.assets",
+          "level0",
+          "level1",
+          "level2",
+          "level3",
+          "resources.assets",
+          "sharedassets0.assets",
+          "sharedassets1.assets",
+          "sharedassets2.assets",
+          "sharedassets3.assets"
+        ],
+        "missing_inventory_source_mentions": {},
+        "expected_so_mentions": [
+          "Assembly-CSharp 15",
+          "Assembly-CSharp-firstpass 1",
+          "Mirror.Examples 1",
+          "Rewired_Core 15"
+        ],
+        "missing_so_mentions": [],
+        "workshop_agreement_urls": [
+          "http://steamcommunity.com/sharedfiles/workshoplegalagreement"
+        ],
+        "missing_agreement_mentions": [],
+        "required_docs_present": true
+      }
+    },
+    {
+      "name": "inventory_181372",
+      "ok": true,
+      "seconds": 0.21,
+      "detail": {
+        "rows": 181372,
+        "columns": [
+          "path_id",
+          "type",
+          "name",
+          "source",
+          "byte_size",
+          "script_class"
+        ],
+        "mismatches": {},
+        "inventory_summary_flags": {
+          "total_matches": true,
+          "expected_type_counts_match": true
+        },
+        "unique_types_in_csv": 62
+      }
+    },
+    {
+      "name": "code_index_and_sources",
+      "ok": true,
+      "seconds": 0.62,
+      "detail": {
+        "rows": 11422,
+        "fields_recomputed": 67308,
+        "methods_recomputed": 95512,
+        "source_cs_files": 7805,
+        "generated_build_cs": 0,
+        "remaining_obj_bin_dirs": [],
+        "per_assembly": 26,
+        "kinds": {
+          "class": 7229,
+          "enum": 849,
+          "interface": 339,
+          "struct": 2393,
+          "delegate": 612
+        },
+        "assembly_count_mismatches": {},
+        "summary_missing_assemblies": [],
+        "types_with_source_coverage": 11191,
+        "missing_total": 231,
+        "missing_compiler_generated": 225,
+        "missing_embedded_attributes": 6,
+        "missing_non_compiler": [],
+        "missing_note": "231 records without a standalone .cs file: 225 compiler-generated names and 6 embedded-attribute records (5 distinct names) emitted by Roslyn; all other 11,191 types resolve to a .cs file or their declaring type's file",
+        "summary_ok": true
+      }
+    },
+    {
+      "name": "code_index_ilspy_reconciliation",
+      "ok": true,
+      "seconds": 0.29,
+      "detail": {
+        "ilspycmd_list_lines": 2127,
+        "ilspycmd_class_lines": 2125,
+        "ilspycmd_unique_names": 2122,
+        "ilspycmd_normalized_unique_names": 2122,
+        "codeindex_assembly_csharp_typedefs": 4246,
+        "codeindex_kinds": {
+          "class": 2125,
+          "enum": 209,
+          "delegate": 427,
+          "struct": 1467,
+          "interface": 18
+        },
+        "codeindex_normalized_unique_names": 4243,
+        "ilspy_names_missing_from_codeindex_after_normalization": 0,
+        "normalized_only_in_codeindex": 2121,
+        "normalized_only_in_codeindex_kinds": {
+          "struct": 1467,
+          "delegate": 427,
+          "enum": 209,
+          "interface": 18
+        },
+        "raw_exact_matches": 2107,
+        "raw_codeindex_only_kinds": {
+          "enum": 209,
+          "delegate": 427,
+          "class": 18,
+          "struct": 1467,
+          "interface": 18
+        },
+        "raw_ilspy_only": 15,
+        "explanation": "ilspycmd -l c prints only classes plus 2 tool-update banner lines, with 3 duplicate names; CodeIndex counts all TypeDefs (class/struct/delegate/enum/interface). After stripping generic arity all ILSpy names are present in CodeIndex; the 2,121 normalized names only in CodeIndex are exactly the non-class kinds."
+      }
+    },
+    {
+      "name": "monoscripts_2997",
+      "ok": true,
+      "seconds": 0.07,
+      "detail": {
+        "total": 2997,
+        "mapped": 2247,
+        "mapped_missing_source": 0,
+        "unresolved": 750,
+        "framework": 742,
+        "dangling": 8,
+        "mapped_by_assembly": {
+          "Assembly-CSharp": 1524,
+          "Mirror.Examples": 163,
+          "AstarPathfindingProject": 153,
+          "com.rlabrecque.steamworks.net": 100,
+          "Mirror": 67,
+          "Assembly-CSharp-firstpass": 58,
+          "Mirror.Components": 51,
+          "Rewired_Core": 45,
+          "Mirror.Transports": 27,
+          "SimpleWebTransport": 24,
+          "kcp2k": 13,
+          "Telepathy": 10,
+          "TwitchChatter": 3,
+          "Purchasing.Common": 3,
+          "Mirror.Authenticators": 3,
+          "cInput": 3
+        }
+      }
+    },
+    {
+      "name": "monobehaviours_48751",
+      "ok": true,
+      "seconds": 0.26,
+      "detail": {
+        "total": 48751,
+        "decoded": 48365,
+        "failed": 386,
+        "missing_scripts": 21,
+        "non_empty_failure_classes": {
+          "SessionDataBig": 1,
+          "Google2u.DescriptionNameDB": 1,
+          "Google2u.ItemNameDB": 1,
+          "Google2u.UnlockNameDB": 1,
+          "Google2u.DialogueNameDB": 1,
+          "Google2u.InterfaceNameDB": 1,
+          "Google2u.AgentNameDB": 1,
+          "LoadLevel": 1,
+          "Google2u.ObjectNameDB": 1,
+          "Google2u.StatusEffectNameDB": 1,
+          "CharacterSelect": 1,
+          "TileInfo": 1,
+          "Rewired.Data.Mapping.HardwareJoystickMap": 173,
+          "ObjectSprite": 178,
+          "AstarPath": 2
+        },
+        "retry_records": 367,
+        "retry_data_nonempty": 367,
+        "match_kinds": {
+          "original_path_id": 12,
+          "matched_by_m_Name": 173,
+          "class_level_prefab_block": 182
+        },
+        "uncovered": {},
+        "covered_failures": 365,
+        "retry_by_class": {
+          "SessionDataBig": 1,
+          "Google2u.DescriptionNameDB": 1,
+          "Google2u.ItemNameDB": 1,
+          "Google2u.UnlockNameDB": 1,
+          "Google2u.DialogueNameDB": 1,
+          "Google2u.InterfaceNameDB": 1,
+          "Google2u.AgentNameDB": 1,
+          "LoadLevel": 1,
+          "Google2u.ObjectNameDB": 1,
+          "Google2u.StatusEffectNameDB": 1,
+          "CharacterSelect": 1,
+          "TileInfo": 1,
+          "Rewired.Data.Mapping.HardwareJoystickMap": 173,
+          "ObjectSprite": 180,
+          "AstarPath": 2
+        }
+      }
+    },
+    {
+      "name": "assets_extraction",
+      "ok": true,
+      "seconds": 0.01,
+      "detail": {
+        "files": {
+          "textures": 1118,
+          "sprites": 1082,
+          "audio": 419,
+          "text": 31,
+          "fonts": 14
+        },
+        "errors": 0,
+        "unreadable_font_textures": 14,
+        "audio_decoded_bytes": 832197004
+      }
+    },
+    {
+      "name": "assetripper_export",
+      "ok": true,
+      "seconds": 0.37,
+      "detail": {
+        "checks": {
+          "total_files_13054": true,
+          "prefabs_902": true,
+          "prefab_split_892_10": true,
+          "scenes_4": true,
+          "assets_1345": true,
+          "asset_split": true,
+          "cs_3019": true,
+          "cs_split_2936_82_1": true,
+          "png_1115": true,
+          "png_split_921_193_1": true,
+          "wav_419_matches_inventory": true,
+          "txt_31_matches_inventory": true,
+          "ttf_14_matches_inventory": true,
+          "dll_204": true,
+          "so_count": true,
+          "log_complete": true
+        },
+        "total_files": 13054,
+        "prefabs": 902,
+        "scenes": 4,
+        "ar_areas": {
+          ".cs": {
+            "assembly_csharp_firstpass": 82,
+            "assembly_csharp": 2936,
+            "assetripper_editor_patch": 1
+          },
+          ".png": {
+            "texture2d": 921,
+            "resources": 193,
+            "streamingassets": 1
+          },
+          ".asset": {
+            "resources": 220,
+            "sprites_yaml": 891,
+            "monobehaviour": 213,
+            "scenes": 4,
+            "project_settings": 17
+          },
+          ".prefab": {
+            "gameobject": 892,
+            "resources": 10
+          }
+        },
+        "so_records": 245,
+        "so_retry_records": 173,
+        "retry_records_from_ar_monobehaviour_assets": 173
+      }
+    },
+    {
+      "name": "tool_provenance",
+      "ok": true,
+      "seconds": 0.23,
+      "detail": {
+        "assetripper_file_checks": {
+          "AssetRipper.GUI.Free": true,
+          "libcapstone.so": true,
+          "compile_time.txt": true
+        },
+        "version_markers_found": true,
+        "compile_time_matches_log": true,
+        "python_pins_checked": 14,
+        "python_pin_mismatches": {},
+        "archive_retained": false
+      }
+    },
+    {
+      "name": "saves_12_of_12",
+      "ok": true,
+      "seconds": 0.92,
+      "detail": {
+        "dump_rerun_rc": 0,
+        "files_dumped": 12,
+        "total": 12,
+        "bad": [],
+        "roots": {
+          "SavedGame.json": "SaveGameData",
+          "GameUnlocks.json": "UnlockSaveData",
+          "GameSettings.json": "SettingsSaveData",
+          "TechSettings.json": "TechSettingsSaveData",
+          "BackupSavedGame.json": "SaveGameData",
+          "BackupSavedGame2.json": "SaveGameData",
+          "BackupGameUnlocks.json": "UnlockSaveData",
+          "BackupGameUnlocks2.json": "UnlockSaveData",
+          "BackupGameSettings.json": "SettingsSaveData",
+          "BackupGameSettings2.json": "SettingsSaveData",
+          "BackupTechSettings.json": "TechSettingsSaveData",
+          "BackupTechSettings2.json": "TechSettingsSaveData"
+        },
+        "schema_classes": 37,
+        "prefs": 29,
+        "savedgame_data_keys": 152
+      }
+    },
+    {
+      "name": "characterpack_and_custom_content",
+      "ok": true,
+      "seconds": 0.03,
+      "detail": {
+        "sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+        "bytes": 390260,
+        "members": 149,
+        "root_type_in_codeindex_hits": 0,
+        "dlc_characters_source_method": true,
+        "dlc_characters_il": true,
+        "il_dlcinstalled_binaryformatter": false,
+        "il_copyworkshop_match_counts": {
+          "CampaignData": 1,
+          "ChunkPackData": 1,
+          "SaveCharacterData": 1
+        }
+      }
+    },
+    {
+      "name": "tables_and_textassets",
+      "ok": true,
+      "seconds": 0.21,
+      "detail": {
+        "so_classes_declared": 32,
+        "so_classes_with_instances": 13,
+        "so_instances_unitypy": 72,
+        "so_instances_retry": 173,
+        "so_jsonl_rows": 245,
+        "google2u_tables": 8,
+        "google2u_rows": 5228,
+        "google2u_row_counts": {
+          "DescriptionNameDB.json": 709,
+          "ItemNameDB.json": 235,
+          "UnlockNameDB.json": 392,
+          "DialogueNameDB.json": 1173,
+          "InterfaceNameDB.json": 1865,
+          "AgentNameDB.json": 118,
+          "ObjectNameDB.json": 352,
+          "StatusEffectNameDB.json": 384
+        },
+        "table_files_actual": 25,
+        "table_files_match_summary": true,
+        "schema_classes": 37,
+        "textassets": 31,
+        "textassets_kinds": {
+          "json": 1,
+          "badword-regex-list": 16,
+          "empty": 1,
+          "text": 10,
+          "tld-list": 1,
+          "emoji-list": 1,
+          "name-list": 1
+        }
+      }
+    },
+    {
+      "name": "network_catalog_and_urls",
+      "ok": true,
+      "seconds": 0.0,
+      "detail": {
+        "summary": {
+          "indexed_types_total": 11422,
+          "network_behaviours": 82,
+          "network_behaviours_in_Assembly_CSharp": 10,
+          "rpc_methods_total": 659,
+          "rpc_methods_Assembly_CSharp": 464,
+          "rpc_by_direction": {
+            "client -> server": 266,
+            "server -> all clients": 246,
+            "server -> one client": 19,
+            "server-side callback (no wire send by itself)": 87,
+            "client-side callback (no wire send by itself)": 41
+          },
+          "syncvars_total": 176,
+          "syncvars_Assembly_CSharp": 140,
+          "callbacks_total": 8,
+          "network_message_types": 28,
+          "network_message_types_Assembly_CSharp": 0,
+          "urls_total": 176,
+          "urls_by_category": {
+            "discord": 2,
+            "google-forms": 2,
+            "mailchimp/forms": 3,
+            "official": 7,
+            "other": 149,
+            "steam": 10,
+            "twitch": 3
+          }
+        },
+        "recomputed_summary": {
+          "indexed_types_total": 11422,
+          "network_behaviours": 82,
+          "network_behaviours_in_Assembly_CSharp": 10,
+          "rpc_methods_total": 659,
+          "rpc_methods_Assembly_CSharp": 464,
+          "rpc_by_direction": {
+            "client -> server": 266,
+            "server -> all clients": 246,
+            "server -> one client": 19,
+            "server-side callback (no wire send by itself)": 87,
+            "client-side callback (no wire send by itself)": 41
+          },
+          "syncvars_total": 176,
+          "syncvars_Assembly_CSharp": 140,
+          "callbacks_total": 8,
+          "network_message_types": 28,
+          "network_message_types_Assembly_CSharp": 0,
+          "urls_total": 176,
+          "urls_by_category": {
+            "discord": 2,
+            "google-forms": 2,
+            "mailchimp/forms": 3,
+            "official": 7,
+            "other": 149,
+            "steam": 10,
+            "twitch": 3
+          }
+        },
+        "summary_matches": true,
+        "rpc_records": 659,
+        "syncvar_records": 176,
+        "network_behaviours": 82,
+        "network_behaviours_by_assembly": {
+          "Assembly-CSharp": 10,
+          "Mirror.Examples": 61,
+          "Mirror": 1,
+          "Mirror.Components": 10
+        },
+        "network_messages": 28,
+        "network_messages_by_assembly": {
+          "Mirror.Examples": 6,
+          "Mirror": 16,
+          "Mirror.Components": 2,
+          "Mirror.Authenticators": 4
+        },
+        "callbacks": 8,
+        "objectmult_types": 13,
+        "objectmult_rpc_actual": 425,
+        "rpc_channels": {
+          "default (Mirror default reliable)": 652,
+          "1": 5,
+          "0": 2
+        },
+        "rpc_attributes": {
+          "Mirror.Command": 266,
+          "Mirror.ClientRpc": 246,
+          "Mirror.TargetRpc": 19,
+          "Mirror.ServerCallback": 87,
+          "Mirror.ClientCallback": 41
+        },
+        "rpc_by_assembly": {
+          "Assembly-CSharp": 464,
+          "Mirror.Examples": 130,
+          "Mirror": 9,
+          "Mirror.Components": 56
+        },
+        "urls": 176,
+        "url_categories_recomputed": {
+          "discord": 2,
+          "google-forms": 2,
+          "mailchimp/forms": 3,
+          "official": 7,
+          "other": 149,
+          "steam": 10,
+          "twitch": 3
+        },
+        "missing_key_urls": []
+      }
+    },
+    {
+      "name": "build_check_and_il_verify",
+      "ok": true,
+      "seconds": 0.6,
+      "detail": {
+        "build_assemblies": 26,
+        "build_ok": 26,
+        "build_failed": 0,
+        "assembly_csharp_errors": 0,
+        "assembly_csharp_codes": {},
+        "firstpass_rc": 0,
+        "missing_build_logs": [],
+        "build_log_mismatches": [],
+        "source_tree": "runtime/build-check-src",
+        "patched_files": 167,
+        "raw_manifest_ok": true,
+        "raw_manifest_files": 7832,
+        "patch_manifest_ok": true,
+        "patched_tree_ok": true,
+        "game_path_ok": true,
+        "project_config_ok": true,
+        "project_files_ok": true,
+        "project_files": 26,
+        "build_check_log_ok": true,
+        "build_check_log": {
+          "assemblies_total": "26",
+          "ok": "26",
+          "failed": "0",
+          "game_dir": "/home/dadounipattate/.local/share/Steam/steamapps/common/Streets of Rogue",
+          "managed_dir": "/home/dadounipattate/.local/share/Steam/steamapps/common/Streets of Rogue/StreetsOfRogueLinux_Data/Managed",
+          "patched_files": "167",
+          "project_files": "26",
+          "patch_manifest_bytes": "224034",
+          "src_raw_file_count": "7832",
+          "elapsed_sec": "42.8"
+        },
+        "build_log_assemblies_ok": true,
+        "il_checked": 13,
+        "il_ok": 13,
+        "il_file_errors": [],
+        "il_token_mismatch": [],
+        "assembly_il_hash_ok": true
+      }
+    },
+    {
+      "name": "runtime_validation",
+      "ok": false,
+      "seconds": 12.25,
+      "detail": {
+        "errors": [
+          "report game hash fields match actual game files",
+          "report live-save hash fields match live files",
+          "safety flags derive from before/after hash checks",
+          "report matches fresh collector derivation: $.findings[8].finding: 'Limitations: captured ss listener *:7777 (process=StreetsOfRogueL); captured connected socket path(s): 127.0.0.1:50621 -> 127.0.0.1:7777; captured non-wildcard endpoints are loopback addresses: 127.0.0.1; lan-ss.txt has 23 ss sample block(s) and 9 parsed socket line(s) filtered to port 7777/StreetsOfRogueL; no packet-capture files are present in the logs directory; LAN launch flags host=[], client=[] (batch mode flags absent=True); prefs edits={\"Screenmanager Fullscreen mode\": 3, \"Screenmanager Resolution Height\": 540, \"Screenmanager Resolution Use Native\": 0, \"Screenmanager Resolution Width\": 960}; safety from before/after hash checks: original_game_install_modified=False (game_unchanged=True, files_checked=239), live_save_dir_modified=False (live_saves_unchanged=True, files_checked=14), sample_saves_unchanged=True. Recorded event counts={\"client\": 52, \"host\": 79, \"observe\": 21, \"save\": 42}; recorded event tails={\"client\": [\"quit_scheduled\", \"open_main_menu_hook\", \"quit_now\"], \"host\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"], \"observe\": [\"save_files_state\", \"quit_scheduled\", \"quit_now\"], \"save\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"]}; failure events present={\"client\": [], \"host\": [], \"observe\": [], \"save\": []}. Validation coverage is limited to the recorded event sequence above; gameplay-session, external-network-play, platform-service and lobby-matchmaking coverage are not claimed beyond these events.' != 'Limitations: captured ss listener *:7777 (process=StreetsOfRogueL); captured connected socket path(s): 127.0.0.1:50621 -> 127.0.0.1:7777; captured non-wildcard endpoints are loopback addresses: 127.0.0.1; lan-ss.txt has 23 ss sample block(s) and 9 parsed socket line(s) filtered to port 7777/StreetsOfRogueL; no packet-capture files are present in the logs directory; LAN launch flags host=[], client=[] (batch mode flags absent=True); prefs edits={\"Screenmanager Fullscreen mode\": 3, \"Screenmanager Resolution Height\": 540, \"Screenmanager Resolution Use Native\": 0, \"Screenmanager Resolution Width\": 960}; safety from before/after hash checks: original_game_install_modified=True (game_unchanged=False, files_checked=239), live_save_dir_modified=True (live_saves_unchanged=False, files_checked=14), sample_saves_unchanged=True. Recorded event counts={\"client\": 52, \"host\": 79, \"observe\": 21, \"save\": 42}; recorded event tails={\"client\": [\"quit_scheduled\", \"open_main_menu_hook\", \"quit_now\"], \"host\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"], \"observe\": [\"save_files_state\", \"quit_scheduled\", \"quit_now\"], \"save\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"]}; failure events present={\"client\": [], \"host\": [], \"observe\": [], \"save\": []}. Validation coverage is limited to the recorded event sequence above; gameplay-session, external-network-play, platform-service and lobby-matchmaking coverage are not claimed beyond these events.'",
+          "findings match fresh collector"
+        ],
+        "plugin_sha256": "c727289be3d09daba99de189e286c3b533716649c5186eb5e4805787b7d9d0af",
+        "patches_applied": 44,
+        "runs": {
+          "observe": 0,
+          "save": 0
+        },
+        "lan_runs": {
+          "host": 0,
+          "client": 0
+        },
+        "findings": 9,
+        "artifacts_checked": 42
+      }
+    },
+    {
+      "name": "rebuilt_code_test",
+      "ok": false,
+      "seconds": 3.07,
+      "detail": {
+        "errors": [
+          "rebuilt DLL hashes match runtime/build-check-src outputs",
+          "rebuilt test original-game manifest matches current files",
+          "rebuilt test live save check matches current live files"
+        ],
+        "status": "passed",
+        "rebuilt_assemblies": 26,
+        "plain_scene_loaded": {
+          "plain_baseline": true,
+          "plain_rebuilt": true
+        },
+        "plain_missing_script_warnings": {
+          "plain_baseline": 20,
+          "plain_rebuilt": 20
+        },
+        "patches": {
+          "observe": 44,
+          "save": 44
+        },
+        "events": {
+          "observe": 21,
+          "save": 42
+        },
+        "sample_manifest_unchanged": true,
+        "live_save_files_checked": 14,
+        "plain_exception_classes": {
+          "plain_baseline": [
+            "DllNotFoundException"
+          ],
+          "plain_rebuilt": []
+        },
+        "unity_editor_installed": true,
+        "project_gaps": {
+          "scenes": 4,
+          "prefabs": 902,
+          "shader_files": 35,
+          "dummy_shader_files": 35,
+          "game_assemblies_still_dlls": 24,
+          "other_plugin_dlls": 33,
+          "missing_script_reference_count": 20,
+          "character_pack_marker_exported": false,
+          "native_plugins_original_count": 4,
+          "native_plugins_exported_count": 0,
+          "native_plugins_original_bytes": 57369192,
+          "packages_lock_present": false,
+          "package_manifest_dependencies": 31,
+          "project_settings_file_count": 18
+        }
+      }
+    },
+    {
+      "name": "unity_staged_project",
+      "ok": false,
+      "seconds": 6.88,
+      "detail": {
+        "errors": [
+          "live staged working-copy validation failed: staged game source mismatch: Mirror/Mirror/NetworkManager.cs; staged source mismatch: Assembly-CSharp/Agent.cs; staged source mismatch: Assembly-CSharp/AgentHitbox.cs; staged source mismatch: Assembly-CSharp/AgentInteractions.cs; staged source mismatch: Assembly-CSharp/BasicAgent.cs",
+          "staging report fields differ from live working copy: game_source_assemblies, validated_source, native_plugins",
+          "24 game source assemblies staged: 4,774 files/metas, 24 asmdefs, 4,544 namespace conversions",
+          "3,018 validated source files with 1,572 preserved script metas",
+          "4 native plugins (57,369,192 bytes) staged with 4 deterministic metas",
+          "native plugin/meta semantic mismatch: libEOSSDK-Linux-Shipping.so",
+          "native plugin/meta semantic mismatch: libEOSSDK-LinuxArm64-Shipping.so"
+        ],
+        "report_status": "passed",
+        "game_source_assemblies": 24,
+        "game_source_files": 4773,
+        "game_source_namespace_conversions": 4544,
+        "game_source_csc_rsp": 3,
+        "game_dlls_remaining": 0,
+        "support_dlls_unchanged": 32,
+        "monoscript_mappings": 17,
+        "monoscript_present_refs": 898,
+        "monoscript_old_dll_refs_remaining": 0,
+        "source_files": 2960,
+        "namespace_conversions": 2348,
+        "preserved_script_metas": 1572,
+        "native_plugins": 2,
+        "native_plugin_bytes": 57369192,
+        "native_plugin_metas": 2,
+        "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+        "wav_zero_headers_work": 0,
+        "unresolved_offline_gaps": {
+          "dummy_shaders": 0,
+          "missing_script_reference_files": 0,
+          "missing_script_references": 0
+        }
+      }
+    },
+    {
+      "name": "unity_first_compile",
+      "ok": false,
+      "seconds": 3.65,
+      "detail": {
+        "errors": [
+          "compile report references passed staging report with matching hash",
+          "post-compile working-copy validation failed: staged game source mismatch: Mirror/Mirror/NetworkManager.cs; staged source mismatch: Assembly-CSharp/Agent.cs; staged source mismatch: Assembly-CSharp/AgentHitbox.cs; staged source mismatch: Assembly-CSharp/AgentInteractions.cs; staged source mismatch: Assembly-CSharp/BasicAgent.cs",
+          "post-compile working-copy state differs from staging report: game_source_assemblies, validated_source, native_plugins"
+        ],
+        "report_status": "passed",
+        "log": "logs/unity-last-compile.log",
+        "log_imports": 12527,
+        "fresh_log_imports": 7435,
+        "fixes": {
+          "game_source_assemblies_staged": 24,
+          "game_source_files": 4774,
+          "game_source_namespace_conversions": 4544,
+          "game_source_csc_rsp_assemblies": 3,
+          "game_source_compatibility_fixes": 1,
+          "game_dlls_remaining": 0,
+          "support_dlls_unchanged": 32,
+          "monoscript_ref_mappings": 17,
+          "monoscript_refs_present": 898,
+          "monoscript_old_dll_refs_remaining": 0,
+          "validated_source_files": 3018,
+          "script_namespace_conversions": 2348,
+          "preserved_cs_meta_files": 1572,
+          "native_plugins_staged": 4,
+          "native_plugin_metas": 4,
+          "native_plugin_bytes": 57369192,
+          "character_pack_markers": 2,
+          "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+          "wav_zero_headers_work": 0,
+          "cursor_compression_work": 0,
+          "dummy_shaders": 35,
+          "missing_script_reference_files": 7,
+          "missing_script_references": 20
+        },
+        "compiled_assemblies": 27,
+        "game_source_assemblies_compiled": 24,
+        "character_pack_postbuild_type_compiled": true,
+        "packages_lock_dependencies": 32
+      }
+    },
+    {
+      "name": "unity_repairs",
+      "ok": true,
+      "seconds": 1.76,
+      "detail": {
+        "errors": [],
+        "report_status": "passed",
+        "project_settings_files": 22,
+        "restored_project_settings": [
+          "ClusterInputManager.asset",
+          "MemorySettings.asset",
+          "PresetManager.asset",
+          "VersionControlSettings.asset"
+        ],
+        "shader_files": 35,
+        "dummy_shaders": 0,
+        "missing_scripts_mapped": 0,
+        "missing_scripts_removed": 21,
+        "remaining_file_id_zero_refs": 0,
+        "editor_scripts": 3,
+        "default_cursor_cleared": true,
+        "standalone_scripting_backend": 0,
+        "standalone_api_compatibility_level": 6
+      }
+    },
+    {
+      "name": "unity_project_validation",
+      "ok": true,
+      "seconds": 1.38,
+      "detail": {
+        "errors": [],
+        "report_status": "passed",
+        "scenes": 4,
+        "prefabs": 902,
+        "missing_scripts": 0,
+        "missing_references": 0,
+        "unassigned_material_slots": 8487,
+        "shader_errors": 0,
+        "material_errors": 0,
+        "shader_asset_errors": 0,
+        "captured_explained": 39,
+        "captured_unexplained": 0
+      }
+    },
+    {
+      "name": "unity_player_build_launch",
+      "ok": true,
+      "seconds": 1.6,
+      "detail": {
+        "errors": [],
+        "build_status": "passed",
+        "launch_status": "passed",
+        "build_result": "Succeeded",
+        "build_total_errors": 39,
+        "legacy_edit_mode_errors": 39,
+        "executable": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+        "executable_bytes": 14720,
+        "data_directory": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data",
+        "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+        "source_compiled_assemblies": 26,
+        "native_plugins_deployed": 2,
+        "game_dlls_in_project": 0,
+        "launch_stop_reason": "boot_markers_seen_and_settled",
+        "markers_seen_at_sec": 2.75,
+        "galaxy_exceptions": 0,
+        "other_exceptions": 0,
+        "crash_markers": 0,
+        "main_menu_status": "passed",
+        "main_menu_screenshot": "logs/unity-linux-main-menu.png",
+        "main_menu_unique_colors": 1399,
+        "main_menu_nonblack_pixels": 273062,
+        "main_menu_opengl": "OpenGL 4.5"
+      }
+    },
+    {
+      "name": "unity_cached_reopen",
+      "ok": true,
+      "seconds": 0.01,
+      "detail": {
+        "errors": [],
+        "report_status": "passed",
+        "runs": 2,
+        "library_preserved": true,
+        "library_inode_preserved": true,
+        "library_marker_preserved": true,
+        "root_cause_stack_preserved": true,
+        "cached_validation_status": "passed"
+      }
+    },
+    {
+      "name": "unity_interactive_open",
+      "ok": false,
+      "seconds": 0.01,
+      "detail": {
+        "errors": [
+          "interactive GUI run kept live prefs unchanged and removed temporary XDG config"
+        ],
+        "report_status": "passed",
+        "scene": "Assets/Scenes/StartScreen.unity",
+        "scene_loaded": true,
+        "scene_opening_seconds": 3.239212529,
+        "window_title": "Unity - ExportedProject - StartScreen - Windows, Mac, Linux - Unity 2022.3.60f1 <OpenGL 4.5>",
+        "project_load_seconds": 8.016,
+        "console_errors": 0,
+        "console_warnings": 2,
+        "exit_code": 0,
+        "screenshots": 2,
+        "live_prefs_unchanged": true,
+        "project_settings_added": [
+          "PackageManagerSettings.asset"
+        ]
+      }
+    },
+    {
+      "name": "hashes_unchanged",
+      "ok": false,
+      "seconds": 4.36,
+      "detail": {
+        "game": {
+          "manifest": "analysis/hashes-before-game.sha256",
+          "after": "analysis/hashes-after-game.sha256",
+          "files": 239,
+          "checked": 239,
+          "missing": [],
+          "mismatches": [
+            {
+              "path": "./unity.lock",
+              "before": "4215110090eed5e5782b368ec3f2b634389b08c73233a83891a3343e5ee8b361",
+              "after": "aa5a8da78790355e360ade8f10bef033e3097c6ac42ccd69ee99a5bc3614dd5e"
+            }
+          ],
+          "unchanged": false
+        },
+        "saves": {
+          "manifest": "analysis/hashes-before-saves.sha256",
+          "after": "analysis/hashes-after-saves.sha256",
+          "files": 15,
+          "checked": 15,
+          "missing": [],
+          "mismatches": [],
+          "unchanged": true
+        },
+        "live_save_files_checked": 14,
+        "live_save_mismatches": [
+          {
+            "path": "./saves/BackupData/BackupGameUnlocks.dat",
+            "expected": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+            "live": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12"
+          },
+          {
+            "path": "./saves/BackupData/BackupGameUnlocks2.dat",
+            "expected": "90a185962989e5b137404c1b052e208291e68814f0547e21bc5191f822dec2db",
+            "live": "32af1c0942e933da65eea95044c1a845e27b7c04e9950d59d5653623fac1cbb1"
+          },
+          {
+            "path": "./saves/BackupData/BackupSavedGame.dat",
+            "expected": "26e4decdd23dbacbe4ba0cb805a10ed44c89653f5115a8f218d146ecf03d698a",
+            "live": "4019bd42f856d94a041afc1bc721ee920787ac64ea0b3db2cbc00f85cf5f75a0"
+          },
+          {
+            "path": "./saves/BackupData/BackupSavedGame2.dat",
+            "expected": "2ce96a849f8117f156d31d687e2c612e5b22421c4041702d9cd28ccf11da1850",
+            "live": "49586c94b1b46695673354db8892221260cc5a9cb8b7eef3e2419f171f078c45"
+          },
+          {
+            "path": "./saves/BackupData/BackupTechSettings.dat",
+            "expected": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+            "live": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943"
+          },
+          {
+            "path": "./saves/CloudData/GameUnlocks.dat",
+            "expected": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+            "live": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12"
+          },
+          {
+            "path": "./saves/CloudData/SavedGame.dat",
+            "expected": "6865f2a150463fcfb3b8d68607f38c305acf07449f6def1ceee9ac3c6b415e15",
+            "live": "7817aa88af7797ce16ae0ed7fd56ad57dd023a9dc249c736eab9124095abe1d6"
+          },
+          {
+            "path": "./saves/TechSettings.dat",
+            "expected": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+            "live": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943"
+          },
+          {
+            "path": "./saves/prefs",
+            "expected": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+            "live": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8"
+          }
+        ],
+        "live_save_missing": [],
+        "live_unlisted_non_save_files": 108,
+        "live_files_total": 122,
+        "live_unlisted_not_predating_session": [
+          "ChunkPackDownloads/Chunkmania/Chunkmania.dat",
+          "ChunkPackDownloads/Chunkmania/Chunkmania.png",
+          "ChunkPackDownloads/Elevators of Variety 2/Elevators of Variety 2.dat",
+          "ChunkPackDownloads/Elevators of Variety 2/EoV2 Cover.png",
+          "ChunkPackDownloads/Flavor Pack Claustrophobia/DACover.png",
+          "ChunkPackDownloads/Flavor Pack Claustrophobia/Flavor Pack Claustrophobia.dat",
+          "ChunkPackDownloads/Flavor Pack Flooded Chambers/FLFP Cover.png",
+          "ChunkPackDownloads/Flavor Pack Flooded Chambers/Flavor Pack Flooded Chambers.dat",
+          "ChunkPackDownloads/Flavor Pack Suburbia/Flavor Pack Suburbia.dat",
+          "ChunkPackDownloads/Flavor Pack Suburbia/SBFP Cover.png",
+          "ChunkPackDownloads/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat",
+          "ChunkPackDownloads/Kirby's Vanilla Chunks/preview.png",
+          "ChunkPackDownloads/Kirby's Vanilla Chunks/previewOld.xcf",
+          "ChunkPackDownloads/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat",
+          "ChunkPackDownloads/Kirby's Vanilla Hideouts/preview.png",
+          "ChunkPackDownloads/Lab_Expansion/Lab_Enclosure.jpg",
+          "ChunkPackDownloads/Lab_Expansion/Lab_Expansion.dat",
+          "ChunkPackDownloads/Mall Santa Minipack/MS Cover.png",
+          "ChunkPackDownloads/Mall Santa Minipack/Mall Santa Minipack.dat",
+          "ChunkPackDownloads/ManyNeatChunks/ManyNeatChunks.dat",
+          "ChunkPackDownloads/ManyNeatChunks/Untitled.png",
+          "ChunkPackDownloads/Nice Small Bars 2/Nice Small Bars 2.dat",
+          "ChunkPackDownloads/Nice Small Bars 2/Nice Small Bars 2.jpg",
+          "ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat",
+          "ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.jpg",
+          "ChunkPackDownloads/Streets of Variety 2/SoV2 pic1.png",
+          "ChunkPackDownloads/Streets of Variety 2/Streets of Variety 2.dat",
+          "ChunkPackDownloads/Streets of Variety 3/SoV3 Covererer.png",
+          "ChunkPackDownloads/Streets of Variety 3/Streets of Variety 3.dat",
+          "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.dat",
+          "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.jpg",
+          "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa_pic1.jpg",
+          "Player-prev.log",
+          "Player.log",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/c",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/e",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/g",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/s",
+          "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/values"
+        ],
+        "live_optional_files_present": {
+          "CloudData/SavedGameHost.dat": false,
+          "CloudData/SavedGameClient.dat": false,
+          "WorldData.dat": false
+        },
+        "snapshot": "reports/live-save-snapshot.json"
+      }
+    },
+    {
+      "name": "reports_integrity",
+      "ok": true,
+      "seconds": 0.03,
+      "detail": {
+        "reports_json_valid": 39,
+        "missing_required": [],
+        "bad_json": [],
+        "logs_count": 154
+      }
+    }
+  ]
+}

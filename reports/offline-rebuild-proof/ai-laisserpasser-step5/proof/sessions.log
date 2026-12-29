@@ -1,0 +1,10 @@
+# Etape 5 - revision du 23 dec. 2026 (build final f8cc718e..., build mesure aee3ad6d..., 125/125 patches)
+# HOME isole par session (home-<session>), sauvegarde niveau 7, SOR_AI_TRACE=1, SOR_YIELD_PROOF=/tmp/yield3
+--session ui                                                       -> ui.out (10/10 checks)
+--session legacy                                                   -> legacy.out (4/4 checks)
+--session corridor --mode on  --wait 24                            -> corridor-on.out (checks OK)
+--session corridor --mode off --wait 24                            -> corridor-off.out (checks OK)
+--session corridor --mode on  --wait 26 --offset -0.80,-0.30 --tag=-inpath  -> corridor-on-inpath.out (check hold_walker_moving false)
+--session corridor --mode off --wait 26 --offset -0.80,-0.30 --tag=-inpath  -> corridor-off-inpath.out (checks OK)
+--session probe --mode off --name probe-off                        -> probe-off.out
+--session probe --mode on  --name probe-on                         -> probe-on.out

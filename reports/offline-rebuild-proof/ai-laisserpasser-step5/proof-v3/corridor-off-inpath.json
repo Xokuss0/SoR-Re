@@ -1,0 +1,868 @@
+{
+  "session": "corridor-off-inpath",
+  "mode": "off",
+  "shots": {
+    "room": {
+      "file": "corridor-off-inpath-01-room.png",
+      "bytes": 672282,
+      "sha256": "964d47d7eed634d1872d408cf4935428326bfa74950421e66ba1f6234a49f16b"
+    },
+    "end": {
+      "file": "corridor-off-inpath-04-end.png",
+      "bytes": 564490,
+      "sha256": "de64e3eeb840d78d4a7dfaed330cb6cbbeec3f5c5f94623dc428f2418bc8c5ef"
+    }
+  },
+  "loadAtStart": [
+    9.0810546875,
+    6.67431640625,
+    5.14697265625
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "4785cf827db12024823c5c8876e634a9505f12ffec8f5e3b3ebac33b7f78c0ae",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "e5de9a0fff9d7e8a715015163ed36db242c9c5779b8119f1673ea8fb45a8f886",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "b2ef641fea1bbf39cf002fa5035dcbd8504560e9d1c138cf989bbcaf4ad38955",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "b551225695b9859789e059557367399ef7cd067ed205f6d9de0636e7d5655679",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "cd51813092fa97f017c1353af237cc5fd5d7e9989632275e513736fc9eff5366",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "8ce8464797034bad9d89d1b7c031d22b048a8c20f0a7a58a523d388fb2488268",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "blob0": [
+    664,
+    230
+  ],
+  "anchor": [
+    634,
+    286,
+    48.84,
+    25.88
+  ],
+  "blob1": [
+    634,
+    286
+  ],
+  "reloc": [
+    [
+      0,
+      48.84,
+      25.88
+    ],
+    [
+      1,
+      48.306,
+      25.57
+    ],
+    [
+      2,
+      47.892,
+      25.552
+    ],
+    [
+      3,
+      47.823,
+      25.57
+    ],
+    [
+      4,
+      47.909,
+      25.57
+    ],
+    [
+      5,
+      47.961,
+      25.587
+    ]
+  ],
+  "posAtWindow": [
+    47.961,
+    25.139
+  ],
+  "track": [
+    [
+      0.0,
+      685,
+      242,
+      47.961,
+      25.121,
+      0
+    ],
+    [
+      0.62,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      1.25,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      1.87,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      2.5,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      3.12,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      3.76,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      4.39,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      5.02,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      5.66,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      6.29,
+      685,
+      241,
+      47.961,
+      25.104,
+      0
+    ],
+    [
+      6.91,
+      713,
+      237,
+      47.478,
+      25.035,
+      0
+    ],
+    [
+      7.55,
+      731,
+      92,
+      47.168,
+      22.535,
+      0
+    ],
+    [
+      8.15,
+      804,
+      91,
+      45.909,
+      22.518,
+      0
+    ],
+    [
+      8.76,
+      793,
+      127,
+      46.099,
+      23.139,
+      0
+    ],
+    [
+      9.38,
+      728,
+      237,
+      47.219,
+      25.035,
+      0
+    ],
+    [
+      10.02,
+      655,
+      165,
+      48.478,
+      23.794,
+      0
+    ],
+    [
+      10.64,
+      675,
+      230,
+      48.133,
+      24.914,
+      0
+    ],
+    [
+      11.27,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      11.91,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      12.49,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      13.08,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      13.66,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      14.24,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      14.82,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      15.41,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      15.99,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      16.57,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      17.15,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      17.73,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      18.31,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      18.89,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      19.47,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      20.05,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      20.63,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      21.21,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      21.79,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      22.38,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      22.96,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      23.54,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      24.13,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      24.71,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      25.29,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ],
+    [
+      25.87,
+      738,
+      236,
+      47.047,
+      25.018,
+      0
+    ]
+  ],
+  "trackSamples": 44,
+  "trackPosSamples": 44,
+  "startScreen": [
+    685,
+    242
+  ],
+  "endScreen": [
+    738,
+    236
+  ],
+  "maxScreenDispPx": 192.26,
+  "maxDisplacement": 3.315,
+  "maxStepPerSample": 2.519,
+  "bigSteps": [
+    [
+      6.91,
+      0.488
+    ],
+    [
+      7.55,
+      2.519
+    ],
+    [
+      8.15,
+      1.259
+    ],
+    [
+      8.76,
+      0.649
+    ],
+    [
+      9.38,
+      2.203
+    ],
+    [
+      10.02,
+      1.768
+    ],
+    [
+      10.64,
+      1.173
+    ],
+    [
+      11.27,
+      1.091
+    ]
+  ],
+  "jitterMeanStep": 0.2597,
+  "worldPosStart": [
+    47.961,
+    25.121
+  ],
+  "worldPosEnd": [
+    47.047,
+    25.018
+  ],
+  "worldMaxDisplacement": 3.315,
+  "tFirstBigStep": 6.91,
+  "maxDispBeforeFight": 0.017,
+  "maxWorldDispBeforeFight": 0.017,
+  "maxDispFirst8s": 2.705,
+  "minDistHold": null,
+  "holdCount": 0,
+  "holds": [],
+  "holdAgents": [],
+  "clockOffsetLower": null,
+  "clockOffsetUpper": null,
+  "tFirstBigStepGameLower": null,
+  "holdWalkerLines": [],
+  "holdWalkerAgents": [],
+  "holdWalkerDMin": null,
+  "holdWalkerDMax": null,
+  "nearCount": 199,
+  "near": [
+    "[OfflineLaisserPasser] near t=19.843 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.54 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=19.943 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.18 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.043 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.143 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.260 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.377 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.493 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.593 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=20.693 agent=DrugDealer#-151114 pos=46.72,26.88 d=1.45 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Guard fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=25.220 agent=Thief#-167308 pos=47.40,25.22 d=1.58 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=1 null=1 goal=Follow fdp=0 vel=4.35,2.36 call=path",
+    "[OfflineLaisserPasser] near t=25.320 agent=Thief#-167308 pos=47.67,25.37 d=1.27 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.73,0.94 call=path",
+    "[OfflineLaisserPasser] near t=25.420 agent=Thief#-167308 pos=47.76,25.42 d=1.16 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.68,0.37 call=path",
+    "[OfflineLaisserPasser] near t=25.520 agent=Thief#-167308 pos=47.80,25.44 d=1.13 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.27,0.15 call=path",
+    "[OfflineLaisserPasser] near t=25.620 agent=Thief#-167308 pos=47.81,25.45 d=1.06 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.11,0.06 call=path",
+    "[OfflineLaisserPasser] near t=25.720 agent=Thief#-167308 pos=47.82,25.45 d=1.03 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.04,0.02 call=path",
+    "[OfflineLaisserPasser] near t=25.837 agent=Thief#-167308 pos=47.82,25.45 d=1.03 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.01 call=path",
+    "[OfflineLaisserPasser] near t=25.937 agent=Thief#-167308 pos=47.82,25.45 d=1.02 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.037 agent=Thief#-167308 pos=47.82,25.45 d=1.02 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.137 agent=Thief#-167308 pos=47.82,25.45 d=0.85 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.237 agent=Thief#-167308 pos=47.82,25.45 d=0.54 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.337 agent=Thief#-167308 pos=47.82,25.45 d=0.39 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.453 agent=Thief#-167308 pos=47.82,25.45 d=0.32 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.553 agent=Thief#-167308 pos=47.82,25.45 d=0.30 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.653 agent=Thief#-167308 pos=47.82,25.45 d=0.30 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.753 agent=Thief#-167308 pos=47.82,25.45 d=0.19 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.853 agent=Thief#-167308 pos=47.82,25.45 d=0.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=26.953 agent=Thief#-167308 pos=47.82,25.45 d=0.12 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.070 agent=Thief#-167308 pos=47.82,25.45 d=0.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.170 agent=Thief#-167308 pos=47.82,25.45 d=0.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.270 agent=Thief#-167308 pos=47.82,25.45 d=0.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.370 agent=Thief#-167308 pos=47.82,25.45 d=0.13 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.470 agent=Thief#-167308 pos=47.82,25.45 d=0.14 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.587 agent=Thief#-167308 pos=47.82,25.45 d=0.19 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.703 agent=Thief#-167308 pos=47.82,25.45 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.820 agent=Thief#-167308 pos=47.82,25.45 d=0.22 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=27.937 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.037 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.137 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.170 agent=DrugDealer#-151114 pos=46.60,24.92 d=1.55 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=Follow fdp=1 vel=4.26,2.41 call=path",
+    "[OfflineLaisserPasser] near t=28.237 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.270 agent=DrugDealer#-151114 pos=47.06,25.21 d=1.01 dot=0.99 dest=47.95,25.68 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=3.61,2.23 call=path",
+    "[OfflineLaisserPasser] near t=28.337 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.370 agent=DrugDealer#-151114 pos=47.22,25.31 d=0.83 dot=0.99 dest=48.11,25.78 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.43,0.88 call=path",
+    "[OfflineLaisserPasser] near t=28.437 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=28.470 agent=DrugDealer#-151114 pos=47.31,25.36 d=0.73 dot=0.98 dest=48.19,25.83 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.57,0.35 call=path",
+    "[OfflineLaisserPasser] near t=28.520 agent=Thief#-167308 pos=47.82,25.45 d=0.23 dot=0.97 dest=48.76,25.79 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.30,0.05 call=path",
+    "[OfflineLaisserPasser] near t=28.570 agent=DrugDealer#-151114 pos=47.34,25.38 d=0.70 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.13,0.12 call=path",
+    "[OfflineLaisserPasser] near t=28.570 agent=Thief#-167308 pos=47.83,25.45 d=0.21 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.19,0.03 call=path",
+    "[OfflineLaisserPasser] near t=28.687 agent=DrugDealer#-151114 pos=47.35,25.39 d=0.69 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.04,0.04 call=path",
+    "[OfflineLaisserPasser] near t=28.687 agent=Thief#-167308 pos=47.84,25.46 d=0.20 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.06,0.01 call=path",
+    "[OfflineLaisserPasser] near t=28.737 agent=DrugDealer#-151114 pos=47.35,25.39 d=0.69 dot=0.98 dest=48.23,25.86 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.42,-0.03 call=path",
+    "[OfflineLaisserPasser] near t=28.737 agent=Thief#-167308 pos=47.85,25.46 d=0.20 dot=0.96 dest=48.79,25.80 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.49,0.06 call=path",
+    "[OfflineLaisserPasser] near t=28.837 agent=DrugDealer#-151114 pos=47.29,25.38 d=0.75 dot=0.97 dest=48.17,25.86 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.79,-0.09 call=path",
+    "[OfflineLaisserPasser] near t=28.837 agent=Thief#-167308 pos=47.91,25.46 d=0.15 dot=0.88 dest=48.85,25.81 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.82,0.11 call=path",
+    "[OfflineLaisserPasser] near t=28.937 agent=DrugDealer#-151114 pos=47.21,25.38 d=0.83 dot=0.97 dest=48.09,25.85 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.94,-0.12 call=path",
+    "[OfflineLaisserPasser] near t=28.937 agent=Thief#-167308 pos=47.99,25.47 d=0.10 dot=0.50 dest=48.93,25.82 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.95,0.12 call=path",
+    "[OfflineLaisserPasser] near t=29.053 agent=DrugDealer#-151114 pos=47.16,25.37 d=0.88 dot=0.97 dest=48.04,25.84 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.32,-0.04 call=path",
+    "[OfflineLaisserPasser] near t=29.053 agent=Thief#-167308 pos=48.05,25.48 d=0.10 dot=-0.01 dest=48.98,25.82 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.32,0.04 call=path",
+    "[OfflineLaisserPasser] near t=29.103 agent=Thief#-167308 pos=48.06,25.48 d=0.10 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.18,0.02 call=stay",
+    "[OfflineLaisserPasser] near t=29.120 agent=DrugDealer#-151114 pos=47.14,25.37 d=0.89 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.17,-0.02 call=path",
+    "[OfflineLaisserPasser] near t=29.203 agent=Thief#-167308 pos=48.07,25.48 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.08,0.01 call=path",
+    "[OfflineLaisserPasser] near t=29.220 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.90 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.07,-0.01 call=path",
+    "[OfflineLaisserPasser] near t=29.303 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.03,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.320 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.90 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.03,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.420 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.437 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=-0.01,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.520 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.553 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.620 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.670 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.720 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.770 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.820 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.870 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.920 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=29.970 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.037 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.070 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.137 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.170 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.237 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.287 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.337 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.387 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.437 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.487 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.553 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.587 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.670 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.687 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.787 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.787 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.903 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=30.903 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.003 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.003 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.103 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.103 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.203 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.203 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.303 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.303 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.420 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.420 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.537 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.537 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.653 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.653 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.770 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.770 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.870 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.870 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.970 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=31.970 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.070 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.070 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.170 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.170 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.270 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.270 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.370 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.370 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.470 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.470 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.570 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.570 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.670 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.670 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.770 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.770 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.870 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.870 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.970 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=32.970 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.070 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.070 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.170 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.170 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.270 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.270 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.370 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.370 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.437 agent=Guard#-174420 pos=46.58,24.92 d=1.57 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=1 null=1 goal=Follow fdp=0 vel=3.46,1.91 call=path",
+    "[OfflineLaisserPasser] near t=33.470 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.470 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.487 agent=DrugDealer#-151114 pos=47.13,25.37 d=0.91 dot=0.97 dest=48.01,25.84 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.34,0.30 call=path",
+    "[OfflineLaisserPasser] near t=33.537 agent=Guard#-174420 pos=46.79,25.03 d=1.33 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=1.23,0.63 call=path",
+    "[OfflineLaisserPasser] near t=33.570 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.587 agent=DrugDealer#-151114 pos=47.18,25.41 d=0.85 dot=0.96 dest=48.06,25.88 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.61,0.54 call=path",
+    "[OfflineLaisserPasser] near t=33.637 agent=Guard#-174420 pos=46.86,25.06 d=1.26 dot=0.00 dest=0.00,0.00 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.49,0.25 call=path",
+    "[OfflineLaisserPasser] near t=33.670 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.687 agent=DrugDealer#-151114 pos=47.24,25.46 d=0.78 dot=0.94 dest=48.12,25.93 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.71,0.64 call=path",
+    "[OfflineLaisserPasser] near t=33.737 agent=Guard#-174420 pos=46.87,25.07 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.04,-0.06 call=path",
+    "[OfflineLaisserPasser] near t=33.770 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.787 agent=DrugDealer#-151114 pos=47.31,25.53 d=0.70 dot=0.91 dest=48.19,26.01 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.81,0.82 call=path",
+    "[OfflineLaisserPasser] near t=33.837 agent=Guard#-174420 pos=46.88,25.07 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.02,-0.02 call=path",
+    "[OfflineLaisserPasser] near t=33.870 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.887 agent=DrugDealer#-151114 pos=47.38,25.60 d=0.63 dot=0.86 dest=48.26,26.07 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.75,0.79 call=path",
+    "[OfflineLaisserPasser] near t=33.937 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,-0.01 call=path",
+    "[OfflineLaisserPasser] near t=33.970 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=33.987 agent=DrugDealer#-151114 pos=47.42,25.65 d=0.59 dot=0.82 dest=48.30,26.12 moving=1 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.35,0.36 call=path",
+    "[OfflineLaisserPasser] near t=34.037 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.070 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.087 agent=DrugDealer#-151114 pos=47.44,25.67 d=0.58 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.14,0.14 call=path",
+    "[OfflineLaisserPasser] near t=34.137 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.170 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.187 agent=DrugDealer#-151114 pos=47.45,25.67 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.05,0.06 call=path",
+    "[OfflineLaisserPasser] near t=34.237 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.270 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.287 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.02,0.02 call=path",
+    "[OfflineLaisserPasser] near t=34.337 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.370 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.387 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.01,0.01 call=path",
+    "[OfflineLaisserPasser] near t=34.437 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.470 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.487 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.537 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.570 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.587 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.637 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.670 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.687 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.737 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.770 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.787 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.837 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.870 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.887 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.937 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.970 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=34.987 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.037 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.070 agent=Thief#-167308 pos=48.07,25.49 d=0.11 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.087 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.137 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.187 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.237 agent=Guard#-174420 pos=46.88,25.06 d=1.24 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.287 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path",
+    "[OfflineLaisserPasser] near t=35.387 agent=DrugDealer#-151114 pos=47.45,25.68 d=0.57 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=Follow fdp=0 vel=0.00,0.00 call=path"
+  ],
+  "holdDMin": null,
+  "holdDMax": null,
+  "holdMoving": [],
+  "holdDotMin": null,
+  "nearMinD": {
+    "DrugDealer": 0.57,
+    "Thief": 0.1,
+    "Guard": 1.24
+  },
+  "nearMinAll": 0.1,
+  "reacts": [
+    "[OfflineCuriosite] react t=23.919 mode=off agent=DrugDealer#-151114 pos=(46.72,26.88) noise=(48.84,25.88) dist=2.34 los=0 type= vol=1",
+    "[OfflineCuriosite] react t=23.954 mode=off agent=Thief#-167308 pos=(42.24,23.68) noise=(48.84,25.88) dist=6.95 los=0 type= vol=1",
+    "[OfflineCuriosite] react t=24.758 mode=off agent=DrugDealer#-151114 pos=(46.46,30.46) noise=(48.84,25.88) dist=5.16 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.177 mode=off agent=DrugDealer#-151114 pos=(44.67,30.61) noise=(48.84,25.88) dist=6.31 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.603 mode=off agent=DrugDealer#-151114 pos=(43.21,29.27) noise=(48.84,25.86) dist=6.58 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.774 mode=off agent=Guard#-174420 pos=(47.34,32.85) noise=(48.01,25.58) dist=7.30 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.986 mode=off agent=Guard#-174420 pos=(46.94,32.45) noise=(48.01,25.58) dist=6.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.092 mode=off agent=Guard#-174420 pos=(46.66,32.14) noise=(48.01,25.58) dist=6.71 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.410 mode=off agent=Guard#-174420 pos=(45.73,31.34) noise=(48.01,25.58) dist=6.20 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.516 mode=off agent=Guard#-174420 pos=(45.44,31.07) noise=(48.01,25.58) dist=6.07 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.836 mode=off agent=Guard#-174420 pos=(44.43,30.35) noise=(48.01,25.58) dist=5.97 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.941 mode=off agent=Guard#-174420 pos=(44.08,30.05) noise=(48.01,25.58) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.258 mode=off agent=Guard#-174420 pos=(43.13,29.26) noise=(48.01,25.58) dist=6.11 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.365 mode=off agent=Guard#-174420 pos=(42.86,29.00) noise=(48.01,25.58) dist=6.19 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.681 mode=off agent=Guard#-174420 pos=(41.95,28.34) noise=(48.01,25.58) dist=6.66 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.788 mode=off agent=Guard#-174420 pos=(41.63,28.14) noise=(48.01,25.58) dist=6.88 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.105 mode=off agent=Guard#-174420 pos=(40.88,27.37) noise=(48.01,25.58) dist=7.35 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.738 mode=off agent=Guard#-174420 pos=(40.67,25.87) noise=(48.01,25.58) dist=7.34 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.948 mode=off agent=Guard#-174420 pos=(41.42,25.87) noise=(48.01,25.58) dist=6.60 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.055 mode=off agent=Guard#-174420 pos=(41.87,25.87) noise=(48.01,25.58) dist=6.15 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.371 mode=off agent=Guard#-174420 pos=(43.13,25.87) noise=(48.01,25.58) dist=4.89 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.476 mode=off agent=Guard#-174420 pos=(43.52,25.83) noise=(48.01,25.58) dist=4.50 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.795 mode=off agent=Guard#-174420 pos=(44.40,25.04) noise=(48.01,25.58) dist=3.65 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.899 mode=off agent=Guard#-174420 pos=(44.66,24.74) noise=(48.01,25.58) dist=3.45 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=35.492 mode=off agent=Bartender#-278306 pos=(57.44,27.30) noise=(47.03,25.13) dist=10.64 los=0 type= vol=2"
+  ],
+  "tresspassReact": [
+    "[OfflineCuriosite] react t=24.758 mode=off agent=DrugDealer#-151114 pos=(46.46,30.46) noise=(48.84,25.88) dist=5.16 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.177 mode=off agent=DrugDealer#-151114 pos=(44.67,30.61) noise=(48.84,25.88) dist=6.31 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.603 mode=off agent=DrugDealer#-151114 pos=(43.21,29.27) noise=(48.84,25.86) dist=6.58 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.774 mode=off agent=Guard#-174420 pos=(47.34,32.85) noise=(48.01,25.58) dist=7.30 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.986 mode=off agent=Guard#-174420 pos=(46.94,32.45) noise=(48.01,25.58) dist=6.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.092 mode=off agent=Guard#-174420 pos=(46.66,32.14) noise=(48.01,25.58) dist=6.71 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.410 mode=off agent=Guard#-174420 pos=(45.73,31.34) noise=(48.01,25.58) dist=6.20 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.516 mode=off agent=Guard#-174420 pos=(45.44,31.07) noise=(48.01,25.58) dist=6.07 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.836 mode=off agent=Guard#-174420 pos=(44.43,30.35) noise=(48.01,25.58) dist=5.97 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.941 mode=off agent=Guard#-174420 pos=(44.08,30.05) noise=(48.01,25.58) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.258 mode=off agent=Guard#-174420 pos=(43.13,29.26) noise=(48.01,25.58) dist=6.11 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.365 mode=off agent=Guard#-174420 pos=(42.86,29.00) noise=(48.01,25.58) dist=6.19 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.681 mode=off agent=Guard#-174420 pos=(41.95,28.34) noise=(48.01,25.58) dist=6.66 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.788 mode=off agent=Guard#-174420 pos=(41.63,28.14) noise=(48.01,25.58) dist=6.88 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.105 mode=off agent=Guard#-174420 pos=(40.88,27.37) noise=(48.01,25.58) dist=7.35 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.738 mode=off agent=Guard#-174420 pos=(40.67,25.87) noise=(48.01,25.58) dist=7.34 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.948 mode=off agent=Guard#-174420 pos=(41.42,25.87) noise=(48.01,25.58) dist=6.60 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.055 mode=off agent=Guard#-174420 pos=(41.87,25.87) noise=(48.01,25.58) dist=6.15 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.371 mode=off agent=Guard#-174420 pos=(43.13,25.87) noise=(48.01,25.58) dist=4.89 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.476 mode=off agent=Guard#-174420 pos=(43.52,25.83) noise=(48.01,25.58) dist=4.50 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.795 mode=off agent=Guard#-174420 pos=(44.40,25.04) noise=(48.01,25.58) dist=3.65 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.899 mode=off agent=Guard#-174420 pos=(44.66,24.74) noise=(48.01,25.58) dist=3.45 los=0 type=Trespassing vol=1"
+  ],
+  "player_dead": true,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "4785cf827db12024823c5c8876e634a9505f12ffec8f5e3b3ebac33b7f78c0ae",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "e5de9a0fff9d7e8a715015163ed36db242c9c5779b8119f1673ea8fb45a8f886",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 286975,
+      "sha256": "3162825a9b1920c7819c95f352a73a3916913ad372a213ef8337c4db09d7b6d7",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "b551225695b9859789e059557367399ef7cd067ed205f6d9de0636e7d5655679",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "cd51813092fa97f017c1353af237cc5fd5d7e9989632275e513736fc9eff5366",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "32c285307e40dc993567850c46e496f4c590ca4045b226dc27f7b670b7472ae6",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_unchanged": false,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "extras": [
+    "[OfflineSave] New save root: /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild",
+    "[OfflineSave] Steam save folder (read-only, never written): /tmp/yield10/home-corridor-off-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue",
+    "[OfflineSave] Local player identity: 67b853b0-03f8-4a53-a4cd-f22c30adabb1 (no SteamID)",
+    "[OfflineSave] Autosave game/SavedGame.ssvsave (522359 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield10/home-corridor-off-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/SavedGame.dat -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield10/home-corridor-off-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (282175 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield10/home-corridor-off-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+    "[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield10/home-corridor-off-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Legacy migration complete: 4 file(s) copied to new format (Steam save folder untouched)",
+    "[OfflineSave] Migration accepted via environment: 4 file(s) copied",
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.",
+    "[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave game/SavedGame.ssvsave (9223 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (286975 bytes) -> /tmp/yield10/home-corridor-off-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave"
+  ],
+  "checks": {
+    "boot_yield_0": true,
+    "anchor": true,
+    "track_samples": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "hold_logged": true,
+    "vanilla_no_hold": true,
+    "vanilla_reaches_contact": true,
+    "vanilla_player_static": true
+  },
+  "log": "/tmp/yield10/corridor-off-inpath.game.log",
+  "log_sha256": "a520122830ffe926da9af0ae97b2eafd4892c73ff44145871c20391278a6e91b"
+}

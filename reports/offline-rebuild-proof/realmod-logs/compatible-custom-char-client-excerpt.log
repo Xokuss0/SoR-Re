@@ -1,0 +1,11 @@
+# Extrait de /tmp/sor-char-client.log
+88:[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=0, characters copied=0
+101:[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))
+107:[P2P] Joining host at 127.0.0.1:27015 (version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35)
+112:[P2P] Handshake result: accepted=True, reason=OK, hostVersion=v99i, hostMods=mods-v1:a05bfda85ae77868...
+113:[P2P] Handshake OK; joining match
+344:<color=cyan>Player </color><color=yellow>chose</color><color=white> "The X-COM Operative"</color>
+345:Character Accepted: 0
+346:<color=lime>Player </color><color=yellow>chose</color><color=white> "The X-COM Operative"</color>
+373:FADE11
+374:TargetPlayerReady

@@ -1,0 +1,6 @@
+# Final build P2P timeout test: join 127.0.0.1:27026 (closed UDP port) while host bound 27015; timeout measured 12.1 s
+[P2P] Join requested: 127.0.0.1:27026
+[OfflineSave] Remembered P2P address 127.0.0.1:27026 (history: 2/5)
+[P2P] Joining host at 127.0.0.1:27026 (version=v99i, mods=mods-v1:c02f055036bf5e48ffdeae4a26436af254f73e8e0cf2ed7ca57c0b8212313558)
+[P2P] Join timeout after 12s
+[P2P] Join failed -> Connexion impossible: Delai depasse (hote injoignable ou port ferme)

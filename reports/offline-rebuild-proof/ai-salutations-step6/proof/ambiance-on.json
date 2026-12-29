@@ -1,0 +1,284 @@
+{
+  "session": "ambiance-on",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 2,
+      "path": "/tmp/amb8/ambiance-on-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=24.189 agent=Bartender#-278306 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.72 text=La rue est bien calme."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/amb8/ambiance-on-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=28.254 agent=Guard#-174462 kind=ambiance cat=metier_guard rel=Neutral d=7.38 text=Pas de degats ici, merci."
+    },
+    {
+      "n": 4,
+      "path": "/tmp/amb8/ambiance-on-04-bubble.png",
+      "line": "[OfflineAmbiance] say t=32.409 agent=DrugDealer#-151114 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 text=T'as ce qu'il faut ?"
+    },
+    {
+      "n": 5,
+      "path": "/tmp/amb8/ambiance-on-05-bubble.png",
+      "line": "[OfflineAmbiance] say t=36.458 agent=Thief#-167308 kind=ambiance cat=metier_thief rel=Neutral d=6.95 text=Faut pas rester dans le coin."
+    },
+    {
+      "n": 6,
+      "path": "/tmp/amb8/ambiance-on-06-bubble.png",
+      "line": "[OfflineAmbiance] say t=40.495 agent=Bartender#-278306 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.72 text=Il fait bon dehors aujourd'hui."
+    },
+    {
+      "n": 7,
+      "path": "/tmp/amb8/ambiance-on-07-bubble.png",
+      "line": "[OfflineAmbiance] say t=44.697 agent=DrugDealer#-151114 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 text=T'as ce qu'il faut ?"
+    },
+    {
+      "n": 8,
+      "path": "/tmp/amb8/ambiance-on-08-bubble.png",
+      "line": "[OfflineAmbiance] say t=48.830 agent=Guard#-174462 kind=ambiance cat=metier_guard rel=Neutral d=6.68 text=Pas de degats ici, merci."
+    },
+    {
+      "n": 9,
+      "path": "/tmp/amb8/ambiance-on-09-bubble.png",
+      "line": "[OfflineAmbiance] say t=53.014 agent=Thief#-167308 kind=ambiance cat=metier_thief rel=Neutral d=6.95 text=Faut pas rester dans le coin."
+    }
+  ],
+  "loadAtStart": [
+    8.638671875,
+    8.05029296875,
+    6.1884765625
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=0 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "538f89997e2ffa84d848a109c07eb170f4c2bb0fa15174c5c6f4e5352b3f07aa",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "d51152bbfb547e869dfdb05a3fcdba2f75e0dbec0edf4e0dbb35dde5898c6476",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "7e99a17729fb383060c95aa8a17d83cd698515f20777d016b76acbe2c12c7b8c",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "2d1bddcc2143b7577e00a88a28c275f103119f389850b07719a2abdd1dff8012",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "8b2391e110d9dde0741b0594538eb958eb791e4dab94e8496dd22f70f1c22ec6",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "37ec9e8dba702ff16af47202eb44b1e88888539b2a6edc2b700eb9fa3f27f0bd",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "shotFields": {
+    "text": "Faut pas rester dans le coin.",
+    "t": 53.014,
+    "agent": "Thief#-167308",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 6.95
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=20.149 agent=Thief#-167308 kind=ambiance cat=metier_thief rel=Neutral d=5.57 text=Rien vu, rien entendu.",
+    "[OfflineAmbiance] say t=24.189 agent=Bartender#-278306 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.72 text=La rue est bien calme.",
+    "[OfflineAmbiance] say t=28.254 agent=Guard#-174462 kind=ambiance cat=metier_guard rel=Neutral d=7.38 text=Pas de degats ici, merci.",
+    "[OfflineAmbiance] say t=32.409 agent=DrugDealer#-151114 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 text=T'as ce qu'il faut ?",
+    "[OfflineAmbiance] say t=36.458 agent=Thief#-167308 kind=ambiance cat=metier_thief rel=Neutral d=6.95 text=Faut pas rester dans le coin.",
+    "[OfflineAmbiance] say t=40.495 agent=Bartender#-278306 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.72 text=Il fait bon dehors aujourd'hui.",
+    "[OfflineAmbiance] say t=44.697 agent=DrugDealer#-151114 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 text=T'as ce qu'il faut ?",
+    "[OfflineAmbiance] say t=48.830 agent=Guard#-174462 kind=ambiance cat=metier_guard rel=Neutral d=6.68 text=Pas de degats ici, merci.",
+    "[OfflineAmbiance] say t=53.014 agent=Thief#-167308 kind=ambiance cat=metier_thief rel=Neutral d=6.95 text=Faut pas rester dans le coin."
+  ],
+  "says": [
+    {
+      "text": "Rien vu, rien entendu.",
+      "t": 20.149,
+      "agent": "Thief#-167308",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 5.57
+    },
+    {
+      "text": "La rue est bien calme.",
+      "t": 24.189,
+      "agent": "Bartender#-278306",
+      "kind": "ambiance",
+      "cat": "lieu_exterieur",
+      "rel": "Neutral",
+      "d": 8.72
+    },
+    {
+      "text": "Pas de degats ici, merci.",
+      "t": 28.254,
+      "agent": "Guard#-174462",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 7.38
+    },
+    {
+      "text": "T'as ce qu'il faut ?",
+      "t": 32.409,
+      "agent": "DrugDealer#-151114",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 2.34
+    },
+    {
+      "text": "Faut pas rester dans le coin.",
+      "t": 36.458,
+      "agent": "Thief#-167308",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 6.95
+    },
+    {
+      "text": "Il fait bon dehors aujourd'hui.",
+      "t": 40.495,
+      "agent": "Bartender#-278306",
+      "kind": "ambiance",
+      "cat": "lieu_exterieur",
+      "rel": "Neutral",
+      "d": 8.72
+    },
+    {
+      "text": "T'as ce qu'il faut ?",
+      "t": 44.697,
+      "agent": "DrugDealer#-151114",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 2.34
+    },
+    {
+      "text": "Pas de degats ici, merci.",
+      "t": 48.83,
+      "agent": "Guard#-174462",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 6.68
+    },
+    {
+      "text": "Faut pas rester dans le coin.",
+      "t": 53.014,
+      "agent": "Thief#-167308",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 6.95
+    }
+  ],
+  "kinds": [
+    "ambiance"
+  ],
+  "cats": [
+    "lieu_exterieur",
+    "metier_drugdealer",
+    "metier_guard",
+    "metier_thief"
+  ],
+  "rels": [
+    "Neutral"
+  ],
+  "sayCount": 9,
+  "badCats": [],
+  "salutationWhileAmbOnly": [],
+  "gapsGlobal": [
+    4.04,
+    4.065,
+    4.155,
+    4.049,
+    4.037,
+    4.202,
+    4.133,
+    4.184
+  ],
+  "minGapGlobal": 4.037,
+  "minGapPerAgent": {
+    "Thief#-167308": 16.309,
+    "Bartender#-278306": 16.306,
+    "Guard#-174462": 20.576,
+    "DrugDealer#-151114": 12.288
+  },
+  "agentsSaid": [
+    "Bartender#-278306",
+    "DrugDealer#-151114",
+    "Guard#-174462",
+    "Thief#-167308"
+  ],
+  "salOutOfRange": [],
+  "ambOutOfRange": [],
+  "sameNpcUnderBubble": [],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "538f89997e2ffa84d848a109c07eb170f4c2bb0fa15174c5c6f4e5352b3f07aa",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "d51152bbfb547e869dfdb05a3fcdba2f75e0dbec0edf4e0dbb35dde5898c6476",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "7e99a17729fb383060c95aa8a17d83cd698515f20777d016b76acbe2c12c7b8c",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "2d1bddcc2143b7577e00a88a28c275f103119f389850b07719a2abdd1dff8012",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "8b2391e110d9dde0741b0594538eb958eb791e4dab94e8496dd22f70f1c22ec6",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "37ec9e8dba702ff16af47202eb44b1e88888539b2a6edc2b700eb9fa3f27f0bd",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "boot_ambiance_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "ambiance_logged": true,
+    "context_categories_only": true,
+    "only_ambiance_switch": true,
+    "bubble_screenshots": true,
+    "global_gap_ge_4s": true,
+    "same_npc_spacing": true,
+    "salutation_in_range": true,
+    "ambiance_in_range": true
+  },
+  "log": "/tmp/amb8/ambiance-on.game.log",
+  "log_sha256": "7b096e4f2e5268cc7d4d6ce6351fbe8fae80cf7fd94687d061f17b6106b29dae"
+}

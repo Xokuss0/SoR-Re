@@ -1,0 +1,19 @@
+=== ui 20:53:31 UTC
+rc=0 ui (10/10)
+=== legacy 20:53:58 UTC
+rc=0 legacy (4/4)
+=== crime-on 20:54:20 UTC
+rc=0 crime-on (5/5)
+=== crime-off 20:55:04 UTC
+rc=0 crime-off (5/5)
+=== gang-on 20:55:48 UTC
+rc=2 gang-on (essai 1 abandonne : 2 Mafia trouves, 4 coups sans effet, servo arrete ~4 u du groupe)
+=== gang-off 20:56:39 UTC
+rc=2 gang-off (essai 1 abandonne : 4 Mafia trouves, 4 coups sans effet, servo arrete ~2-4 u)
+=== gang-on 20:58:50 UTC
+rc=0 gang-on (essai 2 retenu : 10/10)
+=== gang-off 20:59:42 UTC
+interrompu (essai 2, outil : processus tue pendant les coups)
+=== gang-off 21:07:58 UTC
+rc=0 gang-off (essai 3 retenu : 7/7)
+Note : chemins /tmp/replay14/... dans les JSON et journaux = sandbox supprime apres copie dans ce dossier.

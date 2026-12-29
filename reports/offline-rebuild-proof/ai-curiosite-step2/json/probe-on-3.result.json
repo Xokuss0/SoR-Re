@@ -1,0 +1,69 @@
+{
+  "name": "probe-on-3",
+  "on": true,
+  "loadStart": [
+    9.03125,
+    6.66015625,
+    4.85302734375
+  ],
+  "prefs": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1"
+  },
+  "loadEnd": [
+    7.5576171875,
+    6.5322265625,
+    4.8681640625
+  ],
+  "data": {
+    "frames": 10001,
+    "fpsAvg": 666.594,
+    "fps1Low": 311.717,
+    "frameMsAvg": 1.491,
+    "frameMsP50": 1.373,
+    "frameMsP95": 2.176,
+    "frameMsP99": 2.677,
+    "frameMsWorst": 6.287,
+    "gcAllocBytesPerFrame": 19.284,
+    "gcAllocFrames": 331,
+    "gcCollections": {
+      "gen0": 0,
+      "gen1": 0,
+      "gen2": 0
+    },
+    "gcPauseCount": 0,
+    "gcPauseMsTotal": 0,
+    "durationSeconds": 15.003,
+    "sceneStable": true
+  },
+  "game": {
+    "start": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 16,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    },
+    "end": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 19,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    }
+  },
+  "exceptions": 0,
+  "prefs_boot_line": "[OfflineAI] prefs classic=0 curiosity=1 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=1",
+  "log": "/tmp/sor-curio-proof/probe-on-3.game.log",
+  "log_sha256": "56354c6fd83eb59029dfc09e698252783403e2361fad4b59375f0cff3c99ff0e"
+}

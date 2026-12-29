@@ -1,0 +1,53 @@
+{
+  "generated_at_utc": "2026-12-29T01:27:52Z",
+  "status": "passed",
+  "tool": "/usr/bin/strip",
+  "scope": "MonoBleedingEdge shared libraries only; original game Plugins untouched",
+  "files_checked": [
+    {
+      "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libMonoPosixHelper.so",
+      "before_bytes": 264160,
+      "after_bytes": 264160,
+      "before_sha256": "f7cf05a21d6db5ee7c639956b9464f76d345ccc00d1f16649e9b3db9fa7e19fd",
+      "after_sha256": "f7cf05a21d6db5ee7c639956b9464f76d345ccc00d1f16649e9b3db9fa7e19fd"
+    },
+    {
+      "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmono-native.so",
+      "before_bytes": 2303896,
+      "after_bytes": 780248,
+      "before_sha256": "7eaefbab0125d09af57f2f6d6d91aac73c77a1561888fa82c716b57e418e5275",
+      "after_sha256": "ceecc89b2b703176b435817ea6b41c93b970fb118398fee627618cb2df58f112"
+    },
+    {
+      "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
+      "before_bytes": 3872688,
+      "after_bytes": 3872688,
+      "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
+      "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
+    }
+  ],
+  "files_stripped": [
+    {
+      "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmono-native.so",
+      "before_bytes": 2303896,
+      "after_bytes": 780248,
+      "bytes_saved": 1523648,
+      "changed": true,
+      "before_sha256": "7eaefbab0125d09af57f2f6d6d91aac73c77a1561888fa82c716b57e418e5275",
+      "after_sha256": "ceecc89b2b703176b435817ea6b41c93b970fb118398fee627618cb2df58f112"
+    },
+    {
+      "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
+      "before_bytes": 3872688,
+      "after_bytes": 3872688,
+      "bytes_saved": 0,
+      "changed": true,
+      "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
+      "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
+    }
+  ],
+  "bytes_saved_this_run": 1523648,
+  "changed_this_run": true,
+  "errors": [],
+  "report": "reports/unity-linux-binary-strip.json"
+}

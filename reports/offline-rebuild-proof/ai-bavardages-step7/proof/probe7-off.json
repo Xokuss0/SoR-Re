@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "label": "probe7-off",
+  "build": "measurement",
+  "scene": "resume_save_level_7_scripted_60s",
+  "durationSeconds": 15.004,
+  "frames": 5259,
+  "fpsAvg": 350.496,
+  "fps1Low": 127.983,
+  "frameMsAvg": 2.832,
+  "frameMsP50": 2.681,
+  "frameMsP95": 4.314,
+  "frameMsP99": 6.01,
+  "frameMsWorst": 15.803,
+  "gcAllocTotalBytes": 119248,
+  "gcAllocCounter": "GC_get_total_bytes",
+  "gcCounterStartBytes": 564019548,
+  "gcCounterEndBytes": 564138796,
+  "sceneStable": true,
+  "gcAllocBytesPerFrame": 22.675,
+  "gcAllocFrames": 348,
+  "gcAllocMaxBytesInFrame": 16816,
+  "gcCollections": {
+    "gen0": 0,
+    "gen1": 0,
+    "gen2": 0
+  },
+  "gcPauseCount": 0,
+  "gcPauseMsTotal": 0,
+  "gcPauseMsMax": 0,
+  "ramRssStartKb": 1506484,
+  "ramRssEndKb": 1506600,
+  "ramRssPeakKb": 1537252,
+  "monoUsedStartBytes": "335769600",
+  "monoUsedEndBytes": "338817024",
+  "monoReservedEndBytes": "756899840",
+  "unityAllocatedEndBytes": "571104785",
+  "load": {
+    "titleExitToReadyMs": 3238.377,
+    "transitionToReadyMs": -1,
+    "readyRealtime": 12.94
+  },
+  "game": {
+    "start": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 15,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    },
+    "end": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 19,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    }
+  },
+  "topTimings": [
+    {
+      "name": "UpdateItems.UpdateItem",
+      "ms": 171.242,
+      "calls": 91814,
+      "usPerCall": 1.865
+    },
+    {
+      "name": "UpdateOther.UpdateSoundHelper",
+      "ms": 98.182,
+      "calls": 149096,
+      "usPerCall": 0.659
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectSpriteLateUpdate",
+      "ms": 86.176,
+      "calls": 115698,
+      "usPerCall": 0.745
+    },
+    {
+      "name": "UpdateObjectReals.ObjectUpdate",
+      "ms": 81.637,
+      "calls": 247173,
+      "usPerCall": 0.33
+    },
+    {
+      "name": "LateUpdateAgents.AgentLateUpdate",
+      "ms": 81.413,
+      "calls": 52590,
+      "usPerCall": 1.548
+    },
+    {
+      "name": "UpdateAgents.StatusEffectsUpdate",
+      "ms": 69.097,
+      "calls": 210360,
+      "usPerCall": 0.328
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectRealOnCamera",
+      "ms": 64.607,
+      "calls": 315540,
+      "usPerCall": 0.205
+    },
+    {
+      "name": "UpdateAgents.AgentUpdate",
+      "ms": 57.08,
+      "calls": 36813,
+      "usPerCall": 1.551
+    },
+    {
+      "name": "UpdateAgents.UpdateAnim",
+      "ms": 46.851,
+      "calls": 5259,
+      "usPerCall": 8.909
+    },
+    {
+      "name": "UpdateAgents.AgentOnCamera",
+      "ms": 41.562,
+      "calls": 105200,
+      "usPerCall": 0.395
+    },
+    {
+      "name": "LateUpdateItems.ItemLateUpdate",
+      "ms": 30.994,
+      "calls": 91813,
+      "usPerCall": 0.338
+    },
+    {
+      "name": "LateUpdateInterface.WorldSpaceGUILateUpdate",
+      "ms": 29.253,
+      "calls": 5259,
+      "usPerCall": 5.563
+    },
+    {
+      "name": "LateUpdateAgents.MeleeLateUpdate",
+      "ms": 27.316,
+      "calls": 5259,
+      "usPerCall": 5.194
+    },
+    {
+      "name": "LateUpdateItems.LateUpdateMovement",
+      "ms": 24.371,
+      "calls": 91813,
+      "usPerCall": 0.265
+    },
+    {
+      "name": "UpdateAgents.GunUpdate",
+      "ms": 23.995,
+      "calls": 36813,
+      "usPerCall": 0.652
+    },
+    {
+      "name": "LateUpdateObjectReals.ObjectLateUpdate",
+      "ms": 23.382,
+      "calls": 126216,
+      "usPerCall": 0.185
+    },
+    {
+      "name": "LateUpdateInterface.LateUpdateEquippedItemSlot",
+      "ms": 23.347,
+      "calls": 10518,
+      "usPerCall": 2.22
+    },
+    {
+      "name": "UpdateItems.ItemOnCamera",
+      "ms": 16.661,
+      "calls": 91814,
+      "usPerCall": 0.181
+    },
+    {
+      "name": "UpdateAgents.MeleeHitboxUpdate",
+      "ms": 13.01,
+      "calls": 36813,
+      "usPerCall": 0.353
+    },
+    {
+      "name": "UpdateInterface.UpdateWeaponSelectImage",
+      "ms": 11.448,
+      "calls": 47331,
+      "usPerCall": 0.242
+    },
+    {
+      "name": "UpdateOther.UpdateDanger",
+      "ms": 9.884,
+      "calls": 94662,
+      "usPerCall": 0.104
+    },
+    {
+      "name": "FixedUpdateAgents.FixedUpdatePathfindingAI",
+      "ms": 9.461,
+      "calls": 6300,
+      "usPerCall": 1.502
+    },
+    {
+      "name": "UpdateAgents.UpdateRelationships",
+      "ms": 7.259,
+      "calls": 36813,
+      "usPerCall": 0.197
+    },
+    {
+      "name": "UpdateAgents.UpdatePathfindingAI",
+      "ms": 7.257,
+      "calls": 36813,
+      "usPerCall": 0.197
+    }
+  ],
+  "allocDiag": {
+    "enabled": true,
+    "leafAllocTotalBytes": 0,
+    "leafAllocTop": [],
+    "external": [],
+    "phases": {
+      "fixedUpdateBytes": 0,
+      "updateBytes": 23424,
+      "lateUpdateBytes": 0,
+      "accountedBytes": 23424,
+      "frameTotalBytes": 119248,
+      "unaccountedBytes": 95824
+    },
+    "zeroAllocFrames": 4911,
+    "histogram": [
+      {
+        "bucket": "0",
+        "frames": 4911,
+        "bytes": 0
+      },
+      {
+        "bucket": "1-16",
+        "frames": 0,
+        "bytes": 0
+      },
+      {
+        "bucket": "17-32",
+        "frames": 246,
+        "bytes": 7872
+      },
+      {
+        "bucket": "33-64",
+        "frames": 28,
+        "bytes": 1680
+      },
+      {
+        "bucket": "65-128",
+        "frames": 21,
+        "bytes": 1808
+      },
+      {
+        "bucket": "129-256",
+        "frames": 5,
+        "bytes": 976
+      },
+      {
+        "bucket": "257-512",
+        "frames": 8,
+        "bytes": 2976
+      },
+      {
+        "bucket": "513-1024",
+        "frames": 26,
+        "bytes": 18448
+      },
+      {
+        "bucket": "1025-4096",
+        "frames": 8,
+        "bytes": 18656
+      },
+      {
+        "bucket": ">4096",
+        "frames": 6,
+        "bytes": 66832
+      }
+    ],
+    "phaseBuckets": {
+      "update": [
+        {
+          "bucket": "0",
+          "frames": 5254,
+          "bytes": 0
+        },
+        {
+          "bucket": "1-16",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "17-32",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "33-64",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "65-128",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "129-256",
+          "frames": 1,
+          "bytes": 240
+        },
+        {
+          "bucket": "257-512",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "513-1024",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "1025-4096",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": ">4096",
+          "frames": 3,
+          "bytes": 23184
+        }
+      ],
+      "afterUpdate": [
+        {
+          "bucket": "0",
+          "frames": 5053,
+          "bytes": 0
+        },
+        {
+          "bucket": "1-16",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "17-32",
+          "frames": 176,
+          "bytes": 5632
+        },
+        {
+          "bucket": "33-64",
+          "frames": 14,
+          "bytes": 896
+        },
+        {
+          "bucket": "65-128",
+          "frames": 1,
+          "bytes": 96
+        },
+        {
+          "bucket": "129-256",
+          "frames": 1,
+          "bytes": 192
+        },
+        {
+          "bucket": "257-512",
+          "frames": 2,
+          "bytes": 608
+        },
+        {
+          "bucket": "513-1024",
+          "frames": 5,
+          "bytes": 2640
+        },
+        {
+          "bucket": "1025-4096",
+          "frames": 5,
+          "bytes": 9312
+        },
+        {
+          "bucket": ">4096",
+          "frames": 1,
+          "bytes": 9760
+        }
+      ],
+      "late": [
+        {
+          "bucket": "0",
+          "frames": 5259,
+          "bytes": 0
+        },
+        {
+          "bucket": "1-16",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "17-32",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "33-64",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "65-128",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "129-256",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "257-512",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "513-1024",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "1025-4096",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": ">4096",
+          "frames": 0,
+          "bytes": 0
+        }
+      ],
+      "postLate": [
+        {
+          "bucket": "0",
+          "frames": 5097,
+          "bytes": 0
+        },
+        {
+          "bucket": "1-16",
+          "frames": 0,
+          "bytes": 0
+        },
+        {
+          "bucket": "17-32",
+          "frames": 88,
+          "bytes": 2816
+        },
+        {
+          "bucket": "33-64",
+          "frames": 26,
+          "bytes": 1376
+        },
+        {
+          "bucket": "65-128",
+          "frames": 7,
+          "bytes": 608
+        },
+        {
+          "bucket": "129-256",
+          "frames": 3,
+          "bytes": 544
+        },
+        {
+          "bucket": "257-512",
+          "frames": 5,
+          "bytes": 1904
+        },
+        {
+          "bucket": "513-1024",
+          "frames": 21,
+          "bytes": 15744
+        },
+        {
+          "bucket": "1025-4096",
+          "frames": 7,
+          "bytes": 15008
+        },
+        {
+          "bucket": ">4096",
+          "frames": 5,
+          "bytes": 28224
+        }
+      ]
+    },
+    "topAllocFrames": [
+      {
+        "frame": 4052,
+        "atSec": 11.318,
+        "frameMs": 6.073,
+        "bytes": 16816
+      },
+      {
+        "frame": 2070,
+        "atSec": 5.458,
+        "frameMs": 7.128,
+        "bytes": 15424
+      },
+      {
+        "frame": 4483,
+        "atSec": 12.608,
+        "frameMs": 2.839,
+        "bytes": 14672
+      },
+      {
+        "frame": 4180,
+        "atSec": 11.718,
+        "frameMs": 3.138,
+        "bytes": 10512
+      },
+      {
+        "frame": 511,
+        "atSec": 1.098,
+        "frameMs": 5.016,
+        "bytes": 4848
+      },
+      {
+        "frame": 2620,
+        "atSec": 7.095,
+        "frameMs": 3.818,
+        "bytes": 4560
+      },
+      {
+        "frame": 4914,
+        "atSec": 13.905,
+        "frameMs": 8.842,
+        "bytes": 3840
+      },
+      {
+        "frame": 1604,
+        "atSec": 4.096,
+        "frameMs": 4.225,
+        "bytes": 3296
+      },
+      {
+        "frame": 3635,
+        "atSec": 10.095,
+        "frameMs": 3.296,
+        "bytes": 2992
+      },
+      {
+        "frame": 4647,
+        "atSec": 13.096,
+        "frameMs": 5.002,
+        "bytes": 2992
+      },
+      {
+        "frame": 4178,
+        "atSec": 11.713,
+        "frameMs": 3.289,
+        "bytes": 1504
+      },
+      {
+        "frame": 3993,
+        "atSec": 11.128,
+        "frameMs": 3.684,
+        "bytes": 1472
+      },
+      {
+        "frame": 3920,
+        "atSec": 10.912,
+        "frameMs": 3.087,
+        "bytes": 1408
+      },
+      {
+        "frame": 108,
+        "atSec": 0.246,
+        "frameMs": 4.034,
+        "bytes": 1152
+      },
+      {
+        "frame": 3974,
+        "atSec": 11.062,
+        "frameMs": 2.906,
+        "bytes": 864
+      },
+      {
+        "frame": 4198,
+        "atSec": 11.778,
+        "frameMs": 3.077,
+        "bytes": 800
+      },
+      {
+        "frame": 4098,
+        "atSec": 11.479,
+        "frameMs": 2.894,
+        "bytes": 800
+      },
+      {
+        "frame": 4268,
+        "atSec": 11.994,
+        "frameMs": 3.104,
+        "bytes": 768
+      },
+      {
+        "frame": 4249,
+        "atSec": 11.927,
+        "frameMs": 5.071,
+        "bytes": 768
+      },
+      {
+        "frame": 3898,
+        "atSec": 10.845,
+        "frameMs": 3.089,
+        "bytes": 768
+      }
+    ],
+    "activeOnGui": "AstarPath:1",
+    "activeBehaviours": "ATMMachine:1, Agent:44, AgentColliderBox:41, AgentHealthBar:43, AgentHitbox:41, AgentMouseBox:41, AgentNameDB:1, AirConditioner:2, AlienFX:1, AmmoDispenser:1, AnalyticsFunctions:1, ArcadeGUI:1, AstarPath:1, AudioHandler:1, AugmentationBooth:1, BWFManager:1, BadWordManager:1, BadWordProviderText:3, Barbecue:3, BarbedWire:44, BasicAgent:1, BasicFloor:1, BasicItem:1, BasicLight:1, BasicObject:1, BasicPatrolPoint:1, BasicSpawn:1, BasicWall:1, Bathtub:1, Bed:4, BigImage:1, BigMessage:1, Boulder:9, BoulderSmall:9, Brain:44, BrainUpdate:44, BuffDisplay:1, BuildMode:1, Bush:232, Button:49, ButtonHelper:1, CameraScript:1, CanvasScaler:5, CapitalizationManager:1, CapsuleMachine:1, Chair:4, CharacterCreation:1, CharacterSelect:1, CharacterSheet:1, ChestBasic:3, Chunk:22, ChunkLoad:1, ChunkLoadBasic:1, Cinematics:1, CloneMachine:1, Combat:44, Computer:3, ContentSizeFitter:76, ControlMapper:2, ConveyorBelt:3, CornerCombatHelper:12, CreditsList:1, Curtains:1, Danger:18, DartTrap:1, DescriptionNameDB:1, DialogueBox:2, DialogueNameDB:1, DomainManager:1, DomainProviderText:1, Door:12, DoorHelper:12, DoorHelper2:12, EOSSDKComponent:1, Elevator:2, EquippedItemSlot:2, EventSystem:1, EventTrigger:16, ExitPoint:1, FPSCounter:1, Fader:2, FireSpewer:1, Fireplace:1, FlamingBarrel:5, FontCacher:843, GameController:1, GameResources:1, GasVent:13, Generator:3, GoalDetails:44, GraphUpdateScene:2284, GraphicRaycaster:7, Gun:41, GunContainer:41, HealthBar:1, Hole:5, Image:1078, InputField:2, InputManager:1, InteractionHelper:2, InterfaceNameDB:1, InvDatabase:356, InvInterface:1, InvSlot:102, Item:15, ItemHitbox:15, ItemHitboxStay:15, ItemNameDB:1, KillerPlant:4, Lamp:13, Laser:1, LaserEmitter:2, LayoutElement:2, LevelFeelings:1, LevelTransition:1, LightObstacleSprite:1756, LightReal:166, LightSprite:327, LightTemp:160, LightingSystem:1, LoadLevel:1, LoadoutMachine:1, MainGUI:1, Mask:13, Melee:41, MeleeContainer:41, MeleeHitbox:41, MenuButtonHelper:9, Mine:8, Minimap:2, MoneySlot:3, MouseCursorSet:1, Movement:302, MultFailSafes:3, NameDB:1, NetworkIdentity:613, NetworkVisibility0:56, NonClickableGUI:1, NuggetSlot:2, ObjectColliderChild:4, ObjectInfo:15, ObjectMouseBox:56, ObjectMultAgent:44, ObjectMultGeneric:38, ObjectMultHole:1, ObjectMultItem:15, ObjectMultObject:503, ObjectNameDB:1, ObjectPool:1, ObjectSprite:549, ObjectVars:1, OfflineOptions:1, OfflinePerfPhaseEarly:1, OfflinePerfPhaseLate:1, OfflinePerfProbe:1, OfflineRuntime:1, OperatingBar:1, Outline:9, OverHoleProtector:2, ParticleEffect:5, PathStreaming:1, PathfindingAI:44, PatrolPoint:20, PauseFreeCamera:1, PawnShopMachine:1, Plant:11, PlayerControl:1, PlayerIndicator:1, PlayfieldObject:17, PoolsScene:1, PunctuationManager:1, QuestMarker:17, QuestMarkerSmall:40, QuestMarkerText:2, QuestNotification:1, QuestNotificationTextHolder:1, QuestSheet:1, QuestSlot:4, QuestSlotBig:1, Quests:1, RandomSelection:1, ReadChunks:1, Refrigerator:1, Relationships:44, RewiredStandaloneInputModule:1, SaveConfigs:1, SaveGame:1, SaveLoad:1, SaveLoadStreaming:1, Scrollbar:4, ScrollerController:2, ScrollingMenu:2, SecurityCam:1, Seeker:44, Selectable:118, SelectableHelper:16, SessionData:1, SessionDataBig:1, SetSeed:1, Shadow:388, Shelf:14, Sign:1, SimpleSmoothModifier:44, SkillBar:1, SkillBarDynamicText:1, SkillPoints:44, SlimeBarrel:6, SoundHelper:29, SpawnerMain:1, SpecialAbilityIndicator:1, StartingPoint:1, Stats:1, StatsScreen:2, StatusEffectDisplay:2, StatusEffectNameDB:1, StatusEffects:44, StatusText:40, SteamGog:1, Stove:1, SwitchFloor:2, Table:1, TableBig:1, TalkText:15, Target:4, TargetBox:4, TargetImage:8, Television:1, Text:521, TileInfo:1, TileLogic:1, Timer:1, TrapDoor:2, TrashCan:5, Tree:25, Tube:1, Turret:1, TwitchChatClient:1, TwitchFunctions:1, UWPFunctions:1, UnlockNameDB:1, Unlocks:1, Updater:1, UserDataStore_PlayerPrefs:1, VendorCart:2, WallDestroyDetector:41, Water:6, WaterPump:2, WeaponSelectImage:9, WorldSpaceGUI:1, tk2dCamera:2, tk2dSprite:3355, tk2dTileMap:11, tk2dUICamera:1, tk2dUpdateManager:1",
+    "overlays": "",
+    "clock": "count=1 activeInHierarchy=0 enabled=1 countingDown=0"
+  },
+  "driver": {
+    "name": "probe7-off",
+    "home": "/tmp/step7/proof/home-probe-probe7-off",
+    "sourceLog": "/tmp/step7/proof/probe7-off.game.log",
+    "sourceLogSha256": "eb60e0376c68d82a2fbd35d64a940ffc4799ddc61a9bb0b5bfcdbebeba0caa33",
+    "buildDir": "runtime/unity-project/linux-build-measure",
+    "prefs": {
+      "sor.ai.classic": "0"
+    },
+    "loadStart": [
+      13.76904296875,
+      14.32421875,
+      12.08984375
+    ],
+    "loadEnd": [
+      15.56640625,
+      14.65087890625,
+      12.27880859375
+    ],
+    "env": {
+      "SOR_BENCH_SECONDS": "15.0",
+      "SOR_BENCH_SETTLE": "2.0",
+      "SOR_BENCH_ALLOC": "1"
+    }
+  }
+}

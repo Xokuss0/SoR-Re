@@ -1,0 +1,1004 @@
+{
+  "generated_at_utc": "2026-12-29T01:07:37Z",
+  "live_save_dir": "/home/dadounipattate/.config/unity3d/Streets of Rogue/Streets of Rogue",
+  "session_start_epoch": 1797362616,
+  "session_start_utc": "2026-12-15T19:23:36Z",
+  "files_total": 122,
+  "files_in_pre_session_manifest": 14,
+  "files_not_in_pre_session_manifest": 108,
+  "manifest_covered_live_save_files": {
+    "BackupData/BackupGameSettings.dat": {
+      "bytes": 2391,
+      "mtime_epoch": 1798226899,
+      "mtime_utc": "2026-12-25T19:28:19Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "matches": true
+    },
+    "BackupData/BackupGameSettings2.dat": {
+      "bytes": 2391,
+      "mtime_epoch": 1798226580,
+      "mtime_utc": "2026-12-25T19:23:00Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "matches": true
+    },
+    "BackupData/BackupGameUnlocks.dat": {
+      "bytes": 211312,
+      "mtime_epoch": 1798227030,
+      "mtime_utc": "2026-12-25T19:30:30Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+      "sha256": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12",
+      "matches": false
+    },
+    "BackupData/BackupGameUnlocks2.dat": {
+      "bytes": 211312,
+      "mtime_epoch": 1798227026,
+      "mtime_utc": "2026-12-25T19:30:26Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "90a185962989e5b137404c1b052e208291e68814f0547e21bc5191f822dec2db",
+      "sha256": "32af1c0942e933da65eea95044c1a845e27b7c04e9950d59d5653623fac1cbb1",
+      "matches": false
+    },
+    "BackupData/BackupSavedGame.dat": {
+      "bytes": 388585,
+      "mtime_epoch": 1798226898,
+      "mtime_utc": "2026-12-25T19:28:18Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "26e4decdd23dbacbe4ba0cb805a10ed44c89653f5115a8f218d146ecf03d698a",
+      "sha256": "4019bd42f856d94a041afc1bc721ee920787ac64ea0b3db2cbc00f85cf5f75a0",
+      "matches": false
+    },
+    "BackupData/BackupSavedGame2.dat": {
+      "bytes": 389250,
+      "mtime_epoch": 1798226578,
+      "mtime_utc": "2026-12-25T19:22:58Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "2ce96a849f8117f156d31d687e2c612e5b22421c4041702d9cd28ccf11da1850",
+      "sha256": "49586c94b1b46695673354db8892221260cc5a9cb8b7eef3e2419f171f078c45",
+      "matches": false
+    },
+    "BackupData/BackupTechSettings.dat": {
+      "bytes": 2275,
+      "mtime_epoch": 1798153004,
+      "mtime_utc": "2026-12-24T22:56:44Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "sha256": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943",
+      "matches": false
+    },
+    "BackupData/BackupTechSettings2.dat": {
+      "bytes": 2275,
+      "mtime_epoch": 1794773536,
+      "mtime_utc": "2026-11-15T20:12:16Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "matches": true
+    },
+    "CloudData/GameSettings.dat": {
+      "bytes": 2391,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "sha256": "1082fe59d1ee5ed889e52215831cc1ea8aaab52d353a1d2737d189a0b7a45a2d",
+      "matches": true
+    },
+    "CloudData/GameUnlocks.dat": {
+      "bytes": 211312,
+      "mtime_epoch": 1798227029,
+      "mtime_utc": "2026-12-25T19:30:29Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+      "sha256": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12",
+      "matches": false
+    },
+    "CloudData/SavedGame.dat": {
+      "bytes": 6510,
+      "mtime_epoch": 1798227037,
+      "mtime_utc": "2026-12-25T19:30:37Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "6865f2a150463fcfb3b8d68607f38c305acf07449f6def1ceee9ac3c6b415e15",
+      "sha256": "7817aa88af7797ce16ae0ed7fd56ad57dd023a9dc249c736eab9124095abe1d6",
+      "matches": false
+    },
+    "CloudData/steam_autocloud.vdf": {
+      "bytes": 53,
+      "mtime_epoch": 1798222183,
+      "mtime_utc": "2026-12-25T18:09:43Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "67296e3fb1320205e861ea066fd53635af13e689f779937fc9640a121c0c8afb",
+      "sha256": "67296e3fb1320205e861ea066fd53635af13e689f779937fc9640a121c0c8afb",
+      "matches": true
+    },
+    "TechSettings.dat": {
+      "bytes": 2275,
+      "mtime_epoch": 1798153003,
+      "mtime_utc": "2026-12-24T22:56:43Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "sha256": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943",
+      "matches": false
+    },
+    "prefs": {
+      "bytes": 49542,
+      "mtime_epoch": 1798309322,
+      "mtime_utc": "2026-12-26T18:22:02Z",
+      "in_pre_session_manifest": true,
+      "expected_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+      "sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+      "matches": false
+    }
+  },
+  "unlisted_non_save_files": {
+    "ChunkPackDownloads/Chunkmania/Chunkmania.dat": {
+      "bytes": 772393,
+      "mtime_epoch": 1797679149,
+      "mtime_utc": "2026-12-19T11:19:09Z",
+      "in_pre_session_manifest": false,
+      "sha256": "e705f052f514a10abcf954ac1783942c965c755c6f1f4897cd41d5c2ca2995d1",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Chunkmania/Chunkmania.png": {
+      "bytes": 548868,
+      "mtime_epoch": 1797679149,
+      "mtime_utc": "2026-12-19T11:19:09Z",
+      "in_pre_session_manifest": false,
+      "sha256": "93f9619b56bd0d659c27a47004e563f0e3239f97717a041a0aac1896202ba0e1",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Elevators of Variety 2/Elevators of Variety 2.dat": {
+      "bytes": 285681,
+      "mtime_epoch": 1797679230,
+      "mtime_utc": "2026-12-19T11:20:30Z",
+      "in_pre_session_manifest": false,
+      "sha256": "04cd7ef0903767aad713df446362c5ad8926bfb2eb11e9d3913c5724badfa8c1",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Elevators of Variety 2/EoV2 Cover.png": {
+      "bytes": 384353,
+      "mtime_epoch": 1797679230,
+      "mtime_utc": "2026-12-19T11:20:30Z",
+      "in_pre_session_manifest": false,
+      "sha256": "b6abccb9a62eeabb60350e1452abed88c85cc3b9dba0816b34de610fb06322b1",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Claustrophobia/DACover.png": {
+      "bytes": 264777,
+      "mtime_epoch": 1797679614,
+      "mtime_utc": "2026-12-19T11:26:54Z",
+      "in_pre_session_manifest": false,
+      "sha256": "8cc0226dacbf58232fa64b6b0b873fdd495ea6a18be525e5b3390617845891c6",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Claustrophobia/Flavor Pack Claustrophobia.dat": {
+      "bytes": 377430,
+      "mtime_epoch": 1797679614,
+      "mtime_utc": "2026-12-19T11:26:54Z",
+      "in_pre_session_manifest": false,
+      "sha256": "e68fa7158e5cfb40994844a6d721c3c85770df921e2440ec44b0ca2667ad355f",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Flooded Chambers/FLFP Cover.png": {
+      "bytes": 166270,
+      "mtime_epoch": 1797679470,
+      "mtime_utc": "2026-12-19T11:24:30Z",
+      "in_pre_session_manifest": false,
+      "sha256": "47ce63da3a06bdb5416b49875889c80c58a39852ff6bbca7c5dc81541c50e4ac",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Flooded Chambers/Flavor Pack Flooded Chambers.dat": {
+      "bytes": 658726,
+      "mtime_epoch": 1797679470,
+      "mtime_utc": "2026-12-19T11:24:30Z",
+      "in_pre_session_manifest": false,
+      "sha256": "42d44a995efceb7b7971a13ac7f290adc1a71ca83b9441a4f934aa798ef5c143",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Suburbia/Flavor Pack Suburbia.dat": {
+      "bytes": 1819312,
+      "mtime_epoch": 1797679551,
+      "mtime_utc": "2026-12-19T11:25:51Z",
+      "in_pre_session_manifest": false,
+      "sha256": "b32ab0cedf14dd0dcb3e909ab2fa9b7270f8240b4c55b2fb1a6080fc13892f54",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Flavor Pack Suburbia/SBFP Cover.png": {
+      "bytes": 759996,
+      "mtime_epoch": 1797679551,
+      "mtime_utc": "2026-12-19T11:25:51Z",
+      "in_pre_session_manifest": false,
+      "sha256": "ca8ed9a58b9a4760658dc1ababc5623bab38e7fd82c3d87507fe1243a99be3fe",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat": {
+      "bytes": 7111151,
+      "mtime_epoch": 1797679220,
+      "mtime_utc": "2026-12-19T11:20:20Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6af8ba539121a755a9c751639a347063eea2aea6c2ab598e6f006de19bd96fdd",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Kirby's Vanilla Chunks/preview.png": {
+      "bytes": 219685,
+      "mtime_epoch": 1797679220,
+      "mtime_utc": "2026-12-19T11:20:20Z",
+      "in_pre_session_manifest": false,
+      "sha256": "e03cd8446db802a70ee31ca2c8a48cc036296722f2642704ef4006a5fc044cec",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Kirby's Vanilla Chunks/previewOld.xcf": {
+      "bytes": 462608,
+      "mtime_epoch": 1797679220,
+      "mtime_utc": "2026-12-19T11:20:20Z",
+      "in_pre_session_manifest": false,
+      "sha256": "a19977372d22eeb4ed05fa07f05ccc06229ca8abbde022c46cd688edea55d220",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat": {
+      "bytes": 2295438,
+      "mtime_epoch": 1797679585,
+      "mtime_utc": "2026-12-19T11:26:25Z",
+      "in_pre_session_manifest": false,
+      "sha256": "3ea98d6a84c21070c0b1a088a137f68ee0597d7f883c6958edca4768a4483688",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Kirby's Vanilla Hideouts/preview.png": {
+      "bytes": 280207,
+      "mtime_epoch": 1797679584,
+      "mtime_utc": "2026-12-19T11:26:24Z",
+      "in_pre_session_manifest": false,
+      "sha256": "f972933f3912704ee4db158cf7c484816793cdf629ea2eea9fb5fb03435c11cc",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Lab_Expansion/Lab_Enclosure.jpg": {
+      "bytes": 216935,
+      "mtime_epoch": 1797679486,
+      "mtime_utc": "2026-12-19T11:24:46Z",
+      "in_pre_session_manifest": false,
+      "sha256": "54a8e8791234d729efb5d32bf28295ac5785ede404f115e256076575664585cc",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Lab_Expansion/Lab_Expansion.dat": {
+      "bytes": 74099,
+      "mtime_epoch": 1797679486,
+      "mtime_utc": "2026-12-19T11:24:46Z",
+      "in_pre_session_manifest": false,
+      "sha256": "ac9b89f84d5820a8658b823ca1a7f5771bfff31076c531c9d4ca259e9b864235",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Mall Santa Minipack/MS Cover.png": {
+      "bytes": 718599,
+      "mtime_epoch": 1797679646,
+      "mtime_utc": "2026-12-19T11:27:26Z",
+      "in_pre_session_manifest": false,
+      "sha256": "c84c5b08c6843bc125d98f24834959bb29d5770aa23f03582c62e3ef9d98ce07",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Mall Santa Minipack/Mall Santa Minipack.dat": {
+      "bytes": 786821,
+      "mtime_epoch": 1797679646,
+      "mtime_utc": "2026-12-19T11:27:26Z",
+      "in_pre_session_manifest": false,
+      "sha256": "539d09f1de5e3eb983e284857205084ae17746992f979153e573b15a503a5000",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/ManyNeatChunks/ManyNeatChunks.dat": {
+      "bytes": 521473,
+      "mtime_epoch": 1797679128,
+      "mtime_utc": "2026-12-19T11:18:48Z",
+      "in_pre_session_manifest": false,
+      "sha256": "9df3b70c1e2a8c0be535b32f56c6dc45ea6dfc40259aee62f0d11a70cb423165",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/ManyNeatChunks/Untitled.png": {
+      "bytes": 406287,
+      "mtime_epoch": 1797679129,
+      "mtime_utc": "2026-12-19T11:18:49Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6d07d709e7a4377156d2b7170f8fdea1746b6b7966567dde7529fa874a3e0006",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Nice Small Bars 2/Nice Small Bars 2.dat": {
+      "bytes": 181386,
+      "mtime_epoch": 1797679609,
+      "mtime_utc": "2026-12-19T11:26:49Z",
+      "in_pre_session_manifest": false,
+      "sha256": "3370f0f00fabe25289f1fba322c14eb5be8448120f6da2da6ca4edb0ba9e2bcc",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Nice Small Bars 2/Nice Small Bars 2.jpg": {
+      "bytes": 425507,
+      "mtime_epoch": 1797679609,
+      "mtime_utc": "2026-12-19T11:26:49Z",
+      "in_pre_session_manifest": false,
+      "sha256": "45997fa2a9cc566967bda4a2aa447cf73c55c3dd06d9d2edb95226e5cf1d8bee",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat": {
+      "bytes": 747750,
+      "mtime_epoch": 1797679271,
+      "mtime_utc": "2026-12-19T11:21:11Z",
+      "in_pre_session_manifest": false,
+      "sha256": "931e5bf001762e0f52d9bcb0bca6106589dd9ff000472a45b8f077b6b83760ed",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.jpg": {
+      "bytes": 448432,
+      "mtime_epoch": 1797679271,
+      "mtime_utc": "2026-12-19T11:21:11Z",
+      "in_pre_session_manifest": false,
+      "sha256": "eadb8bc538884cd880031a9875ed7f76aa5e2d0d1afa6f461b85964979de8833",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Streets of Variety 2/SoV2 pic1.png": {
+      "bytes": 532480,
+      "mtime_epoch": 1797679138,
+      "mtime_utc": "2026-12-19T11:18:58Z",
+      "in_pre_session_manifest": false,
+      "sha256": "708cceba28fc854f2073abd96cc3ae1e3c6d8903f6a3214d1226a51de7d68ca8",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Streets of Variety 2/Streets of Variety 2.dat": {
+      "bytes": 6277816,
+      "mtime_epoch": 1797679138,
+      "mtime_utc": "2026-12-19T11:18:58Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6a83372a0982b8ece8d7dafdc53179e070604ec6fdffd18a528d0adef06cdd78",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Streets of Variety 3/SoV3 Covererer.png": {
+      "bytes": 935212,
+      "mtime_epoch": 1797679142,
+      "mtime_utc": "2026-12-19T11:19:02Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6652382efc68fccb6a973487841bd3ad039d7b1aa52dc2a450d224849322b170",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/Streets of Variety 3/Streets of Variety 3.dat": {
+      "bytes": 7511190,
+      "mtime_epoch": 1797679144,
+      "mtime_utc": "2026-12-19T11:19:04Z",
+      "in_pre_session_manifest": false,
+      "sha256": "0030f10c2c9ce1bf5c5d9c75c7fe3930fd74e9cdaede98c1116d1c4d0e78c8cc",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.dat": {
+      "bytes": 1311481,
+      "mtime_epoch": 1797679490,
+      "mtime_utc": "2026-12-19T11:24:50Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d8dae834f9b03ea64842decb6fe955c8ac466c0cbe3da72da4b53955aa6584bf",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa.jpg": {
+      "bytes": 318598,
+      "mtime_epoch": 1797679491,
+      "mtime_utc": "2026-12-19T11:24:51Z",
+      "in_pre_session_manifest": false,
+      "sha256": "422c835245c450d5542b645954e2e15a65eb7ce266efdefa0b4f081be8da4dd2",
+      "predates_session_start": false
+    },
+    "ChunkPackDownloads/rotts-chunky-salsa/rotts-chunky-salsa_pic1.jpg": {
+      "bytes": 297599,
+      "mtime_epoch": 1797679490,
+      "mtime_utc": "2026-12-19T11:24:50Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6e10b461cd2b28a83737cc53300b8ec3e567fe0b97da8ced1483251f876dba80",
+      "predates_session_start": false
+    },
+    "Player-prev.log": {
+      "bytes": 308828325,
+      "mtime_epoch": 1798201893,
+      "mtime_utc": "2026-12-25T12:31:33Z",
+      "in_pre_session_manifest": false,
+      "sha256": "7e76b0661960dab12c51e08b39f2cc0b20c2e4ce519d17c101c39400aa32a7a9",
+      "predates_session_start": false
+    },
+    "Player.log": {
+      "bytes": 1769993564,
+      "mtime_epoch": 1798227040,
+      "mtime_utc": "2026-12-25T19:30:40Z",
+      "in_pre_session_manifest": false,
+      "sha256": "f0ce15fcfdc1bf7d1e087d99ad65406c0d76fbc2600f37fdcbb5f999d69fcc1f",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798152997,
+      "mtime_utc": "2026-12-24T22:56:37Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/e": {
+      "bytes": 568,
+      "mtime_epoch": 1798152997,
+      "mtime_utc": "2026-12-24T22:56:37Z",
+      "in_pre_session_manifest": false,
+      "sha256": "2e9908e33f0ddf9571f0d3041efd3bbd22e642ff25ee81a71e26525f3603994b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798152997,
+      "mtime_utc": "2026-12-24T22:56:37Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798152997,
+      "mtime_utc": "2026-12-24T22:56:37Z",
+      "in_pre_session_manifest": false,
+      "sha256": "4ee1e39846445f79c33cd3ab4c0f0cddf19d2b9877dbf86e26463bfe15145976",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798153542,
+      "mtime_utc": "2026-12-24T23:05:42Z",
+      "in_pre_session_manifest": false,
+      "sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/e": {
+      "bytes": 791,
+      "mtime_epoch": 1798153542,
+      "mtime_utc": "2026-12-24T23:05:42Z",
+      "in_pre_session_manifest": false,
+      "sha256": "24cc149357679f360ce780e834e8859a05e8e6082073424a4553492c232e7e45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798153542,
+      "mtime_utc": "2026-12-24T23:05:42Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815329700001.9432de45/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798153542,
+      "mtime_utc": "2026-12-24T23:05:42Z",
+      "in_pre_session_manifest": false,
+      "sha256": "4ee1e39846445f79c33cd3ab4c0f0cddf19d2b9877dbf86e26463bfe15145976",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798197884,
+      "mtime_utc": "2026-12-25T11:24:44Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/e": {
+      "bytes": 568,
+      "mtime_epoch": 1798197884,
+      "mtime_utc": "2026-12-25T11:24:44Z",
+      "in_pre_session_manifest": false,
+      "sha256": "8146d14ef2e34b12ef79fcbc0ad8538dcb588a73ec64d9bfac40b44ae77a1e44",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798197884,
+      "mtime_utc": "2026-12-25T11:24:44Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819788400000.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798197884,
+      "mtime_utc": "2026-12-25T11:24:44Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798198483,
+      "mtime_utc": "2026-12-25T11:34:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/e": {
+      "bytes": 571,
+      "mtime_epoch": 1798198483,
+      "mtime_utc": "2026-12-25T11:34:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "cc90f73d40f82cfc2a0be339d11cbb44df2ab0ab479650a57e88ed08ad3957d6",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798198483,
+      "mtime_utc": "2026-12-25T11:34:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819818300001.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798198483,
+      "mtime_utc": "2026-12-25T11:34:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798199083,
+      "mtime_utc": "2026-12-25T11:44:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/e": {
+      "bytes": 571,
+      "mtime_epoch": 1798199083,
+      "mtime_utc": "2026-12-25T11:44:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "3c78ff731107c15de0105536727ec9bb838a7447802f67ce024795f5e6301070",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798199083,
+      "mtime_utc": "2026-12-25T11:44:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819878300002.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798199083,
+      "mtime_utc": "2026-12-25T11:44:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798199983,
+      "mtime_utc": "2026-12-25T11:59:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798199983,
+      "mtime_utc": "2026-12-25T11:59:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dcb30ed26a58ef7a12bc4b4f754754fc51d540c8be6364eb38b5993a8734ea72",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798199983,
+      "mtime_utc": "2026-12-25T11:59:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179819968300003.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798199983,
+      "mtime_utc": "2026-12-25T11:59:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798200883,
+      "mtime_utc": "2026-12-25T12:14:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798200883,
+      "mtime_utc": "2026-12-25T12:14:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "04b691922271a5400ba75cbe5952d8c3214c038074998e4d89b6a3d62638b8d6",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798200883,
+      "mtime_utc": "2026-12-25T12:14:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820058300004.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798200883,
+      "mtime_utc": "2026-12-25T12:14:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798201783,
+      "mtime_utc": "2026-12-25T12:29:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798201783,
+      "mtime_utc": "2026-12-25T12:29:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "81765c5b0b598c3693f1e26b4b9a59af1fcd94916bda100736aca5e66f228c78",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798201783,
+      "mtime_utc": "2026-12-25T12:29:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820148300005.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798201783,
+      "mtime_utc": "2026-12-25T12:29:43Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798201891,
+      "mtime_utc": "2026-12-25T12:31:31Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/e": {
+      "bytes": 662,
+      "mtime_epoch": 1798201891,
+      "mtime_utc": "2026-12-25T12:31:31Z",
+      "in_pre_session_manifest": false,
+      "sha256": "3dd8b21611ef7e4347c779d2aca8cc0904889b1b46010340512e4c266617ea71",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798201891,
+      "mtime_utc": "2026-12-25T12:31:31Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179820189100006.0d92f8d6/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798201891,
+      "mtime_utc": "2026-12-25T12:31:31Z",
+      "in_pre_session_manifest": false,
+      "sha256": "760440784effe6fe3b49ece6e1b787f5787d2a86a31b7d3db9bbb811170d3f45",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798222212,
+      "mtime_utc": "2026-12-25T18:10:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/e": {
+      "bytes": 568,
+      "mtime_epoch": 1798222212,
+      "mtime_utc": "2026-12-25T18:10:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "0f1fee175d751e3dd2d32dc7c1b9ae614569416eb329bed4e7fc54fcaeb61af2",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798222212,
+      "mtime_utc": "2026-12-25T18:10:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822221200000.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798222212,
+      "mtime_utc": "2026-12-25T18:10:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798222812,
+      "mtime_utc": "2026-12-25T18:20:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/e": {
+      "bytes": 571,
+      "mtime_epoch": 1798222812,
+      "mtime_utc": "2026-12-25T18:20:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d85edb7336ac7a7cbe143653bfeaac96516423a7741f6c8a1ecf67214f909cba",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798222812,
+      "mtime_utc": "2026-12-25T18:20:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822251200001.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798222812,
+      "mtime_utc": "2026-12-25T18:20:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798223412,
+      "mtime_utc": "2026-12-25T18:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/e": {
+      "bytes": 571,
+      "mtime_epoch": 1798223412,
+      "mtime_utc": "2026-12-25T18:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "c5c2b4e8fe610d4dd198641f352f4d5969283b42b9289c6a9d3e5d3c01ba2ae5",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798223412,
+      "mtime_utc": "2026-12-25T18:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822311200002.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798223412,
+      "mtime_utc": "2026-12-25T18:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798224312,
+      "mtime_utc": "2026-12-25T18:45:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798224312,
+      "mtime_utc": "2026-12-25T18:45:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "b40cb8278c668a21a7d5e8081314134bce4fda8c91d41b4b695ba9f8c23f0a4a",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798224312,
+      "mtime_utc": "2026-12-25T18:45:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822401200003.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798224312,
+      "mtime_utc": "2026-12-25T18:45:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798225212,
+      "mtime_utc": "2026-12-25T19:00:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798225212,
+      "mtime_utc": "2026-12-25T19:00:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "73920c0fc33edc6d745606e8aa4675415a54fbf14d860b889fa52ace9fd1c01b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798225212,
+      "mtime_utc": "2026-12-25T19:00:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822491200004.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798225212,
+      "mtime_utc": "2026-12-25T19:00:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798226112,
+      "mtime_utc": "2026-12-25T19:15:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798226112,
+      "mtime_utc": "2026-12-25T19:15:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "475c1162ad57d2085b609a9d73d58b296fe7ad9b1f13967cd3ad020aa765d646",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798226112,
+      "mtime_utc": "2026-12-25T19:15:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822581200005.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798226112,
+      "mtime_utc": "2026-12-25T19:15:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798227012,
+      "mtime_utc": "2026-12-25T19:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/e": {
+      "bytes": 573,
+      "mtime_epoch": 1798227012,
+      "mtime_utc": "2026-12-25T19:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "7da38e1b1f85e50063859cd9c858f69a22b31da42042ef481137ff402200eec6",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798227012,
+      "mtime_utc": "2026-12-25T19:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822671200006.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798227012,
+      "mtime_utc": "2026-12-25T19:30:12Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/e": {
+      "bytes": 662,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "e3084b76fbe5a388f426a07683409bfdaba9ca180f3d2babcf08251680a4574c",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900007.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/c": {
+      "bytes": 1,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/e": {
+      "bytes": 1377,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "db846100d15d2d35f8d7058fe6d0dbd17363dc0692b0d89eaddd0da17eb275a4",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/g": {
+      "bytes": 1,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179822703900008.41691002/s": {
+      "bytes": 428,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "dfa912ee7fe95afa840fa3339d4c1148bcd9c9e99fcad696dd21a9f4f8c17f8e",
+      "predates_session_start": false
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/config": {
+      "bytes": 293,
+      "mtime_epoch": 1794773453,
+      "mtime_utc": "2026-11-15T20:10:53Z",
+      "in_pre_session_manifest": false,
+      "sha256": "83b3f90c4edf1f122c8faf9784ca0aee4dd017c65493ac181c1814211703db96",
+      "predates_session_start": true
+    },
+    "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/values": {
+      "bytes": 129,
+      "mtime_epoch": 1798227039,
+      "mtime_utc": "2026-12-25T19:30:39Z",
+      "in_pre_session_manifest": false,
+      "sha256": "abaaadb984e484406cb33b855d653b8ce3f125f5fa82d2958dcd9b85f9ab91e3",
+      "predates_session_start": false
+    }
+  },
+  "scope_note": "The before/after SHA-256 manifests cover the game install (239 files) and workspace sample copies (15 files: 14 save-side files + CharacterPack.dat). All 14 live save-side files match the sample hashes. The unlisted live files are Player logs and Unity Analytics data; they were not hashed before the session, so their current SHA-256, size, and mtime are recorded here. All their mtimes predate the session start."
+}

@@ -1,0 +1,33 @@
+{
+  "ilspycmd_list_lines": 2127,
+  "ilspycmd_class_lines": 2125,
+  "ilspycmd_unique_names": 2122,
+  "ilspycmd_normalized_unique_names": 2122,
+  "codeindex_assembly_csharp_typedefs": 4246,
+  "codeindex_kinds": {
+    "class": 2125,
+    "enum": 209,
+    "delegate": 427,
+    "struct": 1467,
+    "interface": 18
+  },
+  "codeindex_normalized_unique_names": 4243,
+  "ilspy_names_missing_from_codeindex_after_normalization": 0,
+  "normalized_only_in_codeindex": 2121,
+  "normalized_only_in_codeindex_kinds": {
+    "struct": 1467,
+    "delegate": 427,
+    "enum": 209,
+    "interface": 18
+  },
+  "raw_exact_matches": 2107,
+  "raw_codeindex_only_kinds": {
+    "enum": 209,
+    "delegate": 427,
+    "class": 18,
+    "struct": 1467,
+    "interface": 18
+  },
+  "raw_ilspy_only": 15,
+  "explanation": "ilspycmd -l c prints only classes plus 2 tool-update banner lines, with 3 duplicate names; CodeIndex counts all TypeDefs (class/struct/delegate/enum/interface). After stripping generic arity all ILSpy names are present in CodeIndex; the 2,121 normalized names only in CodeIndex are exactly the non-class kinds."
+}

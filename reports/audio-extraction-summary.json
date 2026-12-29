@@ -1,0 +1,3362 @@
+{
+  "elapsed_sec": 8.08,
+  "counts": {
+    "AudioClip": 419
+  },
+  "errors": [],
+  "files": [
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1220,
+      "name": "ThrowMoneyInWell",
+      "file": "assets/audio/sharedassets0.assets/ThrowMoneyInWell__1220.wav",
+      "bytes": 397100,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1221,
+      "name": "AmmoOutLaserGun",
+      "file": "assets/audio/sharedassets0.assets/AmmoOutLaserGun__1221.wav",
+      "bytes": 178428,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1222,
+      "name": "ShowInterface",
+      "file": "assets/audio/sharedassets0.assets/ShowInterface__1222.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1223,
+      "name": "JumpOutWater",
+      "file": "assets/audio/sharedassets0.assets/JumpOutWater__1223.wav",
+      "bytes": 27948,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1224,
+      "name": "WallDestroy",
+      "file": "assets/audio/sharedassets0.assets/WallDestroy__1224.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1225,
+      "name": "ArmedMine",
+      "file": "assets/audio/sharedassets0.assets/ArmedMine__1225.wav",
+      "bytes": 108972,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1226,
+      "name": "BulletHitObject",
+      "file": "assets/audio/sharedassets0.assets/BulletHitObject__1226.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1227,
+      "name": "BeginCombine",
+      "file": "assets/audio/sharedassets0.assets/BeginCombine__1227.wav",
+      "bytes": 42284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1228,
+      "name": "Boombox2",
+      "file": "assets/audio/sharedassets0.assets/Boombox2__1228.wav",
+      "bytes": 672044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1229,
+      "name": "UseItemTeleporter",
+      "file": "assets/audio/sharedassets0.assets/UseItemTeleporter__1229.wav",
+      "bytes": 86316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1230,
+      "name": "LamppostAmbience",
+      "file": "assets/audio/sharedassets0.assets/LamppostAmbience__1230.wav",
+      "bytes": 1728044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1231,
+      "name": "AgentInvestigate2",
+      "file": "assets/audio/sharedassets0.assets/AgentInvestigate2__1231.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1232,
+      "name": "FreezeRayFire",
+      "file": "assets/audio/sharedassets0.assets/FreezeRayFire__1232.wav",
+      "bytes": 168236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1233,
+      "name": "SelectItem",
+      "file": "assets/audio/sharedassets0.assets/SelectItem__1233.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1234,
+      "name": "MindControlSuccess3",
+      "file": "assets/audio/sharedassets0.assets/MindControlSuccess3__1234.wav",
+      "bytes": 704844,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1235,
+      "name": "ArmorBreak",
+      "file": "assets/audio/sharedassets0.assets/ArmorBreak__1235.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1236,
+      "name": "CopBotCam",
+      "file": "assets/audio/sharedassets0.assets/CopBotCam__1236.wav",
+      "bytes": 1392172,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1237,
+      "name": "AgentTalk4",
+      "file": "assets/audio/sharedassets0.assets/AgentTalk4__1237.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1238,
+      "name": "ChooseDisaster",
+      "file": "assets/audio/sharedassets0.assets/ChooseDisaster__1238.wav",
+      "bytes": 882220,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1239,
+      "name": "SilencedGun",
+      "file": "assets/audio/sharedassets0.assets/SilencedGun__1239.wav",
+      "bytes": 23852,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1240,
+      "name": "PourOil2",
+      "file": "assets/audio/sharedassets0.assets/PourOil2__1240.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1241,
+      "name": "AgentRuckus3",
+      "file": "assets/audio/sharedassets0.assets/AgentRuckus3__1241.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1242,
+      "name": "AlarmButton",
+      "file": "assets/audio/sharedassets0.assets/AlarmButton__1242.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1243,
+      "name": "MeleeHitMelee4",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee4__1243.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1244,
+      "name": "Level2_3",
+      "file": "assets/audio/sharedassets0.assets/Level2_3__1244.wav",
+      "bytes": 29106044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1245,
+      "name": "Singe",
+      "file": "assets/audio/sharedassets0.assets/Singe__1245.wav",
+      "bytes": 84268,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1246,
+      "name": "BuyItem",
+      "file": "assets/audio/sharedassets0.assets/BuyItem__1246.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1247,
+      "name": "BulletHitAgent",
+      "file": "assets/audio/sharedassets0.assets/BulletHitAgent__1247.wav",
+      "bytes": 154412,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1248,
+      "name": "ItemFallInHole",
+      "file": "assets/audio/sharedassets0.assets/ItemFallInHole__1248.wav",
+      "bytes": 275244,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1249,
+      "name": "InstallMalware",
+      "file": "assets/audio/sharedassets0.assets/InstallMalware__1249.wav",
+      "bytes": 296236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1250,
+      "name": "ButlerBotClean",
+      "file": "assets/audio/sharedassets0.assets/ButlerBotClean__1250.wav",
+      "bytes": 42284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1251,
+      "name": "LaserGunFireEmpty",
+      "file": "assets/audio/sharedassets0.assets/LaserGunFireEmpty__1251.wav",
+      "bytes": 99448,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1252,
+      "name": "Level4_2",
+      "file": "assets/audio/sharedassets0.assets/Level4_2__1252.wav",
+      "bytes": 38239012,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1253,
+      "name": "PolluteWater",
+      "file": "assets/audio/sharedassets0.assets/PolluteWater__1253.wav",
+      "bytes": 219692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1254,
+      "name": "RevolverFire3",
+      "file": "assets/audio/sharedassets0.assets/RevolverFire3__1254.wav",
+      "bytes": 498880,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1255,
+      "name": "Track_A_Tutorial_Start",
+      "file": "assets/audio/sharedassets0.assets/Track_A_Tutorial_Start__1255.wav",
+      "bytes": 39513644,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1256,
+      "name": "FireballHitAgent",
+      "file": "assets/audio/sharedassets0.assets/FireballHitAgent__1256.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1257,
+      "name": "AgentShrink",
+      "file": "assets/audio/sharedassets0.assets/AgentShrink__1257.wav",
+      "bytes": 187692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1258,
+      "name": "TripLaser",
+      "file": "assets/audio/sharedassets0.assets/TripLaser__1258.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1259,
+      "name": "GasConstant",
+      "file": "assets/audio/sharedassets0.assets/GasConstant__1259.wav",
+      "bytes": 352940,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1260,
+      "name": "PoisonDamage",
+      "file": "assets/audio/sharedassets0.assets/PoisonDamage__1260.wav",
+      "bytes": 26924,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1261,
+      "name": "QuestFail",
+      "file": "assets/audio/sharedassets0.assets/QuestFail__1261.wav",
+      "bytes": 529452,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1262,
+      "name": "LaserGunFire3",
+      "file": "assets/audio/sharedassets0.assets/LaserGunFire3__1262.wav",
+      "bytes": 148948,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1263,
+      "name": "Depossess",
+      "file": "assets/audio/sharedassets0.assets/Depossess__1263.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1264,
+      "name": "WaterPistolHitAgent",
+      "file": "assets/audio/sharedassets0.assets/WaterPistolHitAgent__1264.wav",
+      "bytes": 59692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1265,
+      "name": "ItemHitItem",
+      "file": "assets/audio/sharedassets0.assets/ItemHitItem__1265.wav",
+      "bytes": 21292,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1266,
+      "name": "ChargeLaunch",
+      "file": "assets/audio/sharedassets0.assets/ChargeLaunch__1266.wav",
+      "bytes": 386092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1267,
+      "name": "CantDo",
+      "file": "assets/audio/sharedassets0.assets/CantDo__1267.wav",
+      "bytes": 42284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1268,
+      "name": "EscalatorAmbience",
+      "file": "assets/audio/sharedassets0.assets/EscalatorAmbience__1268.wav",
+      "bytes": 2400044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1269,
+      "name": "FireSpewerFire",
+      "file": "assets/audio/sharedassets0.assets/FireSpewerFire__1269.wav",
+      "bytes": 168236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1270,
+      "name": "LaserGunFire",
+      "file": "assets/audio/sharedassets0.assets/LaserGunFire__1270.wav",
+      "bytes": 170080,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1271,
+      "name": "BearTrapSnap",
+      "file": "assets/audio/sharedassets0.assets/BearTrapSnap__1271.wav",
+      "bytes": 168236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1272,
+      "name": "UseMemoryEraser",
+      "file": "assets/audio/sharedassets0.assets/UseMemoryEraser__1272.wav",
+      "bytes": 454996,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1273,
+      "name": "UseCigaretteLighter",
+      "file": "assets/audio/sharedassets0.assets/UseCigaretteLighter__1273.wav",
+      "bytes": 236844,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1274,
+      "name": "OpenMenu",
+      "file": "assets/audio/sharedassets0.assets/OpenMenu__1274.wav",
+      "bytes": 187692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1275,
+      "name": "Stomp2",
+      "file": "assets/audio/sharedassets0.assets/Stomp2__1275.wav",
+      "bytes": 401500,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1276,
+      "name": "AmmoOut1",
+      "file": "assets/audio/sharedassets0.assets/AmmoOut1__1276.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1277,
+      "name": "QuestAccept",
+      "file": "assets/audio/sharedassets0.assets/QuestAccept__1277.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1278,
+      "name": "DoorOpen",
+      "file": "assets/audio/sharedassets0.assets/DoorOpen__1278.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1279,
+      "name": "Hypnotize",
+      "file": "assets/audio/sharedassets0.assets/Hypnotize__1279.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1280,
+      "name": "ItemFallInHole2",
+      "file": "assets/audio/sharedassets0.assets/ItemFallInHole2__1280.wav",
+      "bytes": 334892,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1281,
+      "name": "Success",
+      "file": "assets/audio/sharedassets0.assets/Success__1281.wav",
+      "bytes": 100140,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1282,
+      "name": "FireworksFire1",
+      "file": "assets/audio/sharedassets0.assets/FireworksFire1__1282.wav",
+      "bytes": 505084,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1283,
+      "name": "Level3_1",
+      "file": "assets/audio/sharedassets0.assets/Level3_1__1283.wav",
+      "bytes": 42781688,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1284,
+      "name": "TaserFireFail",
+      "file": "assets/audio/sharedassets0.assets/TaserFireFail__1284.wav",
+      "bytes": 11180,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1285,
+      "name": "WaterBlastEnd",
+      "file": "assets/audio/sharedassets0.assets/WaterBlastEnd__1285.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1286,
+      "name": "Level1_1",
+      "file": "assets/audio/sharedassets0.assets/Level1_1__1286.wav",
+      "bytes": 39513644,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1287,
+      "name": "ExplodeWater",
+      "file": "assets/audio/sharedassets0.assets/ExplodeWater__1287.wav",
+      "bytes": 278828,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1288,
+      "name": "AgentTalk3",
+      "file": "assets/audio/sharedassets0.assets/AgentTalk3__1288.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1289,
+      "name": "SelectCharacter4",
+      "file": "assets/audio/sharedassets0.assets/SelectCharacter4__1289.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1290,
+      "name": "PourOil",
+      "file": "assets/audio/sharedassets0.assets/PourOil__1290.wav",
+      "bytes": 33068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1291,
+      "name": "UseFireworks",
+      "file": "assets/audio/sharedassets0.assets/UseFireworks__1291.wav",
+      "bytes": 190300,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1292,
+      "name": "UseBlindenizer",
+      "file": "assets/audio/sharedassets0.assets/UseBlindenizer__1292.wav",
+      "bytes": 168748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1293,
+      "name": "Rimshot",
+      "file": "assets/audio/sharedassets0.assets/Rimshot__1293.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1294,
+      "name": "MeleeHitAgentSmall",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentSmall__1294.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1295,
+      "name": "PistolFire",
+      "file": "assets/audio/sharedassets0.assets/PistolFire__1295.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1296,
+      "name": "MindControlSuccess",
+      "file": "assets/audio/sharedassets0.assets/MindControlSuccess__1296.wav",
+      "bytes": 677336,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1297,
+      "name": "ChargeIntoSolidWall",
+      "file": "assets/audio/sharedassets0.assets/ChargeIntoSolidWall__1297.wav",
+      "bytes": 142636,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1298,
+      "name": "AgentTalk",
+      "file": "assets/audio/sharedassets0.assets/AgentTalk__1298.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1299,
+      "name": "SelectCharacter2",
+      "file": "assets/audio/sharedassets0.assets/SelectCharacter2__1299.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1300,
+      "name": "AgentInvestigate3",
+      "file": "assets/audio/sharedassets0.assets/AgentInvestigate3__1300.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1301,
+      "name": "IceBreak",
+      "file": "assets/audio/sharedassets0.assets/IceBreak__1301.wav",
+      "bytes": 126252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1302,
+      "name": "Fail",
+      "file": "assets/audio/sharedassets0.assets/Fail__1302.wav",
+      "bytes": 84268,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1303,
+      "name": "Stomp3",
+      "file": "assets/audio/sharedassets0.assets/Stomp3__1303.wav",
+      "bytes": 366072,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1304,
+      "name": "Level3_3",
+      "file": "assets/audio/sharedassets0.assets/Level3_3__1304.wav",
+      "bytes": 30330312,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1305,
+      "name": "ChainsawSwing",
+      "file": "assets/audio/sharedassets0.assets/ChainsawSwing__1305.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1306,
+      "name": "MeleeHitMeleeBlade3",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMeleeBlade3__1306.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1307,
+      "name": "AgentLaugh",
+      "file": "assets/audio/sharedassets0.assets/AgentLaugh__1307.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1308,
+      "name": "FreezeRayFireOld",
+      "file": "assets/audio/sharedassets0.assets/FreezeRayFireOld__1308.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1309,
+      "name": "SpinRecordSuccess",
+      "file": "assets/audio/sharedassets0.assets/SpinRecordSuccess__1309.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1310,
+      "name": "AgentArrest",
+      "file": "assets/audio/sharedassets0.assets/AgentArrest__1310.wav",
+      "bytes": 252204,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1311,
+      "name": "EquipArmor",
+      "file": "assets/audio/sharedassets0.assets/EquipArmor__1311.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1312,
+      "name": "WerewolfSlash2",
+      "file": "assets/audio/sharedassets0.assets/WerewolfSlash2__1312.wav",
+      "bytes": 98348,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1313,
+      "name": "ToiletTeleportOut",
+      "file": "assets/audio/sharedassets0.assets/ToiletTeleportOut__1313.wav",
+      "bytes": 179756,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1314,
+      "name": "LevelUp",
+      "file": "assets/audio/sharedassets0.assets/LevelUp__1314.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1315,
+      "name": "LeafBlowerLoop",
+      "file": "assets/audio/sharedassets0.assets/LeafBlowerLoop__1315.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1316,
+      "name": "TitleScreenLogo",
+      "file": "assets/audio/sharedassets0.assets/TitleScreenLogo__1316.wav",
+      "bytes": 611116,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1317,
+      "name": "BuyUnlock",
+      "file": "assets/audio/sharedassets0.assets/BuyUnlock__1317.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1318,
+      "name": "KillerPlantSnap",
+      "file": "assets/audio/sharedassets0.assets/KillerPlantSnap__1318.wav",
+      "bytes": 22444,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1319,
+      "name": "FlameThrowerEnd",
+      "file": "assets/audio/sharedassets0.assets/FlameThrowerEnd__1319.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1320,
+      "name": "Level2_1",
+      "file": "assets/audio/sharedassets0.assets/Level2_1__1320.wav",
+      "bytes": 44564252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1321,
+      "name": "AgentTalk5",
+      "file": "assets/audio/sharedassets0.assets/AgentTalk5__1321.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1322,
+      "name": "WerewolfTransformBack",
+      "file": "assets/audio/sharedassets0.assets/WerewolfTransformBack__1322.wav",
+      "bytes": 98092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1323,
+      "name": "AgentAnnoyed",
+      "file": "assets/audio/sharedassets0.assets/AgentAnnoyed__1323.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1324,
+      "name": "Credits",
+      "file": "assets/audio/sharedassets0.assets/Credits__1324.wav",
+      "bytes": 11883836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1325,
+      "name": "WaterBlastFire",
+      "file": "assets/audio/sharedassets0.assets/WaterBlastFire__1325.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1326,
+      "name": "WallDestroyGlass2",
+      "file": "assets/audio/sharedassets0.assets/WallDestroyGlass2__1326.wav",
+      "bytes": 241708,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1327,
+      "name": "Level2_2",
+      "file": "assets/audio/sharedassets0.assets/Level2_2__1327.wav",
+      "bytes": 35146912,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1328,
+      "name": "MeleeHitAgentSmall2",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentSmall2__1328.wav",
+      "bytes": 137516,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1329,
+      "name": "EnterMech",
+      "file": "assets/audio/sharedassets0.assets/EnterMech__1329.wav",
+      "bytes": 281612,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1330,
+      "name": "KillerPlantBite",
+      "file": "assets/audio/sharedassets0.assets/KillerPlantBite__1330.wav",
+      "bytes": 27820,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1331,
+      "name": "ParkAmbience",
+      "file": "assets/audio/sharedassets0.assets/ParkAmbience__1331.wav",
+      "bytes": 2880044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1332,
+      "name": "AgentKnockOut",
+      "file": "assets/audio/sharedassets0.assets/AgentKnockOut__1332.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1333,
+      "name": "WaterFire",
+      "file": "assets/audio/sharedassets0.assets/WaterFire__1333.wav",
+      "bytes": 686124,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1334,
+      "name": "ChloroformAgent2",
+      "file": "assets/audio/sharedassets0.assets/ChloroformAgent2__1334.wav",
+      "bytes": 144428,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1335,
+      "name": "ATMDeposit",
+      "file": "assets/audio/sharedassets0.assets/ATMDeposit__1335.wav",
+      "bytes": 97324,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1336,
+      "name": "Stomp",
+      "file": "assets/audio/sharedassets0.assets/Stomp__1336.wav",
+      "bytes": 369712,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1337,
+      "name": "MindControlEnd",
+      "file": "assets/audio/sharedassets0.assets/MindControlEnd__1337.wav",
+      "bytes": 238000,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1338,
+      "name": "DialogueTextCrawl5",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl5__1338.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1339,
+      "name": "ThrowItem",
+      "file": "assets/audio/sharedassets0.assets/ThrowItem__1339.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1340,
+      "name": "FireExtinguisherFire",
+      "file": "assets/audio/sharedassets0.assets/FireExtinguisherFire__1340.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1341,
+      "name": "RobotWalk2",
+      "file": "assets/audio/sharedassets0.assets/RobotWalk2__1341.wav",
+      "bytes": 99372,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1342,
+      "name": "CombineItem",
+      "file": "assets/audio/sharedassets0.assets/CombineItem__1342.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1343,
+      "name": "Dizzy",
+      "file": "assets/audio/sharedassets0.assets/Dizzy__1343.wav",
+      "bytes": 397100,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1344,
+      "name": "SawBladeHit",
+      "file": "assets/audio/sharedassets0.assets/SawBladeHit__1344.wav",
+      "bytes": 67372,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1345,
+      "name": "ExplodeMindControl3",
+      "file": "assets/audio/sharedassets0.assets/ExplodeMindControl3__1345.wav",
+      "bytes": 296092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1346,
+      "name": "MeleeHitMeleeBlade",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMeleeBlade__1346.wav",
+      "bytes": 84268,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1347,
+      "name": "AgentDie2",
+      "file": "assets/audio/sharedassets0.assets/AgentDie2__1347.wav",
+      "bytes": 198700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1348,
+      "name": "MindControlFire",
+      "file": "assets/audio/sharedassets0.assets/MindControlFire__1348.wav",
+      "bytes": 180476,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1349,
+      "name": "AirFiltrationAmbience",
+      "file": "assets/audio/sharedassets0.assets/AirFiltrationAmbience__1349.wav",
+      "bytes": 624172,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1350,
+      "name": "LungeSwing",
+      "file": "assets/audio/sharedassets0.assets/LungeSwing__1350.wav",
+      "bytes": 105260,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1351,
+      "name": "SelectCharacter",
+      "file": "assets/audio/sharedassets0.assets/SelectCharacter__1351.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1352,
+      "name": "ExplodeWarp",
+      "file": "assets/audio/sharedassets0.assets/ExplodeWarp__1352.wav",
+      "bytes": 282404,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1353,
+      "name": "PowerBox",
+      "file": "assets/audio/sharedassets0.assets/PowerBox__1353.wav",
+      "bytes": 1248044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1354,
+      "name": "AgentRuckus",
+      "file": "assets/audio/sharedassets0.assets/AgentRuckus__1354.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1355,
+      "name": "CasinoAmbience",
+      "file": "assets/audio/sharedassets0.assets/CasinoAmbience__1355.wav",
+      "bytes": 2208044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1356,
+      "name": "UseDeliveryApp",
+      "file": "assets/audio/sharedassets0.assets/UseDeliveryApp__1356.wav",
+      "bytes": 95668,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1357,
+      "name": "CountdownEnd",
+      "file": "assets/audio/sharedassets0.assets/CountdownEnd__1357.wav",
+      "bytes": 246572,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1358,
+      "name": "Hack",
+      "file": "assets/audio/sharedassets0.assets/Hack__1358.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1359,
+      "name": "WallDestroyGlass",
+      "file": "assets/audio/sharedassets0.assets/WallDestroyGlass__1359.wav",
+      "bytes": 294188,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1360,
+      "name": "AgentGib",
+      "file": "assets/audio/sharedassets0.assets/AgentGib__1360.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1361,
+      "name": "MakeOffering",
+      "file": "assets/audio/sharedassets0.assets/MakeOffering__1361.wav",
+      "bytes": 291884,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1362,
+      "name": "WindowDamage",
+      "file": "assets/audio/sharedassets0.assets/WindowDamage__1362.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1363,
+      "name": "ChainsawSwing2",
+      "file": "assets/audio/sharedassets0.assets/ChainsawSwing2__1363.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1364,
+      "name": "MolotovCocktailBreak",
+      "file": "assets/audio/sharedassets0.assets/MolotovCocktailBreak__1364.wav",
+      "bytes": 234284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1365,
+      "name": "RobotDeath",
+      "file": "assets/audio/sharedassets0.assets/RobotDeath__1365.wav",
+      "bytes": 409644,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1366,
+      "name": "ExplodeMonkeyBarrel",
+      "file": "assets/audio/sharedassets0.assets/ExplodeMonkeyBarrel__1366.wav",
+      "bytes": 238112,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1367,
+      "name": "BigUnlock",
+      "file": "assets/audio/sharedassets0.assets/BigUnlock__1367.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1368,
+      "name": "BulletHitIndestructibleObject",
+      "file": "assets/audio/sharedassets0.assets/BulletHitIndestructibleObject__1368.wav",
+      "bytes": 154412,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1369,
+      "name": "ToiletPurge",
+      "file": "assets/audio/sharedassets0.assets/ToiletPurge__1369.wav",
+      "bytes": 275244,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1370,
+      "name": "WaterHit",
+      "file": "assets/audio/sharedassets0.assets/WaterHit__1370.wav",
+      "bytes": 35116,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1371,
+      "name": "ChloroformAgent",
+      "file": "assets/audio/sharedassets0.assets/ChloroformAgent__1371.wav",
+      "bytes": 198700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1372,
+      "name": "Poisoned",
+      "file": "assets/audio/sharedassets0.assets/Poisoned__1372.wav",
+      "bytes": 56364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1373,
+      "name": "ItemFallInHoleSmall",
+      "file": "assets/audio/sharedassets0.assets/ItemFallInHoleSmall__1373.wav",
+      "bytes": 227628,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1374,
+      "name": "AmmoOut2",
+      "file": "assets/audio/sharedassets0.assets/AmmoOut2__1374.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1375,
+      "name": "TreeDestroy",
+      "file": "assets/audio/sharedassets0.assets/TreeDestroy__1375.wav",
+      "bytes": 97836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1376,
+      "name": "KillerPlantSnapOther",
+      "file": "assets/audio/sharedassets0.assets/KillerPlantSnapOther__1376.wav",
+      "bytes": 29484,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1377,
+      "name": "Home_Base_v2",
+      "file": "assets/audio/sharedassets0.assets/Home_Base_v2__1377.wav",
+      "bytes": 34560044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1378,
+      "name": "ChargePrepare",
+      "file": "assets/audio/sharedassets0.assets/ChargePrepare__1378.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1379,
+      "name": "Level4_3",
+      "file": "assets/audio/sharedassets0.assets/Level4_3__1379.wav",
+      "bytes": 34131392,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1380,
+      "name": "Hoist",
+      "file": "assets/audio/sharedassets0.assets/Hoist__1380.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1381,
+      "name": "DialogueTextCrawl4",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl4__1381.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1382,
+      "name": "Level5_1",
+      "file": "assets/audio/sharedassets0.assets/Level5_1__1382.wav",
+      "bytes": 32566196,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1383,
+      "name": "Win",
+      "file": "assets/audio/sharedassets0.assets/Win__1383.wav",
+      "bytes": 147244,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1384,
+      "name": "SawBladeRun",
+      "file": "assets/audio/sharedassets0.assets/SawBladeRun__1384.wav",
+      "bytes": 705836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1385,
+      "name": "FireExtinguisherEnd",
+      "file": "assets/audio/sharedassets0.assets/FireExtinguisherEnd__1385.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1386,
+      "name": "ZombieSpitFire",
+      "file": "assets/audio/sharedassets0.assets/ZombieSpitFire__1386.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1387,
+      "name": "DialogueTextCrawl7",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl7__1387.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1388,
+      "name": "RobotWalkLoop",
+      "file": "assets/audio/sharedassets0.assets/RobotWalkLoop__1388.wav",
+      "bytes": 292140,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1389,
+      "name": "ResearchGunEnd",
+      "file": "assets/audio/sharedassets0.assets/ResearchGunEnd__1389.wav",
+      "bytes": 134188,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1390,
+      "name": "MindControlSuccess2",
+      "file": "assets/audio/sharedassets0.assets/MindControlSuccess2__1390.wav",
+      "bytes": 717940,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1391,
+      "name": "LungeSwing2",
+      "file": "assets/audio/sharedassets0.assets/LungeSwing2__1391.wav",
+      "bytes": 110380,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1392,
+      "name": "AgentGiant1",
+      "file": "assets/audio/sharedassets0.assets/AgentGiant1__1392.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1393,
+      "name": "WithdrawalDamage",
+      "file": "assets/audio/sharedassets0.assets/WithdrawalDamage__1393.wav",
+      "bytes": 11180,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1394,
+      "name": "FloorTrap",
+      "file": "assets/audio/sharedassets0.assets/FloorTrap__1394.wav",
+      "bytes": 42284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1395,
+      "name": "AgentInvestigate",
+      "file": "assets/audio/sharedassets0.assets/AgentInvestigate__1395.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1396,
+      "name": "GraveyardAmbience",
+      "file": "assets/audio/sharedassets0.assets/GraveyardAmbience__1396.wav",
+      "bytes": 2496044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1397,
+      "name": "SecurityCamTurn",
+      "file": "assets/audio/sharedassets0.assets/SecurityCamTurn__1397.wav",
+      "bytes": 798252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1398,
+      "name": "Level1_3",
+      "file": "assets/audio/sharedassets0.assets/Level1_3__1398.wav",
+      "bytes": 39079428,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1399,
+      "name": "GasSpawn",
+      "file": "assets/audio/sharedassets0.assets/GasSpawn__1399.wav",
+      "bytes": 1764140,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1400,
+      "name": "ElectroZap",
+      "file": "assets/audio/sharedassets0.assets/ElectroZap__1400.wav",
+      "bytes": 96812,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1401,
+      "name": "MeleeHitMelee2",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee2__1401.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1402,
+      "name": "ExplodeMindControl2",
+      "file": "assets/audio/sharedassets0.assets/ExplodeMindControl2__1402.wav",
+      "bytes": 296092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1403,
+      "name": "PushTrapHit",
+      "file": "assets/audio/sharedassets0.assets/PushTrapHit__1403.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1404,
+      "name": "FireHit",
+      "file": "assets/audio/sharedassets0.assets/FireHit__1404.wav",
+      "bytes": 126252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1405,
+      "name": "UnHide",
+      "file": "assets/audio/sharedassets0.assets/UnHide__1405.wav",
+      "bytes": 33196,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1406,
+      "name": "DoorKnock",
+      "file": "assets/audio/sharedassets0.assets/DoorKnock__1406.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1407,
+      "name": "RobotWalk",
+      "file": "assets/audio/sharedassets0.assets/RobotWalk__1407.wav",
+      "bytes": 72748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1408,
+      "name": "TitleScreen",
+      "file": "assets/audio/sharedassets0.assets/TitleScreen__1408.wav",
+      "bytes": 14854780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1409,
+      "name": "AgentEnslave",
+      "file": "assets/audio/sharedassets0.assets/AgentEnslave__1409.wav",
+      "bytes": 166700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1410,
+      "name": "AgentOK2",
+      "file": "assets/audio/sharedassets0.assets/AgentOK2__1410.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1411,
+      "name": "SatelliteBroadcast",
+      "file": "assets/audio/sharedassets0.assets/SatelliteBroadcast__1411.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1412,
+      "name": "Countdown",
+      "file": "assets/audio/sharedassets0.assets/Countdown__1412.wav",
+      "bytes": 133932,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1413,
+      "name": "SelectCharacter3",
+      "file": "assets/audio/sharedassets0.assets/SelectCharacter3__1413.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1414,
+      "name": "FlamethrowerFire-Old",
+      "file": "assets/audio/sharedassets0.assets/FlamethrowerFire-Old__1414.wav",
+      "bytes": 2381612,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1415,
+      "name": "ComputerAmbience",
+      "file": "assets/audio/sharedassets0.assets/ComputerAmbience__1415.wav",
+      "bytes": 2208044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1416,
+      "name": "WaterCannonEnd",
+      "file": "assets/audio/sharedassets0.assets/WaterCannonEnd__1416.wav",
+      "bytes": 115244,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1417,
+      "name": "ExplodeMindControl",
+      "file": "assets/audio/sharedassets0.assets/ExplodeMindControl__1417.wav",
+      "bytes": 296092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1418,
+      "name": "ChooseReward",
+      "file": "assets/audio/sharedassets0.assets/ChooseReward__1418.wav",
+      "bytes": 683820,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1419,
+      "name": "WithdrawalStart",
+      "file": "assets/audio/sharedassets0.assets/WithdrawalStart__1419.wav",
+      "bytes": 72876,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1420,
+      "name": "JumpIntoWater2",
+      "file": "assets/audio/sharedassets0.assets/JumpIntoWater2__1420.wav",
+      "bytes": 128556,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1421,
+      "name": "WaterCannonLoop",
+      "file": "assets/audio/sharedassets0.assets/WaterCannonLoop__1421.wav",
+      "bytes": 2688044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1422,
+      "name": "FireHitShort",
+      "file": "assets/audio/sharedassets0.assets/FireHitShort__1422.wav",
+      "bytes": 63276,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1423,
+      "name": "AgentJoin3",
+      "file": "assets/audio/sharedassets0.assets/AgentJoin3__1423.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1424,
+      "name": "AgentJoin2",
+      "file": "assets/audio/sharedassets0.assets/AgentJoin2__1424.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1425,
+      "name": "OperatingArrest",
+      "file": "assets/audio/sharedassets0.assets/OperatingArrest__1425.wav",
+      "bytes": 1058604,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1426,
+      "name": "WaterBlastLoop",
+      "file": "assets/audio/sharedassets0.assets/WaterBlastLoop__1426.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1427,
+      "name": "StatusEffectShift",
+      "file": "assets/audio/sharedassets0.assets/StatusEffectShift__1427.wav",
+      "bytes": 279596,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1428,
+      "name": "DropItem",
+      "file": "assets/audio/sharedassets0.assets/DropItem__1428.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1429,
+      "name": "AgentJoin",
+      "file": "assets/audio/sharedassets0.assets/AgentJoin__1429.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1430,
+      "name": "DialogueTextCrawl1",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl1__1430.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1431,
+      "name": "GeneratorHiss",
+      "file": "assets/audio/sharedassets0.assets/GeneratorHiss__1431.wav",
+      "bytes": 1776172,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1432,
+      "name": "ClickButton",
+      "file": "assets/audio/sharedassets0.assets/ClickButton__1432.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1433,
+      "name": "UseDrink",
+      "file": "assets/audio/sharedassets0.assets/UseDrink__1433.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1434,
+      "name": "UseWalkieTalkie",
+      "file": "assets/audio/sharedassets0.assets/UseWalkieTalkie__1434.wav",
+      "bytes": 87088,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1435,
+      "name": "MeleeHitAgentSmall3",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentSmall3__1435.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1436,
+      "name": "SpeechEnding",
+      "file": "assets/audio/sharedassets0.assets/SpeechEnding__1436.wav",
+      "bytes": 520568,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1437,
+      "name": "HideInterface",
+      "file": "assets/audio/sharedassets0.assets/HideInterface__1437.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1438,
+      "name": "HighVolume",
+      "file": "assets/audio/sharedassets0.assets/HighVolume__1438.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1439,
+      "name": "AgentDie3",
+      "file": "assets/audio/sharedassets0.assets/AgentDie3__1439.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1440,
+      "name": "PushTrapRetract",
+      "file": "assets/audio/sharedassets0.assets/PushTrapRetract__1440.wav",
+      "bytes": 159788,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1441,
+      "name": "Paralyzer",
+      "file": "assets/audio/sharedassets0.assets/Paralyzer__1441.wav",
+      "bytes": 88620,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1442,
+      "name": "Track_Hype_v4",
+      "file": "assets/audio/sharedassets0.assets/Track_Hype_v4__1442.wav",
+      "bytes": 34864988,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1443,
+      "name": "PlayerDeath",
+      "file": "assets/audio/sharedassets0.assets/PlayerDeath__1443.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1444,
+      "name": "GrillOperate",
+      "file": "assets/audio/sharedassets0.assets/GrillOperate__1444.wav",
+      "bytes": 1248044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1445,
+      "name": "AgentGiant2",
+      "file": "assets/audio/sharedassets0.assets/AgentGiant2__1445.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1446,
+      "name": "ClubMusic",
+      "file": "assets/audio/sharedassets0.assets/ClubMusic__1446.wav",
+      "bytes": 131628,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1447,
+      "name": "Teleport",
+      "file": "assets/audio/sharedassets0.assets/Teleport__1447.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1448,
+      "name": "CannibalFinish",
+      "file": "assets/audio/sharedassets0.assets/CannibalFinish__1448.wav",
+      "bytes": 95532,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1449,
+      "name": "RadiationBlast",
+      "file": "assets/audio/sharedassets0.assets/RadiationBlast__1449.wav",
+      "bytes": 705836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1450,
+      "name": "Explosion",
+      "file": "assets/audio/sharedassets0.assets/Explosion__1450.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1451,
+      "name": "AgentFlee",
+      "file": "assets/audio/sharedassets0.assets/AgentFlee__1451.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1452,
+      "name": "ExplodeSlime",
+      "file": "assets/audio/sharedassets0.assets/ExplodeSlime__1452.wav",
+      "bytes": 235564,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1453,
+      "name": "WerewolfSlash1",
+      "file": "assets/audio/sharedassets0.assets/WerewolfSlash1__1453.wav",
+      "bytes": 68908,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1454,
+      "name": "Level5_2",
+      "file": "assets/audio/sharedassets0.assets/Level5_2__1454.wav",
+      "bytes": 32969672,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1455,
+      "name": "FireworksLoop",
+      "file": "assets/audio/sharedassets0.assets/FireworksLoop__1455.wav",
+      "bytes": 3360044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1456,
+      "name": "Hack2",
+      "file": "assets/audio/sharedassets0.assets/Hack2__1456.wav",
+      "bytes": 126252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1457,
+      "name": "AgentJoke",
+      "file": "assets/audio/sharedassets0.assets/AgentJoke__1457.wav",
+      "bytes": 252204,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1458,
+      "name": "GhostGibberEnd",
+      "file": "assets/audio/sharedassets0.assets/GhostGibberEnd__1458.wav",
+      "bytes": 168236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1459,
+      "name": "AgentDie1",
+      "file": "assets/audio/sharedassets0.assets/AgentDie1__1459.wav",
+      "bytes": 198700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1460,
+      "name": "MenuMove",
+      "file": "assets/audio/sharedassets0.assets/MenuMove__1460.wav",
+      "bytes": 21292,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1461,
+      "name": "QuestCompleteBig",
+      "file": "assets/audio/sharedassets0.assets/QuestCompleteBig__1461.wav",
+      "bytes": 706348,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1462,
+      "name": "UseCologne",
+      "file": "assets/audio/sharedassets0.assets/UseCologne__1462.wav",
+      "bytes": 44204,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1463,
+      "name": "ConveyorBelt",
+      "file": "assets/audio/sharedassets0.assets/ConveyorBelt__1463.wav",
+      "bytes": 705836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1464,
+      "name": "RobotWalk4",
+      "file": "assets/audio/sharedassets0.assets/RobotWalk4__1464.wav",
+      "bytes": 96556,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1465,
+      "name": "MovieScreen",
+      "file": "assets/audio/sharedassets0.assets/MovieScreen__1465.wav",
+      "bytes": 1344044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1466,
+      "name": "QuestComplete",
+      "file": "assets/audio/sharedassets0.assets/QuestComplete__1466.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1467,
+      "name": "BulletHitWall",
+      "file": "assets/audio/sharedassets0.assets/BulletHitWall__1467.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1468,
+      "name": "PushTrap",
+      "file": "assets/audio/sharedassets0.assets/PushTrap__1468.wav",
+      "bytes": 198700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1469,
+      "name": "Hide",
+      "file": "assets/audio/sharedassets0.assets/Hide__1469.wav",
+      "bytes": 37292,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1470,
+      "name": "RevolverFire1",
+      "file": "assets/audio/sharedassets0.assets/RevolverFire1__1470.wav",
+      "bytes": 493668,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1471,
+      "name": "Intro_Whoosh",
+      "file": "assets/audio/sharedassets0.assets/Intro_Whoosh__1471.wav",
+      "bytes": 529244,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1472,
+      "name": "DialogueTextCrawl8",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl8__1472.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1473,
+      "name": "KillerPlantSnap2",
+      "file": "assets/audio/sharedassets0.assets/KillerPlantSnap2__1473.wav",
+      "bytes": 29228,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1474,
+      "name": "MeleeHitMeleeBlade2",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMeleeBlade2__1474.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1475,
+      "name": "JumpIntoWater3",
+      "file": "assets/audio/sharedassets0.assets/JumpIntoWater3__1475.wav",
+      "bytes": 146988,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1476,
+      "name": "Whoosh2",
+      "file": "assets/audio/sharedassets0.assets/Whoosh2__1476.wav",
+      "bytes": 27948,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1477,
+      "name": "ObjectOnFire",
+      "file": "assets/audio/sharedassets0.assets/ObjectOnFire__1477.wav",
+      "bytes": 95788,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1478,
+      "name": "DialogueTextCrawl2",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl2__1478.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1479,
+      "name": "TranquilizerHitAgent",
+      "file": "assets/audio/sharedassets0.assets/TranquilizerHitAgent__1479.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1480,
+      "name": "AgentDie",
+      "file": "assets/audio/sharedassets0.assets/AgentDie__1480.wav",
+      "bytes": 198700,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1481,
+      "name": "ResearchGunLoop",
+      "file": "assets/audio/sharedassets0.assets/ResearchGunLoop__1481.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1482,
+      "name": "MeleeHitAgentCutSmall",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentCutSmall__1482.wav",
+      "bytes": 110380,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1483,
+      "name": "TakeMoney",
+      "file": "assets/audio/sharedassets0.assets/TakeMoney__1483.wav",
+      "bytes": 50988,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1484,
+      "name": "DeliverPackage",
+      "file": "assets/audio/sharedassets0.assets/DeliverPackage__1484.wav",
+      "bytes": 338932,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1485,
+      "name": "Recharge",
+      "file": "assets/audio/sharedassets0.assets/Recharge__1485.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1486,
+      "name": "WerewolfSlash1-Old",
+      "file": "assets/audio/sharedassets0.assets/WerewolfSlash1-Old__1486.wav",
+      "bytes": 99372,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1487,
+      "name": "LungePrepare",
+      "file": "assets/audio/sharedassets0.assets/LungePrepare__1487.wav",
+      "bytes": 116524,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1488,
+      "name": "Jump",
+      "file": "assets/audio/sharedassets0.assets/Jump__1488.wav",
+      "bytes": 11564,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1489,
+      "name": "WaterCannonFire",
+      "file": "assets/audio/sharedassets0.assets/WaterCannonFire__1489.wav",
+      "bytes": 84524,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1490,
+      "name": "RobotWalk3",
+      "file": "assets/audio/sharedassets0.assets/RobotWalk3__1490.wav",
+      "bytes": 86572,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1491,
+      "name": "LaserGunFire2",
+      "file": "assets/audio/sharedassets0.assets/LaserGunFire2__1491.wav",
+      "bytes": 165676,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1492,
+      "name": "Train",
+      "file": "assets/audio/sharedassets0.assets/Train__1492.wav",
+      "bytes": 87596,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1493,
+      "name": "WaterPistolFire",
+      "file": "assets/audio/sharedassets0.assets/WaterPistolFire__1493.wav",
+      "bytes": 60460,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1494,
+      "name": "Level6",
+      "file": "assets/audio/sharedassets0.assets/Level6__1494.wav",
+      "bytes": 32619584,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1495,
+      "name": "AddTrait",
+      "file": "assets/audio/sharedassets0.assets/AddTrait__1495.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1496,
+      "name": "ZombieSpitCharge",
+      "file": "assets/audio/sharedassets0.assets/ZombieSpitCharge__1496.wav",
+      "bytes": 177964,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1497,
+      "name": "Level5_3",
+      "file": "assets/audio/sharedassets0.assets/Level5_3__1497.wav",
+      "bytes": 32038096,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1498,
+      "name": "UseFood",
+      "file": "assets/audio/sharedassets0.assets/UseFood__1498.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1499,
+      "name": "SwingWeaponFist",
+      "file": "assets/audio/sharedassets0.assets/SwingWeaponFist__1499.wav",
+      "bytes": 27948,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1500,
+      "name": "Intro_Hit",
+      "file": "assets/audio/sharedassets0.assets/Intro_Hit__1500.wav",
+      "bytes": 1190956,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1501,
+      "name": "TaserFire",
+      "file": "assets/audio/sharedassets0.assets/TaserFire__1501.wav",
+      "bytes": 49708,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1502,
+      "name": "OperatingElectronicsSuccess",
+      "file": "assets/audio/sharedassets0.assets/OperatingElectronicsSuccess__1502.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1503,
+      "name": "FallInHole",
+      "file": "assets/audio/sharedassets0.assets/FallInHole__1503.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1504,
+      "name": "WallDestroyGlass3",
+      "file": "assets/audio/sharedassets0.assets/WallDestroyGlass3__1504.wav",
+      "bytes": 170284,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1505,
+      "name": "UseNecronomicon",
+      "file": "assets/audio/sharedassets0.assets/UseNecronomicon__1505.wav",
+      "bytes": 240428,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1506,
+      "name": "AgentKnockout2",
+      "file": "assets/audio/sharedassets0.assets/AgentKnockout2__1506.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1507,
+      "name": "ShotgunFire",
+      "file": "assets/audio/sharedassets0.assets/ShotgunFire__1507.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1508,
+      "name": "FlameThrowerLoop",
+      "file": "assets/audio/sharedassets0.assets/FlameThrowerLoop__1508.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1509,
+      "name": "TVAmbience",
+      "file": "assets/audio/sharedassets0.assets/TVAmbience__1509.wav",
+      "bytes": 672044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1510,
+      "name": "SilencedBulletHitObject",
+      "file": "assets/audio/sharedassets0.assets/SilencedBulletHitObject__1510.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1511,
+      "name": "BiteCannibal3",
+      "file": "assets/audio/sharedassets0.assets/BiteCannibal3__1511.wav",
+      "bytes": 22956,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1512,
+      "name": "MeleeWeaponBreak",
+      "file": "assets/audio/sharedassets0.assets/MeleeWeaponBreak__1512.wav",
+      "bytes": 205868,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1513,
+      "name": "SpinRecordFail",
+      "file": "assets/audio/sharedassets0.assets/SpinRecordFail__1513.wav",
+      "bytes": 197164,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1514,
+      "name": "EquipWeapon",
+      "file": "assets/audio/sharedassets0.assets/EquipWeapon__1514.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1515,
+      "name": "SatelliteAdjust",
+      "file": "assets/audio/sharedassets0.assets/SatelliteAdjust__1515.wav",
+      "bytes": 272684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1516,
+      "name": "DialogueTextCrawl3",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl3__1516.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1517,
+      "name": "LevelWarning",
+      "file": "assets/audio/sharedassets0.assets/LevelWarning__1517.wav",
+      "bytes": 705836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1518,
+      "name": "FloorClear",
+      "file": "assets/audio/sharedassets0.assets/FloorClear__1518.wav",
+      "bytes": 303148,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1519,
+      "name": "ChestOpen",
+      "file": "assets/audio/sharedassets0.assets/ChestOpen__1519.wav",
+      "bytes": 63276,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1520,
+      "name": "SpeechMain",
+      "file": "assets/audio/sharedassets0.assets/SpeechMain__1520.wav",
+      "bytes": 693804,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1521,
+      "name": "GeneratorAmbience",
+      "file": "assets/audio/sharedassets0.assets/GeneratorAmbience__1521.wav",
+      "bytes": 1104172,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1522,
+      "name": "CavernAmbience",
+      "file": "assets/audio/sharedassets0.assets/CavernAmbience__1522.wav",
+      "bytes": 2208044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1523,
+      "name": "SpitMeat",
+      "file": "assets/audio/sharedassets0.assets/SpitMeat__1523.wav",
+      "bytes": 90924,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1524,
+      "name": "FireworksFire3",
+      "file": "assets/audio/sharedassets0.assets/FireworksFire3__1524.wav",
+      "bytes": 516716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1525,
+      "name": "SecurityShutdown",
+      "file": "assets/audio/sharedassets0.assets/SecurityShutdown__1525.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1526,
+      "name": "SwingWeaponLarge",
+      "file": "assets/audio/sharedassets0.assets/SwingWeaponLarge__1526.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1527,
+      "name": "DoorOpenAI",
+      "file": "assets/audio/sharedassets0.assets/DoorOpenAI__1527.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1528,
+      "name": "FlamethrowerFire",
+      "file": "assets/audio/sharedassets0.assets/FlamethrowerFire__1528.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1529,
+      "name": "FireConstant",
+      "file": "assets/audio/sharedassets0.assets/FireConstant__1529.wav",
+      "bytes": 1058476,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1530,
+      "name": "MeleeHitAgentCutSmall2",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentCutSmall2__1530.wav",
+      "bytes": 166188,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1531,
+      "name": "DoorClose",
+      "file": "assets/audio/sharedassets0.assets/DoorClose__1531.wav",
+      "bytes": 154412,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1532,
+      "name": "MeleeHitAgentLarge",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentLarge__1532.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1533,
+      "name": "BiteCannibal2",
+      "file": "assets/audio/sharedassets0.assets/BiteCannibal2__1533.wav",
+      "bytes": 23852,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1534,
+      "name": "ElectroZap2",
+      "file": "assets/audio/sharedassets0.assets/ElectroZap2__1534.wav",
+      "bytes": 88876,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1535,
+      "name": "LoseStatusEffect",
+      "file": "assets/audio/sharedassets0.assets/LoseStatusEffect__1535.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1536,
+      "name": "Boombox1",
+      "file": "assets/audio/sharedassets0.assets/Boombox1__1536.wav",
+      "bytes": 316204,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1537,
+      "name": "MindControlFire2",
+      "file": "assets/audio/sharedassets0.assets/MindControlFire2__1537.wav",
+      "bytes": 180476,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1538,
+      "name": "Operating",
+      "file": "assets/audio/sharedassets0.assets/Operating__1538.wav",
+      "bytes": 1323052,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1539,
+      "name": "Freeze",
+      "file": "assets/audio/sharedassets0.assets/Freeze__1539.wav",
+      "bytes": 84268,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1540,
+      "name": "UseExplosiveStimulator",
+      "file": "assets/audio/sharedassets0.assets/UseExplosiveStimulator__1540.wav",
+      "bytes": 19396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1541,
+      "name": "AgentRevive",
+      "file": "assets/audio/sharedassets0.assets/AgentRevive__1541.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1542,
+      "name": "ChargeLand",
+      "file": "assets/audio/sharedassets0.assets/ChargeLand__1542.wav",
+      "bytes": 56876,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1543,
+      "name": "ExplodeDizzy",
+      "file": "assets/audio/sharedassets0.assets/ExplodeDizzy__1543.wav",
+      "bytes": 136236,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1544,
+      "name": "BiteCannibal",
+      "file": "assets/audio/sharedassets0.assets/BiteCannibal__1544.wav",
+      "bytes": 25772,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1545,
+      "name": "Level4_1",
+      "file": "assets/audio/sharedassets0.assets/Level4_1__1545.wav",
+      "bytes": 34104044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1546,
+      "name": "LockdownWallDown",
+      "file": "assets/audio/sharedassets0.assets/LockdownWallDown__1546.wav",
+      "bytes": 140076,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1547,
+      "name": "ManholeOpen",
+      "file": "assets/audio/sharedassets0.assets/ManholeOpen__1547.wav",
+      "bytes": 87596,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1548,
+      "name": "UseItemTeleporter2",
+      "file": "assets/audio/sharedassets0.assets/UseItemTeleporter2__1548.wav",
+      "bytes": 104748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1549,
+      "name": "FireworksFire2",
+      "file": "assets/audio/sharedassets0.assets/FireworksFire2__1549.wav",
+      "bytes": 530744,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1550,
+      "name": "LampDestroy",
+      "file": "assets/audio/sharedassets0.assets/LampDestroy__1550.wav",
+      "bytes": 36396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1551,
+      "name": "AgentKnockout3",
+      "file": "assets/audio/sharedassets0.assets/AgentKnockout3__1551.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1552,
+      "name": "OperateTrapDoor",
+      "file": "assets/audio/sharedassets0.assets/OperateTrapDoor__1552.wav",
+      "bytes": 84268,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1553,
+      "name": "AgentAlert",
+      "file": "assets/audio/sharedassets0.assets/AgentAlert__1553.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1554,
+      "name": "BloodSuck",
+      "file": "assets/audio/sharedassets0.assets/BloodSuck__1554.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1555,
+      "name": "RevolverFire2",
+      "file": "assets/audio/sharedassets0.assets/RevolverFire2__1555.wav",
+      "bytes": 536708,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1556,
+      "name": "TrapDoorClose",
+      "file": "assets/audio/sharedassets0.assets/TrapDoorClose__1556.wav",
+      "bytes": 105260,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1557,
+      "name": "DialogueTextCrawl6",
+      "file": "assets/audio/sharedassets0.assets/DialogueTextCrawl6__1557.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1558,
+      "name": "Intro_Loop",
+      "file": "assets/audio/sharedassets0.assets/Intro_Loop__1558.wav",
+      "bytes": 2822444,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1559,
+      "name": "OverclockedGeneratorAmbience",
+      "file": "assets/audio/sharedassets0.assets/OverclockedGeneratorAmbience__1559.wav",
+      "bytes": 1104172,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1560,
+      "name": "ExplodeGiant",
+      "file": "assets/audio/sharedassets0.assets/ExplodeGiant__1560.wav",
+      "bytes": 1251884,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1561,
+      "name": "TripLaser2",
+      "file": "assets/audio/sharedassets0.assets/TripLaser2__1561.wav",
+      "bytes": 126252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1562,
+      "name": "UseSyringe",
+      "file": "assets/audio/sharedassets0.assets/UseSyringe__1562.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1563,
+      "name": "JumpIntoWater",
+      "file": "assets/audio/sharedassets0.assets/JumpIntoWater__1563.wav",
+      "bytes": 107052,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1564,
+      "name": "ShrinkRayFire",
+      "file": "assets/audio/sharedassets0.assets/ShrinkRayFire__1564.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1565,
+      "name": "MachineGunFire",
+      "file": "assets/audio/sharedassets0.assets/MachineGunFire__1565.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1566,
+      "name": "ExitMech",
+      "file": "assets/audio/sharedassets0.assets/ExitMech__1566.wav",
+      "bytes": 258624,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1567,
+      "name": "RocketLauncherFire",
+      "file": "assets/audio/sharedassets0.assets/RocketLauncherFire__1567.wav",
+      "bytes": 441132,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1568,
+      "name": "BushDestroy",
+      "file": "assets/audio/sharedassets0.assets/BushDestroy__1568.wav",
+      "bytes": 50988,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1569,
+      "name": "UseItemTeleporter3",
+      "file": "assets/audio/sharedassets0.assets/UseItemTeleporter3__1569.wav",
+      "bytes": 112940,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1570,
+      "name": "WallDestroyGlass1",
+      "file": "assets/audio/sharedassets0.assets/WallDestroyGlass1__1570.wav",
+      "bytes": 229164,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1571,
+      "name": "MeleeHitMelee2-Old",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee2-Old__1571.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1572,
+      "name": "LockdownWallUp",
+      "file": "assets/audio/sharedassets0.assets/LockdownWallUp__1572.wav",
+      "bytes": 228652,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1573,
+      "name": "FirePersist",
+      "file": "assets/audio/sharedassets0.assets/FirePersist__1573.wav",
+      "bytes": 1848108,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1574,
+      "name": "MeleeHitMelee",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee__1574.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1575,
+      "name": "MeleeHitMeleeBlade4",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMeleeBlade4__1575.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1576,
+      "name": "AgentTalk2",
+      "file": "assets/audio/sharedassets0.assets/AgentTalk2__1576.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1577,
+      "name": "SlipLand",
+      "file": "assets/audio/sharedassets0.assets/SlipLand__1577.wav",
+      "bytes": 56876,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1578,
+      "name": "TaserHitAgent",
+      "file": "assets/audio/sharedassets0.assets/TaserHitAgent__1578.wav",
+      "bytes": 30892,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1579,
+      "name": "PourOil3",
+      "file": "assets/audio/sharedassets0.assets/PourOil3__1579.wav",
+      "bytes": 29484,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1580,
+      "name": "WerewolfSlash2-Old",
+      "file": "assets/audio/sharedassets0.assets/WerewolfSlash2-Old__1580.wav",
+      "bytes": 100396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1581,
+      "name": "CopBotDetect",
+      "file": "assets/audio/sharedassets0.assets/CopBotDetect__1581.wav",
+      "bytes": 83756,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1582,
+      "name": "MeleeHitMelee5",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee5__1582.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1583,
+      "name": "PourOil5",
+      "file": "assets/audio/sharedassets0.assets/PourOil5__1583.wav",
+      "bytes": 22316,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1584,
+      "name": "LeafBlowerEnd",
+      "file": "assets/audio/sharedassets0.assets/LeafBlowerEnd__1584.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1585,
+      "name": "Grill",
+      "file": "assets/audio/sharedassets0.assets/Grill__1585.wav",
+      "bytes": 169772,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1586,
+      "name": "GhostGibberLoop",
+      "file": "assets/audio/sharedassets0.assets/GhostGibberLoop__1586.wav",
+      "bytes": 252204,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1587,
+      "name": "MeleeHitMelee3-Old",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee3-Old__1587.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1588,
+      "name": "UseCigarettes",
+      "file": "assets/audio/sharedassets0.assets/UseCigarettes__1588.wav",
+      "bytes": 92972,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1589,
+      "name": "TreeHit2",
+      "file": "assets/audio/sharedassets0.assets/TreeHit2__1589.wav",
+      "bytes": 18476,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1590,
+      "name": "Land",
+      "file": "assets/audio/sharedassets0.assets/Land__1590.wav",
+      "bytes": 11180,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1591,
+      "name": "UseCocaine",
+      "file": "assets/audio/sharedassets0.assets/UseCocaine__1591.wav",
+      "bytes": 161580,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1592,
+      "name": "SpaAmbience",
+      "file": "assets/audio/sharedassets0.assets/SpaAmbience__1592.wav",
+      "bytes": 1344044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1593,
+      "name": "WerewolfTransform",
+      "file": "assets/audio/sharedassets0.assets/WerewolfTransform__1593.wav",
+      "bytes": 110380,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1594,
+      "name": "ExplosionEMP",
+      "file": "assets/audio/sharedassets0.assets/ExplosionEMP__1594.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1595,
+      "name": "FireHydrantBreak",
+      "file": "assets/audio/sharedassets0.assets/FireHydrantBreak__1595.wav",
+      "bytes": 53164,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1596,
+      "name": "TakePicture",
+      "file": "assets/audio/sharedassets0.assets/TakePicture__1596.wav",
+      "bytes": 110380,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1597,
+      "name": "Level3_2",
+      "file": "assets/audio/sharedassets0.assets/Level3_2__1597.wav",
+      "bytes": 32969672,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1598,
+      "name": "RapOnWindow",
+      "file": "assets/audio/sharedassets0.assets/RapOnWindow__1598.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1599,
+      "name": "ToiletTeleportIn",
+      "file": "assets/audio/sharedassets0.assets/ToiletTeleportIn__1599.wav",
+      "bytes": 90924,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1600,
+      "name": "SplitScreenSwitch",
+      "file": "assets/audio/sharedassets0.assets/SplitScreenSwitch__1600.wav",
+      "bytes": 264748,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1601,
+      "name": "GoInvisible",
+      "file": "assets/audio/sharedassets0.assets/GoInvisible__1601.wav",
+      "bytes": 242732,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1602,
+      "name": "UseEarwarpWhistle",
+      "file": "assets/audio/sharedassets0.assets/UseEarwarpWhistle__1602.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1603,
+      "name": "SawBladeHit2",
+      "file": "assets/audio/sharedassets0.assets/SawBladeHit2__1603.wav",
+      "bytes": 66604,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1604,
+      "name": "AgentOK",
+      "file": "assets/audio/sharedassets0.assets/AgentOK__1604.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1605,
+      "name": "PushTrapHitWall",
+      "file": "assets/audio/sharedassets0.assets/PushTrapHitWall__1605.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1606,
+      "name": "AgentGiant3",
+      "file": "assets/audio/sharedassets0.assets/AgentGiant3__1606.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1607,
+      "name": "GhostGibberFire",
+      "file": "assets/audio/sharedassets0.assets/GhostGibberFire__1607.wav",
+      "bytes": 126252,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1608,
+      "name": "SilencedGun2",
+      "file": "assets/audio/sharedassets0.assets/SilencedGun2__1608.wav",
+      "bytes": 13484,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1609,
+      "name": "MeleeHitMelee3",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitMelee3__1609.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1610,
+      "name": "TreeHit",
+      "file": "assets/audio/sharedassets0.assets/TreeHit__1610.wav",
+      "bytes": 11948,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1611,
+      "name": "Slip",
+      "file": "assets/audio/sharedassets0.assets/Slip__1611.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1612,
+      "name": "PourOil4",
+      "file": "assets/audio/sharedassets0.assets/PourOil4__1612.wav",
+      "bytes": 34092,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1613,
+      "name": "TranquilizerFire",
+      "file": "assets/audio/sharedassets0.assets/TranquilizerFire__1613.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1614,
+      "name": "SilencedGun3",
+      "file": "assets/audio/sharedassets0.assets/SilencedGun3__1614.wav",
+      "bytes": 11692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1615,
+      "name": "CloseMenu",
+      "file": "assets/audio/sharedassets0.assets/CloseMenu__1615.wav",
+      "bytes": 187692,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1616,
+      "name": "MindControlFire3",
+      "file": "assets/audio/sharedassets0.assets/MindControlFire3__1616.wav",
+      "bytes": 180476,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1617,
+      "name": "LevelIntro",
+      "file": "assets/audio/sharedassets0.assets/LevelIntro__1617.wav",
+      "bytes": 442924,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1618,
+      "name": "AgentRuckus2",
+      "file": "assets/audio/sharedassets0.assets/AgentRuckus2__1618.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1619,
+      "name": "FlamingBarrelCrackle",
+      "file": "assets/audio/sharedassets0.assets/FlamingBarrelCrackle__1619.wav",
+      "bytes": 4032044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1620,
+      "name": "DoorCloseAI",
+      "file": "assets/audio/sharedassets0.assets/DoorCloseAI__1620.wav",
+      "bytes": 44332,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1621,
+      "name": "Heal",
+      "file": "assets/audio/sharedassets0.assets/Heal__1621.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1622,
+      "name": "Level1_2",
+      "file": "assets/audio/sharedassets0.assets/Level1_2__1622.wav",
+      "bytes": 38016044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1623,
+      "name": "MeleeHitAgentCutLarge",
+      "file": "assets/audio/sharedassets0.assets/MeleeHitAgentCutLarge__1623.wav",
+      "bytes": 132396,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1624,
+      "name": "ResearchGunFire",
+      "file": "assets/audio/sharedassets0.assets/ResearchGunFire__1624.wav",
+      "bytes": 58924,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1625,
+      "name": "SecurityCamSpot",
+      "file": "assets/audio/sharedassets0.assets/SecurityCamSpot__1625.wav",
+      "bytes": 130860,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1626,
+      "name": "ObjectDestroy",
+      "file": "assets/audio/sharedassets0.assets/ObjectDestroy__1626.wav",
+      "bytes": 220716,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1627,
+      "name": "RefillWaterCannon",
+      "file": "assets/audio/sharedassets0.assets/RefillWaterCannon__1627.wav",
+      "bytes": 174124,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1628,
+      "name": "AgentReviveZombie",
+      "file": "assets/audio/sharedassets0.assets/AgentReviveZombie__1628.wav",
+      "bytes": 199212,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1629,
+      "name": "Possess",
+      "file": "assets/audio/sharedassets0.assets/Possess__1629.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1630,
+      "name": "RocketLauncherHitIndestructible",
+      "file": "assets/audio/sharedassets0.assets/RocketLauncherHitIndestructible__1630.wav",
+      "bytes": 308780,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1631,
+      "name": "UseBooUrn",
+      "file": "assets/audio/sharedassets0.assets/UseBooUrn__1631.wav",
+      "bytes": 653372,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1632,
+      "name": "MineCart",
+      "file": "assets/audio/sharedassets0.assets/MineCart__1632.wav",
+      "bytes": 705836,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1633,
+      "name": "SpitFireball",
+      "file": "assets/audio/sharedassets0.assets/SpitFireball__1633.wav",
+      "bytes": 113580,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1634,
+      "name": "LeafBlowerFire",
+      "file": "assets/audio/sharedassets0.assets/LeafBlowerFire__1634.wav",
+      "bytes": 88364,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1635,
+      "name": "LaserAmbience",
+      "file": "assets/audio/sharedassets0.assets/LaserAmbience__1635.wav",
+      "bytes": 3264044,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1636,
+      "name": "FireExtinguisherLoop",
+      "file": "assets/audio/sharedassets0.assets/FireExtinguisherLoop__1636.wav",
+      "bytes": 353068,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1637,
+      "name": "SwingWeaponSmall",
+      "file": "assets/audio/sharedassets0.assets/SwingWeaponSmall__1637.wav",
+      "bytes": 176684,
+      "header": "RIFF"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 1638,
+      "name": "SlideWhistle",
+      "file": "assets/audio/sharedassets0.assets/SlideWhistle__1638.wav",
+      "bytes": 211756,
+      "header": "RIFF"
+    }
+  ],
+  "total_bytes": 832197004
+}

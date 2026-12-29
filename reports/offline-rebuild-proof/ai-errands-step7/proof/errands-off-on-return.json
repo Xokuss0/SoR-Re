@@ -1,0 +1,539 @@
+{
+  "session": "errands-off-on-return",
+  "mode": "on",
+  "level": 10,
+  "seed": 5048,
+  "theme": null,
+  "build": "cam",
+  "waitSeconds": 70.0,
+  "kinds": [
+    "start",
+    "use",
+    "done",
+    "idle"
+  ],
+  "maxShots": 12,
+  "camAgent": "Doctor",
+  "camHome": "68.48,76.8",
+  "cutOnReturn": true,
+  "shots": [
+    {
+      "n": 1,
+      "kind": "ia-on",
+      "path": "/tmp/errands17/proof/errands-off-on-return-01-ia-on.png",
+      "line": ""
+    },
+    {
+      "n": 2,
+      "kind": "ia-off",
+      "path": "/tmp/errands17/proof/errands-off-on-return-02-ia-off.png",
+      "line": ""
+    },
+    {
+      "n": 3,
+      "kind": "return",
+      "path": "/tmp/errands17/proof/errands-off-on-return-03-return.png",
+      "line": ""
+    },
+    {
+      "n": 4,
+      "kind": "home",
+      "path": "/tmp/errands17/proof/errands-off-on-return-04-home.png",
+      "line": ""
+    }
+  ],
+  "loadAtStart": [
+    11.86279296875,
+    11.1796875,
+    10.43505859375
+  ],
+  "savePatchOffset": 6527,
+  "saveSeedOffset": 5875,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "2e5529cb826f5fe736a30825ff233c9ff22bd850b544aab553f9f0188d3cb1f5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b0d2c6ba7af2861ee9b71e4b8c07cc8234514508687d50f3898cc3e00e2e1870",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c5fcce4a67eb921e249c8566cf3f06899a9a09312d36d55b8a5eeb213f63fae9",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "7832eee470b534ae81e24f72b6d7cde8ea85d66b6fb0a058ad2192a17c245083",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "ee6957210857135e43023dc60066c83f27efdd87b3b34d58a93b2a4c1df3d426",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "5de10ea4a605ae41488f978186cf59fa438714f24b201be764f2aad33527cb35",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": null,
+  "camFollow": "Doctor#-192020",
+  "cutDoneLine": "[OfflineErrands] done t=48.882 sinceLoad=48.88 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.22,73.52 targetPos=68.48,73.96 d=0.51 count=1 starts=1 uses=1 aborts=0",
+  "cutAgent": "Doctor#-192020",
+  "cutOptionsLineFound": true,
+  "prefs_after_cut": {
+    "sor.ai.classic": "0",
+    "sor.ai.errands": "0"
+  },
+  "offcut": {
+    "agent": "Doctor#-192020",
+    "toggleCount": 1,
+    "toggleLogged": true,
+    "toggleAfterDone": true,
+    "traceAfterToggle": 0,
+    "traceKindsAfterToggle": [],
+    "idleTraceBeforeToggle": false,
+    "homeTrace": false,
+    "returnTimeoutTrace": false,
+    "returnCutTrace": false,
+    "stateBeforeToggle": {
+      "t": 49.006,
+      "pos": "68.22,73.52",
+      "home": "68.48,76.80",
+      "dHome": 3.29,
+      "goal": "DoJob",
+      "pathing": 0,
+      "agentActive": 1,
+      "brain": 1,
+      "job": "",
+      "jobCode": "None",
+      "errands": 1
+    },
+    "stateFirstAfterToggle": {
+      "t": 49.207,
+      "pos": "68.22,73.52",
+      "dHome": 3.29,
+      "goal": "DoJob",
+      "pathing": 0,
+      "agentActive": 1,
+      "brain": 1,
+      "job": "",
+      "errands": 0
+    },
+    "stateFinal": {
+      "t": 82.816,
+      "pos": "68.55,76.79",
+      "dHome": 0.08,
+      "goal": "Idle",
+      "pathing": 0,
+      "agentActive": 0,
+      "brain": 0,
+      "job": "",
+      "errands": 0
+    },
+    "terminal": {
+      "t": 53.831,
+      "pos": "68.42,76.79",
+      "dHome": 0.06,
+      "goal": "Idle",
+      "pathing": 0,
+      "agentActive": 0,
+      "brain": 1,
+      "job": "",
+      "errands": 0
+    },
+    "goalIdleWalked": true,
+    "dwellSeconds": 28.98,
+    "stableDwell": true,
+    "stateAfterCount": 168,
+    "prefsAfterCut": {
+      "sor.ai.classic": "0",
+      "sor.ai.errands": "0"
+    },
+    "checks": {
+      "offcut_toggle_logged": true,
+      "offcut_pref_off": true,
+      "offcut_after_done": true,
+      "offcut_during_active_return": true,
+      "offcut_no_trace_after": true,
+      "offcut_goal_idle_walks": true,
+      "offcut_goal_idle_pathing_0_agent_inactive": true,
+      "offcut_stable_at_home": true,
+      "offcut_agent_alive": true
+    },
+    "valid": true
+  },
+  "errandLines": [
+    "[OfflineErrands] start t=42.213 sinceLoad=42.21 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.48,76.80 targetPos=68.48,73.96 d=2.84 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=43.215 sinceLoad=43.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=65.21,76.78 targetPos=68.48,73.96 d=4.32 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=44.218 sinceLoad=44.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=61.34,76.60 targetPos=68.48,73.96 d=7.61 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=45.221 sinceLoad=45.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=62.09,73.47 targetPos=68.48,73.96 d=6.41 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] move t=46.221 sinceLoad=46.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=66.03,73.58 targetPos=68.48,73.96 d=2.48 count=0 starts=1 uses=0 aborts=0",
+    "[OfflineErrands] use t=46.835 sinceLoad=46.83 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.17,73.57 targetPos=68.48,73.96 d=0.50 count=0 starts=1 uses=1 aborts=0",
+    "[OfflineErrands] done t=48.882 sinceLoad=48.88 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.22,73.52 targetPos=68.48,73.96 d=0.51 count=1 starts=1 uses=1 aborts=0"
+  ],
+  "events": [
+    {
+      "kind": "start",
+      "t": 42.213,
+      "sinceLoad": 42.21,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "68.48,76.80",
+      "targetPos": "68.48,73.96",
+      "d": 2.84,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 68.48,
+      "pos_y": 76.8,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "move",
+      "t": 43.215,
+      "sinceLoad": 43.22,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "65.21,76.78",
+      "targetPos": "68.48,73.96",
+      "d": 4.32,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 65.21,
+      "pos_y": 76.78,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "move",
+      "t": 44.218,
+      "sinceLoad": 44.22,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "61.34,76.60",
+      "targetPos": "68.48,73.96",
+      "d": 7.61,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 61.34,
+      "pos_y": 76.6,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "move",
+      "t": 45.221,
+      "sinceLoad": 45.22,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "62.09,73.47",
+      "targetPos": "68.48,73.96",
+      "d": 6.41,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 62.09,
+      "pos_y": 73.47,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "move",
+      "t": 46.221,
+      "sinceLoad": 46.22,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "66.03,73.58",
+      "targetPos": "68.48,73.96",
+      "d": 2.48,
+      "count": 0,
+      "starts": 1,
+      "uses": 0,
+      "aborts": 0,
+      "pos_x": 66.03,
+      "pos_y": 73.58,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "use",
+      "t": 46.835,
+      "sinceLoad": 46.83,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "68.17,73.57",
+      "targetPos": "68.48,73.96",
+      "d": 0.5,
+      "count": 0,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 68.17,
+      "pos_y": 73.57,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    },
+    {
+      "kind": "done",
+      "t": 48.882,
+      "sinceLoad": 48.88,
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "pos": "68.22,73.52",
+      "targetPos": "68.48,73.96",
+      "d": 0.51,
+      "count": 1,
+      "starts": 1,
+      "uses": 1,
+      "aborts": 0,
+      "pos_x": 68.22,
+      "pos_y": 73.52,
+      "targetPos_x": 68.48,
+      "targetPos_y": 73.96
+    }
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "2e5529cb826f5fe736a30825ff233c9ff22bd850b544aab553f9f0188d3cb1f5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b0d2c6ba7af2861ee9b71e4b8c07cc8234514508687d50f3898cc3e00e2e1870",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c5fcce4a67eb921e249c8566cf3f06899a9a09312d36d55b8a5eeb213f63fae9",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "7832eee470b534ae81e24f72b6d7cde8ea85d66b6fb0a058ad2192a17c245083",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "ee6957210857135e43023dc60066c83f27efdd87b3b34d58a93b2a4c1df3d426",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "5de10ea4a605ae41488f978186cf59fa438714f24b201be764f2aad33527cb35",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "theme_line": "Set Level Theme: 3",
+  "level_line": "LEVEL NUM: 10 - 10 (Endless)",
+  "counts": {
+    "starts": 1,
+    "uses": 1,
+    "done": 1,
+    "aborts": 0,
+    "idle": 0,
+    "home": 0,
+    "returnTimeouts": 0,
+    "returnCuts": 0,
+    "skips": 0,
+    "moves": 4,
+    "lastCount": 0
+  },
+  "overlaps": [],
+  "strayEvents": 0,
+  "episodes": [
+    {
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "target": "LoadoutMachine#-350340",
+      "startT": 42.213,
+      "startD": 2.84,
+      "startPos": [
+        68.48,
+        76.8
+      ],
+      "targetPos": [
+        68.48,
+        73.96
+      ],
+      "useT": 46.835,
+      "useD": 0.5,
+      "usePos": [
+        68.17,
+        73.57
+      ],
+      "doneT": 48.882,
+      "doneD": 0.51,
+      "abortT": null,
+      "abortReason": null,
+      "moves": [
+        {
+          "t": 43.215,
+          "d": 4.32,
+          "pos": [
+            65.21,
+            76.78
+          ]
+        },
+        {
+          "t": 44.218,
+          "d": 7.61,
+          "pos": [
+            61.34,
+            76.6
+          ]
+        },
+        {
+          "t": 45.221,
+          "d": 6.41,
+          "pos": [
+            62.09,
+            73.47
+          ]
+        },
+        {
+          "t": 46.221,
+          "d": 2.48,
+          "pos": [
+            66.03,
+            73.58
+          ]
+        }
+      ],
+      "moved": 3.245,
+      "dDrop": 2.34,
+      "idleT": null,
+      "idleDHome": null,
+      "homeT": null,
+      "homeDHome": null,
+      "homePathing": null,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "completedEpisodes": 1,
+  "globalGaps": [],
+  "agentGaps": {},
+  "jobs": [
+    "UseATM"
+  ],
+  "targets": [
+    "LoadoutMachine#-350340"
+  ],
+  "agents": [
+    "Doctor#-192020"
+  ],
+  "branches": {
+    "UseToilet_Toilet": false,
+    "UseATM_ATMMachine": false,
+    "UseATM_PawnShopMachine": false,
+    "UseATM_AmmoDispenser": false,
+    "UseATM_CloneMachine": false,
+    "UseATM_SlotMachine": false,
+    "UseATM_CapsuleMachine": false,
+    "UseATM_LoadoutMachine": true,
+    "UseATM_AugmentationBooth": false,
+    "GetDrink_Bartender": false,
+    "GetSupplies_Shopkeeper": false,
+    "GetDrugs_DrugDealer": false
+  },
+  "abortReasons": [],
+  "badJobs": [],
+  "badTargets": [],
+  "badRadius": [],
+  "useChecks": [
+    {
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "startD": 2.84,
+      "useD": 0.5,
+      "moved": 3.245,
+      "dDrop": 2.34,
+      "useNear": true,
+      "movedEnough": true,
+      "timingOk": true
+    }
+  ],
+  "returnCuts": [],
+  "idleReturns": [],
+  "homeReturns": [
+    {
+      "agent": "Doctor#-192020",
+      "job": "UseATM",
+      "doneT": 48.882,
+      "idleT": null,
+      "homeT": null,
+      "homeDHome": null,
+      "homePathing": null,
+      "returnTimedOut": false,
+      "returnCutT": null,
+      "returnCutReason": null
+    }
+  ],
+  "checks": {
+    "level_loaded_10": true,
+    "boot_errands_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "player_alive": true,
+    "errand_started": true,
+    "errand_used": true,
+    "errand_done": true,
+    "course_count_ge_1": true,
+    "vanilla_jobs_only": true,
+    "vanilla_targets_only": true,
+    "start_distance_in_radius": true,
+    "single_errand_at_a_time": true,
+    "no_stray_events": true,
+    "use_near_target": true,
+    "civilian_moved_to_target": true,
+    "use_then_business_then_done": true,
+    "returned_to_idle": true,
+    "returned_home_before_sleep": true,
+    "no_return_timeout": true,
+    "global_gap_ge_18s": true,
+    "same_agent_cooldown_ge_70s": true,
+    "screenshots_ia_return_home": true,
+    "offcut_toggle_logged": true,
+    "offcut_pref_off": true,
+    "offcut_after_done": true,
+    "offcut_during_active_return": true,
+    "offcut_no_trace_after": true,
+    "offcut_goal_idle_walks": true,
+    "offcut_goal_idle_pathing_0_agent_inactive": true,
+    "offcut_stable_at_home": true,
+    "offcut_agent_alive": true,
+    "cam_boot": true,
+    "cam_follow": true,
+    "cam_errors_0": true
+  },
+  "log": "/tmp/errands17/proof/errands-off-on-return.game.log",
+  "log_sha256": "9cb5740af72a90dfca59b6dad7039f1fe3e36d4b98c8ef724d5ba23caeb95c32"
+}

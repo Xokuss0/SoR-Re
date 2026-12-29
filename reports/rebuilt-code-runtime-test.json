@@ -1,0 +1,826 @@
+{
+  "generated_at_utc": "2026-12-18T17:23:42Z",
+  "status": "passed",
+  "elapsed_sec": 39.5,
+  "source_game": "/home/dadounipattate/.local/share/Steam/steamapps/common/Streets of Rogue",
+  "base_copy": "runtime/bepinex-validation/game",
+  "test_copy": "runtime/rebuilt-code-test/game",
+  "summary_log": "logs/rebuilt-code-runtime-test.log",
+  "base_copy_matches_original_managed": true,
+  "base_copy_managed_mismatches": [],
+  "build_check": {
+    "assemblies_total": 26,
+    "ok": 26,
+    "failed": 0,
+    "patched_files": 167,
+    "source_tree": "runtime/build-check-src"
+  },
+  "rebuilt_assemblies": {
+    "count": 26,
+    "all_changed_from_original": true,
+    "all_test_copy_hashes_match_built": true,
+    "non_rebuilt_managed_files_unchanged": true,
+    "assemblies": {
+      "AlienFXManagedWrapper3.5": {
+        "built_path": "runtime/build-check-src/AlienFXManagedWrapper3.5/bin/Debug/net20/AlienFXManagedWrapper3.5.dll",
+        "built_bytes": 9728,
+        "built_sha256": "9be9fdad35fbf5a12d8b08e63470e2bb4a910c8e221b0c7de3361208b10e0abf",
+        "original_bytes": 8704,
+        "original_sha256": "ca2c5f0b068f3197623cfc95794bf6c5280bbb843bb09e741b7439763589ff56",
+        "test_copy_sha256": "9be9fdad35fbf5a12d8b08e63470e2bb4a910c8e221b0c7de3361208b10e0abf",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Assembly-CSharp": {
+        "built_path": "runtime/build-check-src/Assembly-CSharp/bin/Debug/netstandard2.1/Assembly-CSharp.dll",
+        "built_bytes": 9509888,
+        "built_sha256": "25e8afed8f17f4acee1272edcd26356e1c519a74dab75bb4c9b1b9e17db51f36",
+        "original_bytes": 8468992,
+        "original_sha256": "c6192078ee1a2fdecb8f4e3c9b7258e23f666588880348dcd8a05c0b2fca77b1",
+        "test_copy_sha256": "25e8afed8f17f4acee1272edcd26356e1c519a74dab75bb4c9b1b9e17db51f36",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Assembly-CSharp-firstpass": {
+        "built_path": "runtime/build-check-src/Assembly-CSharp-firstpass/bin/Debug/netstandard2.1/Assembly-CSharp-firstpass.dll",
+        "built_bytes": 295424,
+        "built_sha256": "e9a9a59b37c776eeef9981bb661a102658e86a19ed9519523980c4f3cae1157e",
+        "original_bytes": 267776,
+        "original_sha256": "b4a9b5a85fd34f102bb0d294a3fb307b40addfddd2a8a42b0c0e55bc8cb59ca8",
+        "test_copy_sha256": "e9a9a59b37c776eeef9981bb661a102658e86a19ed9519523980c4f3cae1157e",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "AstarPathfindingProject": {
+        "built_path": "runtime/build-check-src/AstarPathfindingProject/bin/Debug/netstandard2.1/AstarPathfindingProject.dll",
+        "built_bytes": 670720,
+        "built_sha256": "d984238813cb3ee49ca475a6fc2bc8b8512617bc425f39d3daeab3eb8fa1d47d",
+        "original_bytes": 599552,
+        "original_sha256": "794b811521e86faafd1749f22bf13255d96bc1b2b2de6021c166a944ac9aa861",
+        "test_copy_sha256": "d984238813cb3ee49ca475a6fc2bc8b8512617bc425f39d3daeab3eb8fa1d47d",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "GalaxyCSharp": {
+        "built_path": "runtime/build-check-src/GalaxyCSharp/bin/Debug/net20/GalaxyCSharp.dll",
+        "built_bytes": 447488,
+        "built_sha256": "88e6bd472faed8ba3dbbfedd64b56dc2c6c5fd5dac0bbf25993f52afe6466953",
+        "original_bytes": 437760,
+        "original_sha256": "d8b4405d9924be0cd78d8b0cd2e436ffff57e7578a78a97dc6fa8137958b22b0",
+        "test_copy_sha256": "88e6bd472faed8ba3dbbfedd64b56dc2c6c5fd5dac0bbf25993f52afe6466953",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror": {
+        "built_path": "runtime/build-check-src/Mirror/bin/Debug/netstandard2.1/Mirror.dll",
+        "built_bytes": 254464,
+        "built_sha256": "a8b42bfa0bb5341baec373d487f20b5a645e1f84041b0002bd449df482f4e67c",
+        "original_bytes": 226304,
+        "original_sha256": "a2a73bc7ce4d95d7825741d53e8bcb52f3c3c720b2f77ff28f03ca53db31fb46",
+        "test_copy_sha256": "a8b42bfa0bb5341baec373d487f20b5a645e1f84041b0002bd449df482f4e67c",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror.Authenticators": {
+        "built_path": "runtime/build-check-src/Mirror.Authenticators/bin/Debug/netstandard2.1/Mirror.Authenticators.dll",
+        "built_bytes": 39936,
+        "built_sha256": "4a884245be3a465958e8fbe5a29e5d81ba9e73aa08b6231c4e286e0eff8d5697",
+        "original_bytes": 31744,
+        "original_sha256": "3c646a15d7c6e12fd1505cdbbecab38f333c4cdae45fcb5236ecbc34ed603ad1",
+        "test_copy_sha256": "4a884245be3a465958e8fbe5a29e5d81ba9e73aa08b6231c4e286e0eff8d5697",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror.BouncyCastle.Cryptography": {
+        "built_path": "runtime/build-check-src/Mirror.BouncyCastle.Cryptography/bin/Debug/netstandard2.1/Mirror.BouncyCastle.Cryptography.dll",
+        "built_bytes": 7215616,
+        "built_sha256": "1c659e742eb18c4f4d247f7259cb577a85801cb26045fdae2b8953e22d0c7880",
+        "original_bytes": 6856192,
+        "original_sha256": "5353b99dd34d96285fdf4adcf06e81d6cf3f3681315485150da14ff03c4b4097",
+        "test_copy_sha256": "1c659e742eb18c4f4d247f7259cb577a85801cb26045fdae2b8953e22d0c7880",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror.Components": {
+        "built_path": "runtime/build-check-src/Mirror.Components/bin/Debug/netstandard2.1/Mirror.Components.dll",
+        "built_bytes": 196096,
+        "built_sha256": "b0a2d17d3f54285eb72812e2ab8a1238acccab16f8142c86dd8ca8fd64b0e3ce",
+        "original_bytes": 175616,
+        "original_sha256": "c2c5de47e7373e5ddea4773011caa2ddfc34412bb0ccb336f5a05525e251ff70",
+        "test_copy_sha256": "b0a2d17d3f54285eb72812e2ab8a1238acccab16f8142c86dd8ca8fd64b0e3ce",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror.Examples": {
+        "built_path": "runtime/build-check-src/Mirror.Examples/bin/Debug/netstandard2.1/Mirror.Examples.dll",
+        "built_bytes": 292864,
+        "built_sha256": "ce52a016ee7ddbed97f619f788f4dcbac4dd28440bd5cbbe7b801a9a99266b43",
+        "original_bytes": 263168,
+        "original_sha256": "ac05bedca5669e230fddd0a7b5fb13c078fd6906d5db7218e3c780d8024b6fe8",
+        "test_copy_sha256": "ce52a016ee7ddbed97f619f788f4dcbac4dd28440bd5cbbe7b801a9a99266b43",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Mirror.Transports": {
+        "built_path": "runtime/build-check-src/Mirror.Transports/bin/Debug/netstandard2.1/Mirror.Transports.dll",
+        "built_bytes": 101888,
+        "built_sha256": "81e08bf3729c6543d5e710639281b79090429ad1aa08fe037b8576bcb4073b15",
+        "original_bytes": 95232,
+        "original_sha256": "8b88ec70fde1587550d1351b97014fe0d1a9de67fef525157c84116540b3cb4d",
+        "test_copy_sha256": "81e08bf3729c6543d5e710639281b79090429ad1aa08fe037b8576bcb4073b15",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Newtonsoft.Json": {
+        "built_path": "runtime/build-check-src/Newtonsoft.Json/bin/Debug/netstandard2.0/Newtonsoft.Json.dll",
+        "built_bytes": 802816,
+        "built_sha256": "89f216b5aaed6ccad21c35dbde88fd99238ca387c6c333ed54e4200735998e71",
+        "original_bytes": 691712,
+        "original_sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f",
+        "test_copy_sha256": "89f216b5aaed6ccad21c35dbde88fd99238ca387c6c333ed54e4200735998e71",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Pathfinding.ClipperLib": {
+        "built_path": "runtime/build-check-src/Pathfinding.ClipperLib/bin/Debug/net20/Pathfinding.ClipperLib.dll",
+        "built_bytes": 62976,
+        "built_sha256": "9d73677b7eea6efd553d2e40753fb73ef2ac56104b0a17f0f14dfddeee5fa99f",
+        "original_bytes": 58880,
+        "original_sha256": "4651eba68167202db81c212f445e23a2742560d70b605c0b367ad26a4d8dc1b3",
+        "test_copy_sha256": "9d73677b7eea6efd553d2e40753fb73ef2ac56104b0a17f0f14dfddeee5fa99f",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Pathfinding.Ionic.Zip.Reduced": {
+        "built_path": "runtime/build-check-src/Pathfinding.Ionic.Zip.Reduced/bin/Debug/net20/Pathfinding.Ionic.Zip.Reduced.dll",
+        "built_bytes": 251392,
+        "built_sha256": "245963eb8325e734a18da9583d21b49e690f1e58e3d5f2825b80f68b377610e7",
+        "original_bytes": 240640,
+        "original_sha256": "481cc0f9a53a9ba94f8ea3fc0fb2a520b41812c2fdc6ab10581751eada743d34",
+        "test_copy_sha256": "245963eb8325e734a18da9583d21b49e690f1e58e3d5f2825b80f68b377610e7",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Pathfinding.Poly2Tri": {
+        "built_path": "runtime/build-check-src/Pathfinding.Poly2Tri/bin/Debug/net20/Pathfinding.Poly2Tri.dll",
+        "built_bytes": 39424,
+        "built_sha256": "5e0e2fbf5ba0c7aac238d2ed0c6989177706d2e0241129fcb7ce89dcb9f4d3e2",
+        "original_bytes": 36352,
+        "original_sha256": "6d37c20001d050b2bfd5071d64ee19f7fd7415e021e8122f1e9070613e4d570b",
+        "test_copy_sha256": "5e0e2fbf5ba0c7aac238d2ed0c6989177706d2e0241129fcb7ce89dcb9f4d3e2",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Purchasing.Common": {
+        "built_path": "runtime/build-check-src/Purchasing.Common/bin/Debug/netstandard2.1/Purchasing.Common.dll",
+        "built_bytes": 15872,
+        "built_sha256": "117f3c7f1cbd5b44d7169e2d5c28e0f75af4d54970026358425fab49929167f9",
+        "original_bytes": 13824,
+        "original_sha256": "7511056bd033a0597efc3a389fb7ddf1009b040eb05bf58afd30b088fd52e9ce",
+        "test_copy_sha256": "117f3c7f1cbd5b44d7169e2d5c28e0f75af4d54970026358425fab49929167f9",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Rewired_Core": {
+        "built_path": "runtime/build-check-src/Rewired_Core/bin/Debug/netstandard2.1/Rewired_Core.dll",
+        "built_bytes": 2343424,
+        "built_sha256": "4b69f0f601f13d18f16827ae9cc72a85865ece43a1d83962dfb6aad998c4a7c3",
+        "original_bytes": 2048000,
+        "original_sha256": "2f1b7abea08692a3bc9e09a45605e2b8eb4816ab4ef1693ea0b01da605c2027c",
+        "test_copy_sha256": "4b69f0f601f13d18f16827ae9cc72a85865ece43a1d83962dfb6aad998c4a7c3",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Rewired_Linux": {
+        "built_path": "runtime/build-check-src/Rewired_Linux/bin/Debug/netstandard2.1/Rewired_Linux.dll",
+        "built_bytes": 544768,
+        "built_sha256": "03f7a08d044b4a98dc6814bdc7bee65a46ce528650716634589a6d05858d0fcb",
+        "original_bytes": 499200,
+        "original_sha256": "4fd310a2a4c8f98f2318ed6e284f1509e8737229881775eaa237da6b82d07475",
+        "test_copy_sha256": "03f7a08d044b4a98dc6814bdc7bee65a46ce528650716634589a6d05858d0fcb",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "SimpleWebTransport": {
+        "built_path": "runtime/build-check-src/SimpleWebTransport/bin/Debug/netstandard2.1/SimpleWebTransport.dll",
+        "built_bytes": 52224,
+        "built_sha256": "9c2ccfebf4e50ba6741e487b87ea8286d1253820837f21dc700f3f9fe5cd5e1a",
+        "original_bytes": 48640,
+        "original_sha256": "929b9873ed404faf7fb05aff68ccfd7de62804ca321d650fa1a8eab3509f5ccd",
+        "test_copy_sha256": "9c2ccfebf4e50ba6741e487b87ea8286d1253820837f21dc700f3f9fe5cd5e1a",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "SonyPS4SavedGames": {
+        "built_path": "runtime/build-check-src/SonyPS4SavedGames/bin/Debug/netstandard2.1/SonyPS4SavedGames.dll",
+        "built_bytes": 12288,
+        "built_sha256": "a89cfc30d1d4c63b3a8c0cb63c14c30d817c44c0ccff4c156d3ac0266432850c",
+        "original_bytes": 11264,
+        "original_sha256": "b1918df1520c21d1d9c73a100e9595b49ef92c1dd4820d56ddd5a8149fbd423d",
+        "test_copy_sha256": "a89cfc30d1d4c63b3a8c0cb63c14c30d817c44c0ccff4c156d3ac0266432850c",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "Telepathy": {
+        "built_path": "runtime/build-check-src/Telepathy/bin/Debug/netstandard2.1/Telepathy.dll",
+        "built_bytes": 23040,
+        "built_sha256": "fd9103b6602b1beeb750ef376c25b8ba0e65b78af419dc140de7059063e6a69b",
+        "original_bytes": 20992,
+        "original_sha256": "686041aec7df62d971c50927086b3a13c87b5ab785f43ff200d23dfe19d7a058",
+        "test_copy_sha256": "fd9103b6602b1beeb750ef376c25b8ba0e65b78af419dc140de7059063e6a69b",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "TwitchChatter": {
+        "built_path": "runtime/build-check-src/TwitchChatter/bin/Debug/netstandard2.1/TwitchChatter.dll",
+        "built_bytes": 34304,
+        "built_sha256": "b912178667d6e5ae4921fe0cdc2b8ffcaa736dde1e9260882d3a10b6f2e3a786",
+        "original_bytes": 30208,
+        "original_sha256": "1175748fa96e259346d00aa5230ad3a387c37f7608832593df6ccb4b50114a36",
+        "test_copy_sha256": "b912178667d6e5ae4921fe0cdc2b8ffcaa736dde1e9260882d3a10b6f2e3a786",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "XInputDotNetPure": {
+        "built_path": "runtime/build-check-src/XInputDotNetPure/bin/Debug/net20/XInputDotNetPure.dll",
+        "built_bytes": 10240,
+        "built_sha256": "65674a38be622b7fa29ab2fc6e1b14c05695e6d20e45b68d13e42395debe5a4f",
+        "original_bytes": 9728,
+        "original_sha256": "0c8d94492f16aa384e98a98cb399944afb0061dd07c41e2cbd052498336ededa",
+        "test_copy_sha256": "65674a38be622b7fa29ab2fc6e1b14c05695e6d20e45b68d13e42395debe5a4f",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "cInput": {
+        "built_path": "runtime/build-check-src/cInput/bin/Debug/netstandard2.1/cInput.dll",
+        "built_bytes": 83968,
+        "built_sha256": "ce1676049a0ff2373343aa701354fda0587ec7b21a7089e7955f08df7d313273",
+        "original_bytes": 78336,
+        "original_sha256": "0ae18596ad5aa5cfbcbd99cb720743195afbd81e65dd596b10264089ed7413c3",
+        "test_copy_sha256": "ce1676049a0ff2373343aa701354fda0587ec7b21a7089e7955f08df7d313273",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "com.rlabrecque.steamworks.net": {
+        "built_path": "runtime/build-check-src/com.rlabrecque.steamworks.net/bin/Debug/netstandard2.1/com.rlabrecque.steamworks.net.dll",
+        "built_bytes": 433664,
+        "built_sha256": "e24e19c9e8581a34f26fa937fc91f2428beb4b8fe26199c4b607ec586658fee6",
+        "original_bytes": 405504,
+        "original_sha256": "70a3e45e74e022d309665db98094066acfc84eaecd8f2b8873e687693e1f5f72",
+        "test_copy_sha256": "e24e19c9e8581a34f26fa937fc91f2428beb4b8fe26199c4b607ec586658fee6",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      },
+      "kcp2k": {
+        "built_path": "runtime/build-check-src/kcp2k/bin/Debug/netstandard2.1/kcp2k.dll",
+        "built_bytes": 41472,
+        "built_sha256": "4eae270718474e65eae7611acdad0ed3721b51e57b4345ed2f8d2cecebba8637",
+        "original_bytes": 38400,
+        "original_sha256": "0160201421e924ee9f15dff73ecbe4079d75fe297ff6f44d8600769b92dab9c5",
+        "test_copy_sha256": "4eae270718474e65eae7611acdad0ed3721b51e57b4345ed2f8d2cecebba8637",
+        "changed_from_original": true,
+        "test_copy_matches_built": true
+      }
+    }
+  },
+  "tests": {
+    "plain_baseline": {
+      "stdout": "runtime/rebuilt-code-test/logs/plain-baseline.stdout",
+      "scene_loaded": true,
+      "mono_reload_seen": true,
+      "missing_script_warnings": 20,
+      "missing_script_objects": [
+        "Agent",
+        "EndingChunk",
+        "Floor",
+        "Floor2",
+        "Floor3",
+        "LevelEditorTile",
+        "LevelEditorTileAgentObject",
+        "LevelEditorTileFloorBottom",
+        "Light",
+        "Object",
+        "PatrolPoint",
+        "PlayerMarker",
+        "PlayerMarker2",
+        "PlayerMarker3",
+        "PlayerMarker4",
+        "PlayerMarker5",
+        "StartingChunk",
+        "Wall",
+        "XboxLiveServices",
+        "XboxLiveServices"
+      ],
+      "exception_types": {
+        "DllNotFoundException": 4571
+      },
+      "fatal_markers": [],
+      "command": "./StreetsOfRogueLinux.x86_64 -batchmode -nographics",
+      "use_rebuilt": false,
+      "timed_out": true,
+      "exit_code": null,
+      "seconds": 8.1,
+      "ok": true
+    },
+    "plain_rebuilt": {
+      "stdout": "runtime/rebuilt-code-test/logs/plain-rebuilt.stdout",
+      "scene_loaded": true,
+      "mono_reload_seen": true,
+      "missing_script_warnings": 20,
+      "missing_script_objects": [
+        "Agent",
+        "EndingChunk",
+        "Floor",
+        "Floor2",
+        "Floor3",
+        "LevelEditorTile",
+        "LevelEditorTileAgentObject",
+        "LevelEditorTileFloorBottom",
+        "Light",
+        "Object",
+        "PatrolPoint",
+        "PlayerMarker",
+        "PlayerMarker2",
+        "PlayerMarker3",
+        "PlayerMarker4",
+        "PlayerMarker5",
+        "StartingChunk",
+        "Wall",
+        "XboxLiveServices",
+        "XboxLiveServices"
+      ],
+      "exception_types": {},
+      "fatal_markers": [],
+      "command": "./StreetsOfRogueLinux.x86_64 -batchmode -nographics",
+      "use_rebuilt": true,
+      "timed_out": true,
+      "exit_code": null,
+      "seconds": 8.0,
+      "ok": true,
+      "missing_scripts_match_baseline": true,
+      "new_exception_classes": [],
+      "exception_classes_subset_of_baseline": true,
+      "exception_classes_match_baseline": false
+    },
+    "observe": {
+      "command": "./run_bepinex.sh ./StreetsOfRogueLinux.x86_64 -batchmode -nographics",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 6.6,
+      "event_count": 21,
+      "events": [
+        "plugin_loaded",
+        "patches_applied",
+        "gc_awake_prefix",
+        "blocked_steam_restart",
+        "blocked_steam_init",
+        "steam_manager_awake",
+        "load_tech_settings_returned",
+        "load_settings_returned",
+        "gc_awake_postfix",
+        "scene_loaded",
+        "gc_instance_changed",
+        "load_unlocks_returned",
+        "save_valid_check",
+        "save_valid_check",
+        "save_valid_check",
+        "open_main_menu_hook",
+        "menu_ready",
+        "final_snapshot",
+        "save_files_state",
+        "quit_scheduled",
+        "quit_now"
+      ],
+      "patches_applied": 44,
+      "patches_failed": 0,
+      "patches_failed_names": [],
+      "required_events_present": [
+        "patches_applied",
+        "menu_ready",
+        "final_snapshot",
+        "quit_now"
+      ],
+      "missing_events": [],
+      "failure_events": [],
+      "bepinex_log_error_lines": 0,
+      "logs": {
+        "jsonl": "runtime/rebuilt-code-test/logs/observe.jsonl",
+        "gamelog": "runtime/rebuilt-code-test/logs/observe.gamelog",
+        "stdout": "runtime/rebuilt-code-test/logs/observe.stdout",
+        "bepinex.log": "runtime/rebuilt-code-test/logs/observe.bepinex.log"
+      },
+      "menu_ready": {
+        "scene": "MainGame",
+        "gameLogErrors": 1,
+        "gameLogExceptions": 0
+      },
+      "final_snapshot": {
+        "scene": "MainGame",
+        "gameLogErrors": 1,
+        "gameLogExceptions": 0
+      },
+      "ok": true
+    },
+    "save": {
+      "command": "./run_bepinex.sh ./StreetsOfRogueLinux.x86_64 -batchmode -nographics",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 13.8,
+      "event_count": 42,
+      "events": [
+        "plugin_loaded",
+        "patches_applied",
+        "gc_awake_prefix",
+        "blocked_steam_restart",
+        "blocked_steam_init",
+        "steam_manager_awake",
+        "load_tech_settings_returned",
+        "load_settings_returned",
+        "gc_awake_postfix",
+        "scene_loaded",
+        "gc_instance_changed",
+        "load_unlocks_returned",
+        "save_valid_check",
+        "save_valid_check",
+        "save_valid_check",
+        "open_main_menu_hook",
+        "menu_ready",
+        "restore_game_call",
+        "restore_game_returned",
+        "restore_game_called",
+        "savegame_load2_returned",
+        "savegame_load_returned",
+        "save_settings_called",
+        "save_settings_called",
+        "level_loaded",
+        "save_actions_prepared",
+        "save_settings_called",
+        "save_settings_invoked",
+        "save_unlock_data_called",
+        "save_unlocks_invoked",
+        "save_tech_settings_called",
+        "save_tech_invoked",
+        "savegame_save_returned",
+        "save_game_invoked",
+        "worlddata_seeded",
+        "save_tiles_returned",
+        "load_tiles_returned",
+        "worlddata_roundtrip",
+        "save_files_state",
+        "final_snapshot",
+        "quit_scheduled",
+        "quit_now"
+      ],
+      "patches_applied": 44,
+      "patches_failed": 0,
+      "patches_failed_names": [],
+      "required_events_present": [
+        "patches_applied",
+        "savegame_load2_returned",
+        "level_loaded",
+        "worlddata_roundtrip",
+        "final_snapshot",
+        "quit_now"
+      ],
+      "missing_events": [],
+      "failure_events": [],
+      "bepinex_log_error_lines": 0,
+      "logs": {
+        "jsonl": "runtime/rebuilt-code-test/logs/save.jsonl",
+        "gamelog": "runtime/rebuilt-code-test/logs/save.gamelog",
+        "stdout": "runtime/rebuilt-code-test/logs/save.stdout",
+        "bepinex.log": "runtime/rebuilt-code-test/logs/save.bepinex.log"
+      },
+      "savegame_load2_returned": {
+        "secondTry": false,
+        "foundFile": true,
+        "loadedGame": true
+      },
+      "level_loaded": {
+        "scene": "MainGame",
+        "loadComplete": true,
+        "gameLogErrors": 1,
+        "gameLogExceptions": 0
+      },
+      "worlddata_roundtrip": {
+        "keyRestored": true,
+        "savedFile": {
+          "exists": true,
+          "bytes": 17281,
+          "mtimeUtc": "2026-12-18T17:23:37.761Z",
+          "sha256": "ba494358817663f39dd98e377604a7163b508d8807a0608010b75dcbc574e130"
+        }
+      },
+      "final_snapshot": {
+        "scene": "MainGame",
+        "loadComplete": true,
+        "gameLogErrors": 1,
+        "gameLogExceptions": 0
+      },
+      "ok": true
+    }
+  },
+  "original_game_manifest": {
+    "manifest": "analysis/hashes-before-game.sha256",
+    "files_checked": 239,
+    "missing": [],
+    "mismatched": [],
+    "unchanged": true
+  },
+  "sample_manifest": {
+    "manifest": "analysis/hashes-before-saves.sha256",
+    "files_checked": 15,
+    "missing": [],
+    "mismatched": [],
+    "unchanged": true
+  },
+  "live_save_check": {
+    "live_save_dir": "/home/dadounipattate/.config/unity3d/Streets of Rogue/Streets of Rogue",
+    "files_checked": 14,
+    "missing": [],
+    "mismatched": [],
+    "unchanged": true
+  },
+  "project_gaps": {
+    "project_root": "reconstructed/assetripper_unityproject/ExportedProject",
+    "project_version": "2022.3.60f1",
+    "unity_editor_installed": true,
+    "unity_editor_paths": [
+      "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity"
+    ],
+    "library_dir_present": false,
+    "extension_counts": {
+      ".anim": 169,
+      ".asset": 1328,
+      ".controller": 29,
+      ".cs": 3019,
+      ".dll": 57,
+      ".json": 1,
+      ".lighting": 4,
+      ".mat": 38,
+      ".meta": 5719,
+      ".mixer": 1,
+      ".physicsmaterial2d": 3,
+      ".png": 1115,
+      ".prefab": 902,
+      ".shader": 35,
+      ".ttf": 14,
+      ".txt": 30,
+      ".unity": 4,
+      ".wav": 419
+    },
+    "scenes": 4,
+    "prefabs": 902,
+    "shader_files": 35,
+    "dummy_shader_files": 35,
+    "all_shaders_dummy": true,
+    "script_files_total": 3019,
+    "script_files_by_area": {
+      "Assembly-CSharp": 2936,
+      "Assembly-CSharp-firstpass": 82,
+      "other": 1
+    },
+    "raw_script_files": {
+      "Assembly-CSharp": 2937,
+      "Assembly-CSharp-firstpass": 83
+    },
+    "assetripper_script_files": {
+      "Assembly-CSharp": 2936,
+      "Assembly-CSharp-firstpass": 82
+    },
+    "raw_script_unique_basenames": {
+      "Assembly-CSharp": 2753,
+      "Assembly-CSharp-firstpass": 83
+    },
+    "assetripper_script_unique_basenames": {
+      "Assembly-CSharp": 2752,
+      "Assembly-CSharp-firstpass": 82
+    },
+    "assetripper_missing_raw_basenames": {
+      "Assembly-CSharp": [
+        "UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs"
+      ],
+      "Assembly-CSharp-firstpass": [
+        "UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs"
+      ]
+    },
+    "plugin_dlls_total": 57,
+    "game_assemblies_still_dlls": 24,
+    "game_assemblies_still_dlls_names": [
+      "AlienFXManagedWrapper3.5",
+      "AstarPathfindingProject",
+      "GalaxyCSharp",
+      "Mirror",
+      "Mirror.Authenticators",
+      "Mirror.BouncyCastle.Cryptography",
+      "Mirror.Components",
+      "Mirror.Examples",
+      "Mirror.Transports",
+      "Newtonsoft.Json",
+      "Pathfinding.ClipperLib",
+      "Pathfinding.Ionic.Zip.Reduced",
+      "Pathfinding.Poly2Tri",
+      "Purchasing.Common",
+      "Rewired_Core",
+      "Rewired_Linux",
+      "SimpleWebTransport",
+      "SonyPS4SavedGames",
+      "Telepathy",
+      "TwitchChatter",
+      "XInputDotNetPure",
+      "cInput",
+      "com.rlabrecque.steamworks.net",
+      "kcp2k"
+    ],
+    "other_plugin_dlls": 33,
+    "other_plugin_dlls_names": [
+      "System.Runtime.CompilerServices.Unsafe.dll",
+      "Unity.AI.Navigation.dll",
+      "Unity.Analytics.DataPrivacy.dll",
+      "Unity.Services.Analytics.dll",
+      "Unity.Services.Core.Analytics.dll",
+      "Unity.Services.Core.Components.dll",
+      "Unity.Services.Core.Configuration.dll",
+      "Unity.Services.Core.Device.dll",
+      "Unity.Services.Core.Environments.Internal.dll",
+      "Unity.Services.Core.Environments.dll",
+      "Unity.Services.Core.Internal.dll",
+      "Unity.Services.Core.Networking.dll",
+      "Unity.Services.Core.Registration.dll",
+      "Unity.Services.Core.Scheduler.dll",
+      "Unity.Services.Core.Telemetry.dll",
+      "Unity.Services.Core.Threading.dll",
+      "Unity.Services.Core.dll",
+      "Unity.TextMeshPro.dll",
+      "Unity.Timeline.dll",
+      "UnityEngine.Advertisements.dll",
+      "UnityEngine.Purchasing.AppleCore.dll",
+      "UnityEngine.Purchasing.AppleMacosStub.dll",
+      "UnityEngine.Purchasing.AppleStub.dll",
+      "UnityEngine.Purchasing.Codeless.dll",
+      "UnityEngine.Purchasing.SecurityCore.dll",
+      "UnityEngine.Purchasing.SecurityStub.dll",
+      "UnityEngine.Purchasing.Stores.dll",
+      "UnityEngine.Purchasing.WinRTCore.dll",
+      "UnityEngine.Purchasing.WinRTStub.dll",
+      "UnityEngine.Purchasing.dll",
+      "UnityEngine.SpatialTracking.dll",
+      "UnityEngine.UI.dll",
+      "UnityEngine.XR.LegacyInputHelpers.dll"
+    ],
+    "missing_script_reference_files": {
+      "GameObject/LevelEditorTile.prefab": 1,
+      "GameObject/LevelEditorTileAgentObject.prefab": 1,
+      "GameObject/LevelEditorTileFloorBottom.prefab": 1,
+      "GameObject/LevelEditorTileFull.prefab": 8,
+      "GameObject/XboxLiveServices.prefab": 1,
+      "Resources/Lights.prefab": 1,
+      "Scenes/MainGame.unity": 7
+    },
+    "missing_script_reference_count": 20,
+    "streaming_assets_files": [
+      "StreamingAssets/SaveIcon.png",
+      "StreamingAssets/UnityServicesProjectConfiguration.json"
+    ],
+    "character_pack_marker_exported": false,
+    "character_pack_marker_paths_in_export": [],
+    "original_character_pack_exists": true,
+    "original_character_pack_bytes": 390260,
+    "native_plugins_original": [
+      {
+        "name": "libEOSSDK-Linux-Shipping.so",
+        "path": "../.local/share/Steam/steamapps/common/Streets of Rogue/StreetsOfRogueLinux_Data/Plugins/libEOSSDK-Linux-Shipping.so",
+        "bytes": 28493432,
+        "sha256": "5d06b940d1d67736db2df3ce81520424b55b1fc0924bfc2f88ef7c06dc3c8a5c"
+      },
+      {
+        "name": "libEOSSDK-LinuxArm64-Shipping.so",
+        "path": "../.local/share/Steam/steamapps/common/Streets of Rogue/StreetsOfRogueLinux_Data/Plugins/libEOSSDK-LinuxArm64-Shipping.so",
+        "bytes": 25836048,
+        "sha256": "cc51a1d97be28927ffe8327e18f73605e62903d6d05ece14a24d57736554a7de"
+      },
+      {
+        "name": "libRakNet.so",
+        "path": "../.local/share/Steam/steamapps/common/Streets of Rogue/StreetsOfRogueLinux_Data/Plugins/libRakNet.so",
+        "bytes": 2648656,
+        "sha256": "c087e1faaa38b97cc16ad13c84a360fe121e1d4d9f5fc11ed8e833a5beeb2e0b"
+      },
+      {
+        "name": "libsteam_api.so",
+        "path": "../.local/share/Steam/steamapps/common/Streets of Rogue/StreetsOfRogueLinux_Data/Plugins/libsteam_api.so",
+        "bytes": 391056,
+        "sha256": "f2bdc356e6fdef0cf1bb51e0a71152f26446b7bcb8e2182fcd8c070aa50c3c7a"
+      }
+    ],
+    "native_plugins_original_count": 4,
+    "native_plugins_original_bytes": 57369192,
+    "native_plugins_exported": [],
+    "native_plugins_exported_count": 0,
+    "packages_lock_present": false,
+    "package_manifest_dependencies": 31,
+    "package_manifest_dependency_names": [
+      "com.unity.modules.ai",
+      "com.unity.modules.androidjni",
+      "com.unity.modules.animation",
+      "com.unity.modules.assetbundle",
+      "com.unity.modules.audio",
+      "com.unity.modules.cloth",
+      "com.unity.modules.director",
+      "com.unity.modules.imageconversion",
+      "com.unity.modules.imgui",
+      "com.unity.modules.jsonserialize",
+      "com.unity.modules.particlesystem",
+      "com.unity.modules.physics",
+      "com.unity.modules.physics2d",
+      "com.unity.modules.screencapture",
+      "com.unity.modules.terrain",
+      "com.unity.modules.terrainphysics",
+      "com.unity.modules.tilemap",
+      "com.unity.modules.ui",
+      "com.unity.modules.uielements",
+      "com.unity.modules.umbra",
+      "com.unity.modules.unityanalytics",
+      "com.unity.modules.unitywebrequest",
+      "com.unity.modules.unitywebrequestassetbundle",
+      "com.unity.modules.unitywebrequestaudio",
+      "com.unity.modules.unitywebrequesttexture",
+      "com.unity.modules.unitywebrequestwww",
+      "com.unity.modules.vehicles",
+      "com.unity.modules.video",
+      "com.unity.modules.vr",
+      "com.unity.modules.wind",
+      "com.unity.modules.xr"
+    ],
+    "project_settings_files": [
+      "AudioManager.asset",
+      "DelayedCallManager.asset",
+      "DynamicsManager.asset",
+      "EditorBuildSettings.asset",
+      "EditorSettings.asset",
+      "GraphicsSettings.asset",
+      "InputManager.asset",
+      "NavMeshAreas.asset",
+      "Physics2DSettings.asset",
+      "ProjectSettings.asset",
+      "ProjectVersion.txt",
+      "QualitySettings.asset",
+      "RuntimeInitializeOnLoadManager.asset",
+      "StreamingManager.asset",
+      "TagManager.asset",
+      "TimeManager.asset",
+      "UnityConnectSettings.asset",
+      "VFXManager.asset"
+    ],
+    "project_settings_file_count": 18,
+    "missing_default_project_settings": [
+      "PackageManagerSettings.asset",
+      "MemorySettings.asset",
+      "PresetManager.asset",
+      "VersionControlSettings.asset"
+    ]
+  },
+  "artifacts": {
+    "raw_test_logs": {
+      "runtime/rebuilt-code-test/logs/observe.bepinex.log": {
+        "bytes": 2072,
+        "sha256": "03278be8b1e2606f0889393c9535d774c8af86304db3bf32773b6adf54b62384"
+      },
+      "runtime/rebuilt-code-test/logs/observe.gamelog": {
+        "bytes": 884,
+        "sha256": "bf7a6e92f419223d314303f4f7ad1557bb5d451f2a17f11cf7a1f481c336b34c"
+      },
+      "runtime/rebuilt-code-test/logs/observe.jsonl": {
+        "bytes": 21055,
+        "sha256": "83a4d2195b968d81a99ab7c5c97814bf0d066bc280a7604837a66b802f558336"
+      },
+      "runtime/rebuilt-code-test/logs/observe.stdout": {
+        "bytes": 32439,
+        "sha256": "d28f9ee86d02fc6e98f204b9e034a961bdba1b38b342517e4e54f89aac53ead7"
+      },
+      "runtime/rebuilt-code-test/logs/plain-baseline.stdout": {
+        "bytes": 4097644,
+        "sha256": "0055b6b2abb2b5f0b66afb9b858606389a4f8f34afe9aa706cf74f668f11f28a"
+      },
+      "runtime/rebuilt-code-test/logs/plain-rebuilt.stdout": {
+        "bytes": 11524,
+        "sha256": "d67af48a5e6d9b49e4dcba54fc8d412326b16caf14e3539f40c21fb875aab041"
+      },
+      "runtime/rebuilt-code-test/logs/save.bepinex.log": {
+        "bytes": 3893,
+        "sha256": "2245929e34854c5576c52ef727301bc2b7ae8cccec3c12599d229e14ac543142"
+      },
+      "runtime/rebuilt-code-test/logs/save.gamelog": {
+        "bytes": 5093,
+        "sha256": "6e2015a79b0a908cfbd3af961bccd5d7de2c89a9926aff6190a8f1619f55183f"
+      },
+      "runtime/rebuilt-code-test/logs/save.jsonl": {
+        "bytes": 55411,
+        "sha256": "b6ef2f2ec524fc25e29d0be9f1b6c1359cfb49b979af9a82d28f137df287cc6e"
+      },
+      "runtime/rebuilt-code-test/logs/save.stdout": {
+        "bytes": 35929,
+        "sha256": "9d93e40ad47b612de41b0b3286a3e421fa25e599a67f2e09c64ab167ad3b2d41"
+      }
+    }
+  }
+}

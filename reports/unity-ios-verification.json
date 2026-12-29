@@ -1,0 +1,118 @@
+{
+  "generated_at_utc": "2026-12-29T01:06:58Z",
+  "platform": "ios",
+  "label": "iOS Xcode project (IL2CPP)",
+  "status": "passed",
+  "editor_build_status": "passed",
+  "editor_build_result": "Succeeded",
+  "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/ios-build",
+  "output_bytes_kind": "xcode_project_tree_bytes",
+  "output_exists": true,
+  "checks": [
+    {
+      "name": "xcode_output_dir_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build"
+    },
+    {
+      "name": "xcode_project_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Unity-iPhone.xcodeproj/project.pbxproj"
+    },
+    {
+      "name": "ios_info_plist_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Info.plist"
+    },
+    {
+      "name": "ios_xcode_bundle_id",
+      "ok": true,
+      "detail": "PRODUCT_BUNDLE_IDENTIFIER = com.streetsofrogue.offline"
+    },
+    {
+      "name": "ios_info_plist_bundle_id",
+      "ok": true,
+      "detail": "${PRODUCT_BUNDLE_IDENTIFIER}"
+    },
+    {
+      "name": "ios_data_dir_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Data"
+    },
+    {
+      "name": "ios_il2cpp_metadata_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Data/Managed/Metadata/global-metadata.dat"
+    },
+    {
+      "name": "ios_il2cpp_build_layout_no_mono_dll",
+      "ok": true,
+      "detail": "IL2CPP attendu sans Assembly-CSharp.dll"
+    },
+    {
+      "name": "ios_il2cpp_library_present",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Libraries/libil2cpp.a"
+    },
+    {
+      "name": "ios_il2cpp_metadata_contains_workshop_installer",
+      "ok": true,
+      "detail": "IntegratedWorkshopContent + OfflineSaveStore"
+    },
+    {
+      "name": "ios_streaming_assets_dir",
+      "ok": true,
+      "detail": "/home/dadounipattate/SoR-RE/runtime/unity-project/ios-build/Data/Raw/IntegratedWorkshopContent"
+    },
+    {
+      "name": "ios_entries_37_decompressed_sha256",
+      "ok": true,
+      "detail": "matched=37/37 missing=[] mismatched=[]"
+    },
+    {
+      "name": "ios_character_pack",
+      "ok": true,
+      "detail": "runtime/unity-project/ios-build/Data/Raw/Character Pack/CharacterPack.dat"
+    },
+    {
+      "name": "ios_no_eos_native_library",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "ios_native_project_sources_present",
+      "ok": true,
+      "detail": "Classes/Libraries"
+    },
+    {
+      "name": "editor_log_batchmode_clean_exit",
+      "ok": true,
+      "detail": "log=logs/unity-ios-build.log bytes=5220286"
+    },
+    {
+      "name": "editor_log_no_script_errors",
+      "ok": true,
+      "detail": "error CS count=0"
+    }
+  ],
+  "check_count": 17,
+  "checks_passed": 17,
+  "details": {
+    "xcode_project": "runtime/unity-project/ios-build/Unity-iPhone.xcodeproj/project.pbxproj",
+    "bundle_id": "${PRODUCT_BUNDLE_IDENTIFIER}",
+    "iwc": {
+      "matched": 37,
+      "expected": 37,
+      "missing": [],
+      "mismatched": []
+    },
+    "xcode_available": false,
+    "editor_log_sha256": "b097bbef6e76b137a5853a66463d35ad78c803073cf69c27b91e86a983ab08af"
+  },
+  "build_report": "reports/unity-ios-build.json",
+  "build_log": "logs/unity-ios-build.log",
+  "runtime_tested": false,
+  "runtime_evidence": null,
+  "runtime_scope": null,
+  "runtime_note": "Projet Xcode vérifié statiquement ; compilation/signature IPA et exécution impossibles sur Linux (Xcode/macOS requis)."
+}

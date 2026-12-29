@@ -1,0 +1,52 @@
+{
+  "failures_total": 386,
+  "missing_scripts_no_data": 21,
+  "retry_records_written": 367,
+  "retry_records_by_class": {
+    "ObjectSprite": 180,
+    "Rewired.Data.Mapping.HardwareJoystickMap": 173,
+    "AstarPath": 2,
+    "SessionDataBig": 1,
+    "Google2u.DescriptionNameDB": 1,
+    "Google2u.ItemNameDB": 1,
+    "Google2u.UnlockNameDB": 1,
+    "Google2u.DialogueNameDB": 1,
+    "Google2u.InterfaceNameDB": 1,
+    "Google2u.AgentNameDB": 1,
+    "LoadLevel": 1,
+    "Google2u.ObjectNameDB": 1,
+    "Google2u.StatusEffectNameDB": 1,
+    "CharacterSelect": 1,
+    "TileInfo": 1
+  },
+  "matched_scene_path_ids": 12,
+  "matched_hardware_joystick_maps_by_name": 173,
+  "object_sprite_prefab_blocks_found": 180,
+  "astar_prefab_blocks_found": 2,
+  "failure_classes_with_retry_data": [
+    "ObjectSprite",
+    "Rewired.Data.Mapping.HardwareJoystickMap",
+    "AstarPath",
+    "SessionDataBig",
+    "Google2u.DescriptionNameDB",
+    "Google2u.ItemNameDB",
+    "Google2u.UnlockNameDB",
+    "Google2u.DialogueNameDB",
+    "Google2u.InterfaceNameDB",
+    "Google2u.AgentNameDB",
+    "Google2u.ObjectNameDB",
+    "Google2u.StatusEffectNameDB",
+    "LoadLevel",
+    "CharacterSelect",
+    "TileInfo"
+  ],
+  "errors": [],
+  "output": "data/monobehaviours_retry.jsonl.gz",
+  "output_bytes": 1329019,
+  "matching_notes": [
+    "Scene components in MainGame.unity keep original path IDs (12 matched exactly).",
+    "HardwareJoystickMap assets are matched by m_Name (173/173).",
+    "ObjectSprite prefab components use AssetRipper-generated anchors; 180 blocks found for 178 failed + 2 already decoded by UnityPy; no exact path_id mapping.",
+    "AstarPath components are in Astar.prefab and AstarStreaming.prefab; matched by fields showNavGraphs/scanOnStartup (2 blocks)."
+  ]
+}

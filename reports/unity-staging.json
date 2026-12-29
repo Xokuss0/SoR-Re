@@ -1,0 +1,698 @@
+{
+  "generated_at_utc": "2026-12-26T19:37:09Z",
+  "status": "passed",
+  "errors": [],
+  "original_export": {
+    "path": "reconstructed/assetripper_unityproject/ExportedProject",
+    "manifest": "analysis/original-export.sha256",
+    "manifest_sha256": "318b6553939e969122151f270c6939b4df30874d89da0ba90f2c62ca53beff2e",
+    "files": 12906,
+    "entries": 13054,
+    "library_present": false,
+    "tree_sha256": "318b6553939e969122151f270c6939b4df30874d89da0ba90f2c62ca53beff2e"
+  },
+  "working_copy": "runtime/unity-project/ExportedProject",
+  "applied_this_run": {
+    "game_source_assemblies": 24,
+    "game_source_files": 4774,
+    "game_source_namespace_conversions": 4544,
+    "game_source_csc_rsp": 3,
+    "game_source_compatibility_fixes": 1,
+    "game_dlls_removed": 48,
+    "support_dlls_replaced_from_original": 32,
+    "dummy_support_dlls_removed": 1,
+    "monoscript_refs_rewritten": 898,
+    "monoscript_ref_files_changed": 653,
+    "validated_source": {
+      "Assembly-CSharp": {
+        "files": 2936,
+        "namespace_conversions": 2284
+      },
+      "Assembly-CSharp-firstpass": {
+        "files": 82,
+        "namespace_conversions": 64
+      }
+    },
+    "native_plugins": 4,
+    "native_plugin_metas": 4,
+    "character_pack_markers": 2,
+    "editor_postbuild_files": 2,
+    "wav_headers_repaired": 358,
+    "cursor_meta_updated": 1
+  },
+  "game_source_assemblies": {
+    "count": 24,
+    "expected": 24,
+    "source_root": "Assets/GameAssemblies",
+    "total_files": 4774,
+    "total_namespace_conversions": 4544,
+    "total_metas": 4774,
+    "asmdef_count": 24,
+    "csc_rsp_assemblies": [
+      "Mirror.BouncyCastle.Cryptography",
+      "Pathfinding.ClipperLib",
+      "Pathfinding.Ionic.Zip.Reduced"
+    ],
+    "compatibility_fixes": [
+      {
+        "assembly": "Rewired_Linux",
+        "source_path": "PGWhFwizDwKKzPkovWcsQcfVDcMB.cs",
+        "project_path": "Assets/GameAssemblies/Rewired_Linux/PGWhFwizDwKKzPkovWcsQcfVDcMB.cs",
+        "fixes": [
+          "generic-pointer-marshal"
+        ]
+      }
+    ],
+    "plugin_dlls_total": 32,
+    "support_dlls_total": 32,
+    "support_dlls_original_source": "original game StreetsOfRogueLinux_Data/Managed",
+    "support_dlls_unchanged": 32,
+    "support_dll_metas_unchanged": 32,
+    "game_dlls_remaining": 0,
+    "items": {
+      "AlienFXManagedWrapper3.5": {
+        "files": 8,
+        "namespace_conversions": 7,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "418475a0bee0b991243d5a5bb4952d2dda669b57893351a870136e5276386f27",
+        "meta_tree_sha256": "cad606da73c3d7789767d5e16a4bdafed40b0dd57e8b74661cefb58273478076"
+      },
+      "AstarPathfindingProject": {
+        "files": 247,
+        "namespace_conversions": 245,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "Pathfinding.ClipperLib",
+          "Pathfinding.Ionic.Zip.Reduced",
+          "Pathfinding.Poly2Tri"
+        ],
+        "source_tree_sha256": "4d7d5632e8a029601fb646c609de9bf4bdb300ab5c979e356ab06c04a1d9a2d2",
+        "meta_tree_sha256": "2f31e00e0b98b7f1c64350cae8f115ef427d29ede9082537a4f71d0d02bbccd7"
+      },
+      "GalaxyCSharp": {
+        "files": 257,
+        "namespace_conversions": 255,
+        "allow_unsafe": true,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "a0cebb54b8f778535076b368472bb7fc5ef103fbdc17b750971465ba33f0043a",
+        "meta_tree_sha256": "0e85773632f6d73459f705593c1341210f4c345139f81a5aa451697738d9008f"
+      },
+      "Mirror": {
+        "files": 131,
+        "namespace_conversions": 130,
+        "allow_unsafe": true,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "18a6b60aca794ec0b739dbb08441a9fdc2c6e0d2fde4f1fceefe57aea7fada85",
+        "meta_tree_sha256": "6a3fe0fe98b01e22cf595cc6203d603a16ae830286065b6ceeebcb42bd574275"
+      },
+      "Mirror.Authenticators": {
+        "files": 5,
+        "namespace_conversions": 4,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "Mirror"
+        ],
+        "source_tree_sha256": "c5b72b3e148858d9c32be9eb60757976a14595137ff6b5fb4464f09ea9602829",
+        "meta_tree_sha256": "ed16bb44f00383a0d1c983b0c573148a9e8a976338d62dc1e67a836c6ec59150"
+      },
+      "Mirror.BouncyCastle.Cryptography": {
+        "files": 2163,
+        "namespace_conversions": 2162,
+        "allow_unsafe": false,
+        "csc_rsp": true,
+        "references": [],
+        "source_tree_sha256": "898dd169d0e44910584d97f7b3d8df1a5c1acbc6067fbf215e9468a63f8b99bc",
+        "meta_tree_sha256": "8b1e36620866b09a971269884a53c6b30f7320a450ca498611e8186ce8db2157"
+      },
+      "Mirror.Components": {
+        "files": 69,
+        "namespace_conversions": 68,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "Mirror"
+        ],
+        "source_tree_sha256": "b6ba5d1fc8166b133ce6e375d83ad15a3e4e32d47548dd5201f05d4e0c2bcd40",
+        "meta_tree_sha256": "abe368f85ffb027fadadeb67ebfec2853c79e6b9fd427369884c91c16cee8a34"
+      },
+      "Mirror.Examples": {
+        "files": 175,
+        "namespace_conversions": 173,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "Mirror",
+          "Mirror.Components",
+          "Mirror.Transports"
+        ],
+        "source_tree_sha256": "d0a858252e083cf9b9b562ddecf4ca21b3bbe2133388a087ce9bcea608091298",
+        "meta_tree_sha256": "bfafc1116164095b0a7ae473d09b7b57864fb2707f731434bbd63bceff81c893"
+      },
+      "Mirror.Transports": {
+        "files": 37,
+        "namespace_conversions": 36,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "Mirror",
+          "Mirror.BouncyCastle.Cryptography",
+          "SimpleWebTransport",
+          "Telepathy",
+          "kcp2k"
+        ],
+        "source_tree_sha256": "09cc1440c3d85395dbc1040caab80340b74e58e48f68b4c74ccd593a5d6ae224",
+        "meta_tree_sha256": "740799bde09020cc83b4b016ed3303d9e8d3241ca2b952b6d7c9ecad4a5a45ae"
+      },
+      "Newtonsoft.Json": {
+        "files": 267,
+        "namespace_conversions": 266,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "3d27b76ed0736129d65cbaca19a9d1ae82dbbe38252b4e33b5ba7883cd80f218",
+        "meta_tree_sha256": "fbf4eadf8702a01f17ae1e894810f422129c4f6b18a7381859896eb9d49e36d2"
+      },
+      "Pathfinding.ClipperLib": {
+        "files": 24,
+        "namespace_conversions": 23,
+        "allow_unsafe": false,
+        "csc_rsp": true,
+        "references": [],
+        "source_tree_sha256": "6dc403616b08c590dd919be0b60a20890ae1f3eb798d06e073362d6c38f8f1bb",
+        "meta_tree_sha256": "84197df5bcf1d02d486320ac207d4828475230e28626399a96ecf44a6612fa50"
+      },
+      "Pathfinding.Ionic.Zip.Reduced": {
+        "files": 91,
+        "namespace_conversions": 90,
+        "allow_unsafe": false,
+        "csc_rsp": true,
+        "references": [],
+        "source_tree_sha256": "fcd9e6f1545dca9bdd58b446e381afb2e2f7fdebd00a4d4c86058ec703ddbeeb",
+        "meta_tree_sha256": "3e3e776add4c5875cb3742b2fdb8b3fdd792d10fd5ef0306f33cfc1183400910"
+      },
+      "Pathfinding.Poly2Tri": {
+        "files": 31,
+        "namespace_conversions": 30,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "8fb3ea119db1e4ed31fdb140c2f02352b49a4f95bf717d2909494a249539c422",
+        "meta_tree_sha256": "9bdae8594b95dc8a0bdf246f9b9c5a34b15bbd7fd9faa5d5c93756c2250e9725"
+      },
+      "Purchasing.Common": {
+        "files": 7,
+        "namespace_conversions": 6,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "8ce64f29b00e47fe7773a87de3f9973fb9aa5299bce9972784ebc850e18cb305",
+        "meta_tree_sha256": "39039864abd5ef74b6108aa22fba6396a5422329ce1d990abc226e6a587d88ca"
+      },
+      "Rewired_Core": {
+        "files": 580,
+        "namespace_conversions": 483,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "3a3c21a136ace8aacb8628f78bd888ff1be19d2fdd56a0c403da61bb872acccd",
+        "meta_tree_sha256": "34bdb930dea50dd30d62740ab5f914e71fd466437e401c384f51dc800d290f70"
+      },
+      "Rewired_Linux": {
+        "files": 117,
+        "namespace_conversions": 13,
+        "allow_unsafe": true,
+        "csc_rsp": false,
+        "references": [
+          "Rewired_Core"
+        ],
+        "source_tree_sha256": "5de6256ae6945e7d7e02096b1dab3a7cc4cd7dd811bb0b081146d67b032c8a01",
+        "meta_tree_sha256": "8ece7968dc97ddb01ebb6cc08e809d685f194b964a9e7bd9a22b1f64f027fa70"
+      },
+      "SimpleWebTransport": {
+        "files": 35,
+        "namespace_conversions": 34,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [
+          "GalaxyCSharp"
+        ],
+        "source_tree_sha256": "03d789272625b1a8aca1cc49cb63e19cf744333afd3b7654f945569db2375516",
+        "meta_tree_sha256": "50a77a98095d01f01feefc1cc04427fb48bb640b324819db4dc43fc85e6ec8d6"
+      },
+      "SonyPS4SavedGames": {
+        "files": 4,
+        "namespace_conversions": 3,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "72643103157590238d5454fe3b80767ce623f6688df7ddb2e96f0dc51a76c655",
+        "meta_tree_sha256": "469095526b02828afa4138c50c37c07a8a933e2e660ce5e18f15d51372ccc8c6"
+      },
+      "Telepathy": {
+        "files": 14,
+        "namespace_conversions": 13,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "9e55c6d7bffdb74cdf7b253d4ea6dec704a0ef62bdf83a998b34f8d254ba0d66",
+        "meta_tree_sha256": "1681b2dc1456ea19ebda18df4f8aaa6b8c7a68bdf5badf76be0ff382cd366aea"
+      },
+      "TwitchChatter": {
+        "files": 16,
+        "namespace_conversions": 15,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "13076754fccdbdd58929ce504b091579e7175759462f33e8d04f6bf65fefafe8",
+        "meta_tree_sha256": "3280f9513d65c9fb23f9983b3661c553c660f6a652f0e39a2c4d0f196a197574"
+      },
+      "XInputDotNetPure": {
+        "files": 12,
+        "namespace_conversions": 11,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "e6191be2fd4d292fb29d72c3ffc8a2e22dab7975aab3e83c6ab563f861609204",
+        "meta_tree_sha256": "266ff77a265447c3184539683b76971f6815e0a90fd9440f6c9bb1ed1eea452a"
+      },
+      "cInput": {
+        "files": 5,
+        "namespace_conversions": 0,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "3b10fb93968a467de4f65d03069c5734ebefc1e09b2bb711c20df69969c0e3a0",
+        "meta_tree_sha256": "1fee1d0828985fb2286636d24e1d553da5dfce3cf76a5b7d85e7a46adba114ae"
+      },
+      "com.rlabrecque.steamworks.net": {
+        "files": 459,
+        "namespace_conversions": 458,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "8046325f31f90fa87d153cf25bb918f207099cfe76b6f7ca23fa1039c50a12d1",
+        "meta_tree_sha256": "898dad9d496ae171f746711b69393b27b358a4dd73051e2341d55e9c5e9100f7"
+      },
+      "kcp2k": {
+        "files": 20,
+        "namespace_conversions": 19,
+        "allow_unsafe": false,
+        "csc_rsp": false,
+        "references": [],
+        "source_tree_sha256": "f25215a7a6768003993fe73d683d619275ea31ab4733fc566317121e99d74aa4",
+        "meta_tree_sha256": "6249798799d33985a5ff02e79a7e9b42b7cffcc004c525c70e3f4632e7d78eed"
+      }
+    },
+    "source_tree_sha256": "488312c826526401a8cfdf6a8be9d1e35169044de2e7f64c2a74de91e1f5b499",
+    "meta_tree_sha256": "f2bb1c524a42f17f891c21e55dcb64d07820b4ed9b27ea093f893cb8291fe579"
+  },
+  "monoscript_references": {
+    "mapping_config": "analysis/unity-dll-script-refs.json",
+    "mapping_config_sha256": "61ceb149497192b5672f8e8cbd9bf7dab0cfd54057a72a922049e3cbfc7bfde0",
+    "unique_mappings": 17,
+    "total_original_references": 898,
+    "present_references": 898,
+    "old_game_dll_references_remaining": 0,
+    "entries": [
+      {
+        "assembly": "AstarPathfindingProject",
+        "dll_guid": "a3825d626d49b4e8366365dfd9c12e64",
+        "dll_file_id": "-1764289419",
+        "class_name": "GraphUpdateScene",
+        "full_name": "Pathfinding.GraphUpdateScene",
+        "source_path": "Assets/GameAssemblies/AstarPathfindingProject/Pathfinding/GraphUpdateScene.cs",
+        "source_guid": "d57ea1beb1428b54093d0273fcca20ca",
+        "original_reference_count": 419,
+        "present_references": 419
+      },
+      {
+        "assembly": "AstarPathfindingProject",
+        "dll_guid": "a3825d626d49b4e8366365dfd9c12e64",
+        "dll_file_id": "-2111515581",
+        "class_name": "SimpleSmoothModifier",
+        "full_name": "Pathfinding.SimpleSmoothModifier",
+        "source_path": "Assets/GameAssemblies/AstarPathfindingProject/Pathfinding/SimpleSmoothModifier.cs",
+        "source_guid": "a648e7271c307e518ab744af0c558852",
+        "original_reference_count": 4,
+        "present_references": 4
+      },
+      {
+        "assembly": "AstarPathfindingProject",
+        "dll_guid": "a3825d626d49b4e8366365dfd9c12e64",
+        "dll_file_id": "1513925151",
+        "class_name": "AstarPath",
+        "full_name": "AstarPath",
+        "source_path": "Assets/GameAssemblies/AstarPathfindingProject/AstarPath.cs",
+        "source_guid": "0b0fb0d144001f2b21ac6acdf95750b3",
+        "original_reference_count": 2,
+        "present_references": 2
+      },
+      {
+        "assembly": "AstarPathfindingProject",
+        "dll_guid": "a3825d626d49b4e8366365dfd9c12e64",
+        "dll_file_id": "1526319846",
+        "class_name": "Seeker",
+        "full_name": "Pathfinding.Seeker",
+        "source_path": "Assets/GameAssemblies/AstarPathfindingProject/Pathfinding/Seeker.cs",
+        "source_guid": "d72cedc071a81e060db5e2a1a54baf81",
+        "original_reference_count": 4,
+        "present_references": 4
+      },
+      {
+        "assembly": "Mirror",
+        "dll_guid": "f5de03243f0810025e7802b3b315681e",
+        "dll_file_id": "860895539",
+        "class_name": "NetworkIdentity",
+        "full_name": "Mirror.NetworkIdentity",
+        "source_path": "Assets/GameAssemblies/Mirror/Mirror/NetworkIdentity.cs",
+        "source_guid": "b9bfb42e6c3bd1b25f6ce2ac40a7a239",
+        "original_reference_count": 272,
+        "present_references": 272
+      },
+      {
+        "assembly": "Mirror.Components",
+        "dll_guid": "0f09b8ddd7de68d6cd0e3586a033fe56",
+        "dll_file_id": "-231825614",
+        "class_name": "NetworkTransformReliable",
+        "full_name": "Mirror.NetworkTransformReliable",
+        "source_path": "Assets/GameAssemblies/Mirror.Components/Mirror/NetworkTransformReliable.cs",
+        "source_guid": "f90952ad85034b0ccd2603ed08f705f3",
+        "original_reference_count": 2,
+        "present_references": 2
+      },
+      {
+        "assembly": "Mirror.Components",
+        "dll_guid": "0f09b8ddd7de68d6cd0e3586a033fe56",
+        "dll_file_id": "1341473285",
+        "class_name": "NetworkTransformUnreliable",
+        "full_name": "Mirror.NetworkTransformUnreliable",
+        "source_path": "Assets/GameAssemblies/Mirror.Components/Mirror/NetworkTransformUnreliable.cs",
+        "source_guid": "919b0fa8223bd09a91f87667430ae35b",
+        "original_reference_count": 1,
+        "present_references": 1
+      },
+      {
+        "assembly": "Mirror.Components",
+        "dll_guid": "0f09b8ddd7de68d6cd0e3586a033fe56",
+        "dll_file_id": "2062550743",
+        "class_name": "NetworkRigidbodyUnreliable2D",
+        "full_name": "Mirror.NetworkRigidbodyUnreliable2D",
+        "source_path": "Assets/GameAssemblies/Mirror.Components/Mirror/NetworkRigidbodyUnreliable2D.cs",
+        "source_guid": "b57cfdc5979cdb132205071dd22df895",
+        "original_reference_count": 4,
+        "present_references": 4
+      },
+      {
+        "assembly": "Mirror.Transports",
+        "dll_guid": "29330166bdfb78d14f72d9f08e4577de",
+        "dll_file_id": "-1665312817",
+        "class_name": "LatencySimulation",
+        "full_name": "Mirror.LatencySimulation",
+        "source_path": "Assets/GameAssemblies/Mirror.Transports/Mirror/LatencySimulation.cs",
+        "source_guid": "a77ce7a844b0de0d4b125e6a0f9df7c5",
+        "original_reference_count": 1,
+        "present_references": 1
+      },
+      {
+        "assembly": "Mirror.Transports",
+        "dll_guid": "29330166bdfb78d14f72d9f08e4577de",
+        "dll_file_id": "-912802378",
+        "class_name": "KcpTransport",
+        "full_name": "kcp2k.KcpTransport",
+        "source_path": "Assets/GameAssemblies/Mirror.Transports/kcp2k/KcpTransport.cs",
+        "source_guid": "31e23d245075f45461de33cb7026979d",
+        "original_reference_count": 2,
+        "present_references": 2
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "-2084043497",
+        "class_name": "ControllerDataFiles",
+        "full_name": "Rewired.Data.ControllerDataFiles",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data/ControllerDataFiles.cs",
+        "source_guid": "6dd663405b48dccd447c03f898c1b738",
+        "original_reference_count": 1,
+        "present_references": 1
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "-494268833",
+        "class_name": "CustomCalculation_CompareElementValues",
+        "full_name": "Rewired.Data.Mapping.CustomCalculation_CompareElementValues",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/CustomCalculation_CompareElementValues.cs",
+        "source_guid": "91f1617ed3e2881bcbe2740696194501",
+        "original_reference_count": 1,
+        "present_references": 1
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "1213223493",
+        "class_name": "CustomCalculation_Accelerometer",
+        "full_name": "Rewired.Data.Mapping.CustomCalculation_Accelerometer",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/CustomCalculation_Accelerometer.cs",
+        "source_guid": "bb596eaf92e6cd4de329ef8193f655e8",
+        "original_reference_count": 2,
+        "present_references": 2
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "1351212051",
+        "class_name": "HardwareJoystickTemplateMap",
+        "full_name": "Rewired.Data.Mapping.HardwareJoystickTemplateMap",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/HardwareJoystickTemplateMap.cs",
+        "source_guid": "4138ff10a91b6ea8552e05299796ed26",
+        "original_reference_count": 6,
+        "present_references": 6
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "264498797",
+        "class_name": "CustomCalculation_LogitechGRacingWheelPedals",
+        "full_name": "Rewired.Data.Mapping.CustomCalculation_LogitechGRacingWheelPedals",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/CustomCalculation_LogitechGRacingWheelPedals.cs",
+        "source_guid": "ce84ee6b679a53beb430985f9dd5a089",
+        "original_reference_count": 1,
+        "present_references": 1
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "323110133",
+        "class_name": "HardwareJoystickMap",
+        "full_name": "Rewired.Data.Mapping.HardwareJoystickMap",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/HardwareJoystickMap.cs",
+        "source_guid": "f52b22ebfd8155b5e9b3b78f6d73b97d",
+        "original_reference_count": 175,
+        "present_references": 175
+      },
+      {
+        "assembly": "Rewired_Core",
+        "dll_guid": "da77c7bbf69f66ab2145560542327715",
+        "dll_file_id": "49295205",
+        "class_name": "CustomCalculation_FirstNonZero",
+        "full_name": "Rewired.Data.Mapping.CustomCalculation_FirstNonZero",
+        "source_path": "Assets/GameAssemblies/Rewired_Core/Rewired.Data.Mapping/CustomCalculation_FirstNonZero.cs",
+        "source_guid": "823755a3a0af036abcc58ad8414e8175",
+        "original_reference_count": 1,
+        "present_references": 1
+      }
+    ]
+  },
+  "validated_source": {
+    "total_staged_files": 3018,
+    "staged_tree_sha256": "32c3110e65265020220dd2e6edce51c7b3b5abf5148d98e7fa983fffa2b5c7f2",
+    "preserved_meta_tree_sha256": "cf91a3cc4c721cb9c4caa576381103899cc6924a13256c7c30b12a902fa65f7c",
+    "assemblies": {
+      "Assembly-CSharp": {
+        "staged_files": 2936,
+        "expected_files": 2936,
+        "source_tree": "runtime/build-check-src/Assembly-CSharp",
+        "excluded_generated": [
+          "UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs"
+        ],
+        "preserved_cs_meta_files": 1515,
+        "expected_cs_meta_files": 1515,
+        "file_scoped_namespaces_converted": 2284,
+        "expected_namespace_conversions": 2284,
+        "staged_tree_sha256": "2adce3293127a1bf61b622d16451df487b4eadc4f0631aca5990c4dcecc516a4",
+        "preserved_meta_tree_sha256": "f84c12e5df07fe1c43f11084387c2f368a0d8dd362f8b739a6f5824d57e47084",
+        "accessor_calls": 0,
+        "enum_none_uses": 0,
+        "public_mirror_overrides": 0
+      },
+      "Assembly-CSharp-firstpass": {
+        "staged_files": 82,
+        "expected_files": 82,
+        "source_tree": "runtime/build-check-src/Assembly-CSharp-firstpass",
+        "excluded_generated": [
+          "UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs"
+        ],
+        "preserved_cs_meta_files": 57,
+        "expected_cs_meta_files": 57,
+        "file_scoped_namespaces_converted": 64,
+        "expected_namespace_conversions": 64,
+        "staged_tree_sha256": "54eabaa94d16a081e0d72b6d9341e63da5cb0912214099e743f9e9f25f4eebc6",
+        "preserved_meta_tree_sha256": "2bc4f7a0da52533a22f3d97972653aa1bfd99d24564135a8d5b3ca16fdbc169e",
+        "accessor_calls": 0,
+        "enum_none_uses": 0,
+        "public_mirror_overrides": 0
+      }
+    }
+  },
+  "native_plugins": {
+    "count": 4,
+    "meta_count": 4,
+    "total_bytes": 57369192,
+    "items": [
+      {
+        "name": "libEOSSDK-Linux-Shipping.so",
+        "arch": "x86_64",
+        "target": "Assets/Plugins/x86_64/libEOSSDK-Linux-Shipping.so",
+        "bytes": 28493432,
+        "sha256": "5d06b940d1d67736db2df3ce81520424b55b1fc0924bfc2f88ef7c06dc3c8a5c",
+        "target_ok": true,
+        "meta_path": "Assets/Plugins/x86_64/libEOSSDK-Linux-Shipping.so.meta",
+        "meta_present": true,
+        "meta_ok": true,
+        "meta_sha256": "236c1ac5b0f22df83bf48a2e892df7e1a82aae88ca983fa4c5605f0f71f03d00",
+        "meta_expected_sha256": "236c1ac5b0f22df83bf48a2e892df7e1a82aae88ca983fa4c5605f0f71f03d00",
+        "guid": "c1c51f805ad5a4a583354a51102fdb8e",
+        "parsed_platforms": [
+          "Any",
+          "Editor",
+          "Standalone"
+        ],
+        "any_enabled": false,
+        "editor_cpu": "x86_64",
+        "linux_enabled": true,
+        "linux_cpu": "x86_64",
+        "enabled_for": "Standalone:Linux64:x86_64",
+        "editor_enabled": false
+      },
+      {
+        "name": "libRakNet.so",
+        "arch": "x86_64",
+        "target": "Assets/Plugins/x86_64/libRakNet.so",
+        "bytes": 2648656,
+        "sha256": "c087e1faaa38b97cc16ad13c84a360fe121e1d4d9f5fc11ed8e833a5beeb2e0b",
+        "target_ok": true,
+        "meta_path": "Assets/Plugins/x86_64/libRakNet.so.meta",
+        "meta_present": true,
+        "meta_ok": true,
+        "meta_sha256": "7daf800d7cfa1df9d16d5de1fd705580903b99dffbf29f38d9bc3278e24d88be",
+        "meta_expected_sha256": "7daf800d7cfa1df9d16d5de1fd705580903b99dffbf29f38d9bc3278e24d88be",
+        "guid": "2eda6b488ab561cc82193a1e34ca9cc2",
+        "parsed_platforms": [
+          "Any",
+          "Editor",
+          "Standalone"
+        ],
+        "any_enabled": false,
+        "editor_cpu": "x86_64",
+        "linux_enabled": true,
+        "linux_cpu": "x86_64",
+        "enabled_for": "Standalone:Linux64:x86_64",
+        "editor_enabled": false
+      },
+      {
+        "name": "libsteam_api.so",
+        "arch": "x86_64",
+        "target": "Assets/Plugins/x86_64/libsteam_api.so",
+        "bytes": 391056,
+        "sha256": "f2bdc356e6fdef0cf1bb51e0a71152f26446b7bcb8e2182fcd8c070aa50c3c7a",
+        "target_ok": true,
+        "meta_path": "Assets/Plugins/x86_64/libsteam_api.so.meta",
+        "meta_present": true,
+        "meta_ok": true,
+        "meta_sha256": "3d5d335bcc35ad5ac000cf3b9151bb9535a5122a6b3c1d43203270ad2594c5c4",
+        "meta_expected_sha256": "3d5d335bcc35ad5ac000cf3b9151bb9535a5122a6b3c1d43203270ad2594c5c4",
+        "guid": "f4102d968bde495a304b594304c8cce6",
+        "parsed_platforms": [
+          "Any",
+          "Editor",
+          "Standalone"
+        ],
+        "any_enabled": false,
+        "editor_cpu": "x86_64",
+        "linux_enabled": true,
+        "linux_cpu": "x86_64",
+        "enabled_for": "Standalone:Linux64:x86_64",
+        "editor_enabled": false
+      },
+      {
+        "name": "libEOSSDK-LinuxArm64-Shipping.so",
+        "arch": "aarch64",
+        "target": "Assets/Plugins/ARM64/libEOSSDK-LinuxArm64-Shipping.so",
+        "bytes": 25836048,
+        "sha256": "cc51a1d97be28927ffe8327e18f73605e62903d6d05ece14a24d57736554a7de",
+        "target_ok": true,
+        "meta_path": "Assets/Plugins/ARM64/libEOSSDK-LinuxArm64-Shipping.so.meta",
+        "meta_present": true,
+        "meta_ok": true,
+        "meta_sha256": "fb0e5ed9ca64d4af390c61f697715cac47ed2c18d68f23f7a23e2a2bb21f5c3c",
+        "meta_expected_sha256": "fb0e5ed9ca64d4af390c61f697715cac47ed2c18d68f23f7a23e2a2bb21f5c3c",
+        "guid": "7ae27f21944ae8952133d8b97d9b8026",
+        "parsed_platforms": [
+          "Any",
+          "Editor",
+          "Standalone"
+        ],
+        "any_enabled": false,
+        "editor_cpu": "x86_64",
+        "linux_enabled": true,
+        "linux_cpu": "ARM64",
+        "enabled_for": "Standalone:Linux64:ARM64",
+        "editor_enabled": false
+      }
+    ]
+  },
+  "character_pack": {
+    "bytes": 390260,
+    "sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+    "targets": [
+      {
+        "path": "Character Pack/CharacterPack.dat",
+        "bytes": 390260,
+        "sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec"
+      },
+      {
+        "path": "Assets/StreamingAssets/Character Pack/CharacterPack.dat",
+        "bytes": 390260,
+        "sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec"
+      }
+    ],
+    "post_build_script": "Assets/Editor/CharacterPackPostBuild.cs",
+    "post_build_script_present": true,
+    "post_build_script_sha256": "aecc9779895cc2947a976648d1311f085e6030613bcee0da662a1f08e952d3af",
+    "post_build_script_meta": "Assets/Editor/CharacterPackPostBuild.cs.meta",
+    "post_build_script_meta_present": true,
+    "post_build_script_meta_ok": true,
+    "post_build_script_meta_sha256": "fc37a89cc31d28abb372811bdcf40a48732d88c987811bf61d597557ffdb9702",
+    "post_build_script_guid": "97ec76c7cf3a36cbb03ea89f70aeb353"
+  },
+  "wav_headers": {
+    "wav_files": 419,
+    "zero_headers_original": 358,
+    "zero_headers_work": 0
+  },
+  "cursor_meta": {
+    "compression_original": 2,
+    "compression_work": 0
+  },
+  "unresolved_offline_gaps": {
+    "dummy_shaders": 35,
+    "missing_script_reference_files": 7,
+    "missing_script_references": 20
+  }
+}

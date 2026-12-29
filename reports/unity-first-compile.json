@@ -1,0 +1,261 @@
+{
+  "generated_at_utc": "2026-12-18T17:09:56Z",
+  "status": "passed",
+  "errors": [],
+  "unity_editor": {
+    "version": "2022.3.60f1",
+    "changeset": "5f63fdee6d95",
+    "path": "Unity/Hub/Editor/2022.3.60f1/Editor/Unity"
+  },
+  "working_copy": "runtime/unity-project/ExportedProject",
+  "original_export": {
+    "path": "reconstructed/assetripper_unityproject/ExportedProject",
+    "files": 12906,
+    "entries": 13054,
+    "library_present": false,
+    "tree_sha256": "318b6553939e969122151f270c6939b4df30874d89da0ba90f2c62ca53beff2e"
+  },
+  "staging": {
+    "report": "reports/unity-staging.json",
+    "report_sha256": "895f8fdaaaa879e87262c55ba4efc1cf418b64920a9162269eb59c58bf5bb00e",
+    "post_compile_state_matches": true,
+    "post_compile_errors": []
+  },
+  "working_copy_fixes": {
+    "game_source_assemblies_staged": 24,
+    "game_source_files": 4774,
+    "game_source_namespace_conversions": 4544,
+    "game_source_csc_rsp_assemblies": 3,
+    "game_source_compatibility_fixes": 1,
+    "game_dlls_remaining": 0,
+    "support_dlls_unchanged": 32,
+    "monoscript_ref_mappings": 17,
+    "monoscript_refs_present": 898,
+    "monoscript_old_dll_refs_remaining": 0,
+    "validated_source_files": 3018,
+    "script_namespace_conversions": 2348,
+    "preserved_cs_meta_files": 1572,
+    "native_plugins_staged": 4,
+    "native_plugin_metas": 4,
+    "native_plugin_bytes": 57369192,
+    "character_pack_markers": 2,
+    "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+    "wav_zero_headers_work": 0,
+    "cursor_compression_work": 0,
+    "dummy_shaders": 35,
+    "missing_script_reference_files": 7,
+    "missing_script_references": 20
+  },
+  "applied_this_run": {
+    "game_source_assemblies": 24,
+    "game_source_files": 4774,
+    "game_source_namespace_conversions": 4544,
+    "game_source_csc_rsp": 3,
+    "game_source_compatibility_fixes": 1,
+    "game_dlls_removed": 48,
+    "support_dlls_replaced_from_original": 32,
+    "dummy_support_dlls_removed": 1,
+    "monoscript_refs_rewritten": 898,
+    "monoscript_ref_files_changed": 653,
+    "validated_source": {
+      "Assembly-CSharp": {
+        "files": 2936,
+        "namespace_conversions": 2284
+      },
+      "Assembly-CSharp-firstpass": {
+        "files": 82,
+        "namespace_conversions": 64
+      }
+    },
+    "native_plugins": 4,
+    "native_plugin_metas": 4,
+    "character_pack_markers": 2,
+    "editor_postbuild_files": 2,
+    "wav_headers_repaired": 358,
+    "cursor_meta_updated": 1
+  },
+  "compile": {
+    "log": "logs/unity-last-compile.log",
+    "log_sha256": "4aa10fe89e6c6a59b080d234f78f4cf0dca00b0c7992e8a95f855141f51b3315",
+    "log_bytes": 5776329,
+    "exit_code": 0,
+    "elapsed_sec": 119.4,
+    "timed_out": false,
+    "xdg_config_isolated": true,
+    "xdg_config_cleanup_ok": true,
+    "import_starts": 12527,
+    "script_errors": 0,
+    "import_errors": 0,
+    "warnings": 5692,
+    "warning_codes": {
+      "CS0067": 4,
+      "CS0108": 4,
+      "CS0109": 4,
+      "CS0162": 32,
+      "CS0169": 202,
+      "CS0219": 44,
+      "CS0252": 12,
+      "CS0253": 4,
+      "CS0414": 94,
+      "CS0436": 752,
+      "CS0618": 616,
+      "CS0628": 16,
+      "CS0649": 1292,
+      "CS0675": 46,
+      "CS1066": 8,
+      "CS1717": 6,
+      "CS1718": 4,
+      "CS3001": 2,
+      "CS3002": 2,
+      "CS4014": 4,
+      "CS8632": 2544
+    },
+    "tundra_build_success": true,
+    "batchmode_clean_exit": true,
+    "entitlement_resolved": true,
+    "personal_entitlement": true
+  },
+  "compiled_assemblies": {
+    "Assembly-CSharp.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Assembly-CSharp.dll",
+      "bytes": 8538112,
+      "sha256": "e830c48f59629fe45a0315085737415c544d97be67a15be8a40eec8449a3d836"
+    },
+    "Assembly-CSharp-firstpass.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll",
+      "bytes": 269824,
+      "sha256": "cddc03ecf988bb3be4581585165217481f2a79b8fd510a6a92b56c3ab38be170"
+    },
+    "Assembly-CSharp-Editor.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll",
+      "bytes": 9216,
+      "sha256": "e4c5dc84a1067dd023b95656c037fc8c938805a5c8b7ce1e3c763f0c464128ff"
+    },
+    "AlienFXManagedWrapper3.5.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/AlienFXManagedWrapper3.5.dll",
+      "bytes": 10752,
+      "sha256": "4c5ecca3f279d674a29b50d06982fd0b577fc5429acb674687326510742bd20d"
+    },
+    "AstarPathfindingProject.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/AstarPathfindingProject.dll",
+      "bytes": 606208,
+      "sha256": "30bf9c8260cd3686089ce4e79acf2dc9ffd376f48d4a9b86b51127a8336aaa87"
+    },
+    "GalaxyCSharp.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/GalaxyCSharp.dll",
+      "bytes": 450048,
+      "sha256": "41db30efbdcd8aefa674d3b8deacddef4a039b68e538183a10814dc7f35d13c4"
+    },
+    "Mirror.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.dll",
+      "bytes": 229888,
+      "sha256": "7d0d95a8336b91bc2b7a875f80b0a79077b43d323ec07a885dd6780a07602d1f"
+    },
+    "Mirror.Authenticators.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.Authenticators.dll",
+      "bytes": 31744,
+      "sha256": "172d090d2c224150a2a9ad6f495fd09e91e7f1e6e9c1e0728e240b26f84d0af1"
+    },
+    "Mirror.BouncyCastle.Cryptography.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.BouncyCastle.Cryptography.dll",
+      "bytes": 7238144,
+      "sha256": "0a5e4c671a962cd9343677f123e5ea69a0369286e3edf0a7f4672b043cba508f"
+    },
+    "Mirror.Components.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.Components.dll",
+      "bytes": 176128,
+      "sha256": "23e45554b81273e71f77c2346355729059ef17393cf42d3a7cc5ba8fdede826b"
+    },
+    "Mirror.Examples.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.Examples.dll",
+      "bytes": 265216,
+      "sha256": "f2b0a1f38d840be835b9ffa95c597469ebd6e71248052f94066a3d3dcc58c725"
+    },
+    "Mirror.Transports.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Mirror.Transports.dll",
+      "bytes": 95232,
+      "sha256": "4e528aabc650224e2c44dad6b44141010bbf275e60596fd31f394528545e6430"
+    },
+    "Newtonsoft.Json.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Newtonsoft.Json.dll",
+      "bytes": 710144,
+      "sha256": "93a49934806a7407310e9fb7a8c7d92b2581aa5032bb06d99ae9d8bca50879d4"
+    },
+    "Pathfinding.ClipperLib.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Pathfinding.ClipperLib.dll",
+      "bytes": 56832,
+      "sha256": "676f3b37dc1b9a03225f305332dec698ee25f9ca8f2b05a756dd01ad0d96be6d"
+    },
+    "Pathfinding.Ionic.Zip.Reduced.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Pathfinding.Ionic.Zip.Reduced.dll",
+      "bytes": 233472,
+      "sha256": "b8106a2871d85abc0efbd5156cd21c1812bf5440e56c0c8cdc53732e15d6f199"
+    },
+    "Pathfinding.Poly2Tri.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Pathfinding.Poly2Tri.dll",
+      "bytes": 39424,
+      "sha256": "3a1e4b248955b1a1af8a03964f48f68f738f6de2272699a918583c33a0af0e1c"
+    },
+    "Purchasing.Common.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Purchasing.Common.dll",
+      "bytes": 13824,
+      "sha256": "10e2d10a7a36dbfc070894fce0a9edb619a6380834fe07666c028459c6ca6a8f"
+    },
+    "Rewired_Core.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Rewired_Core.dll",
+      "bytes": 2135552,
+      "sha256": "32508e1b43387cc23375ffe6f0df79b2acfe52e21e73d6d79ff7db9825622518"
+    },
+    "Rewired_Linux.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Rewired_Linux.dll",
+      "bytes": 521216,
+      "sha256": "d950e24c47e7d4c6155a180b4c0896dfd660cfd1430bc9db5d440d8b022f3ad5"
+    },
+    "SimpleWebTransport.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/SimpleWebTransport.dll",
+      "bytes": 49152,
+      "sha256": "99b1d9b72538b7d00ed8307648bac29b9ab48830ce541a8ba5a8586deb027298"
+    },
+    "SonyPS4SavedGames.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/SonyPS4SavedGames.dll",
+      "bytes": 12800,
+      "sha256": "07e7139dc0fbd4f87ab43461d4b520458ad438c20bf7b786431da3e0afab553a"
+    },
+    "Telepathy.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/Telepathy.dll",
+      "bytes": 21504,
+      "sha256": "ee999c8b756b68d37ff5137691ad59f7c0f597124e80b8071b49f8217a697ec1"
+    },
+    "TwitchChatter.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/TwitchChatter.dll",
+      "bytes": 33280,
+      "sha256": "b2bc17bb13d0db3913881b8152636d4f5dafd679df65561256e7307d8bad3ae8"
+    },
+    "XInputDotNetPure.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/XInputDotNetPure.dll",
+      "bytes": 11264,
+      "sha256": "3ddca28d554bd062876eb9bfec0a4e118c46918e17ac4c3ebf56b10297eacc53"
+    },
+    "cInput.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/cInput.dll",
+      "bytes": 76800,
+      "sha256": "cc5d665753c709dcaa396124165a2c98ed8fbc8a3519b403c02ba49a0e4857a9"
+    },
+    "com.rlabrecque.steamworks.net.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/com.rlabrecque.steamworks.net.dll",
+      "bytes": 429568,
+      "sha256": "4ba1a0d48e2f6c90bc000a108b60b2cce689d700376e6f6ef65af883d6e0a3b5"
+    },
+    "kcp2k.dll": {
+      "path": "runtime/unity-project/ExportedProject/Library/ScriptAssemblies/kcp2k.dll",
+      "bytes": 37888,
+      "sha256": "3b3460ce40df8bc225851f5c4d8e8c06cb742e3dfc6d421108299a8f67501628"
+    }
+  },
+  "compiled_assemblies_count": 27,
+  "character_pack_postbuild_type_compiled": true,
+  "packages_lock": {
+    "present": true,
+    "dependencies": 32
+  }
+}

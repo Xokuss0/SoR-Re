@@ -1,0 +1,152 @@
+{
+  "assetripper_root": "/home/dadounipattate/SoR-RE/reconstructed/assetripper_unityproject",
+  "total_files": 13054,
+  "extension_counts": {
+    ".meta": 5719,
+    ".cs": 3019,
+    ".asset": 1345,
+    ".png": 1115,
+    ".prefab": 902,
+    ".wav": 419,
+    ".dll": 204,
+    ".anim": 169,
+    ".mat": 38,
+    ".shader": 35,
+    ".txt": 31,
+    ".controller": 29,
+    ".ttf": 14,
+    ".unity": 4,
+    ".lighting": 4,
+    ".physicsmaterial2d": 3,
+    ".json": 3,
+    ".mixer": 1
+  },
+  "ar_scripts_by_area": {
+    "assembly_csharp_firstpass": 82,
+    "assembly_csharp": 2936,
+    "assetripper_editor_patch": 1
+  },
+  "ar_png_by_area": {
+    "texture2d": 921,
+    "resources": 193,
+    "streamingassets": 1
+  },
+  "ar_asset_files_by_area": {
+    "resources": 220,
+    "sprites_yaml": 891,
+    "monobehaviour": 213,
+    "scenes": 4,
+    "project_settings": 17
+  },
+  "ar_prefabs_by_area": {
+    "gameobject": 892,
+    "resources": 10
+  },
+  "inventory_counts_reference": {
+    "MonoBehaviour": 48751,
+    "GameObject": 33442,
+    "Transform": 26855,
+    "MonoScript": 2997,
+    "Texture2D": 1132,
+    "Sprite": 1082,
+    "AudioClip": 419,
+    "TextAsset": 31,
+    "Font": 14,
+    "Mesh": 0
+  },
+  "extracted_counts": {
+    "textures_png": 1118,
+    "sprites_png": 1082,
+    "audio_wav": 419,
+    "text": 31,
+    "fonts_ttf": 14
+  },
+  "comparisons": {
+    "AudioClip": {
+      "inventory": 419,
+      "extracted_wav": 419,
+      "ar_wav": 419,
+      "match": true
+    },
+    "TextAsset": {
+      "inventory": 31,
+      "extracted": 31,
+      "ar_txt": 31,
+      "match": true
+    },
+    "Font": {
+      "inventory": 14,
+      "extracted_ttf": 14,
+      "ar_ttf": 14,
+      "match": true
+    },
+    "Texture2D": {
+      "inventory": 1132,
+      "extracted_texture_png": 1118,
+      "ar_png_total": 1115,
+      "ar_png_by_area": {
+        "texture2d": 921,
+        "resources": 193,
+        "streamingassets": 1
+      },
+      "unreadable_placeholders": 14,
+      "match_inventory_minus_placeholders": true,
+      "note": "AR PNG files mix 921 Texture2D, 193 Resources (including sprite PNGs) and 1 StreamingAssets file; YAML sprites are separate .asset files, so file counts are not 1:1"
+    },
+    "Sprite": {
+      "inventory": 1082,
+      "extracted_png": 1082,
+      "ar_sprite_yaml_assets": 891,
+      "match_extracted": true,
+      "note": "AssetRipper stores 891 Sprite assets as YAML .asset; extraction exports 1 PNG per serialized Sprite"
+    },
+    "ScriptableObject": {
+      "declared_classes": 32,
+      "classes_with_instances": 13,
+      "instances_total": 245,
+      "unitypy_instances": 72,
+      "assetripper_retry_instances": 173,
+      "retry_records_from_ar_monobehaviour_assets": 173,
+      "ar_asset_files_total": 1345,
+      "ar_asset_files_by_area": {
+        "resources": 220,
+        "sprites_yaml": 891,
+        "monobehaviour": 213,
+        "scenes": 4,
+        "project_settings": 17
+      },
+      "match_counts": true,
+      "note": "AR .asset files mix 891 YAML Sprites, 220 Resources assets, 213 MonoBehaviour assets (including HardwareJoystickMap), 17 ProjectSettings and 4 scene assets; they are not 1:1 with the 245 typed ScriptableObject instances. Retry recovered 173 HardwareJoystickMap instances from AssetRipper assets."
+    },
+    "GameObject": {
+      "inventory": 33442,
+      "ar_prefabs": 902,
+      "ar_scenes": 4,
+      "note": "AR reconstructs reusable prefabs/scenes, not one file per serialized GameObject"
+    },
+    "MonoBehaviour": {
+      "inventory": 48751,
+      "decoded_unitypy": 48365,
+      "retry_ar_yaml_records": 367,
+      "original_failures": 386,
+      "match_accounting": true,
+      "note": "all 48,751 accounted: 48,365 decoded + 386 failures (365 retried, 21 missing scripts)"
+    },
+    "scenes": {
+      "inventory_scene_name_entries": 4,
+      "ar_unity_scenes": 4,
+      "match": true
+    },
+    "Mesh": {
+      "inventory": 0,
+      "note": "no Mesh objects serialized"
+    }
+  },
+  "source_log_tail": [
+    "Export : Finished exporting assets",
+    "Export : Copying streaming assets...",
+    "Export : Saving game assemblies...",
+    "Export : Finished post-export"
+  ],
+  "generated_by": "scripts/verify.py"
+}

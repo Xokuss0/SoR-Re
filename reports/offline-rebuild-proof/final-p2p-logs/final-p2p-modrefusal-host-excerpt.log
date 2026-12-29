@@ -1,0 +1,5 @@
+# Final build P2P mod refusal test (host 37 files, client 38 files with TestModCharacter.txt), displays :1/:2
+[P2P] LAN discovery ready on UDP broadcast port 27016
+[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))
+[P2P] Host ready: UDP port 27015, version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35
+[P2P] Handshake rejected from 127.0.0.1: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:c02f055036bf5e48...)

@@ -1,0 +1,30 @@
+# Local Python environment
+venv/
+
+# Heavy generated artifacts (rebuilt locally from the installed Steam game)
+runtime/
+logs/
+reconstructed/
+assets/
+src/raw/
+data/
+samples/
+analysis/il-verify/
+
+# Bundled Workshop payload (third-party .dat.gz content, installed locally)
+scripts/integrated_workshop_content/payload/
+
+# Build outputs and caches
+__pycache__/
+*.pyc
+*.pyo
+scripts/CodeIndex/bin/
+scripts/CodeIndex/obj/
+scripts/SaveDump/bin/
+scripts/SaveDump/obj/
+mono_crash.mem.*.blob
+*.tmp
+
+# Local secrets
+.env
+.env.*

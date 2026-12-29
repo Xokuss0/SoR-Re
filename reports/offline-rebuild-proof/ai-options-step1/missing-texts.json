@@ -1,0 +1,60 @@
+{
+  "session": "missing-texts",
+  "shots": {
+    "13-missing-text-file": {
+      "file": "13-missing-text-file.png",
+      "bytes": 385166,
+      "sha256": "2b749cabc6ccd727f0426d28c62849e3c4554ee897ce71c28e8bcb51a3c96ea4"
+    }
+  },
+  "absent_text_lines": [
+    "[OfflineAI] textes: fichier absent (StreamingAssets/OfflineAI/repliques.txt): aucun texte"
+  ],
+  "checks": {
+    "absent_logged": true,
+    "fade11": true
+  },
+  "text_file_sha_before": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2",
+  "restored_sha256": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2",
+  "restored_ok": true,
+  "exception_lines": [],
+  "exception_count": 0,
+  "log": "/tmp/sor-step1-proof/ui/missing.game.log",
+  "log_bytes": 20186,
+  "log_sha256": "d4d251311069f1b459d5112ea8f2123ff83cccf42b75a068cae2fa71bf5abba5",
+  "gamescope_log": "/tmp/sor-step1-proof/ui/missing.gamescope.log",
+  "prefs": {},
+  "prefs_sha256": "425b43958ae1c384c7062964f48510831b5fa94935743bd6b5c3e26314365eca",
+  "ssvsave": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "901640074b0caeeba587806bfd7a5035c298d5042dcd270f925e40c0d2b1441c",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "9c3697937c8e2ef704f2d6fbd2af566e6e17b6b2eedf8502c58be95440b25717",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "fbfbf2af45665d9d8e2a75e4c824ae29a5f26fe3f07e311576f62fdc433a4c65",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "481f7e952aa9e79876842a2825955e49b4ccca10df87cb9d91b4125c0d9eb958",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "607fd010962c66cb3c65d555ba4d0dcd4f217ab4c353aa9e0a284450b95f5c10",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "493d435aeeda31b55263ba2d0b498832c0bb2b33e8f98151910f8756450d028b",
+      "contains_sor_ai": false
+    }
+  }
+}

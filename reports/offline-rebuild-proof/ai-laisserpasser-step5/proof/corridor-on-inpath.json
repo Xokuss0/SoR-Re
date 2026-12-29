@@ -1,0 +1,774 @@
+{
+  "session": "corridor-on-inpath",
+  "mode": "on",
+  "shots": {
+    "room": {
+      "file": "corridor-on-inpath-01-room.png",
+      "bytes": 673619,
+      "sha256": "bee9bc22b9cda23141733ba33c944117b3be8fa64fc105d8020187cac1a2bab8"
+    },
+    "hold": {
+      "file": "corridor-on-inpath-02-hold.png",
+      "bytes": 680493,
+      "sha256": "1f4f05deb45da00ebe7ec5e76fbade495a1a8392cccdeb73639c720e490e4110"
+    },
+    "hold3": {
+      "file": "corridor-on-inpath-03-hold3.png",
+      "bytes": 680406,
+      "sha256": "bcaf9285dc1b896d7842bc129a69d6b85b559f1d44ee2ecf61e4a5cd7fdb0baa"
+    },
+    "end": {
+      "file": "corridor-on-inpath-04-end.png",
+      "bytes": 475566,
+      "sha256": "2518f47acff7c5f0a769fc12e85422ba38a724dbd0133469db5b4f4d5173a84f"
+    }
+  },
+  "loadAtStart": [
+    9.8017578125,
+    8.76025390625,
+    6.89501953125
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=1 laisserpasser=1 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "4455103676ddda113f814c6a4ad84bedb0170ccff5b3c2b3e90406e43b264924",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "a28bfae60c73ac8857a24438a7cb4ba28f18c9fdbda42b2b44348e90e8f429a4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "8d6ff63c0f8f9aa44dac3d7b5dd78e8b7ff57a7f26df963d79bfbab33beab1c2",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "88494b7c590367fb5fe7690a2d9b9ad6e9843177688def19a07db0fcc508fabe",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "1e7e9458cd771aec38ab0b6657ea6b11a5cd18b448f62a3f987f1491e3812bf7",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "ae9a2e4601188368295b0fc07168ab479d653265b9c81323c934cfceb33c011b",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "blob0": [
+    665,
+    230
+  ],
+  "anchor": [
+    634,
+    286,
+    48.84,
+    25.87
+  ],
+  "blob1": [
+    634,
+    286
+  ],
+  "reloc": [
+    [
+      0,
+      48.84,
+      25.87
+    ],
+    [
+      1,
+      48.306,
+      25.629
+    ],
+    [
+      2,
+      47.892,
+      25.629
+    ],
+    [
+      3,
+      47.823,
+      25.629
+    ],
+    [
+      4,
+      47.961,
+      25.629
+    ]
+  ],
+  "posAtWindow": [
+    48.047,
+    25.215
+  ],
+  "track": [
+    [
+      0.0,
+      680,
+      248,
+      48.047,
+      25.215,
+      19
+    ],
+    [
+      0.59,
+      681,
+      246,
+      48.03,
+      25.18,
+      24
+    ],
+    [
+      1.19,
+      680,
+      246,
+      48.047,
+      25.18,
+      30
+    ],
+    [
+      1.96,
+      680,
+      246,
+      48.047,
+      25.18,
+      37
+    ],
+    [
+      2.56,
+      680,
+      246,
+      48.047,
+      25.18,
+      42
+    ],
+    [
+      3.16,
+      680,
+      246,
+      48.047,
+      25.18,
+      48
+    ],
+    [
+      3.76,
+      680,
+      246,
+      48.047,
+      25.18,
+      54
+    ],
+    [
+      4.36,
+      680,
+      246,
+      48.047,
+      25.18,
+      60
+    ],
+    [
+      4.95,
+      680,
+      246,
+      48.047,
+      25.18,
+      66
+    ],
+    [
+      5.55,
+      680,
+      246,
+      48.047,
+      25.18,
+      72
+    ],
+    [
+      6.16,
+      680,
+      246,
+      48.047,
+      25.18,
+      82
+    ],
+    [
+      6.76,
+      680,
+      246,
+      48.047,
+      25.18,
+      93
+    ],
+    [
+      7.35,
+      680,
+      246,
+      48.047,
+      25.18,
+      94
+    ],
+    [
+      7.96,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      8.53,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      9.1,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      9.67,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      10.24,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      10.82,
+      742,
+      84,
+      46.978,
+      22.387,
+      94
+    ],
+    [
+      11.39,
+      764,
+      164,
+      46.599,
+      23.767,
+      94
+    ],
+    [
+      11.98,
+      659,
+      196,
+      48.409,
+      24.318,
+      94
+    ],
+    [
+      12.58,
+      679,
+      125,
+      48.064,
+      23.094,
+      94
+    ],
+    [
+      13.18,
+      686,
+      105,
+      47.943,
+      22.749,
+      94
+    ],
+    [
+      13.74,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      14.3,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      14.86,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      15.42,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      15.98,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      16.54,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      17.1,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      17.66,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      18.22,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      18.78,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      19.34,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      19.89,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      20.45,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      21.01,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      21.57,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      22.13,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      22.69,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      23.25,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      23.82,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      24.38,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      24.95,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ],
+    [
+      25.51,
+      685,
+      105,
+      47.961,
+      22.749,
+      94
+    ]
+  ],
+  "trackSamples": 45,
+  "trackPosSamples": 45,
+  "startScreen": [
+    680,
+    248
+  ],
+  "endScreen": [
+    685,
+    105
+  ],
+  "maxScreenDispPx": 175.33,
+  "maxDisplacement": 3.023,
+  "maxStepPerSample": 2.991,
+  "bigSteps": [
+    [
+      7.96,
+      2.991
+    ],
+    [
+      11.39,
+      1.431
+    ],
+    [
+      11.98,
+      1.893
+    ],
+    [
+      12.58,
+      1.272
+    ],
+    [
+      13.18,
+      0.365
+    ]
+  ],
+  "jitterMeanStep": 0.1824,
+  "worldPosStart": [
+    48.047,
+    25.215
+  ],
+  "worldPosEnd": [
+    47.961,
+    22.749
+  ],
+  "worldMaxDisplacement": 3.023,
+  "tFirstBigStep": 7.96,
+  "maxDispBeforeFight": 0.039,
+  "maxWorldDispBeforeFight": 0.039,
+  "maxDispFirst8s": 3.023,
+  "minDistHold": null,
+  "holdCount": 94,
+  "holds": [
+    "[OfflineLaisserPasser] hold t=26.150 agent=Thief#-167266 pos=47.90,25.48 d=0.47 dot=1.00 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=26.250 agent=Thief#-167266 pos=47.90,25.48 d=0.33 dot=0.99 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=26.350 agent=Thief#-167266 pos=47.90,25.48 d=0.28 dot=0.97 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=26.450 agent=Thief#-167266 pos=47.90,25.48 d=0.26 dot=0.96 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=26.550 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.95 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=26.667 agent=Thief#-167266 pos=47.90,25.48 d=0.16 dot=0.47 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.300 agent=Thief#-167266 pos=47.90,25.48 d=0.17 dot=0.55 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.400 agent=Thief#-167266 pos=47.90,25.48 d=0.20 dot=0.86 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.517 agent=Thief#-167266 pos=47.90,25.48 d=0.23 dot=0.92 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.617 agent=Thief#-167266 pos=47.90,25.48 d=0.24 dot=0.93 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.717 agent=Thief#-167266 pos=47.90,25.48 d=0.24 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.817 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=27.917 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.017 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.133 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.233 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.333 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.433 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.533 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.650 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.767 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=28.883 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.000 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.100 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.200 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.300 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.400 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.500 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.617 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.717 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.817 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=29.917 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.017 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.133 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.250 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.367 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.483 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.583 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.683 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.783 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=30.883 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.000 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.117 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.233 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.350 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.450 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.550 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.650 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.750 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.850 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=31.967 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.067 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.167 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.267 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.367 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.467 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.567 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.667 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.767 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.867 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=32.967 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.067 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.167 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.267 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.367 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.467 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.567 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.667 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.767 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.867 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=33.967 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.067 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.167 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.267 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.333 agent=DrugDealer#-151114 pos=47.61,25.46 d=0.51 dot=0.98 dest=48.44,26.02 moving=0",
+    "[OfflineLaisserPasser] hold t=34.367 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.433 agent=DrugDealer#-151114 pos=47.66,25.48 d=0.45 dot=0.97 dest=48.49,26.04 moving=0",
+    "[OfflineLaisserPasser] hold t=34.467 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.533 agent=DrugDealer#-151114 pos=47.68,25.49 d=0.43 dot=0.97 dest=48.51,26.05 moving=0",
+    "[OfflineLaisserPasser] hold t=34.567 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.633 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=34.667 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.733 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=34.767 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.833 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=34.867 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=34.933 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=34.967 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=35.033 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=35.067 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=35.133 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=35.167 agent=Thief#-167266 pos=47.90,25.48 d=0.25 dot=0.94 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] hold t=35.233 agent=DrugDealer#-151114 pos=47.69,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0",
+    "[OfflineLaisserPasser] hold t=35.333 agent=DrugDealer#-151114 pos=47.70,25.50 d=0.42 dot=0.97 dest=48.52,26.06 moving=0"
+  ],
+  "holdAgents": [
+    "DrugDealer",
+    "Thief"
+  ],
+  "holdWalkerAgents": [],
+  "nearCount": 9,
+  "near": [
+    "[OfflineLaisserPasser] near t=26.783 agent=Thief#-167266 pos=47.90,25.48 d=0.18 dot=-0.03 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] near t=26.900 agent=Thief#-167266 pos=47.90,25.48 d=0.19 dot=-0.17 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] near t=27.000 agent=Thief#-167266 pos=47.90,25.48 d=0.20 dot=-0.21 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] near t=27.100 agent=Thief#-167266 pos=47.90,25.48 d=0.20 dot=-0.22 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] near t=27.200 agent=Thief#-167266 pos=47.90,25.48 d=0.20 dot=-0.23 dest=48.83,25.85 moving=0",
+    "[OfflineLaisserPasser] near t=33.467 agent=Guard#-174420 pos=46.72,25.00 d=1.51 dot=0.00 dest=0.00,0.00 moving=0",
+    "[OfflineLaisserPasser] near t=33.683 agent=Guard#-174420 pos=46.95,25.14 d=1.25 dot=0.00 dest=0.00,0.00 moving=0",
+    "[OfflineLaisserPasser] near t=33.900 agent=Guard#-174420 pos=46.95,25.14 d=1.24 dot=0.00 dest=0.00,0.00 moving=0",
+    "[OfflineLaisserPasser] near t=34.117 agent=Guard#-174420 pos=46.93,25.13 d=1.26 dot=0.00 dest=0.00,0.00 moving=0"
+  ],
+  "holdDMin": 0.16,
+  "holdDMax": 0.51,
+  "holdMoving": [
+    "0"
+  ],
+  "holdDotMin": 0.47,
+  "nearMinD": {
+    "Thief": 0.18,
+    "Guard": 1.24
+  },
+  "nearMinAll": 0.18,
+  "reacts": [
+    "[OfflineCuriosite] react t=23.852 mode=off agent=DrugDealer#-151114 pos=(46.72,26.88) noise=(48.84,25.87) dist=2.34 los=0 type= vol=1",
+    "[OfflineCuriosite] react t=23.888 mode=off agent=Thief#-167266 pos=(42.24,23.68) noise=(48.84,25.87) dist=6.95 los=0 type= vol=1",
+    "[OfflineCuriosite] react t=24.707 mode=off agent=DrugDealer#-151114 pos=(46.47,30.46) noise=(48.84,25.87) dist=5.16 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.128 mode=off agent=DrugDealer#-151114 pos=(44.67,30.61) noise=(48.84,25.87) dist=6.31 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.550 mode=off agent=DrugDealer#-151114 pos=(43.15,29.24) noise=(48.84,25.85) dist=6.62 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.767 mode=off agent=Guard#-174420 pos=(47.34,32.95) noise=(48.09,25.65) dist=7.34 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.974 mode=off agent=Guard#-174420 pos=(46.97,32.49) noise=(48.09,25.65) dist=6.94 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.082 mode=off agent=Guard#-174420 pos=(46.68,32.26) noise=(48.09,25.65) dist=6.76 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.402 mode=off agent=Guard#-174420 pos=(45.74,31.35) noise=(48.09,25.65) dist=6.17 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.505 mode=off agent=Guard#-174420 pos=(45.46,31.06) noise=(48.09,25.65) dist=6.02 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.828 mode=off agent=Guard#-174420 pos=(44.43,30.36) noise=(48.09,25.65) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.934 mode=off agent=Guard#-174420 pos=(44.08,30.06) noise=(48.09,25.65) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.253 mode=off agent=Guard#-174420 pos=(43.13,29.26) noise=(48.09,25.65) dist=6.13 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.367 mode=off agent=Guard#-174420 pos=(42.82,28.95) noise=(48.09,25.65) dist=6.21 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.682 mode=off agent=Guard#-174420 pos=(41.97,28.34) noise=(48.09,25.65) dist=6.69 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.787 mode=off agent=Guard#-174420 pos=(41.64,28.16) noise=(48.09,25.65) dist=6.92 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.105 mode=off agent=Guard#-174420 pos=(40.90,27.38) noise=(48.09,25.65) dist=7.39 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.960 mode=off agent=Guard#-174420 pos=(41.46,25.87) noise=(48.09,25.65) dist=6.63 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.067 mode=off agent=Guard#-174420 pos=(41.92,25.87) noise=(48.09,25.65) dist=6.17 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.387 mode=off agent=Guard#-174420 pos=(43.18,25.87) noise=(48.09,25.65) dist=4.91 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.492 mode=off agent=Guard#-174420 pos=(43.56,25.82) noise=(48.09,25.65) dist=4.52 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.822 mode=off agent=Guard#-174420 pos=(44.47,24.95) noise=(48.09,25.65) dist=3.68 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.931 mode=off agent=Guard#-174420 pos=(44.75,24.68) noise=(48.09,25.65) dist=3.48 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=36.604 mode=off agent=Bartender#-278306 pos=(57.44,27.30) noise=(47.16,25.88) dist=10.37 los=0 type= vol=2",
+    "[OfflineCuriosite] react t=38.401 mode=off agent=Bartender#-278306 pos=(57.44,27.30) noise=(48.45,25.45) dist=9.18 los=0 type= vol=2",
+    "[OfflineCuriosite] react t=39.458 mode=off agent=Bartender#-278306 pos=(57.44,27.30) noise=(48.24,25.87) dist=9.30 los=0 type= vol=2",
+    "[OfflineCuriosite] react t=40.079 mode=off agent=Thief#-167266 pos=(46.50,24.30) noise=(48.40,25.88) dist=2.47 los=1 type= vol=2",
+    "[OfflineCuriosite] react t=40.149 mode=off agent=DrugDealer#-151114 pos=(48.08,23.76) noise=(48.16,24.07) dist=0.32 los=1 type= vol=1",
+    "[OfflineCuriosite] react t=40.149 mode=off agent=Guard#-174420 pos=(48.67,25.88) noise=(48.16,24.07) dist=1.87 los=1 type= vol=1"
+  ],
+  "tresspassReact": [
+    "[OfflineCuriosite] react t=24.707 mode=off agent=DrugDealer#-151114 pos=(46.47,30.46) noise=(48.84,25.87) dist=5.16 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.128 mode=off agent=DrugDealer#-151114 pos=(44.67,30.61) noise=(48.84,25.87) dist=6.31 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=25.550 mode=off agent=DrugDealer#-151114 pos=(43.15,29.24) noise=(48.84,25.85) dist=6.62 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.767 mode=off agent=Guard#-174420 pos=(47.34,32.95) noise=(48.09,25.65) dist=7.34 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=28.974 mode=off agent=Guard#-174420 pos=(46.97,32.49) noise=(48.09,25.65) dist=6.94 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.082 mode=off agent=Guard#-174420 pos=(46.68,32.26) noise=(48.09,25.65) dist=6.76 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.402 mode=off agent=Guard#-174420 pos=(45.74,31.35) noise=(48.09,25.65) dist=6.17 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.505 mode=off agent=Guard#-174420 pos=(45.46,31.06) noise=(48.09,25.65) dist=6.02 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.828 mode=off agent=Guard#-174420 pos=(44.43,30.36) noise=(48.09,25.65) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=29.934 mode=off agent=Guard#-174420 pos=(44.08,30.06) noise=(48.09,25.65) dist=5.96 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.253 mode=off agent=Guard#-174420 pos=(43.13,29.26) noise=(48.09,25.65) dist=6.13 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.367 mode=off agent=Guard#-174420 pos=(42.82,28.95) noise=(48.09,25.65) dist=6.21 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.682 mode=off agent=Guard#-174420 pos=(41.97,28.34) noise=(48.09,25.65) dist=6.69 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=30.787 mode=off agent=Guard#-174420 pos=(41.64,28.16) noise=(48.09,25.65) dist=6.92 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.105 mode=off agent=Guard#-174420 pos=(40.90,27.38) noise=(48.09,25.65) dist=7.39 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=31.960 mode=off agent=Guard#-174420 pos=(41.46,25.87) noise=(48.09,25.65) dist=6.63 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.067 mode=off agent=Guard#-174420 pos=(41.92,25.87) noise=(48.09,25.65) dist=6.17 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.387 mode=off agent=Guard#-174420 pos=(43.18,25.87) noise=(48.09,25.65) dist=4.91 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.492 mode=off agent=Guard#-174420 pos=(43.56,25.82) noise=(48.09,25.65) dist=4.52 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.822 mode=off agent=Guard#-174420 pos=(44.47,24.95) noise=(48.09,25.65) dist=3.68 los=0 type=Trespassing vol=1",
+    "[OfflineCuriosite] react t=32.931 mode=off agent=Guard#-174420 pos=(44.75,24.68) noise=(48.09,25.65) dist=3.48 los=0 type=Trespassing vol=1"
+  ],
+  "player_dead": true,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "4455103676ddda113f814c6a4ad84bedb0170ccff5b3c2b3e90406e43b264924",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "a28bfae60c73ac8857a24438a7cb4ba28f18c9fdbda42b2b44348e90e8f429a4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 286975,
+      "sha256": "4b0bd1e8461a7bdbd943bec628ead0dc17372ba5b8a4dff9427c4eea00edd70e",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "88494b7c590367fb5fe7690a2d9b9ad6e9843177688def19a07db0fcc508fabe",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "1e7e9458cd771aec38ab0b6657ea6b11a5cd18b448f62a3f987f1491e3812bf7",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "29908e55a68bfaf6f6fba5d2f78e8c6a50b3f4cbcbb6e174cb3fc80afaf04f94",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_unchanged": false,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "extras": [
+    "[OfflineSave] New save root: /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild",
+    "[OfflineSave] Steam save folder (read-only, never written): /tmp/yield3/home-corridor-on-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue",
+    "[OfflineSave] Local player identity: d2682474-3b8b-41fe-a7bc-4f0e1bfe798d (no SteamID)",
+    "[OfflineSave] Autosave game/SavedGame.ssvsave (522359 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield3/home-corridor-on-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/SavedGame.dat -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield3/home-corridor-on-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (282175 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield3/home-corridor-on-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+    "[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Migrated legacy file /tmp/yield3/home-corridor-on-inpath/.config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Legacy migration complete: 4 file(s) copied to new format (Steam save folder untouched)",
+    "[OfflineSave] Migration accepted via environment: 4 file(s) copied",
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.",
+    "[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+    "[OfflineSave] Autosave game/SavedGame.ssvsave (9223 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave",
+    "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (286975 bytes) -> /tmp/yield3/home-corridor-on-inpath/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave"
+  ],
+  "checks": {
+    "boot_yield_1": true,
+    "anchor": true,
+    "track_samples": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "hold_logged": true,
+    "player_not_pushed_before_fight": true,
+    "hold_walker_moving": false
+  },
+  "log": "/tmp/yield3/corridor-on-inpath.game.log",
+  "log_sha256": "eb8f1bcae774ab8eac2ef84b03a33df36a90e68bf1ec980e9a06c9a929ad3f65"
+}

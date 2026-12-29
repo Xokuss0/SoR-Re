@@ -1,0 +1,949 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-12-24T00:50:57Z",
+  "unity_version": "2022.3.60f1",
+  "unity_platform": "LinuxEditor",
+  "build_target": "StandaloneLinux64",
+  "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+  "build_result": "Succeeded",
+  "total_errors": 39,
+  "total_warnings": 2895,
+  "total_size_bytes": 347392756,
+  "total_time_sec": 60.626,
+  "scenes": [
+    "Assets/Scenes/MainGame.unity",
+    "Assets/Scenes/StartScreen.unity",
+    "Assets/Scenes/BetweenLevels.unity",
+    "Assets/Scenes/Pools.unity"
+  ],
+  "scene_count": 4,
+  "standalone_scripting_backend": 0,
+  "standalone_api_compatibility_level": 6,
+  "company_name": "Streets of Rogue",
+  "product_name": "Streets of Rogue",
+  "bundle_version": "",
+  "steps": [
+    "depth=0 duration_sec=60,626 Build player",
+    "depth=1 duration_sec=0,077 Preprocess Player",
+    "depth=1 duration_sec=0 Prepare For Build",
+    "depth=1 duration_sec=15,821 ProducePlayerScriptAssemblies",
+    "depth=2 duration_sec=14,349 Prebuild Cleanup and Recompile",
+    "depth=3 duration_sec=14,226 Compile scripts",
+    "depth=3 duration_sec=0,081 Generate and validate platform script types",
+    "depth=1 duration_sec=0,023 Verify Build setup",
+    "depth=2 duration_sec=0,001 Check old data build",
+    "depth=1 duration_sec=0,13 Prepare assets for target platform",
+    "depth=1 duration_sec=0,019 Prepare splash screen",
+    "depth=1 duration_sec=21,187 Building scenes",
+    "depth=2 duration_sec=15,366 Building scene Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=5,621 Building scene Assets/Scenes/StartScreen.unity",
+    "depth=2 duration_sec=0,15 Building scene Assets/Scenes/BetweenLevels.unity",
+    "depth=2 duration_sec=0,05 Building scene Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=0,523 Build scripts DLLs",
+    "depth=2 duration_sec=0,512 GetReferencedAssemblies",
+    "depth=1 duration_sec=0,137 Build GlobalGameManagers file",
+    "depth=1 duration_sec=14,367 Writing asset files",
+    "depth=2 duration_sec=1,37 Packaging assets - globalgamemanagers.assets",
+    "depth=2 duration_sec=0,837 Packaging assets - resources.assets",
+    "depth=2 duration_sec=7,71 Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=3,834 Packaging assets - sharedassets1.assets = additional assets for scene 1: Assets/Scenes/StartScreen.unity",
+    "depth=2 duration_sec=0,022 Packaging assets - sharedassets2.assets = additional assets for scene 2: Assets/Scenes/BetweenLevels.unity",
+    "depth=2 duration_sec=0,021 Packaging assets - sharedassets3.assets = additional assets for scene 3: Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=3,289 Building Resources/unity_builtin_extra",
+    "depth=1 duration_sec=2,739 Write data build dirty tracking information",
+    "depth=1 duration_sec=0,712 Postprocess built player",
+    "depth=2 duration_sec=0,039 Setup incremental player build",
+    "depth=2 duration_sec=0,507 Incremental player build",
+    "depth=2 duration_sec=0,011 Report output files"
+  ],
+  "output_executable_exists": true,
+  "output_executable_bytes": 14720,
+  "data_directory": "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data",
+  "data_directory_exists": true,
+  "character_pack_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/Character Pack/CharacterPack.dat",
+  "character_pack_exists": true,
+  "character_pack_bytes": 390260,
+  "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+  "errors": [],
+  "exception": "",
+  "error_classification": {
+    "build_report_total_errors": 39,
+    "legacy_edit_mode_script_errors_in_log": 39,
+    "legacy_edit_mode_destroy_errors": 35,
+    "legacy_edit_mode_dontdestroy_errors": 4,
+    "unexplained_build_errors": 0,
+    "note": "BuildReport totalErrors counts the legacy edit-mode script side effects also seen in validation: BWF manager OnEnable calls DontDestroyOnLoad and tk2dSprite.OnDestroy calls Destroy while scenes are built in edit mode. BuildResult is Succeeded and the build log has 0 script, import and shader errors."
+  },
+  "linux_support": {
+    "present": true,
+    "path": "~/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport",
+    "variations": [
+      "linux64_player_development_mono",
+      "linux64_player_nondevelopment_mono",
+      "mono"
+    ],
+    "mono_nondevelopment_player_variation": true,
+    "development_player_variation": true,
+    "modules_asset_present": true,
+    "missing_module": null
+  },
+  "build_profile": "final",
+  "instrumentation": {
+    "profile": "final",
+    "probe_expected": false,
+    "probe_symbols_found": [],
+    "probe_present": false,
+    "source_has_probe_file": false,
+    "source_has_wrappers": false
+  },
+  "run": {
+    "editor": "Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+    "unity_version": "2022.3.60f1",
+    "changeset": "5f63fdee6d95",
+    "project_path": "runtime/unity-project/ExportedProject",
+    "previous_output_removed": false,
+    "fresh_import": true,
+    "library_existed_before": true,
+    "library_removed_before_build": true,
+    "exit_code": 0,
+    "elapsed_sec": 186.63,
+    "timed_out": false,
+    "xdg_config_isolated": true,
+    "xdg_config_cleanup_ok": true,
+    "log": "logs/unity-linux-build.log",
+    "log_metrics": {
+      "exists": true,
+      "log_bytes": 8428603,
+      "log_sha256": "9a8c8132afe10668a36ec26eef494eb32ef34c1f789f6d644cd181ea1df1d9f9",
+      "script_errors": 0,
+      "import_errors": 0,
+      "warnings": 11361,
+      "warning_codes": {
+        "CS0067": 8,
+        "CS0108": 4,
+        "CS0109": 8,
+        "CS0162": 64,
+        "CS0169": 404,
+        "CS0219": 92,
+        "CS0252": 24,
+        "CS0253": 8,
+        "CS0414": 192,
+        "CS0436": 1480,
+        "CS0618": 1176,
+        "CS0628": 32,
+        "CS0649": 2584,
+        "CS0675": 92,
+        "CS1066": 16,
+        "CS1717": 12,
+        "CS1718": 8,
+        "CS3001": 4,
+        "CS3002": 4,
+        "CS4014": 8,
+        "CS8632": 5141
+      },
+      "shader_errors": 0,
+      "shader_error_names": [],
+      "shader_error_lines": [],
+      "shader_warnings": 0,
+      "shader_warning_names": [],
+      "shader_warning_lines": [],
+      "missing_script_log_lines": [],
+      "missing_script_log_count": 0,
+      "legacy_edit_mode_destroy_errors": 35,
+      "legacy_edit_mode_dontdestroy_errors": 4,
+      "legacy_edit_mode_error_count": 39,
+      "exception_lines": [
+        "[AssemblyUpdater] Failed to resolve assembly Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed. SearchPaths: Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/ref/2.1.0, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx, /home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject/Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/Managed/UnityEngine. Exception: System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
+        "System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.",
+        "---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
+        "[AssemblyUpdater] Failed to resolve assembly Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed. SearchPaths: Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/ref/2.1.0, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx, /home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject/Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/Managed/UnityEngine. Exception: System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
+        "System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.",
+        "---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonException.cs(19,48): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(14,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(48,89): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,58): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,108): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(35,101): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(14,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(48,96): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(53,65): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(53,115): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(35,108): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(10,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(37,89): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(42,83): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context."
+      ],
+      "exception_line_count": 205,
+      "error_line_count": 0,
+      "error_line_samples": [],
+      "tundra_build_success": true,
+      "batchmode_clean_exit": true,
+      "errors": []
+    }
+  },
+  "verified_output": {
+    "executable_path": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+    "executable_exists": true,
+    "executable_bytes": 14720,
+    "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+    "executable_is_elf": true,
+    "data_directory": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data",
+    "data_directory_exists": true,
+    "managed_assemblies": {
+      "Assembly-CSharp.dll": {
+        "bytes": 8643072,
+        "sha256": "b318439cb1d503cea17d8849925e3381e8be22aafe24482278b888454d129f90"
+      },
+      "Assembly-CSharp-firstpass.dll": {
+        "bytes": 269824,
+        "sha256": "0beab0ff6a868763dc37f5d9a6e7f41a1f06ac13d40c96e52ee51bccfe124ac4"
+      },
+      "Mirror.dll": {
+        "bytes": 230400,
+        "sha256": "4dadb3567bf96304fabc66089e263c7966f25675cbda108d9296225ba86d0454"
+      }
+    },
+    "managed_assemblies_total": 145,
+    "original_managed_assemblies_total": 145,
+    "extra_managed_assemblies": [],
+    "missing_managed_assemblies": [],
+    "non_source_managed_mismatches": [],
+    "non_source_managed_match_original": true,
+    "source_compiled_assemblies": {
+      "Assembly-CSharp.dll": {
+        "bytes": 8643072,
+        "sha256": "b318439cb1d503cea17d8849925e3381e8be22aafe24482278b888454d129f90"
+      },
+      "Assembly-CSharp-firstpass.dll": {
+        "bytes": 269824,
+        "sha256": "0beab0ff6a868763dc37f5d9a6e7f41a1f06ac13d40c96e52ee51bccfe124ac4"
+      },
+      "AlienFXManagedWrapper3.5.dll": {
+        "bytes": 10752,
+        "sha256": "392645da726f17eefa7844e89698b18920f0f1680e06f2334d26bf93460d3483"
+      },
+      "AstarPathfindingProject.dll": {
+        "bytes": 605696,
+        "sha256": "db61722b8515adc1aa5ba65a43817311809d7b2266f2cd6da3fa1c0f8180ae25"
+      },
+      "GalaxyCSharp.dll": {
+        "bytes": 450048,
+        "sha256": "d82e84145a375b9784ef71dc637cadc27f1a4fceed3754e04d264318e6286657"
+      },
+      "Mirror.dll": {
+        "bytes": 230400,
+        "sha256": "4dadb3567bf96304fabc66089e263c7966f25675cbda108d9296225ba86d0454"
+      },
+      "Mirror.Authenticators.dll": {
+        "bytes": 31744,
+        "sha256": "55c05da442cc23c0c60f61907c0aa79a239ff3398fb53ba62302263ac8070df3"
+      },
+      "Mirror.BouncyCastle.Cryptography.dll": {
+        "bytes": 7238144,
+        "sha256": "1b0343719008d9f7b009b722a28ec53fd56090555236088d034635fbdc088940"
+      },
+      "Mirror.Components.dll": {
+        "bytes": 176128,
+        "sha256": "4aea79797e00f80666bcb9410934157bba8cbd170a255031a05d65c5b11ff03b"
+      },
+      "Mirror.Examples.dll": {
+        "bytes": 265216,
+        "sha256": "b790e9d778e9088cf670586d3b0fbb59dd3b0607aa334e3b06c2442b4b8d256e"
+      },
+      "Mirror.Transports.dll": {
+        "bytes": 95232,
+        "sha256": "abf6cb2c8046268e5c7ead790ef78ed23c60a8cab76c49d47ee2b733fd89d524"
+      },
+      "Newtonsoft.Json.dll": {
+        "bytes": 710144,
+        "sha256": "c6954d72c047c63af9c4b7497d5809f132881ec6366e7418e57a475b789791ee"
+      },
+      "Pathfinding.ClipperLib.dll": {
+        "bytes": 56832,
+        "sha256": "c0d2fbd9b8f3d4b8116645aba7243a9342d0bc9796a75f059b259a122fbc961d"
+      },
+      "Pathfinding.Ionic.Zip.Reduced.dll": {
+        "bytes": 233472,
+        "sha256": "e8ef45d5d48ef0428b740cc655a213a9296f9134a7208da10a3f532b5d2e4f3e"
+      },
+      "Pathfinding.Poly2Tri.dll": {
+        "bytes": 39424,
+        "sha256": "d4b24e42628f15098b9d8b2ed1212b5778bbd1974a2b0d0329850ff42839a245"
+      },
+      "Purchasing.Common.dll": {
+        "bytes": 13824,
+        "sha256": "3396a3de09e17462971ac752414bb89437f1568d373698d1ee585d69aa333b46"
+      },
+      "Rewired_Core.dll": {
+        "bytes": 2048000,
+        "sha256": "2f1b7abea08692a3bc9e09a45605e2b8eb4816ab4ef1693ea0b01da605c2027c"
+      },
+      "Rewired_Linux.dll": {
+        "bytes": 499200,
+        "sha256": "4fd310a2a4c8f98f2318ed6e284f1509e8737229881775eaa237da6b82d07475"
+      },
+      "SimpleWebTransport.dll": {
+        "bytes": 49152,
+        "sha256": "d2d6df739deaa5b8ab4661f7877a79d49dd7311b5017c893c0e55e15af623435"
+      },
+      "SonyPS4SavedGames.dll": {
+        "bytes": 12800,
+        "sha256": "1e2a0c8476fdd806f661c073ccbdb602823da643ed3048cfd51b67b3a630de09"
+      },
+      "Telepathy.dll": {
+        "bytes": 21504,
+        "sha256": "b2a274dfd7df33ebdbc56794dbd9d32e4213634307f67828d5ef03848da29c44"
+      },
+      "TwitchChatter.dll": {
+        "bytes": 33280,
+        "sha256": "5b0118ff3f2f651cbbe4af9346b116721b3d08467ca739ad24eb98b532410eb8"
+      },
+      "XInputDotNetPure.dll": {
+        "bytes": 11264,
+        "sha256": "3bf847065805f66d7b608a17850b534a026852dd27917cd2e7080a7ecce592c3"
+      },
+      "cInput.dll": {
+        "bytes": 76800,
+        "sha256": "e4bb3ca8bb04579de002cbe28b2760aeffa6e84db160e85d52f124e6b4167a29"
+      },
+      "com.rlabrecque.steamworks.net.dll": {
+        "bytes": 429568,
+        "sha256": "f03ac8d00e9735b52f30cfc1831209ded45c2d76822016289dabf793d75cb2ae"
+      },
+      "kcp2k.dll": {
+        "bytes": 37888,
+        "sha256": "084a0bc0dcc98786329fc541b1d2a6600c2b640525b46b6c53c6d5680de16c4b"
+      }
+    },
+    "source_compiled_assemblies_count": 26,
+    "source_compiled_assemblies_expected": 26,
+    "runtime_rewired_dlls": [
+      {
+        "name": "Rewired_Core.dll",
+        "source": "runtime/deps/Rewired_Core.dll",
+        "bytes": 2048000,
+        "sha256": "2f1b7abea08692a3bc9e09a45605e2b8eb4816ab4ef1693ea0b01da605c2027c"
+      },
+      {
+        "name": "Rewired_Linux.dll",
+        "source": "runtime/deps/Rewired_Linux.dll",
+        "bytes": 499200,
+        "sha256": "4fd310a2a4c8f98f2318ed6e284f1509e8737229881775eaa237da6b82d07475"
+      }
+    ],
+    "source_only_project": {
+      "project_plugin_dlls_total": 32,
+      "game_dlls_in_project": [],
+      "game_source_root": "Assets/GameAssemblies"
+    },
+    "native_plugins_deployed": [
+      {
+        "name": "libEOSSDK-Linux-Shipping.so",
+        "arch": "x86_64",
+        "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Plugins/libEOSSDK-Linux-Shipping.so",
+        "bytes": 28493432,
+        "sha256": "5d06b940d1d67736db2df3ce81520424b55b1fc0924bfc2f88ef7c06dc3c8a5c",
+        "expected_bytes": 28493432,
+        "expected_sha256": "5d06b940d1d67736db2df3ce81520424b55b1fc0924bfc2f88ef7c06dc3c8a5c",
+        "present": true,
+        "matches_expected": true
+      },
+      {
+        "name": "libRakNet.so",
+        "arch": "x86_64",
+        "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Plugins/libRakNet.so",
+        "bytes": 2648656,
+        "sha256": "c087e1faaa38b97cc16ad13c84a360fe121e1d4d9f5fc11ed8e833a5beeb2e0b",
+        "expected_bytes": 2648656,
+        "expected_sha256": "c087e1faaa38b97cc16ad13c84a360fe121e1d4d9f5fc11ed8e833a5beeb2e0b",
+        "present": true,
+        "matches_expected": true
+      },
+      {
+        "name": "libsteam_api.so",
+        "arch": "x86_64",
+        "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Plugins/libsteam_api.so",
+        "bytes": 391056,
+        "sha256": "f2bdc356e6fdef0cf1bb51e0a71152f26446b7bcb8e2182fcd8c070aa50c3c7a",
+        "expected_bytes": 391056,
+        "expected_sha256": "f2bdc356e6fdef0cf1bb51e0a71152f26446b7bcb8e2182fcd8c070aa50c3c7a",
+        "present": true,
+        "matches_expected": true
+      },
+      {
+        "name": "libEOSSDK-LinuxArm64-Shipping.so",
+        "arch": "aarch64",
+        "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Plugins/libEOSSDK-LinuxArm64-Shipping.so",
+        "bytes": 25836048,
+        "sha256": "cc51a1d97be28927ffe8327e18f73605e62903d6d05ece14a24d57736554a7de",
+        "expected_bytes": 25836048,
+        "expected_sha256": "cc51a1d97be28927ffe8327e18f73605e62903d6d05ece14a24d57736554a7de",
+        "present": true,
+        "matches_expected": true
+      }
+    ],
+    "native_plugins_deployed_count": 4,
+    "character_pack_path": "runtime/unity-project/linux-build/Character Pack/CharacterPack.dat",
+    "character_pack_exists": true,
+    "character_pack_bytes": 390260,
+    "character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+    "character_pack_matches_expected": true,
+    "streaming_assets_character_pack_path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/Character Pack/CharacterPack.dat",
+    "streaming_assets_character_pack_exists": true,
+    "streaming_assets_character_pack_bytes": 390260,
+    "streaming_assets_character_pack_sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+    "streaming_assets_offline_ai_text_path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/OfflineAI/repliques.txt",
+    "streaming_assets_offline_ai_text_exists": true,
+    "streaming_assets_offline_ai_text_bytes": 2251,
+    "streaming_assets_offline_ai_text_sha256": "ca5dc9368c646e8d31a93c0ed5107736323e4092a8b2012fbb97db4905e769ff",
+    "streaming_assets_offline_ai_text_matches_working_copy": true,
+    "integrated_workshop_content": {
+      "manifest": "scripts/integrated_workshop_content/manifest.json",
+      "project_streaming_assets": {
+        "root": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent",
+        "expected_entries": 37,
+        "verified_entries": 37,
+        "unexpected_dat_files": [],
+        "matches_manifest": true,
+        "files": [
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/ManyNeatChunks/ManyNeatChunks.dat",
+            "present": true,
+            "bytes": 521473,
+            "sha256": "9df3b70c1e2a8c0be535b32f56c6dc45ea6dfc40259aee62f0d11a70cb423165",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 2/Streets of Variety 2.dat",
+            "present": true,
+            "bytes": 6277816,
+            "sha256": "6a83372a0982b8ece8d7dafdc53179e070604ec6fdffd18a528d0adef06cdd78",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 3/Streets of Variety 3.dat",
+            "present": true,
+            "bytes": 7511190,
+            "sha256": "0030f10c2c9ce1bf5c5d9c75c7fe3930fd74e9cdaede98c1116d1c4d0e78c8cc",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Chunkmania/Chunkmania.dat",
+            "present": true,
+            "bytes": 772393,
+            "sha256": "e705f052f514a10abcf954ac1783942c965c755c6f1f4897cd41d5c2ca2995d1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat",
+            "present": true,
+            "bytes": 2295438,
+            "sha256": "3ea98d6a84c21070c0b1a088a137f68ee0597d7f883c6958edca4768a4483688",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat",
+            "present": true,
+            "bytes": 7111151,
+            "sha256": "6af8ba539121a755a9c751639a347063eea2aea6c2ab598e6f006de19bd96fdd",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Elevators of Variety 2/Elevators of Variety 2.dat",
+            "present": true,
+            "bytes": 285681,
+            "sha256": "04cd7ef0903767aad713df446362c5ad8926bfb2eb11e9d3913c5724badfa8c1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Mall Santa Minipack/Mall Santa Minipack.dat",
+            "present": true,
+            "bytes": 786821,
+            "sha256": "539d09f1de5e3eb983e284857205084ae17746992f979153e573b15a503a5000",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Vendor Variety/Vendor Variety.dat",
+            "present": true,
+            "bytes": 5464811,
+            "sha256": "181a42d6478efcb3fe71771c1b46de6d7ce06ac9251d65f9b27fc31548941d49",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Elevator Centers of Variety/Elevator Centers of Variety.dat",
+            "present": true,
+            "bytes": 181025,
+            "sha256": "5312cafa2a94dc57e9276b7108011ad5abacfbdaff2d061858eeb83824254ad3",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Flavor Pack Forgotten Corners/Flavor Pack Forgotten Corners.dat",
+            "present": true,
+            "bytes": 995612,
+            "sha256": "b2c12509ebcd0fb2bb3615caf2f37d95c43d17ce1b03b03ebcb8309a2a89031e",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Flavor Pack Beautification/Flavor Pack Beautification.dat",
+            "present": true,
+            "bytes": 1957765,
+            "sha256": "e285b07222b186090304a852063667e4d90863acbd07197c688d53fb7a8d2471",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/rotts-chunky-salsa/rotts-chunky-salsa.dat",
+            "present": true,
+            "bytes": 1311481,
+            "sha256": "d8dae834f9b03ea64842decb6fe955c8ac466c0cbe3da72da4b53955aa6584bf",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Lab_Expansion/Lab_Expansion.dat",
+            "present": true,
+            "bytes": 74099,
+            "sha256": "ac9b89f84d5820a8658b823ca1a7f5771bfff31076c531c9d4ca259e9b864235",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat",
+            "present": true,
+            "bytes": 747750,
+            "sha256": "931e5bf001762e0f52d9bcb0bca6106589dd9ff000472a45b8f077b6b83760ed",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Heretic/The Heretic.dat",
+            "present": true,
+            "bytes": 2131,
+            "sha256": "7ab8adae9868208e7a961aa803b919517582c24955c7ca4c01918ff5a1935ced",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Ghost/The Ghost.dat",
+            "present": true,
+            "bytes": 1811,
+            "sha256": "fd7271720d39248a22228999d2a875e127c2a0f4ff8e224e44ab6ec8f152012f",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Riot Guard/The Riot Guard.dat",
+            "present": true,
+            "bytes": 1838,
+            "sha256": "142a397fe84f7664662c613f0620fd03aca70517d7e7d5e518e54d39f3ca5922",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Board of Investors/The Board of Investors.dat",
+            "present": true,
+            "bytes": 1916,
+            "sha256": "29edd64fb63879ecda6e59c11f735672f5b52ad70fba2a2fcb97a0b814115923",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Co-Stars/The Co-Stars.dat",
+            "present": true,
+            "bytes": 1874,
+            "sha256": "1127687a01c97b725b9241414bb73fd1941c8e2b06d223e7300c6bea2a64935d",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Death Knight/The Death Knight.dat",
+            "present": true,
+            "bytes": 2088,
+            "sha256": "434f15f7396f385cd74b35cf2c2b037231b8265b4e669d3e12427a14da6fd00c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Diplomat/The Diplomat.dat",
+            "present": true,
+            "bytes": 1973,
+            "sha256": "a8558beb07faf33e312f47dfe72095046b04c7a0fe15397e7a152743896dce4b",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/Dr. Robotnik (Eggman)/Dr. Robotnik (Eggman).dat",
+            "present": true,
+            "bytes": 1855,
+            "sha256": "9127867ec7312dca71ddc0952f02ec04e8fb52c795532baf335bde68e9388ac0",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Fellowship of the Rogue/The Fellowship of the Rogue.dat",
+            "present": true,
+            "bytes": 2009,
+            "sha256": "5a2a945feae08f7624579c09de6d97eeccee843a59af8338c0856e7ec7bbd39c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Gourmet/The Gourmet.dat",
+            "present": true,
+            "bytes": 1795,
+            "sha256": "af5dca1fb7759829fa5d5efe354ca10e208fd1fbf11a01a8ef7a57b1478ad7e2",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The LoyaIty Shopper/The LoyaIty Shopper.dat",
+            "present": true,
+            "bytes": 1871,
+            "sha256": "12fc0d6e8ea0a3eaf2f1a58b3f6cf77b1bc84aa1ee363bd87e5bda009eb016de",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Manager/The Manager.dat",
+            "present": true,
+            "bytes": 1770,
+            "sha256": "f3fd87ba54b66c9425028d2b24782ccaed47272070b3d54e864dfe3c930f1387",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Monster Hunter/The Monster Hunter.dat",
+            "present": true,
+            "bytes": 1933,
+            "sha256": "59687f40da5d6b633631e05ce52fcaa7b04ee96b701845f6733e9292f3d3bba7",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Necrons/The Necrons.dat",
+            "present": true,
+            "bytes": 1995,
+            "sha256": "638f35e23e1b9e5e0381f1f4465eff1a0958d2512365d4e818ccc5e277f67270",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Overlord/The Overlord.dat",
+            "present": true,
+            "bytes": 1940,
+            "sha256": "e8e06d6f6d0f689eec77937905028cb1ced8b99efa661fd5fda4f43cd66d9034",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Pok\u00e9man\u2122 Trainer/The Pok\u00e9man\u2122 Trainer.dat",
+            "present": true,
+            "bytes": 2099,
+            "sha256": "3dedb0fa167e44fb8a057b8fbd0debb24674ee9bec901b2d1b3a830d11ec1ce2",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Pok\u00e9man\u2122 Trainer REMIXED/The Pok\u00e9man\u2122 Trainer REMIXED.dat",
+            "present": true,
+            "bytes": 2060,
+            "sha256": "1a04861a8437fe22043419a70fc49fed575c6d26f2894ba4fa0861dd5b17b0c1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Retributionist/The Retributionist.dat",
+            "present": true,
+            "bytes": 2088,
+            "sha256": "18254e5b5d9bb804c4c0e3d74c15781fa52592e6f307866400b60b5dfa417f9b",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Super Collider/The Super Collider.dat",
+            "present": true,
+            "bytes": 1807,
+            "sha256": "9ca577285609f87ef8d5fdd9fc586f3d43f36e0da72305c5869ab032e44d206c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Trapper/The Trapper.dat",
+            "present": true,
+            "bytes": 1938,
+            "sha256": "265936eef346f321566b58780e91c11e4ceecb426734d37fac38b12e4b91887f",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The Void Lord/The Void Lord.dat",
+            "present": true,
+            "bytes": 2006,
+            "sha256": "64a5b11c14dc32c1166be4f20db5ec6ed31b96287aee14361e8db3f38d639dc5",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/IntegratedWorkshopContent/Characters/The X-COM Operative/The X-COM Operative.dat",
+            "present": true,
+            "bytes": 1794,
+            "sha256": "298a24e60a2e61a42564eba8820f62ecb868323abc1d1b36e37571f85ddd27c2",
+            "matches_manifest": true
+          }
+        ],
+        "errors": []
+      },
+      "build_streaming_assets": {
+        "root": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent",
+        "expected_entries": 37,
+        "verified_entries": 37,
+        "unexpected_dat_files": [],
+        "matches_manifest": true,
+        "files": [
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/ManyNeatChunks/ManyNeatChunks.dat",
+            "present": true,
+            "bytes": 521473,
+            "sha256": "9df3b70c1e2a8c0be535b32f56c6dc45ea6dfc40259aee62f0d11a70cb423165",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 2/Streets of Variety 2.dat",
+            "present": true,
+            "bytes": 6277816,
+            "sha256": "6a83372a0982b8ece8d7dafdc53179e070604ec6fdffd18a528d0adef06cdd78",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 3/Streets of Variety 3.dat",
+            "present": true,
+            "bytes": 7511190,
+            "sha256": "0030f10c2c9ce1bf5c5d9c75c7fe3930fd74e9cdaede98c1116d1c4d0e78c8cc",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Chunkmania/Chunkmania.dat",
+            "present": true,
+            "bytes": 772393,
+            "sha256": "e705f052f514a10abcf954ac1783942c965c755c6f1f4897cd41d5c2ca2995d1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Kirby's Vanilla Hideouts/Kirby's Vanilla Hideouts.dat",
+            "present": true,
+            "bytes": 2295438,
+            "sha256": "3ea98d6a84c21070c0b1a088a137f68ee0597d7f883c6958edca4768a4483688",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat",
+            "present": true,
+            "bytes": 7111151,
+            "sha256": "6af8ba539121a755a9c751639a347063eea2aea6c2ab598e6f006de19bd96fdd",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Elevators of Variety 2/Elevators of Variety 2.dat",
+            "present": true,
+            "bytes": 285681,
+            "sha256": "04cd7ef0903767aad713df446362c5ad8926bfb2eb11e9d3913c5724badfa8c1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Mall Santa Minipack/Mall Santa Minipack.dat",
+            "present": true,
+            "bytes": 786821,
+            "sha256": "539d09f1de5e3eb983e284857205084ae17746992f979153e573b15a503a5000",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Vendor Variety/Vendor Variety.dat",
+            "present": true,
+            "bytes": 5464811,
+            "sha256": "181a42d6478efcb3fe71771c1b46de6d7ce06ac9251d65f9b27fc31548941d49",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Elevator Centers of Variety/Elevator Centers of Variety.dat",
+            "present": true,
+            "bytes": 181025,
+            "sha256": "5312cafa2a94dc57e9276b7108011ad5abacfbdaff2d061858eeb83824254ad3",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Flavor Pack Forgotten Corners/Flavor Pack Forgotten Corners.dat",
+            "present": true,
+            "bytes": 995612,
+            "sha256": "b2c12509ebcd0fb2bb3615caf2f37d95c43d17ce1b03b03ebcb8309a2a89031e",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Flavor Pack Beautification/Flavor Pack Beautification.dat",
+            "present": true,
+            "bytes": 1957765,
+            "sha256": "e285b07222b186090304a852063667e4d90863acbd07197c688d53fb7a8d2471",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/rotts-chunky-salsa/rotts-chunky-salsa.dat",
+            "present": true,
+            "bytes": 1311481,
+            "sha256": "d8dae834f9b03ea64842decb6fe955c8ac466c0cbe3da72da4b53955aa6584bf",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Lab_Expansion/Lab_Expansion.dat",
+            "present": true,
+            "bytes": 74099,
+            "sha256": "ac9b89f84d5820a8658b823ca1a7f5771bfff31076c531c9d4ca259e9b864235",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Quality Chunks by XShadow_of_TimeX/Quality Chunks by XShadow_of_TimeX.dat",
+            "present": true,
+            "bytes": 747750,
+            "sha256": "931e5bf001762e0f52d9bcb0bca6106589dd9ff000472a45b8f077b6b83760ed",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Heretic/The Heretic.dat",
+            "present": true,
+            "bytes": 2131,
+            "sha256": "7ab8adae9868208e7a961aa803b919517582c24955c7ca4c01918ff5a1935ced",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Ghost/The Ghost.dat",
+            "present": true,
+            "bytes": 1811,
+            "sha256": "fd7271720d39248a22228999d2a875e127c2a0f4ff8e224e44ab6ec8f152012f",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Riot Guard/The Riot Guard.dat",
+            "present": true,
+            "bytes": 1838,
+            "sha256": "142a397fe84f7664662c613f0620fd03aca70517d7e7d5e518e54d39f3ca5922",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Board of Investors/The Board of Investors.dat",
+            "present": true,
+            "bytes": 1916,
+            "sha256": "29edd64fb63879ecda6e59c11f735672f5b52ad70fba2a2fcb97a0b814115923",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Co-Stars/The Co-Stars.dat",
+            "present": true,
+            "bytes": 1874,
+            "sha256": "1127687a01c97b725b9241414bb73fd1941c8e2b06d223e7300c6bea2a64935d",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Death Knight/The Death Knight.dat",
+            "present": true,
+            "bytes": 2088,
+            "sha256": "434f15f7396f385cd74b35cf2c2b037231b8265b4e669d3e12427a14da6fd00c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Diplomat/The Diplomat.dat",
+            "present": true,
+            "bytes": 1973,
+            "sha256": "a8558beb07faf33e312f47dfe72095046b04c7a0fe15397e7a152743896dce4b",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/Dr. Robotnik (Eggman)/Dr. Robotnik (Eggman).dat",
+            "present": true,
+            "bytes": 1855,
+            "sha256": "9127867ec7312dca71ddc0952f02ec04e8fb52c795532baf335bde68e9388ac0",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Fellowship of the Rogue/The Fellowship of the Rogue.dat",
+            "present": true,
+            "bytes": 2009,
+            "sha256": "5a2a945feae08f7624579c09de6d97eeccee843a59af8338c0856e7ec7bbd39c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Gourmet/The Gourmet.dat",
+            "present": true,
+            "bytes": 1795,
+            "sha256": "af5dca1fb7759829fa5d5efe354ca10e208fd1fbf11a01a8ef7a57b1478ad7e2",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The LoyaIty Shopper/The LoyaIty Shopper.dat",
+            "present": true,
+            "bytes": 1871,
+            "sha256": "12fc0d6e8ea0a3eaf2f1a58b3f6cf77b1bc84aa1ee363bd87e5bda009eb016de",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Manager/The Manager.dat",
+            "present": true,
+            "bytes": 1770,
+            "sha256": "f3fd87ba54b66c9425028d2b24782ccaed47272070b3d54e864dfe3c930f1387",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Monster Hunter/The Monster Hunter.dat",
+            "present": true,
+            "bytes": 1933,
+            "sha256": "59687f40da5d6b633631e05ce52fcaa7b04ee96b701845f6733e9292f3d3bba7",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Necrons/The Necrons.dat",
+            "present": true,
+            "bytes": 1995,
+            "sha256": "638f35e23e1b9e5e0381f1f4465eff1a0958d2512365d4e818ccc5e277f67270",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Overlord/The Overlord.dat",
+            "present": true,
+            "bytes": 1940,
+            "sha256": "e8e06d6f6d0f689eec77937905028cb1ced8b99efa661fd5fda4f43cd66d9034",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Pok\u00e9man\u2122 Trainer/The Pok\u00e9man\u2122 Trainer.dat",
+            "present": true,
+            "bytes": 2099,
+            "sha256": "3dedb0fa167e44fb8a057b8fbd0debb24674ee9bec901b2d1b3a830d11ec1ce2",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Pok\u00e9man\u2122 Trainer REMIXED/The Pok\u00e9man\u2122 Trainer REMIXED.dat",
+            "present": true,
+            "bytes": 2060,
+            "sha256": "1a04861a8437fe22043419a70fc49fed575c6d26f2894ba4fa0861dd5b17b0c1",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Retributionist/The Retributionist.dat",
+            "present": true,
+            "bytes": 2088,
+            "sha256": "18254e5b5d9bb804c4c0e3d74c15781fa52592e6f307866400b60b5dfa417f9b",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Super Collider/The Super Collider.dat",
+            "present": true,
+            "bytes": 1807,
+            "sha256": "9ca577285609f87ef8d5fdd9fc586f3d43f36e0da72305c5869ab032e44d206c",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Trapper/The Trapper.dat",
+            "present": true,
+            "bytes": 1938,
+            "sha256": "265936eef346f321566b58780e91c11e4ceecb426734d37fac38b12e4b91887f",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The Void Lord/The Void Lord.dat",
+            "present": true,
+            "bytes": 2006,
+            "sha256": "64a5b11c14dc32c1166be4f20db5ec6ed31b96287aee14361e8db3f38d639dc5",
+            "matches_manifest": true
+          },
+          {
+            "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/Characters/The X-COM Operative/The X-COM Operative.dat",
+            "present": true,
+            "bytes": 1794,
+            "sha256": "298a24e60a2e61a42564eba8820f62ecb868323abc1d1b36e37571f85ddd27c2",
+            "matches_manifest": true
+          }
+        ],
+        "errors": []
+      },
+      "matches_manifest": true
+    },
+    "build_tree": {
+      "files": 237,
+      "bytes": 347673448
+    }
+  },
+  "run_errors": []
+}

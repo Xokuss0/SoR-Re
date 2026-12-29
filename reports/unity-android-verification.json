@@ -1,0 +1,151 @@
+{
+  "generated_at_utc": "2026-12-29T01:06:58Z",
+  "platform": "android",
+  "label": "Android APK (IL2CPP arm64-v8a)",
+  "status": "passed",
+  "editor_build_status": "passed",
+  "editor_build_result": "Succeeded",
+  "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/android-build/StreetsOfRogue.apk",
+  "output_bytes_kind": "apk_file_bytes",
+  "output_exists": true,
+  "checks": [
+    {
+      "name": "apk_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/android-build/StreetsOfRogue.apk"
+    },
+    {
+      "name": "apk_zip_integrity",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "android_manifest_present",
+      "ok": true,
+      "detail": "AndroidManifest.xml"
+    },
+    {
+      "name": "dex_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apk_contains_lib_arm64-v8a_libunity.so",
+      "ok": true,
+      "detail": "lib/arm64-v8a/libunity.so"
+    },
+    {
+      "name": "apk_contains_lib_arm64-v8a_libil2cpp.so",
+      "ok": true,
+      "detail": "lib/arm64-v8a/libil2cpp.so"
+    },
+    {
+      "name": "apk_arm64_only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apk_il2cpp_metadata_present",
+      "ok": true,
+      "detail": "assets/bin/Data/Managed/Metadata/global-metadata.dat"
+    },
+    {
+      "name": "apk_il2cpp_build_no_mono_dlls",
+      "ok": true,
+      "detail": "IL2CPP attendu sans Assembly-CSharp.dll"
+    },
+    {
+      "name": "apk_il2cpp_metadata_contains_android_installer",
+      "ok": true,
+      "detail": "InstallFromAndroidAssets + OfflineSaveStore"
+    },
+    {
+      "name": "apk_il2cpp_metadata_contains_android_dlc_lookup",
+      "ok": true,
+      "detail": "Loaded Character Pack DLC (Android asset)"
+    },
+    {
+      "name": "apk_iwc_entries_37_decompressed_sha256",
+      "ok": true,
+      "detail": "matched=37/37 missing=[] mismatched=[]"
+    },
+    {
+      "name": "apk_character_pack",
+      "ok": true,
+      "detail": "assets/Character Pack/CharacterPack.dat"
+    },
+    {
+      "name": "apk_no_eos_native_plugin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apk_no_linux_plugins",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apk_signature_valid",
+      "ok": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "apk_badging_package",
+      "ok": true,
+      "detail": "com.streetsofrogue.offline"
+    },
+    {
+      "name": "apk_badging_native_arm64",
+      "ok": true,
+      "detail": "'arm64-v8a'"
+    },
+    {
+      "name": "editor_log_batchmode_clean_exit",
+      "ok": true,
+      "detail": "log=logs/unity-android-build.log bytes=4003534"
+    },
+    {
+      "name": "editor_log_no_script_errors",
+      "ok": true,
+      "detail": "error CS count=0"
+    }
+  ],
+  "check_count": 20,
+  "checks_passed": 20,
+  "details": {
+    "apk": "runtime/unity-project/android-build/StreetsOfRogue.apk",
+    "iwc": {
+      "matched": 37,
+      "expected": 37,
+      "missing": [],
+      "mismatched": [],
+      "layouts": [
+        "assets/IntegratedWorkshopContent/<raw .dat>"
+      ]
+    },
+    "signing": {
+      "tool": "../Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/34.0.0/apksigner",
+      "exit_code": 0,
+      "stdout": "Verifies\nVerified using v1 scheme (JAR signing): true\nVerified using v2 scheme (APK Signature Scheme v2): true\nVerified using v3 scheme (APK Signature Scheme v3): false\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: C=US, O=Android, CN=Android Debug\nSigner #1 certificate SHA-256 digest: 00011895e8b8b6cdb15b4004a6ac956b88f934ee38a4ee361f79e54d119adb2d\nSigner #1 certificate SHA-1 digest: 435df58c7de24cfd1471ed086d66f1032c759500\nSigner #1 certificate MD5 digest: 6524b30c685beccf68566b15f34bd6b6\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: 7b8d24749e45bb9172e7cc36d57b81b25115bb82a6128ec18d76aa306498e15d\nSigner #1 public key SHA-1 digest: 600d77e0f302485b52a392202bcce153d77d0d7e\nSigner #1 public key MD5 digest: 744ec1ef7e4e0be2d91d0b79482c8bb2\nWARNING: META-INF/com/android/build/gradle/app-metadata.properties not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.\nWARNING: META-INF/com.android.games.engine.build_fingerprint not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.\n",
+      "stderr": ""
+    },
+    "badging": {
+      "tool": "../Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/34.0.0/aapt2",
+      "exit_code": 0,
+      "package": "com.streetsofrogue.offline",
+      "version_code": "1",
+      "version_name": "1.0",
+      "min_sdk": "22",
+      "target_sdk": "35",
+      "native_code": "'arm64-v8a'",
+      "raw": "package: name='com.streetsofrogue.offline' versionCode='1' versionName='1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'\ninstall-location:'auto'\nsdkVersion:'22'\ntargetSdkVersion:'35'\nuses-permission: name='android.permission.INTERNET'\nuses-permission: name='android.permission.ACCESS_NETWORK_STATE'\napplication-label:'Streets of Rogue'\napplication-icon-160:'res/Qu.xml'\napplication-icon-65534:'res/Qu.xml'\napplication: label='Streets of Rogue' icon='res/Qu.xml'\nlaunchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''\nfeature-group: label=''\n  uses-gl-es: '0x30000'\n  uses-feature-not-required: name='android.hardware.sensor.accelerometer'\n  uses-feature-not-required: name='android.hardware.touchscreen'\n  uses-feature-not-required: name='android.hardware.touchscreen.multitouch'\n  uses-feature-not-required: name='android.hardware.touchscreen.multitouch.distinct'\n  uses-feature-not-required: name='android.hardware.type.pc'\n  uses-feature-not-required: name='android.hardware.vulkan.version'\n  uses-feature: name='android.hardware.screen.landscape'\n  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'\nmain\nsupports-screens: 'small' 'normal' 'large' 'xlarge'\nsupports-any-density: 'true'\nlocales: '--_--'\ndensities: '160' '65534'\nnative-code: 'arm64-v8a'\n"
+    },
+    "editor_log_sha256": "356acb65f12189bfb6fee6cd0c55ece841cb7fa713ae357815388462a3706e52"
+  },
+  "build_report": "reports/unity-android-build.json",
+  "build_log": "logs/unity-android-build.log",
+  "runtime_tested": true,
+  "runtime_evidence": "reports/multiplatform/android-device-smoke.json",
+  "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
+  "runtime_note": "APK signé vérifié statiquement ; test sur appareil HONOR Android 15 : lancement, menu, Options>Graphiques 1600x720, 37 .dat, 32 personnages DLC ; gameplay tactile et FPS non testés."
+}

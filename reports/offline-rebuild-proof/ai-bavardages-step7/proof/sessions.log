@@ -1,0 +1,17 @@
+chatter-on rc=2
+chatter-off rc=0
+ui rc=0
+probe7-off rc=0
+probe7-on rc=0
+step6:ui rc=0
+step6:legacy rc=0
+step6:greet-on rc=0
+step6:greet-off rc=0
+step6:ambiance-on rc=0
+step6:ambiance-off rc=0
+step6:fight-on rc=0
+step6:probe6-off rc=0
+step6:probe6-on rc=0
+DONE
+
+# Run retenu pour chatter-on : /tmp/step7/c6 -> rc=0, 13/13 checks (proof/chatter-on.json, log sha256 6c64f124...). Les lignes ci-dessus viennent de la passe de mise au point (c1-c5) ; chatter-on rc=2 = essai abandonne.

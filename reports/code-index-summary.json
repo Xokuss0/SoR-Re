@@ -1,0 +1,199 @@
+{
+  "assemblies": 26,
+  "types": 11422,
+  "fields": 67308,
+  "methods": 95512,
+  "kinds": {
+    "class": 7229,
+    "delegate": 612,
+    "enum": 849,
+    "interface": 339,
+    "struct": 2393
+  },
+  "per_assembly": [
+    {
+      "assembly": "Assembly-CSharp-firstpass",
+      "version": "1.0.0.0",
+      "types": 111,
+      "fields": 770,
+      "methods": 1211
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "version": "0.0.0.0",
+      "types": 4246,
+      "fields": 30525,
+      "methods": 35432
+    },
+    {
+      "assembly": "com.rlabrecque.steamworks.net",
+      "version": "0.0.0.0",
+      "types": 505,
+      "fields": 2881,
+      "methods": 3050
+    },
+    {
+      "assembly": "Telepathy",
+      "version": "0.0.0.0",
+      "types": 26,
+      "fields": 63,
+      "methods": 69
+    },
+    {
+      "assembly": "Mirror.Examples",
+      "version": "0.0.0.0",
+      "types": 263,
+      "fields": 1216,
+      "methods": 1708
+    },
+    {
+      "assembly": "kcp2k",
+      "version": "0.0.0.0",
+      "types": 27,
+      "fields": 173,
+      "methods": 141
+    },
+    {
+      "assembly": "Purchasing.Common",
+      "version": "0.0.0.0",
+      "types": 16,
+      "fields": 27,
+      "methods": 58
+    },
+    {
+      "assembly": "Mirror",
+      "version": "0.0.0.0",
+      "types": 170,
+      "fields": 552,
+      "methods": 1358
+    },
+    {
+      "assembly": "Mirror.Transports",
+      "version": "0.0.0.0",
+      "types": 80,
+      "fields": 413,
+      "methods": 539
+    },
+    {
+      "assembly": "Mirror.Components",
+      "version": "0.0.0.0",
+      "types": 90,
+      "fields": 482,
+      "methods": 726
+    },
+    {
+      "assembly": "SimpleWebTransport",
+      "version": "1.6.0.0",
+      "types": 50,
+      "fields": 159,
+      "methods": 205
+    },
+    {
+      "assembly": "Mirror.Authenticators",
+      "version": "0.0.0.0",
+      "types": 16,
+      "fields": 28,
+      "methods": 88
+    },
+    {
+      "assembly": "AstarPathfindingProject",
+      "version": "0.0.0.0",
+      "types": 404,
+      "fields": 2263,
+      "methods": 3065
+    },
+    {
+      "assembly": "Pathfinding.Poly2Tri",
+      "version": "1.0.0.0",
+      "types": 33,
+      "fields": 90,
+      "methods": 258
+    },
+    {
+      "assembly": "GalaxyCSharp",
+      "version": "3.133.7.0",
+      "types": 417,
+      "fields": 928,
+      "methods": 3745
+    },
+    {
+      "assembly": "Mirror.BouncyCastle.Cryptography",
+      "version": "2.4.0.0",
+      "types": 2630,
+      "fields": 12031,
+      "methods": 21100
+    },
+    {
+      "assembly": "Rewired_Linux",
+      "version": "1.0.0.0",
+      "types": 259,
+      "fields": 3181,
+      "methods": 2459
+    },
+    {
+      "assembly": "XInputDotNetPure",
+      "version": "1.0.0.0",
+      "types": 16,
+      "fields": 70,
+      "methods": 46
+    },
+    {
+      "assembly": "AlienFXManagedWrapper3.5",
+      "version": "1.0.0.0",
+      "types": 8,
+      "fields": 59,
+      "methods": 41
+    },
+    {
+      "assembly": "Newtonsoft.Json",
+      "version": "13.0.0.0",
+      "types": 496,
+      "fields": 2195,
+      "methods": 4181
+    },
+    {
+      "assembly": "Rewired_Core",
+      "version": "1.0.0.0",
+      "types": 1364,
+      "fields": 7462,
+      "methods": 14081
+    },
+    {
+      "assembly": "Pathfinding.ClipperLib",
+      "version": "1.0.0.0",
+      "types": 26,
+      "fields": 134,
+      "methods": 220
+    },
+    {
+      "assembly": "TwitchChatter",
+      "version": "1.0.0.0",
+      "types": 29,
+      "fields": 137,
+      "methods": 151
+    },
+    {
+      "assembly": "SonyPS4SavedGames",
+      "version": "1.0.6515.16766",
+      "types": 11,
+      "fields": 54,
+      "methods": 69
+    },
+    {
+      "assembly": "cInput",
+      "version": "1.0.0.0",
+      "types": 5,
+      "fields": 457,
+      "methods": 309
+    },
+    {
+      "assembly": "Pathfinding.Ionic.Zip.Reduced",
+      "version": "1.9.1.9000",
+      "types": 124,
+      "fields": 958,
+      "methods": 1202
+    }
+  ],
+  "output_bytes": 40873305,
+  "output": "/home/dadounipattate/SoR-RE/analysis/code-index.jsonl"
+}

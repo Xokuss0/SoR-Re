@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-20T17:29:33Z",
+  "build": {
+    "host": {
+      "dir": "/tmp/sor-p2p-step1/host-build",
+      "exeSha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+      "dllSha256": "af091d7a692006d118c23c8566ec7b5a7c0449f196aabf6e9b4206c7c4d2e896",
+      "txtSha256": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2"
+    },
+    "client": {
+      "dir": "/tmp/sor-p2p-step1/client-build",
+      "exeSha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+      "dllSha256": "af091d7a692006d118c23c8566ec7b5a7c0449f196aabf6e9b4206c7c4d2e896",
+      "txtSha256": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2"
+    },
+    "matchesFinal": true,
+    "finalDllSha256": "af091d7a692006d118c23c8566ec7b5a7c0449f196aabf6e9b4206c7c4d2e896",
+    "finalExeSha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+    "finalTxtSha256": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2"
+  },
+  "join": {
+    "hostListenerBeforeClientLaunch": true,
+    "ssWhileHosting": [
+      "UNCONN 0      0                  *:27015            *:*    users:((\"StreetsOfRogueL\",pid=348255,fd=62))"
+    ],
+    "displays": {
+      "host": ":1",
+      "client": ":2"
+    },
+    "shots": {
+      "select-host": {
+        "file": "step1-p2p-select-host.png",
+        "bytes": 124357,
+        "sha256": "fead8f78c31b82846b1536755d692019fed4ae1d9722167cdbbc67d5a2ba1f71"
+      },
+      "select-client": {
+        "file": "step1-p2p-select-client.png",
+        "bytes": 125118,
+        "sha256": "6fdc0d291766d99d2b51ee8eec998bae0b8d90f0ed6f20988fe5852ac297a81b"
+      },
+      "select-accepted-host": {
+        "file": "step1-p2p-select-accepted-host.png",
+        "bytes": 197158,
+        "sha256": "2387c1f954be3505093f48cdcebc7a158d1ce368ac43c43b9904f16464ba34de"
+      },
+      "select-accepted-client": {
+        "file": "step1-p2p-select-accepted-client.png",
+        "bytes": 186023,
+        "sha256": "a3afc1120cb27b1c2564a2cbeb9327b057478bd49b5bdcf8dc59ec85957d4bec"
+      },
+      "join-host": {
+        "file": "step1-p2p-join-host.png",
+        "bytes": 212399,
+        "sha256": "a21832df30a624f96a6f75c939e63111de002867fa30cb2e072cbbb838a7c7b1"
+      },
+      "join-client": {
+        "file": "step1-p2p-join-client.png",
+        "bytes": 212650,
+        "sha256": "94b30b03c60e67bc04c146c243349c5670fb814870e674972798881d17eea643"
+      }
+    },
+    "hostLog": [
+      "[OfflineAI] prefs classic=1 curiosity=0 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0",
+      "[OfflineAI] textes: 24 repliques, 8 categories (StreamingAssets/OfflineAI/repliques.txt)",
+      "[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))",
+      "[P2P] Host ready: UDP port 27015, version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35",
+      "OnServerAddPlayer: connection(0)",
+      "OnServerAddPlayer3: connection(0)",
+      "Player verified: Playerr (Agent) - 0",
+      "Player verified (list): 0",
+      "InitialCharacterSelect3 Normal",
+      "[P2P] Handshake accepted: clienttest from 127.0.0.1 (version=v99i)",
+      "OnServerAddPlayer: connection(1883321913)",
+      "OnServerAddPlayer3: connection(1883321913)",
+      "Player verified: PlayerrX (Agent) - 1",
+      "Player verified (list): 1",
+      "FADE11"
+    ],
+    "clientLog": [
+      "[OfflineAI] prefs classic=1 curiosity=0 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0",
+      "[OfflineAI] textes: 24 repliques, 8 categories (StreamingAssets/OfflineAI/repliques.txt)",
+      "[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))",
+      "[P2P] Handshake result: accepted=True, reason=OK, hostVersion=v99i, hostMods=mods-v1:a05bfda85ae77868...",
+      "[P2P] Handshake OK; joining match",
+      "InitialCharacterSelect3 Normal",
+      "FADE11"
+    ],
+    "checks": {
+      "hostReady": true,
+      "hostAccepted": true,
+      "clientHandshakeOk": true,
+      "bothCharacterSelect": true,
+      "bothFade11": true,
+      "bothAccepted": true,
+      "bothChoseSlumDweller": true,
+      "hostVerifiedClient": true,
+      "hostMods37": true,
+      "clientMods37": true,
+      "offlineAiInitBoth": true,
+      "textsLoadedBoth": true,
+      "noExceptionHost": true,
+      "noExceptionClient": true
+    },
+    "observed": {
+      "clientDiscoveredHost": false,
+      "hostSelfDiscovered": true
+    },
+    "exceptionCount": {
+      "host": 0,
+      "client": 0
+    }
+  },
+  "modRefusal": {
+    "hostListenerBeforeClientLaunch": true,
+    "ssWhileHosting": [
+      "UNCONN 0      0                  *:27015            *:*    users:((\"StreetsOfRogueL\",pid=352793,fd=62))"
+    ],
+    "displays": {
+      "host": ":1",
+      "client": ":2"
+    },
+    "shots": {
+      "mod-refused-client": {
+        "file": "step1-p2p-mod-refused.png",
+        "bytes": 62822,
+        "sha256": "14605ef42c7beb28d49204911f889d5c480273f265412c71c7c7a7e54f6c42d7"
+      },
+      "mod-refused-host": {
+        "file": "step1-p2p-mod-refused-host.png",
+        "bytes": 122806,
+        "sha256": "e0fc8e7e374201f493a4d5c8330206ea77810dd1eae51df7b3fb2dc6e5026afc"
+      }
+    },
+    "hostLog": [
+      "[OfflineAI] prefs classic=1 curiosity=0 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0",
+      "[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))",
+      "[P2P] Host ready: UDP port 27015, version=v99i, mods=mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35",
+      "[P2P] Handshake rejected from 127.0.0.1: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:7fc225dd3f1ef22a...)"
+    ],
+    "clientLog": [
+      "[OfflineAI] prefs classic=1 curiosity=0 yield=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0",
+      "[OfflineSave] Mods/custom content hash: mods-v1:7fc225dd3f1ef22abc86662236bbbdd8409b72892fc62dda7f61181901dc561d (38 file(s))",
+      "[P2P] Handshake result: accepted=False, reason=liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:7fc225dd3f1ef22a...), hostVersion=v99i, hostMods=mods-v1:a05bfda85ae77868...",
+      "[P2P] Join refused by host: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:7fc225dd3f1ef22a...)",
+      "[P2P] Join failed -> Connexion impossible: Refuse par l'hote: liste de mods differente (hote=mods-v1:a05bfda85ae77868..., client=mods-v1:7fc225dd3f1ef22a...)"
+    ],
+    "checks": {
+      "hostMods37": true,
+      "clientMods38": true,
+      "hostRejected": true,
+      "clientRefused": true,
+      "clientJoinFailed": true,
+      "noExceptionHost": true,
+      "noExceptionClient": true
+    },
+    "observed": {
+      "clientDiscoveredIncompatible": false,
+      "hostSelfDiscovered": true
+    },
+    "exceptionCount": {
+      "host": 0,
+      "client": 0
+    }
+  },
+  "timeout": {
+    "measuredSeconds": 12.32,
+    "shots": {
+      "timeout-client": {
+        "file": "step1-p2p-timeout.png",
+        "bytes": 59709,
+        "sha256": "f2fad3452fc9f50e78ca7f76dfcd2818a081c9e75b4de8d4747281ceeba2dc37"
+      }
+    },
+    "ssWhileHosting": [
+      "UNCONN 0      0                  *:27015            *:*    users:((\"StreetsOfRogueL\",pid=352793,fd=62))"
+    ],
+    "clientLog": [
+      "[P2P] Join requested: 127.0.0.1:27026",
+      "[OfflineSave] Remembered P2P address 127.0.0.1:27026 (history: 2/5)",
+      "[P2P] Joining host at 127.0.0.1:27026 (version=v99i, mods=mods-v1:7fc225dd3f1ef22abc86662236bbbdd8409b72892fc62dda7f61181901dc561d)",
+      "[P2P] Join timeout after 12s",
+      "[P2P] Join failed -> Connexion impossible: Delai depasse (hote injoignable ou port ferme)"
+    ],
+    "recentAddressesFile": "SSVSAVE\n1\n{\n  \"format\": \"StreetsOfRogue-Rebuild-Save\",\n  \"version\": 1,\n  \"kind\": \"p2p_addresses\",\n  \"addresses\": [\"127.0.0.1:27026\", \"127.0.0.1:27015\"]\n}\n",
+    "checks": {
+      "joinRequested27026": true,
+      "remembered27026": true,
+      "timeout12s": true,
+      "joinFailedTimeout": true,
+      "recentHas27026And27015": true,
+      "noExceptionClient": true,
+      "noExceptionHost": true
+    },
+    "exceptionCount": {
+      "host": 0,
+      "client": 0
+    }
+  }
+}

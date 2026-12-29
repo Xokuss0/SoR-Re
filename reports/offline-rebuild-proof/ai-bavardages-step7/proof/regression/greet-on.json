@@ -1,0 +1,208 @@
+{
+  "session": "greet-on",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 2,
+      "path": "/tmp/step7/proof/regression/greet-on-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=39.459 agent=Thief#-167266 kind=salutation cat=salutation_hostile rel=Annoyed d=0.93 text=Degage."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/step7/proof/regression/greet-on-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=46.673 agent=Guard#-174420 kind=salutation cat=salutation_hostile rel=Annoyed d=1.19 text=Je te surveille."
+    }
+  ],
+  "loadAtStart": [
+    11.66796875,
+    10.072265625,
+    7.2333984375
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=1 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=1 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "a31856bb8522cf8daf49dcef3d7d7f70148762b89b7dc76adbb5f30fe1bcbee5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "af638a07a1648a30f06d753fead83042376e88a367a6d9e2c09c72d23574dffa",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "5132eb3ab78a233a39cbbfcac1621d01adde1c23560ec794ee937ddb54c76b96",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e4f2e2d26dc3fb75ac6129dd96ac089f3aa7a325e56d0c985d1efe8912a29a5c",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "7eef31c9790b5a4c807a94fd2e483fa744fcc451f2c26697672ca4383c30ee19",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "be7b0dabc7170f493ccb165c9e2d5180683603d1e00ca82fc00cce8a0c7bc35a",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "blob": [
+    665,
+    230
+  ],
+  "shotFields": {
+    "text": "Je te surveille.",
+    "t": 46.673,
+    "agent": "Guard#-174420",
+    "kind": "salutation",
+    "cat": "salutation_hostile",
+    "rel": "Annoyed",
+    "d": 1.19
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=19.825 agent=DrugDealer#-151114 kind=salutation cat=salutation_neutre rel=Neutral d=2.05 text=Bonne journee.",
+    "[OfflineAmbiance] say t=39.459 agent=Thief#-167266 kind=salutation cat=salutation_hostile rel=Annoyed d=0.93 text=Degage.",
+    "[OfflineAmbiance] say t=46.673 agent=Guard#-174420 kind=salutation cat=salutation_hostile rel=Annoyed d=1.19 text=Je te surveille."
+  ],
+  "says": [
+    {
+      "text": "Bonne journee.",
+      "t": 19.825,
+      "agent": "DrugDealer#-151114",
+      "kind": "salutation",
+      "cat": "salutation_neutre",
+      "rel": "Neutral",
+      "d": 2.05
+    },
+    {
+      "text": "Degage.",
+      "t": 39.459,
+      "agent": "Thief#-167266",
+      "kind": "salutation",
+      "cat": "salutation_hostile",
+      "rel": "Annoyed",
+      "d": 0.93
+    },
+    {
+      "text": "Je te surveille.",
+      "t": 46.673,
+      "agent": "Guard#-174420",
+      "kind": "salutation",
+      "cat": "salutation_hostile",
+      "rel": "Annoyed",
+      "d": 1.19
+    }
+  ],
+  "kinds": [
+    "salutation"
+  ],
+  "cats": [
+    "salutation_hostile",
+    "salutation_neutre"
+  ],
+  "rels": [
+    "Annoyed",
+    "Neutral"
+  ],
+  "sayCount": 3,
+  "catMismatch": [],
+  "ambianceWhileSalOnly": [],
+  "gapsGlobal": [
+    19.634,
+    7.214
+  ],
+  "minGapGlobal": 7.214,
+  "minGapPerAgent": {},
+  "agentsSaid": [
+    "DrugDealer#-151114",
+    "Guard#-174420",
+    "Thief#-167266"
+  ],
+  "salOutOfRange": [],
+  "ambOutOfRange": [],
+  "sameNpcUnderBubble": [],
+  "player_dead": false,
+  "trespassReact": [
+    36.575,
+    37.0,
+    37.423,
+    38.826,
+    39.147,
+    39.571,
+    39.571,
+    39.683,
+    40.007,
+    40.114,
+    40.437,
+    40.545,
+    40.868,
+    40.974,
+    41.301,
+    41.405,
+    42.704,
+    43.023,
+    43.136,
+    43.461,
+    43.57
+  ],
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "a31856bb8522cf8daf49dcef3d7d7f70148762b89b7dc76adbb5f30fe1bcbee5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "af638a07a1648a30f06d753fead83042376e88a367a6d9e2c09c72d23574dffa",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "5132eb3ab78a233a39cbbfcac1621d01adde1c23560ec794ee937ddb54c76b96",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e4f2e2d26dc3fb75ac6129dd96ac089f3aa7a325e56d0c985d1efe8912a29a5c",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "7eef31c9790b5a4c807a94fd2e483fa744fcc451f2c26697672ca4383c30ee19",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "be7b0dabc7170f493ccb165c9e2d5180683603d1e00ca82fc00cce8a0c7bc35a",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "boot_salutations_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "salutation_logged": true,
+    "category_matches_rel": true,
+    "only_salutations_switch": true,
+    "bubble_screenshots": true,
+    "global_gap_ge_4s": true,
+    "same_npc_spacing": true,
+    "salutation_in_range": true,
+    "ambiance_in_range": true
+  },
+  "log": "/tmp/step7/proof/regression/greet-on.game.log",
+  "log_sha256": "ec3c22f877d1bbd89b986c902ca3f38f781b45596fee23ebcbbee7f8138cd273"
+}

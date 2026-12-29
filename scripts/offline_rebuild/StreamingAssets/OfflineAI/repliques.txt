@@ -1,0 +1,54 @@
+# Repliques pour les options IA / Ambiance du build hors ligne Streets of Rogue.
+# Fichier externe : modifiable sans reconstruire le jeu.
+# Recharger a chaud : F1 > Ambiance > Recharger les textes.
+# Format : categorie|texte   (une replique par ligne ; les lignes # sont ignorees)
+# Si ce fichier est absent ou vide : aucun texte n'est affiche, le jeu continue.
+# Textes en ASCII simple (la police du jeu n'affiche pas les accents).
+
+# --- Idee 7 : salutations selon le lien social ---
+salutation_neutre|Bonjour.
+salutation_neutre|Salut.
+salutation_neutre|Bonne journee.
+salutation_amicale|Content de te voir.
+salutation_amicale|Salut, l'ami.
+salutation_amicale|Ca fait plaisir.
+salutation_hostile|T'as rien a faire ici.
+salutation_hostile|Degage.
+salutation_hostile|Je te surveille.
+
+# --- Idee 8 : bavardages entre voisins ---
+bavardage_ouverture|Tu as vu ce qui se passe en ville ?
+bavardage_ouverture|Temps bizarre aujourd'hui, non ?
+bavardage_ouverture|Il parait que ca bouge dans le coin.
+bavardage_reponse|M'en parle pas.
+bavardage_reponse|J'ai rien vu, moi.
+bavardage_reponse|Reste prudent quand meme.
+
+# --- Idee 9 : repliques d'ambiance contextuelles ---
+ambiance_calme|Tout est calme ici.
+ambiance_calme|Encore une journee tranquille.
+ambiance_calme|Rien a signaler.
+ambiance_ville|Cette ville devient folle.
+ambiance_ville|Trop de bruit pour moi.
+ambiance_ville|Je devrais peut-etre changer de quartier.
+ambiance_alerte|Quelqu'un arrive !
+ambiance_alerte|Attention, ca sent mauvais.
+ambiance_alerte|Restez sur vos gardes.
+
+# --- Idee 9 : contexte (lieu, metier, evenement recent) ---
+lieu_interieur|On est bien a l'interieur.
+lieu_interieur|Qu'est-ce qu'on est serres ici.
+lieu_exterieur|Il fait bon dehors aujourd'hui.
+lieu_exterieur|La rue est bien calme.
+evenement_bruit|C'etait quoi ce bruit ?
+evenement_bruit|Quelqu'un a entendu ca ?
+metier_cop|Police, circulez.
+metier_cop|Rien a signaler dans le secteur.
+metier_guard|Je surveille les lieux.
+metier_guard|Pas de degats ici, merci.
+metier_thief|Rien vu, rien entendu.
+metier_thief|Faut pas rester dans le coin.
+metier_drugdealer|T'as ce qu'il faut ?
+metier_drugdealer|Affaire tranquille aujourd'hui.
+metier_slumdweller|C'est chez moi ici.
+metier_slumdweller|On survit comme on peut.

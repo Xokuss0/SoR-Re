@@ -1,0 +1,230 @@
+--------- beginning of main
+12-29 01:39:59.506 I/mtkpower_client(  993): perf_lock_acq, hdl:4099, dur:8000, num:14, pid:993, tid:21686
+12-29 01:39:59.507 I/mtkpower_client(  993): ret_hdl:51072
+12-29 01:39:59.508 I/libPowerHal( 1000): cmdSetting - unknown cmd:1c3c000, scmd:(null) ,param_1:1
+12-29 01:39:59.509 I/libPowerHal( 1000): [perfLockAcq] idx:1 hdl:51072 hint:-1 pid:993 tid:21686 duration:8000 lock_user:binder:993_2 => ret_hdl:51072
+12-29 01:39:59.509 I/libPowerHal( 1000): [setGPUFreq] binder:993_2 user set gpu freq min:10, max:-1
+12-29 01:39:59.509 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:39:59.509 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (10, 0); Hard min/max = (24, 0)
+12-29 01:39:59.509 I/libPowerHal( 1000): [setGPUFreq] final min/max = (10, 0)
+12-29 01:39:59.509 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 01:39:59.510 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:39:59.510 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 51072
+12-29 01:39:59.540 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity pid=8025 activityId:202379399 state:0
+12-29 01:39:59.540 I/MTK_APPList(  979): [notifyAPPstate] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity, pid=8025, activityId=202379399, uid=10202, state:PAUSED, fps:-1, win:0
+12-29 01:39:59.540 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 01:39:59.540 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:39:59.541 I/MTK_APPList(  979): [notifyNetdUID] 10202
+12-29 01:39:59.542 I/MTK_APPList(  979): [notifyPID] 8025
+12-29 01:39:59.542 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 8025
+12-29 01:39:59.547 I/mtkpower@impl( 1000): [setMode] type:5, enabled:1
+12-29 01:39:59.551 I/libPowerHal( 1000): [perfLockAcq] idx:3 hdl:51073 hint:77 pid:1000 tid:1000 duration:30000 lock_user:vendor.mediatek => ret_hdl:51073
+12-29 01:39:59.551 I/libPowerHal( 1000): [PE] LAUNCH update cmd:400000 param:3000000 pr:3
+12-29 01:39:59.552 I/libPowerHal( 1000): [PE] LAUNCH update cmd:400100 param:3000000 pr:3
+12-29 01:39:59.552 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(LAUNCH): 1700000 max(binder:993_2): -1 cluster[1] min(LAUNCH): 2000000 max(binder:993_2): -1
+12-29 01:39:59.552 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 51073
+12-29 01:39:59.566 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity pid=8025 activityId:202379399 state:0
+12-29 01:39:59.566 I/MTK_APPList(  979): [notifyAPPstate] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity, pid=8025, activityId=202379399, uid=10202, state:PAUSED, fps:-1, win:0
+12-29 01:39:59.566 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 0
+12-29 01:39:59.566 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:39:59.566 I/MTK_APPList(  979): [notifyNetdUID] 10202
+12-29 01:39:59.567 I/MTK_APPList(  979): [notifyPID] 8025
+12-29 01:39:59.569 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 8025
+12-29 01:39:59.790 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=23597 activityId:167914355 state:1
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=23597, activityId=167914355, uid=10051, state:RESUMED, fps:-1, win:0
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:39:59.791 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyAPPstate] foreground:com.streetsofrogue.offline, pid:23597, activityId:167914355, uid:10051
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:39:59.791 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:39:59.792 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:39:59.793 I/MTK_APPList(  979): [notifyAPPstate] pc:0, net.oxog.phonebox.deskpanel => com.streetsofrogue.offline
+12-29 01:39:59.813 I/mtkpower@impl( 1000): [setMode] type:6, enabled:1
+12-29 01:39:59.813 E/mtkpower@impl( 1000): [setMode] unknown type
+12-29 01:40:00.088 I/mtkpower@impl( 1000): [setMode] type:6, enabled:0
+12-29 01:40:00.088 E/mtkpower@impl( 1000): [setMode] unknown type
+12-29 01:40:00.293 I/mtkpower@impl( 1000): [setMode] type:5, enabled:0
+12-29 01:40:00.295 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity pid=8025 activityId:202379399 state:0
+12-29 01:40:00.295 I/MTK_APPList(  979): [notifyAPPstate] net.oxog.phonebox.deskpanel/net.oxog.phonebox.deskpanel.MainActivity, pid=8025, activityId=202379399, uid=10202, state:PAUSED, fps:-1, win:0
+12-29 01:40:00.295 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:00.295 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:00.295 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:00.295 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:00.296 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:00.297 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:00.298 I/libPowerHal( 1000): [perfLockRel] hdl:51073, idx:3
+12-29 01:40:00.299 I/libPowerHal( 1000): [PD] LAUNCH update cmd:400000 param:500000 pr:3
+12-29 01:40:00.299 I/libPowerHal( 1000): [PD] LAUNCH update cmd:400100 param:850000 pr:3
+12-29 01:40:00.300 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(binder:993_2): -1 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 01:40:00.300 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 51073
+12-29 01:40:00.349 I/mtkpower_client(  993): perf_lock_acq, hdl:4099, dur:6157, num:14, pid:993, tid:21686
+12-29 01:40:00.350 I/mtkpower_client(  993): ret_hdl:51074
+12-29 01:40:00.351 I/libPowerHal( 1000): cmdSetting - unknown cmd:1c3c000, scmd:(null) ,param_1:1
+12-29 01:40:00.351 I/libPowerHal( 1000): [perfLockAcq] idx:3 hdl:51074 hint:-1 pid:993 tid:21686 duration:6157 lock_user:binder:993_2 => ret_hdl:51074
+12-29 01:40:00.351 I/libPowerHal( 1000): [setGPUFreq] binder:993_2 user set gpu freq min:10, max:-1
+12-29 01:40:00.351 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:00.351 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (10, 0); Hard min/max = (24, 0)
+12-29 01:40:00.351 I/libPowerHal( 1000): [setGPUFreq] final min/max = (10, 0)
+12-29 01:40:00.351 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 01:40:00.351 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:00.352 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 51074
+12-29 01:40:00.363 I/mtkpower_client(  993): perf_lock_rel, hdl:51072, tid:21686
+12-29 01:40:00.370 I/libPowerHal( 1000): [perfLockRel] hdl:51072, idx:1
+12-29 01:40:00.370 I/libPowerHal( 1000): [unsetGPUFreq] current min:10, max:0; scn_gpu_min:10, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-29 01:40:00.370 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (10, 0); Hard min/max = (24, 0)
+12-29 01:40:00.370 I/libPowerHal( 1000): [setGPUFreq] final min/max = (10, 0)
+12-29 01:40:00.370 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 01:40:00.370 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:00.372 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 51072
+12-29 01:40:00.972 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox pid=21832 activityId:21832 state:3
+12-29 01:40:00.973 I/MTK_APPList(  979): [notifyAPPstate] com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox, pid=21832, activityId=21832, uid=10141, state:DEAD, fps:-1, win:0
+12-29 01:40:00.973 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:00.973 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:00.973 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:00.973 I/MTK_APPList(  979): [notifyAPPstate] pack:com.google.android.googlequicksearchbox, pid:21832, STATE_DEAD
+12-29 01:40:00.973 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:00.974 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:00.975 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:01.726 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager pid=22824 activityId:22824 state:3
+12-29 01:40:01.727 I/MTK_APPList(  979): [notifyAPPstate] io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager, pid=22824, activityId=22824, uid=10344, state:DEAD, fps:-1, win:0
+12-29 01:40:01.727 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:01.727 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:01.727 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:01.727 I/MTK_APPList(  979): [notifyAPPstate] pack:io.github.muntashirakon.AppManager, pid:22824, STATE_DEAD
+12-29 01:40:01.727 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:01.728 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:01.729 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:01.732 I/APM_AudioPolicyManager( 1011): getOutputForAttrInt() device {AUDIO_DEVICE_OUT_SPEAKER, @:}, sampling rate 48000, format 0x1, channel mask 0x3, flags 0x104 stream AUDIO_STREAM_MUSIC flagsEx 0
+12-29 01:40:01.742 I/APM_AudioPolicyManager( 1011): getOutputForDevice() flags 100, forceMutingHaptic 0
+12-29 01:40:01.742 I/APM_AudioPolicyManager( 1011): getOutputForDevice() returns output 13
+12-29 01:40:01.743 I/APM_AudioPolicyManager( 1011): getOutputForAttr() returns output 13 requestedPortId 0 selectedDeviceId 2 for port ID 2428
+12-29 01:40:01.767 I/APM_AudioPolicyManager( 1011): startOutput() output 13, stream 3, session 17017, portId 2428, phoneState 0, communiCf 0, mediaCf 0
+12-29 01:40:01.768 I/APM_AudioPolicyManager( 1011): getNewOutputDevices selected devices {AUDIO_DEVICE_OUT_SPEAKER, @:} connectdeDevices(10003)
+12-29 01:40:01.768 I/APM_AudioPolicyManager( 1011): setOutputDevices device {AUDIO_DEVICE_OUT_SPEAKER, @:} delayMs 0 force 0 outputDesc 13 from startSource first
+12-29 01:40:01.768 I/APM_AudioPolicyManager( 1011): setOutputDevices device {AUDIO_DEVICE_OUT_SPEAKER, @:} delayMs 0 force 0 outputDesc 13 from startSource first
+12-29 01:40:01.769 I/APM_AudioPolicyManager( 1011): setOutputDevices device {AUDIO_DEVICE_OUT_SPEAKER, @:} delayMs 0 force 0 outputDesc 13 from startSource second
+12-29 01:40:01.769 I/APM_AudioPolicyManager( 1011): checkAndSetVolume volumeSource 10, index 0, device 0x2, volumeDb -758.000000, output 13 
+12-29 01:40:01.781 I/APM_AudioPolicyManager( 1011): sendAudioCloseOrOpen changed isAudioOpen=1
+12-29 01:40:01.823 I/libPowerHal( 1000): [perfLockAcq] idx:1 hdl:51075 hint:38 pid:1000 tid:1000 duration:268435455 lock_user:vendor.mediatek => ret_hdl:51075
+12-29 01:40:01.824 I/libPowerHal( 1000): [PE] MTKPOWER_HINT_AUDIO_POWER_DL update cmd:400000 param:800000 pr:3
+12-29 01:40:01.824 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(MTKPOWER_HINT_AUDIO_POWER_DL): 800000 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 01:40:01.824 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 51075
+12-29 01:40:01.843 I/libPowerHal( 1000): [perfLockAcq] idx:4 hdl:51076 hint:38 pid:1000 tid:1000 duration:268435455 lock_user:vendor.mediatek => ret_hdl:51076
+12-29 01:40:01.843 I/libPowerHal( 1000): [perfLockAcq] Done for hdl : 51076
+12-29 01:40:01.844 I/libPowerHal( 1000): [perfLockRel] hdl:51075, idx:1
+12-29 01:40:01.845 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 51075
+12-29 01:40:02.798 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.nfc/com.android.nfc pid=23418 activityId:23418 state:3
+12-29 01:40:02.798 I/MTK_APPList(  979): [notifyAPPstate] com.android.nfc/com.android.nfc, pid=23418, activityId=23418, uid=1027, state:DEAD, fps:-1, win:0
+12-29 01:40:02.798 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:02.798 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:02.798 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:02.798 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.nfc, pid:23418, STATE_DEAD
+12-29 01:40:02.798 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:02.799 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:02.800 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:03.473 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:51070
+12-29 01:40:03.473 I/libPowerHal( 1000): [perfLockRel] hdl:51070, idx:2
+12-29 01:40:03.473 I/libPowerHal( 1000): [unsetGPUFreq] current min:10, max:0; scn_gpu_min:10, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-29 01:40:03.473 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (10, 0); Hard min/max = (24, 0)
+12-29 01:40:03.473 I/libPowerHal( 1000): [setGPUFreq] final min/max = (10, 0)
+12-29 01:40:03.473 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 10
+12-29 01:40:03.474 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:03.475 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 51070
+12-29 01:40:03.881 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.keychain/com.android.keychain pid=23402 activityId:23402 state:3
+12-29 01:40:03.882 I/MTK_APPList(  979): [notifyAPPstate] com.android.keychain/com.android.keychain, pid=23402, activityId=23402, uid=1000, state:DEAD, fps:-1, win:0
+12-29 01:40:03.882 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:03.882 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:03.882 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:03.882 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.keychain, pid:23402, STATE_DEAD
+12-29 01:40:03.882 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:03.883 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:03.884 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:04.971 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.hihonor.id/com.hihonor.id pid=23536 activityId:23536 state:3
+12-29 01:40:04.972 I/MTK_APPList(  979): [notifyAPPstate] com.hihonor.id/com.hihonor.id, pid=23536, activityId=23536, uid=10054, state:DEAD, fps:-1, win:0
+12-29 01:40:04.972 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:04.972 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:04.972 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:04.972 I/MTK_APPList(  979): [notifyAPPstate] pack:com.hihonor.id, pid:23536, STATE_DEAD
+12-29 01:40:04.972 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:04.973 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:04.973 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:06.063 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.vending/com.android.vending pid=22587 activityId:22587 state:3
+12-29 01:40:06.063 I/MTK_APPList(  979): [notifyAPPstate] com.android.vending/com.android.vending, pid=22587, activityId=22587, uid=10138, state:DEAD, fps:-1, win:0
+12-29 01:40:06.063 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:06.063 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:06.063 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:06.063 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.vending, pid:22587, STATE_DEAD
+12-29 01:40:06.064 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:06.065 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:06.065 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:06.509 I/mtkpower@impl( 1000): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:51074
+12-29 01:40:06.509 I/libPowerHal( 1000): [perfLockRel] hdl:51074, idx:3
+12-29 01:40:06.509 I/libPowerHal( 1000): [unsetGPUFreq] current min:10, max:0; scn_gpu_min:10, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-29 01:40:06.509 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 24
+12-29 01:40:06.510 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:06.510 I/libPowerHal( 1000): [setGPUFreq] Soft min/max = (24, 0); Hard min/max = (24, 0)
+12-29 01:40:06.510 I/libPowerHal( 1000): [setGPUFreq] final min/max = (24, 0)
+12-29 01:40:06.510 I/libPowerHal( 1000): binder:993_2: set gpu opp level: 24
+12-29 01:40:06.510 I/libPowerHal( 1000): binder:993_2: set gpu opp level max: 0
+12-29 01:40:06.511 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:1408300 param:0, pr:6
+12-29 01:40:06.512 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:10007000 param:0, pr:6
+12-29 01:40:06.513 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:40c000 param:-1 pr:6
+12-29 01:40:06.513 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:40c100 param:-1 pr:6
+12-29 01:40:06.514 I/libPowerHal( 1000): [PD] binder:993_2 update cmd:1000000 param:-1 pr:6
+12-29 01:40:06.515 I/libPowerHal( 1000): [recordCPUFreqInfo] set cluster[0] min(MTKPOWER_HINT_AUDIO_POWER_DL): 800000 max(binder:993_2): -1 cluster[1] min(binder:993_2): -1 max(binder:993_2): -1
+12-29 01:40:06.515 I/libPowerHal( 1000): [perfLockRel] Done for hdl : 51074
+12-29 01:40:07.159 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.android.chrome/com.android.chrome pid=23738 activityId:23738 state:3
+12-29 01:40:07.160 I/MTK_APPList(  979): [notifyAPPstate] com.android.chrome/com.android.chrome, pid=23738, activityId=23738, uid=10145, state:DEAD, fps:-1, win:0
+12-29 01:40:07.160 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:07.160 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:07.160 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:07.160 I/MTK_APPList(  979): [notifyAPPstate] pack:com.android.chrome, pid:23738, STATE_DEAD
+12-29 01:40:07.160 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:07.163 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:07.164 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:08.220 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.hihonor.systemmanager/com.hihonor.systemmanager pid=23535 activityId:23535 state:3
+12-29 01:40:08.222 I/MTK_APPList(  979): [notifyAPPstate] com.hihonor.systemmanager/com.hihonor.systemmanager, pid=23535, activityId=23535, uid=1000, state:DEAD, fps:-1, win:0
+12-29 01:40:08.222 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:08.222 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:08.222 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:08.222 I/MTK_APPList(  979): [notifyAPPstate] pack:com.hihonor.systemmanager, pid:23535, STATE_DEAD
+12-29 01:40:08.222 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:08.224 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:08.224 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:09.305 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.hihonor.id/com.hihonor.id pid=13122 activityId:13122 state:3
+12-29 01:40:09.307 I/MTK_APPList(  979): [notifyAPPstate] com.hihonor.id/com.hihonor.id, pid=13122, activityId=13122, uid=10054, state:DEAD, fps:-1, win:0
+12-29 01:40:09.307 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:09.307 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:09.307 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:09.307 I/MTK_APPList(  979): [notifyAPPstate] pack:com.hihonor.id, pid:13122, STATE_DEAD
+12-29 01:40:09.307 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:09.309 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:09.309 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:10.379 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.google.android.permissioncontroller/com.google.android.permissioncontroller pid=23405 activityId:23405 state:3
+12-29 01:40:10.379 I/MTK_APPList(  979): [notifyAPPstate] com.google.android.permissioncontroller/com.google.android.permissioncontroller, pid=23405, activityId=23405, uid=10162, state:DEAD, fps:-1, win:0
+12-29 01:40:10.379 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:10.379 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:10.379 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:10.379 I/MTK_APPList(  979): [notifyAPPstate] pack:com.google.android.permissioncontroller, pid:23405, STATE_DEAD
+12-29 01:40:10.379 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:10.380 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:10.381 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:11.466 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.hihonor.id/com.hihonor.id pid=10772 activityId:10772 state:3
+12-29 01:40:11.467 I/MTK_APPList(  979): [notifyAPPstate] com.hihonor.id/com.hihonor.id, pid=10772, activityId=10772, uid=10054, state:DEAD, fps:-1, win:0
+12-29 01:40:11.467 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:11.467 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:11.467 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:11.467 I/MTK_APPList(  979): [notifyAPPstate] pack:com.hihonor.id, pid:10772, STATE_DEAD
+12-29 01:40:11.467 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:11.469 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:11.469 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597
+12-29 01:40:14.809 I/mtkpower_client( 1881): [PowerHal_Wrap_notifyAppState] com.hihonor.deviceauth/com.hihonor.deviceauth pid=23430 activityId:23430 state:3
+12-29 01:40:14.809 I/MTK_APPList(  979): [notifyAPPstate] com.hihonor.deviceauth/com.hihonor.deviceauth, pid=23430, activityId=23430, uid=10102, state:DEAD, fps:-1, win:0
+12-29 01:40:14.809 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_count: 1
+12-29 01:40:14.809 I/MTK_APPList(  979): [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:23597, activityId:167914355, fps:-1, isMultiWindow:0
+12-29 01:40:14.809 I/MTK_APPList(  979): [getForegroundAPPCount] 1
+12-29 01:40:14.810 I/MTK_APPList(  979): [notifyAPPstate] pack:com.hihonor.deviceauth, pid:23430, STATE_DEAD
+12-29 01:40:14.811 I/MTK_APPList(  979): [notifyNetdUID] 10051
+12-29 01:40:14.811 I/MTK_APPList(  979): [notifyPID] 23597
+12-29 01:40:14.812 I/libPowerHal( 1000): [perfSetSysInfo] pid type:24, 23597

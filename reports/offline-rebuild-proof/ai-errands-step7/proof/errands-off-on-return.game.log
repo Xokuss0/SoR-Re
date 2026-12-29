@@ -1,0 +1,622 @@
+Mono path[0] = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build-cam/StreetsOfRogueLinux_Data/Managed'
+Mono config path = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build-cam/StreetsOfRogueLinux_Data/MonoBleedingEdge/etc'
+Preloaded 'libEOSSDK-Linux-Shipping.so'
+Preloaded 'libRakNet.so'
+Preloaded 'libsteam_api.so'
+Unable to preload the following plugins:
+	libEOSSDK-LinuxArm64-Shipping.so
+Input System module state changed to: Initialized.
+Display 0 'gamescope': 1280x800 (primary device).
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Desktop is 1280 x 800 @ 60 Hz
+Initialize engine version: 2022.3.60f1 (5f63fdee6d95)
+[Subsystems] Discovering subsystems at path /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build-cam/StreetsOfRogueLinux_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Renderer: NVIDIA GeForce GTX 1650/PCIe/SSE2
+Vendor:   NVIDIA Corporation
+Version:  4.5.0 NVIDIA 620.85.02
+GLES:     0
+ GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragmen
+t_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoki
+ng_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_EXT_shader_realtime_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL
+_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_fee
+dback_overflow_query GL_ARB_transpose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 G
+L_EXT_gpu_program_parameters GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture
+_integer GL_EXT_texture_lod GL_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_x11_sync_object GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_b
+lend_equation_advanced GL_NV_blend_equation_advanced_coherent GL_NVX_blend_equation_advanced_multi_draw_buffers GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_clip_space_w_scaling GL_NV_command_list GL_NV_compute_program5 GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_conservative_raster_pre_snap GL_NV_conservative_raster_pre_snap_triangles GL_NV_conservative_raster_underestimation GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_barycentric GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geomet
+ry_shader4 GL_NV_geometry_shader_passthrough GL_NV_gpu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_mesh_shader GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_pixel_data_range GL_NV_point_sprite GL_NV_primitive_restart GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_representative_fragment_test GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_scissor_exclusive GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_float64 GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_NV_shader_storage_buffer_obje
+ct GL_NV_shader_subgroup_partitioned GL_NV_shader_texture_footprint GL_NV_shading_rate_image GL_NV_stereo_view_rendering GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vdpau_interop GL_NV_vdpau_interop2 GL_NV_vertex_array_range GL_NV_vertex_array_range2 GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_shader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR
+_blend_equation_advanced_coherent GL_OVR_multiview GL_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle 168738840
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+Forced to initialize FMOD to to the device driver's system output rate 48000, this may impact performance and/or give inconsistent experiences compared to selected sample rate 48000
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+FMOD failed to initialize any audio devices, running on emulated software output with no sound. Please check your audio drivers and/or hardware for malfunction.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.059 seconds
+- Finished resetting the current domain, in  0.001 seconds
+OnLevelWasLoaded was found on LeanTween
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Default vsync count 1
+requesting resize 1280 x 800
+resizing window to 1280 x 800
+Desktop is 1280 x 800 @ 60 Hz
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Brain.Goals
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Goal.SubGoals
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+UnloadTime: 0.568650 ms
+[OfflineSave] New save root: /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild
+[OfflineSave] Steam save folder (read-only, never written): /tmp/errands17/proof/home-errands-off-on-return/.config/unity3d/Streets of Rogue/Streets of Rogue
+[OfflineSave] Local player identity: 651d2fc3-6ae1-481a-8eb0-7579c78f59bf (no SteamID)
+[OfflineSave] Autosave game/SavedGame.ssvsave (522359 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/home-errands-off-on-return/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/SavedGame.dat -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/home-errands-off-on-return/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (282175 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/home-errands-off-on-return/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/errands17/proof/home-errands-off-on-return/.config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Legacy migration complete: 4 file(s) copied to new format (Steam save folder untouched)
+[OfflineSave] Migration accepted via environment: 4 file(s) copied
+[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt)
+[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0
+[P2P] LAN discovery ready on UDP broadcast port 27016
+ThreadLog initialized.
+------- LOADED SCENE -------
+v99i
+Instantiate GameResources
+Instantiate ChunkLoadBasic
+Instantiate ChunkLoad
+Instantiate AudioHandler
+[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.
+Linux: Steam not initialized and GOG Galaxy SDK is unavailable; offline mode
+LOADTECHSETTINGS2: True
+LOADSETTINGS2: True
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+[OfflineCam] boot agent=Doctor home=68.48,76.8
+Window Gain Focus
+Checking folder for DLC: /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build-cam/Character Pack/: True
+Loaded Character Pack DLC (Folder)
+GC Network Manager Setup
+screen-fullscreen 0
+ResNum: 0
+640 - 480
+WaitForRealStart
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+Rewired: [WARNING] The Action "ChatJ" does not exist. You can create Actions in the editor.
+WaitForRealStart 2
+WaitForRealStart 3 False
+CURLEVEL_20: 9
+CURLEVEL_10: 10
+25%
+CURLEVEL_2: 10
+STARTING GAME
+CreateMultPlayerAgent Agent(Clone) (UnityEngine.GameObject) - 1
+37%
+GC RealAwake
+AwakenObjects
+WorldSpaceGUI Awake: Playerr (Agent) - 
+HideInventory Sound Debug: False - False - False - False - False - False
+LoadStuff2
+Letter Seed: xhbwcmkz
+Num Seed: 5048
+HEEERE4
+RANDOM SEED: xhbwcmkz - 5048
+LEVEL NUM: 10 - 10 (Endless)
+RANDOM NUMBER: 172 - False
+Set Level Theme: 3
+CREATING INITIAL MAP WITH SEED NUM: 5048 - UsedChunks Count: 85
+LEVEL SIZE: 40
+Random Number After CreateInitialMap: 679
+Player Info: Playerr (Agent) - Playerr - 0 - True -  - 1044
+RetrieveStats3: Playerr (Agent) - 1 - 
+Set BigQuest from SessionData: 1 - Playerr (Agent) - Hacker
+RetrieveStatusEffects3: Playerr (Agent) - 1 - 
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+RetrieveInventory3: Playerr (Agent) - 1 - 
+Money Test: Playerr (Agent) - 362
+Money Test 2: Playerr (Agent) - 0
+RetrieveStatusEffects4: 1 -  - Playerr (Agent)
+RetrievedAllData: Playerr (Agent) - 
+Set Level Theme: 3
+RANDOM NUMBER 1.4: 172
+RANDOM NUMBER 1.5: 233
+Spawners Length: 652
+RANDOM NUMBER 1.6: 515
+RANDOM NUMBER 2: 172
+RANDOM NUMBER 2.5: 172 - 149 - 0
+RANDOM NUMBER 3.5: 172
+RANDOM NUMBER 4: 172
+RANDOM NUMBER 4.5: 172
+[OfflineCam] follow agent=Doctor#-192020 pos=68.48,76.80
+[OfflineCam] state t=6.249 sinceLoad=6.25 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+RANDOM NUMBER 5: 443
+RANDOM NUMBER 6: 109
+[OfflineCam] state t=6.492 sinceLoad=6.49 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=6.694 sinceLoad=6.69 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+RANDOM NUMBER 7: 214
+50% - RANDOM NUMBER 8: 72
+Hang Test 1 - True
+62% - SETUPMORE2
+[OfflineCam] state t=6.907 sinceLoad=6.91 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+Set Door Prison: Door (1343) (Door) - 22
+Set Door Prison: Door (1427) (Door) - 1
+Set Door Prison: Door (1507) (Door) - 1
+Set Door Prison: Door (1615) (Door) - 22
+Set Agent Prisoner: Hobo (1311) (Agent) - 22
+Set Agent Prisoner: Hobo (1357) (Agent) - 1
+Set Agent Prisoner: Gangbanger (1597) (Agent) - 22
+[OfflineCam] state t=7.107 sinceLoad=7.11 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+75% - SETUPMORE3
+1 True - True - True
+SETUPMORE3 2 True - True - True
+87% - SETUPMORE3_2
+Loading Power Boxes
+Loading Vending Machines
+Loading Trash Cans
+Loading Police Boxes
+Loading Alarm Buttons
+Loading Manholes
+Loading Fire Hydrants
+Loading Lamps
+[OfflineCam] state t=7.345 sinceLoad=7.35 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+Loading Ambient Objects
+Loading Slum Dwellers
+[OfflineCam] state t=7.577 sinceLoad=7.58 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+Loading Musician
+Loading Cops
+Loading Roving Gangs
+Loading Mafia
+Loading Object Agents
+[OfflineCam] state t=7.786 sinceLoad=7.79 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+Loading Recycled Agents: 10
+[OfflineCam] state t=7.987 sinceLoad=7.99 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+100% - SETUPMORE4
+SETUPMORE4_1 True
+SETUPMORE4_1.5
+CREATE: Kill - QuestTarget - Hobo (1311) (Agent)
+Set up quest
+CREATE: KillAndRetrieve - QuestTarget - Shopkeeper (1321) (Agent)
+Set up quest
+Couldn't set up all quests
+SETUPMORE4_2
+FillChestAfterQuestAssigned: ChestBasic (1140) (ChestBasic) - Translator
+FillChestAfterQuestAssigned2: ChestBasic (1140) (ChestBasic) - Money
+SETUPMORE4_3
+SETUPMORE4_4
+SETUPMORE4_5
+SETUPMORE4_6
+SETUPMORE4_7
+SETUPMORE4_8
+SETUPMORE4_9
+SETUPMORE4_10
+SETUPMORE4_10.5
+SETUPMORE4_11
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 321123.
+Total: 222.664909 ms (FindLiveObjects: 22.066566 ms CreateObjectMapping: 7.215352 ms MarkObjects: 193.081341 ms  DeleteObjects: 0.300940 ms)
+
+[OfflineCam] state t=8.187 sinceLoad=8.19 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+SETUPMORE4_13 False
+SETUPMORE5
+FADE
+SetBigQuestStatus Playerr (Agent) - True - QuestFailed - 10 - 0
+[OfflineCam] state t=8.520 sinceLoad=8.52 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/errands17/proof/home-errands-off-on-return/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+Rewired: [WARNING] The Action "ChatAK" does not exist. You can create Actions in the editor.
+FADE2
+FADE5
+FADE6
+FADE7
+FADE9
+FADE10
+FADE11
+Money Test 3: Playerr (Agent) - 362
+[OfflineCam] state t=8.721 sinceLoad=8.72 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=8.924 sinceLoad=8.92 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=9.126 sinceLoad=9.13 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=9.328 sinceLoad=9.33 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=9.530 sinceLoad=9.53 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=9.733 sinceLoad=9.73 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=9.935 sinceLoad=9.93 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=10.138 sinceLoad=10.14 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=10.340 sinceLoad=10.34 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=10.542 sinceLoad=10.54 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=10.743 sinceLoad=10.74 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=10.943 sinceLoad=10.94 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=11.145 sinceLoad=11.15 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=11.347 sinceLoad=11.35 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=11.547 sinceLoad=11.55 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=11.748 sinceLoad=11.75 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=11.950 sinceLoad=11.95 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=12.152 sinceLoad=12.15 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=12.352 sinceLoad=12.35 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=12.552 sinceLoad=12.55 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=12.754 sinceLoad=12.75 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=12.956 sinceLoad=12.96 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=13.157 sinceLoad=13.16 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=13.359 sinceLoad=13.36 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=13.559 sinceLoad=13.56 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=13.761 sinceLoad=13.76 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=13.963 sinceLoad=13.96 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=14.164 sinceLoad=14.16 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=14.366 sinceLoad=14.37 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=14.568 sinceLoad=14.57 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=14.769 sinceLoad=14.77 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=14.973 sinceLoad=14.97 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=15.175 sinceLoad=15.17 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=15.376 sinceLoad=15.38 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=15.577 sinceLoad=15.58 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=15.778 sinceLoad=15.78 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=15.982 sinceLoad=15.98 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=16.185 sinceLoad=16.19 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=16.386 sinceLoad=16.39 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=16.589 sinceLoad=16.59 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=16.790 sinceLoad=16.79 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=16.992 sinceLoad=16.99 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=17.194 sinceLoad=17.19 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=17.396 sinceLoad=17.40 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=17.596 sinceLoad=17.60 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=17.797 sinceLoad=17.80 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=17.998 sinceLoad=18.00 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=18.199 sinceLoad=18.20 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=18.402 sinceLoad=18.40 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=18.604 sinceLoad=18.60 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=18.806 sinceLoad=18.81 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=19.007 sinceLoad=19.01 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=19.210 sinceLoad=19.21 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=19.412 sinceLoad=19.41 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=19.613 sinceLoad=19.61 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=19.813 sinceLoad=19.81 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=20.014 sinceLoad=20.01 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=20.215 sinceLoad=20.22 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=20.415 sinceLoad=20.42 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=20.617 sinceLoad=20.62 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=20.818 sinceLoad=20.82 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=21.019 sinceLoad=21.02 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=21.222 sinceLoad=21.22 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=21.423 sinceLoad=21.42 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=21.623 sinceLoad=21.62 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=21.824 sinceLoad=21.82 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=22.025 sinceLoad=22.03 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=22.228 sinceLoad=22.23 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=22.429 sinceLoad=22.43 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=22.630 sinceLoad=22.63 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=22.832 sinceLoad=22.83 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=23.033 sinceLoad=23.03 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=23.236 sinceLoad=23.24 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=23.438 sinceLoad=23.44 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=23.640 sinceLoad=23.64 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=23.841 sinceLoad=23.84 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=24.042 sinceLoad=24.04 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=24.242 sinceLoad=24.24 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=24.444 sinceLoad=24.44 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=24.646 sinceLoad=24.65 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=24.846 sinceLoad=24.85 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=25.047 sinceLoad=25.05 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=25.248 sinceLoad=25.25 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=25.449 sinceLoad=25.45 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=25.651 sinceLoad=25.65 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=25.851 sinceLoad=25.85 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=26.055 sinceLoad=26.05 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=26.257 sinceLoad=26.26 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=26.459 sinceLoad=26.46 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=26.659 sinceLoad=26.66 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=26.859 sinceLoad=26.86 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=27.060 sinceLoad=27.06 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=27.261 sinceLoad=27.26 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=27.463 sinceLoad=27.46 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=27.664 sinceLoad=27.66 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=27.867 sinceLoad=27.87 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=28.068 sinceLoad=28.07 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=28.270 sinceLoad=28.27 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=28.473 sinceLoad=28.47 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=28.673 sinceLoad=28.67 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=28.873 sinceLoad=28.87 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=29.074 sinceLoad=29.07 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=29.277 sinceLoad=29.28 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=29.479 sinceLoad=29.48 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=29.679 sinceLoad=29.68 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=29.881 sinceLoad=29.88 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=30.083 sinceLoad=30.08 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=30.286 sinceLoad=30.29 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=30.488 sinceLoad=30.49 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=30.689 sinceLoad=30.69 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=30.889 sinceLoad=30.89 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=31.092 sinceLoad=31.09 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=31.292 sinceLoad=31.29 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=31.493 sinceLoad=31.49 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=31.695 sinceLoad=31.69 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=31.897 sinceLoad=31.90 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=32.097 sinceLoad=32.10 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=32.298 sinceLoad=32.30 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=32.499 sinceLoad=32.50 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=32.699 sinceLoad=32.70 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=32.900 sinceLoad=32.90 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=33.103 sinceLoad=33.10 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=33.303 sinceLoad=33.30 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=33.506 sinceLoad=33.51 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=33.706 sinceLoad=33.71 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=33.906 sinceLoad=33.91 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=34.109 sinceLoad=34.11 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=34.310 sinceLoad=34.31 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=34.510 sinceLoad=34.51 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=34.712 sinceLoad=34.71 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=34.914 sinceLoad=34.91 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=35.115 sinceLoad=35.12 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=35.316 sinceLoad=35.32 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=35.517 sinceLoad=35.52 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=35.717 sinceLoad=35.72 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=35.917 sinceLoad=35.92 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=36.118 sinceLoad=36.12 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=36.320 sinceLoad=36.32 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=36.521 sinceLoad=36.52 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=36.721 sinceLoad=36.72 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=36.923 sinceLoad=36.92 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=37.125 sinceLoad=37.13 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=37.326 sinceLoad=37.33 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=37.528 sinceLoad=37.53 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=37.730 sinceLoad=37.73 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=37.933 sinceLoad=37.93 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=38.134 sinceLoad=38.13 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=38.336 sinceLoad=38.34 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=38.538 sinceLoad=38.54 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=38.739 sinceLoad=38.74 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=38.941 sinceLoad=38.94 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=39.142 sinceLoad=39.14 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=39.343 sinceLoad=39.34 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=39.544 sinceLoad=39.54 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=39.745 sinceLoad=39.75 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=39.946 sinceLoad=39.95 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=40.146 sinceLoad=40.15 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=40.347 sinceLoad=40.35 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=40.547 sinceLoad=40.55 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=40.749 sinceLoad=40.75 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=40.950 sinceLoad=40.95 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=41.154 sinceLoad=41.15 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=41.354 sinceLoad=41.35 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=41.556 sinceLoad=41.56 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=41.758 sinceLoad=41.76 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=41.958 sinceLoad=41.96 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineCam] state t=42.158 sinceLoad=42.16 agent=Doctor#-192020 pos=68.48,76.80 home=68.48,76.80 dHome=0.00 goal=None pathing=0 agentActive=0 brain=0 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineErrands] start t=42.213 sinceLoad=42.21 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.48,76.80 targetPos=68.48,73.96 d=2.84 count=0 starts=1 uses=0 aborts=0
+[OfflineCam] state t=42.360 sinceLoad=42.36 agent=Doctor#-192020 pos=68.39,76.80 home=68.48,76.80 dHome=0.09 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=42.561 sinceLoad=42.56 agent=Doctor#-192020 pos=67.78,76.78 home=68.48,76.80 dHome=0.70 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=42.761 sinceLoad=42.76 agent=Doctor#-192020 pos=67.01,76.78 home=68.48,76.80 dHome=1.47 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=42.963 sinceLoad=42.96 agent=Doctor#-192020 pos=66.21,76.78 home=68.48,76.80 dHome=2.27 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=43.165 sinceLoad=43.17 agent=Doctor#-192020 pos=65.41,76.78 home=68.48,76.80 dHome=3.07 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] move t=43.215 sinceLoad=43.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=65.21,76.78 targetPos=68.48,73.96 d=4.32 count=0 starts=1 uses=0 aborts=0
+[OfflineCam] state t=43.365 sinceLoad=43.37 agent=Doctor#-192020 pos=64.61,76.78 home=68.48,76.80 dHome=3.87 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=43.566 sinceLoad=43.57 agent=Doctor#-192020 pos=63.80,76.78 home=68.48,76.80 dHome=4.68 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=43.766 sinceLoad=43.77 agent=Doctor#-192020 pos=63.01,76.78 home=68.48,76.80 dHome=5.47 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=43.968 sinceLoad=43.97 agent=Doctor#-192020 pos=62.16,76.83 home=68.48,76.80 dHome=6.32 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=44.168 sinceLoad=44.17 agent=Doctor#-192020 pos=61.44,76.73 home=68.48,76.80 dHome=7.04 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] move t=44.218 sinceLoad=44.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=61.34,76.60 targetPos=68.48,73.96 d=7.61 count=0 starts=1 uses=0 aborts=0
+[OfflineCam] state t=44.370 sinceLoad=44.37 agent=Doctor#-192020 pos=61.31,76.12 home=68.48,76.80 dHome=7.20 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=44.571 sinceLoad=44.57 agent=Doctor#-192020 pos=61.44,75.36 home=68.48,76.80 dHome=7.19 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=44.772 sinceLoad=44.77 agent=Doctor#-192020 pos=61.43,74.57 home=68.48,76.80 dHome=7.39 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=44.973 sinceLoad=44.97 agent=Doctor#-192020 pos=61.43,73.78 home=68.48,76.80 dHome=7.67 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=45.174 sinceLoad=45.17 agent=Doctor#-192020 pos=61.92,73.45 home=68.48,76.80 dHome=7.36 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] move t=45.221 sinceLoad=45.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=62.09,73.47 targetPos=68.48,73.96 d=6.41 count=0 starts=1 uses=0 aborts=0
+[OfflineCam] state t=45.376 sinceLoad=45.38 agent=Doctor#-192020 pos=62.65,73.57 home=68.48,76.80 dHome=6.67 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=45.577 sinceLoad=45.58 agent=Doctor#-192020 pos=63.43,73.60 home=68.48,76.80 dHome=5.98 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=45.779 sinceLoad=45.78 agent=Doctor#-192020 pos=64.23,73.58 home=68.48,76.80 dHome=5.34 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=45.981 sinceLoad=45.98 agent=Doctor#-192020 pos=65.02,73.58 home=68.48,76.80 dHome=4.73 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=46.183 sinceLoad=46.18 agent=Doctor#-192020 pos=65.82,73.58 home=68.48,76.80 dHome=4.18 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] move t=46.221 sinceLoad=46.22 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=66.03,73.58 targetPos=68.48,73.96 d=2.48 count=0 starts=1 uses=0 aborts=0
+[OfflineCam] state t=46.383 sinceLoad=46.38 agent=Doctor#-192020 pos=66.63,73.58 home=68.48,76.80 dHome=3.71 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=46.586 sinceLoad=46.59 agent=Doctor#-192020 pos=67.50,73.58 home=68.48,76.80 dHome=3.37 goal=DoJob pathing=1 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=46.788 sinceLoad=46.79 agent=Doctor#-192020 pos=68.14,73.60 home=68.48,76.80 dHome=3.22 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] use t=46.835 sinceLoad=46.83 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.17,73.57 targetPos=68.48,73.96 d=0.50 count=0 starts=1 uses=1 aborts=0
+[OfflineCam] state t=46.990 sinceLoad=46.99 agent=Doctor#-192020 pos=68.21,73.53 home=68.48,76.80 dHome=3.28 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=47.191 sinceLoad=47.19 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=47.393 sinceLoad=47.39 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=47.594 sinceLoad=47.59 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=47.796 sinceLoad=47.80 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=47.996 sinceLoad=48.00 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=48.198 sinceLoad=48.20 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=48.399 sinceLoad=48.40 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=48.602 sinceLoad=48.60 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineCam] state t=48.804 sinceLoad=48.80 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job=UseATM jobCode=UseATM errands=1 inCombat=0 dead=0
+[OfflineErrands] done t=48.882 sinceLoad=48.88 agent=Doctor#-192020 job=UseATM target=LoadoutMachine#-350340 pos=68.22,73.52 targetPos=68.48,73.96 d=0.51 count=1 starts=1 uses=1 aborts=0
+[OfflineCam] state t=49.006 sinceLoad=49.01 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job= jobCode=None errands=1 inCombat=0 dead=0
+[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+[OfflineOptions] sor.ai.errands=0
+[OfflineCam] state t=49.207 sinceLoad=49.21 agent=Doctor#-192020 pos=68.22,73.52 home=68.48,76.80 dHome=3.29 goal=DoJob pathing=0 agentActive=1 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=49.408 sinceLoad=49.41 agent=Doctor#-192020 pos=68.10,73.54 home=68.48,76.80 dHome=3.29 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=49.609 sinceLoad=49.61 agent=Doctor#-192020 pos=67.46,73.59 home=68.48,76.80 dHome=3.37 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=49.811 sinceLoad=49.81 agent=Doctor#-192020 pos=66.68,73.59 home=68.48,76.80 dHome=3.68 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=50.011 sinceLoad=50.01 agent=Doctor#-192020 pos=65.89,73.58 home=68.48,76.80 dHome=4.14 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=50.212 sinceLoad=50.21 agent=Doctor#-192020 pos=65.09,73.58 home=68.48,76.80 dHome=4.68 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=50.413 sinceLoad=50.41 agent=Doctor#-192020 pos=64.28,73.58 home=68.48,76.80 dHome=5.29 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=50.615 sinceLoad=50.61 agent=Doctor#-192020 pos=63.49,73.58 home=68.48,76.80 dHome=5.94 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=50.815 sinceLoad=50.81 agent=Doctor#-192020 pos=62.68,73.58 home=68.48,76.80 dHome=6.63 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=51.016 sinceLoad=51.02 agent=Doctor#-192020 pos=62.04,73.46 home=68.48,76.80 dHome=7.26 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=51.217 sinceLoad=51.22 agent=Doctor#-192020 pos=61.39,73.71 home=68.48,76.80 dHome=7.73 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=51.417 sinceLoad=51.42 agent=Doctor#-192020 pos=61.35,74.43 home=68.48,76.80 dHome=7.51 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=51.620 sinceLoad=51.62 agent=Doctor#-192020 pos=61.44,75.20 home=68.48,76.80 dHome=7.22 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=51.821 sinceLoad=51.82 agent=Doctor#-192020 pos=61.43,76.00 home=68.48,76.80 dHome=7.10 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=52.023 sinceLoad=52.02 agent=Doctor#-192020 pos=61.51,76.76 home=68.48,76.80 dHome=6.97 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=52.225 sinceLoad=52.22 agent=Doctor#-192020 pos=62.11,76.89 home=68.48,76.80 dHome=6.37 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=52.428 sinceLoad=52.43 agent=Doctor#-192020 pos=62.85,76.76 home=68.48,76.80 dHome=5.63 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=52.629 sinceLoad=52.63 agent=Doctor#-192020 pos=63.64,76.77 home=68.48,76.80 dHome=4.84 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=52.829 sinceLoad=52.83 agent=Doctor#-192020 pos=64.45,76.78 home=68.48,76.80 dHome=4.03 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=53.030 sinceLoad=53.03 agent=Doctor#-192020 pos=65.24,76.78 home=68.48,76.80 dHome=3.24 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=53.230 sinceLoad=53.23 agent=Doctor#-192020 pos=66.04,76.78 home=68.48,76.80 dHome=2.44 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=53.430 sinceLoad=53.43 agent=Doctor#-192020 pos=66.84,76.78 home=68.48,76.80 dHome=1.64 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=53.631 sinceLoad=53.63 agent=Doctor#-192020 pos=67.64,76.78 home=68.48,76.80 dHome=0.84 goal=Idle pathing=1 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=53.831 sinceLoad=53.83 agent=Doctor#-192020 pos=68.42,76.79 home=68.48,76.80 dHome=0.06 goal=Idle pathing=0 agentActive=0 brain=1 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=54.032 sinceLoad=54.03 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=54.233 sinceLoad=54.23 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=54.434 sinceLoad=54.43 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=54.635 sinceLoad=54.63 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=54.836 sinceLoad=54.84 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=55.037 sinceLoad=55.04 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=55.240 sinceLoad=55.24 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=55.440 sinceLoad=55.44 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=55.642 sinceLoad=55.64 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=55.843 sinceLoad=55.84 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=56.044 sinceLoad=56.04 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=56.245 sinceLoad=56.25 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=56.446 sinceLoad=56.45 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=56.648 sinceLoad=56.65 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=56.851 sinceLoad=56.85 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=57.052 sinceLoad=57.05 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=57.254 sinceLoad=57.25 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=57.455 sinceLoad=57.46 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=57.657 sinceLoad=57.66 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=57.857 sinceLoad=57.86 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=58.058 sinceLoad=58.06 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=58.259 sinceLoad=58.26 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=58.459 sinceLoad=58.46 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=58.662 sinceLoad=58.66 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=58.863 sinceLoad=58.86 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=59.063 sinceLoad=59.06 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=59.265 sinceLoad=59.26 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=59.466 sinceLoad=59.47 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=59.666 sinceLoad=59.67 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=59.866 sinceLoad=59.87 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=60.067 sinceLoad=60.07 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=60.268 sinceLoad=60.27 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=60.470 sinceLoad=60.47 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=60.671 sinceLoad=60.67 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=60.872 sinceLoad=60.87 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=61.073 sinceLoad=61.07 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=61.273 sinceLoad=61.27 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=61.476 sinceLoad=61.48 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=61.677 sinceLoad=61.68 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=61.878 sinceLoad=61.88 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=62.079 sinceLoad=62.08 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=62.280 sinceLoad=62.28 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=62.482 sinceLoad=62.48 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=62.684 sinceLoad=62.68 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=62.887 sinceLoad=62.89 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=63.089 sinceLoad=63.09 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=63.289 sinceLoad=63.29 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=63.491 sinceLoad=63.49 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=63.692 sinceLoad=63.69 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=63.894 sinceLoad=63.89 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=64.095 sinceLoad=64.09 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=64.295 sinceLoad=64.30 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=64.497 sinceLoad=64.50 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=64.697 sinceLoad=64.70 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=64.898 sinceLoad=64.90 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=65.100 sinceLoad=65.10 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=65.301 sinceLoad=65.30 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=65.503 sinceLoad=65.50 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=65.704 sinceLoad=65.70 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=65.905 sinceLoad=65.90 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=66.106 sinceLoad=66.11 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=66.308 sinceLoad=66.31 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=66.510 sinceLoad=66.51 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=66.714 sinceLoad=66.71 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=66.915 sinceLoad=66.92 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=67.115 sinceLoad=67.12 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=67.317 sinceLoad=67.32 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=67.518 sinceLoad=67.52 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=67.719 sinceLoad=67.72 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=67.920 sinceLoad=67.92 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=68.120 sinceLoad=68.12 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=68.321 sinceLoad=68.32 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=68.522 sinceLoad=68.52 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=68.722 sinceLoad=68.72 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=68.923 sinceLoad=68.92 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=69.124 sinceLoad=69.12 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=69.324 sinceLoad=69.32 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=69.526 sinceLoad=69.53 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=69.727 sinceLoad=69.73 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=69.927 sinceLoad=69.93 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=70.129 sinceLoad=70.13 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=70.329 sinceLoad=70.33 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=70.531 sinceLoad=70.53 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=70.732 sinceLoad=70.73 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=70.932 sinceLoad=70.93 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=71.133 sinceLoad=71.13 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=71.335 sinceLoad=71.33 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=71.539 sinceLoad=71.54 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=71.739 sinceLoad=71.74 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=71.940 sinceLoad=71.94 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=72.140 sinceLoad=72.14 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=72.341 sinceLoad=72.34 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=72.541 sinceLoad=72.54 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=72.742 sinceLoad=72.74 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=72.943 sinceLoad=72.94 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=73.145 sinceLoad=73.14 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=73.346 sinceLoad=73.35 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=73.546 sinceLoad=73.55 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=73.748 sinceLoad=73.75 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=73.949 sinceLoad=73.95 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=74.150 sinceLoad=74.15 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=74.351 sinceLoad=74.35 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=74.551 sinceLoad=74.55 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=74.754 sinceLoad=74.75 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=74.955 sinceLoad=74.96 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=75.155 sinceLoad=75.16 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=75.356 sinceLoad=75.36 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=75.557 sinceLoad=75.56 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=75.757 sinceLoad=75.76 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=75.959 sinceLoad=75.96 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=76.161 sinceLoad=76.16 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=76.362 sinceLoad=76.36 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=76.565 sinceLoad=76.56 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=76.767 sinceLoad=76.77 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=76.969 sinceLoad=76.97 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=77.171 sinceLoad=77.17 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=77.373 sinceLoad=77.37 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=77.575 sinceLoad=77.57 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=77.776 sinceLoad=77.78 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=77.977 sinceLoad=77.98 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=78.177 sinceLoad=78.18 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=78.379 sinceLoad=78.38 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=78.580 sinceLoad=78.58 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=78.781 sinceLoad=78.78 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=78.982 sinceLoad=78.98 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=79.186 sinceLoad=79.19 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=79.389 sinceLoad=79.39 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=79.591 sinceLoad=79.59 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=79.791 sinceLoad=79.79 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=79.993 sinceLoad=79.99 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=80.195 sinceLoad=80.19 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=80.396 sinceLoad=80.40 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=80.598 sinceLoad=80.60 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=80.799 sinceLoad=80.80 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=81.000 sinceLoad=81.00 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=81.202 sinceLoad=81.20 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=81.405 sinceLoad=81.41 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=81.609 sinceLoad=81.61 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=81.810 sinceLoad=81.81 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=82.011 sinceLoad=82.01 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=82.212 sinceLoad=82.21 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=82.413 sinceLoad=82.41 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=82.615 sinceLoad=82.61 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0
+[OfflineCam] state t=82.816 sinceLoad=82.82 agent=Doctor#-192020 pos=68.55,76.79 home=68.48,76.80 dHome=0.08 goal=Idle pathing=0 agentActive=0 brain=0 job= jobCode=None errands=0 inCombat=0 dead=0

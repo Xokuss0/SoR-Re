@@ -1,0 +1,366 @@
+{
+  "tool": "ilspycmd -il (single assembly disassembly; types sliced by .class block)",
+  "assembly_il": "analysis/il-verify/Assembly-CSharp.il",
+  "assembly_il_bytes": 91222726,
+  "assembly_il_sha256": "e7ff76debf4153f9620f8dbc7325592754998c5c5da42115bb3f46f33c75397b",
+  "dll_sha256": "c6192078ee1a2fdecb8f4e3c9b7258e23f666588880348dcd8a05c0b2fca77b1",
+  "types_checked": 13,
+  "types_ok": 13,
+  "results": [
+    {
+      "type": "SaveGame",
+      "ok": true,
+      "il_file": "analysis/il-verify/SaveGame.il",
+      "il_bytes": 390162,
+      "il_sha256": "313343f886682ac145485209a5da101290b5fa860ac5db4938e5717fd2b1a11d",
+      "required": [
+        "SavedGame",
+        "CloudData/",
+        "BackupData/",
+        "BinaryFormatter",
+        "File::Replace",
+        "Temp.dat",
+        "Serialize",
+        "Deserialize"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "SavedGame": 79,
+        "CloudData/": 29,
+        "BackupData/": 9,
+        "BinaryFormatter": 38,
+        "File::Replace": 2,
+        "Temp.dat": 4,
+        "Serialize": 7,
+        "Deserialize": 6
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "SaveLoad",
+      "ok": true,
+      "il_file": "analysis/il-verify/SaveLoad.il",
+      "il_bytes": 292817,
+      "il_sha256": "962d9e3016976d8fc8e537f054eab6fb0d21596b7d41b8a7e36b6f135cd9dba7",
+      "required": [
+        "GameSettings",
+        "TechSettings",
+        "BinaryFormatter",
+        "CloudData/"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "GameSettings": 75,
+        "TechSettings": 191,
+        "BinaryFormatter": 32,
+        "CloudData/": 17
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "Unlocks",
+      "ok": true,
+      "il_file": "analysis/il-verify/Unlocks.il",
+      "il_bytes": 715541,
+      "il_sha256": "1efd0bf7b67be69e794002d0e5389a4ab0e84b0e601da5b9fd76621eda6350b3",
+      "required": [
+        "GameUnlocks",
+        "BinaryFormatter",
+        "CloudData/"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "GameUnlocks": 68,
+        "BinaryFormatter": 16,
+        "CloudData/": 17
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "SaveLoadStreaming",
+      "ok": true,
+      "il_file": "analysis/il-verify/SaveLoadStreaming.il",
+      "il_bytes": 146842,
+      "il_sha256": "3636c12ea0922055f0a4db478592c6e2421c09660a990820aa1eeadfd90839d1",
+      "required": [
+        "WorldData.dat",
+        "SaveTileData",
+        "BinaryFormatter"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "WorldData.dat": 4,
+        "SaveTileData": 22,
+        "BinaryFormatter": 4
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "SaveConfigs",
+      "ok": true,
+      "il_file": "analysis/il-verify/SaveConfigs.il",
+      "il_bytes": 85632,
+      "il_sha256": "1e899bd625be34446d94ae74609a09a10c8a19cad429f9166f2146681c6ab22f",
+      "required": [
+        "CloudData/",
+        "ConfigSaveData",
+        "BinaryFormatter",
+        "File::Replace"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "CloudData/": 18,
+        "ConfigSaveData": 61,
+        "BinaryFormatter": 13,
+        "File::Replace": 2
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "CharacterCreation",
+      "ok": true,
+      "il_file": "analysis/il-verify/CharacterCreation.il",
+      "il_bytes": 1441959,
+      "il_sha256": "873cabbb4380f734d90a0b006dd6bfa45e916bd61e3d2526b7fc1a5cf8a11ed4",
+      "required": [
+        "CloudData/Characters/",
+        "SaveCharacterData",
+        "BinaryFormatter",
+        "BackupData/"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "CloudData/Characters/": 36,
+        "SaveCharacterData": 177,
+        "BinaryFormatter": 21,
+        "BackupData/": 11
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "CharacterSelect",
+      "ok": true,
+      "il_file": "analysis/il-verify/CharacterSelect.il",
+      "il_bytes": 1432921,
+      "il_sha256": "e06715f0e56b60eebf21df16fff94c14cfce470e3cf324cbff98d222107fe4d0",
+      "required": [
+        "Bouncer",
+        "Courier",
+        "Alien",
+        "Guard",
+        "Demolitionist",
+        "MechPilot",
+        "AddDLCCharactersSeparate"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "Bouncer": 2,
+        "Courier": 2,
+        "Alien": 3,
+        "Guard": 42,
+        "Demolitionist": 2,
+        "MechPilot": 6,
+        "AddDLCCharactersSeparate": 2
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "SteamGog",
+      "ok": true,
+      "il_file": "analysis/il-verify/SteamGog.il",
+      "il_bytes": 115301,
+      "il_sha256": "b9c4ed5ecfa6fc9e952af5d4113bfa1882d03e0df36f297f53ba5a41a13d5e43",
+      "required": [
+        "Character Pack/CharacterPack.dat",
+        "File::Exists",
+        "BIsDlcInstalled",
+        "1285810",
+        "1138017190",
+        "IsDlcInstalled",
+        "SteamUGC",
+        "SteamMatchmaking",
+        "SteamFriends",
+        "CampaignData",
+        "ChunkPackData",
+        "SaveCharacterData"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "Character Pack/CharacterPack.dat": 3,
+        "File::Exists": 4,
+        "BIsDlcInstalled": 1,
+        "1285810": 1,
+        "1138017190": 1,
+        "IsDlcInstalled": 2,
+        "SteamUGC": 15,
+        "SteamMatchmaking": 7,
+        "SteamFriends": 2,
+        "CampaignData": 1,
+        "ChunkPackData": 2,
+        "SaveCharacterData": 1
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {
+        "DlcInstalled": {
+          "found": true,
+          "bytes": 7040,
+          "has_BinaryFormatter": false,
+          "has_File_Exists": true,
+          "has_CharacterPack_path": true
+        },
+        "CopyWorkshopItems": {
+          "found": true,
+          "bytes": 17499,
+          "has_CampaignData": true,
+          "has_ChunkPackData": true,
+          "has_SaveCharacterData": true,
+          "match_counts": {
+            "CampaignData": 1,
+            "ChunkPackData": 1,
+            "SaveCharacterData": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "GameController",
+      "ok": true,
+      "il_file": "analysis/il-verify/GameController.il",
+      "il_bytes": 688548,
+      "il_sha256": "c7c7452f8a1d829825886bd9f7bcbec628ab359c19d363d4a5dce372721f2934",
+      "required": [
+        "DlcInstalled",
+        "dcContent",
+        "usingEosMatchmaking",
+        "networkManagerKCPPrefab",
+        "CharacterSelect"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "DlcInstalled": 1,
+        "dcContent": 9,
+        "usingEosMatchmaking": 4,
+        "networkManagerKCPPrefab": 2,
+        "CharacterSelect": 36
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "StartScreen",
+      "ok": true,
+      "il_file": "analysis/il-verify/StartScreen.il",
+      "il_bytes": 10922,
+      "il_sha256": "50228f675610c7a90b8299b775d47c20c88c1117ef4a3032e451854f04c41b45",
+      "required": [
+        "MainGame",
+        "LoadSceneAsync"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "MainGame": 1,
+        "LoadSceneAsync": 1
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "BetweenLevels",
+      "ok": true,
+      "il_file": "analysis/il-verify/BetweenLevels.il",
+      "il_bytes": 8386,
+      "il_sha256": "6c8cc5af94c07ee4287dcc110f5fd71259bffefdf93735068e176b4fb093e31f",
+      "required": [
+        "MainGame",
+        "LoadScene"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "MainGame": 2,
+        "LoadScene": 2
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "LoadLevel",
+      "ok": true,
+      "il_file": "analysis/il-verify/LoadLevel.il",
+      "il_bytes": 2557555,
+      "il_sha256": "3994bbbd4f13c4a871103f4eb04228b8b6ddcee61a5c642043e52119566142d2",
+      "required": [
+        "LoadScene",
+        "BetweenLevels",
+        "SceneManager"
+      ],
+      "optional": [],
+      "required_absent": [],
+      "counts": {
+        "LoadScene": 7,
+        "BetweenLevels": 6,
+        "SceneManager": 2
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    },
+    {
+      "type": "ObjectMult",
+      "ok": true,
+      "il_file": "analysis/il-verify/ObjectMult.il",
+      "il_bytes": 4233411,
+      "il_sha256": "42e7d23f978ef01a2ecf917e7bd8942d61ae37d18793aa01c0f771d84cca1783",
+      "required": [
+        "CmdAttackMeleeObject",
+        "RpcAttackMeleeObject"
+      ],
+      "optional": [
+        "RemoteCallHelper",
+        "Mirror.Command",
+        "Mirror.ClientRpc",
+        "Mirror.SyncVar"
+      ],
+      "required_absent": [],
+      "counts": {
+        "CmdAttackMeleeObject": 12,
+        "RpcAttackMeleeObject": 14,
+        "RemoteCallHelper": 0,
+        "Mirror.Command": 212,
+        "Mirror.ClientRpc": 198,
+        "Mirror.SyncVar": 31
+      },
+      "missing_required": [],
+      "present_forbidden": [],
+      "method_checks": {}
+    }
+  ]
+}

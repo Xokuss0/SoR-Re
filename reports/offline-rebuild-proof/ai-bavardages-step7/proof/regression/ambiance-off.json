@@ -1,0 +1,107 @@
+{
+  "session": "ambiance-off",
+  "mode": "off",
+  "shots": [],
+  "loadAtStart": [
+    12.509765625,
+    11.14599609375,
+    8.12548828125
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "d487a88c9d22c45483f8aaa7b8efa3d5ee4c076e57841d85967efa71cbd51a2a",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c8bfa0022575f6ed3dd231f073a322a50c91af2ce962713febdcd659f1d6c5a0",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c62326252c08216bbd3acf4a51f5444cae73362561651766b1ba0df7a01db585",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "4ecc10308f4588f0d9629b7149b070d6a91d6273208ac702ea2bac0e9bab5f2e",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "8cb28a2f21bf4fbda325b8a8b9c763bbcebf8e3f832b557ccfecad66e3c95ebc",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "7ef0a31170f24fce7f4fbc5b76afe74595a89375912c9dbfda6522327d2c1bd5",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "sayLines": [],
+  "says": [],
+  "kinds": [],
+  "cats": [],
+  "rels": [],
+  "sayCount": 0,
+  "badCats": [],
+  "salutationWhileAmbOnly": [],
+  "gapsGlobal": [],
+  "minGapGlobal": null,
+  "minGapPerAgent": {},
+  "agentsSaid": [],
+  "salOutOfRange": [],
+  "ambOutOfRange": [],
+  "sameNpcUnderBubble": [],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "d487a88c9d22c45483f8aaa7b8efa3d5ee4c076e57841d85967efa71cbd51a2a",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c8bfa0022575f6ed3dd231f073a322a50c91af2ce962713febdcd659f1d6c5a0",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c62326252c08216bbd3acf4a51f5444cae73362561651766b1ba0df7a01db585",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "4ecc10308f4588f0d9629b7149b070d6a91d6273208ac702ea2bac0e9bab5f2e",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "8cb28a2f21bf4fbda325b8a8b9c763bbcebf8e3f832b557ccfecad66e3c95ebc",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "7ef0a31170f24fce7f4fbc5b76afe74595a89375912c9dbfda6522327d2c1bd5",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "boot_ambiance_0": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "vanilla_off_no_line": true
+  },
+  "log": "/tmp/step7/proof/regression/ambiance-off.game.log",
+  "log_sha256": "097ffc1ab91a677fd14981429e3d7eb1479a4d1693e003b6f6b1c501e008e194"
+}

@@ -1,0 +1,379 @@
+{
+  "collection_workshop_id": "3756032731",
+  "collection_title": "The Carlos Agents",
+  "source": "Steam Workshop (downloaded via SteamCMD anonymous for app 512900)",
+  "chunk_packs": 15,
+  "characters": 22,
+  "entries": [
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "1917249567",
+      "title": "Many Neat Chunks",
+      "folder": "ManyNeatChunks",
+      "filename": "ManyNeatChunks.dat",
+      "bytes": 521473,
+      "sha256": "9df3b70c1e2a8c0be535b32f56c6dc45ea6dfc40259aee62f0d11a70cb423165"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2262779837",
+      "title": "Streets of Variety 2",
+      "folder": "Streets of Variety 2",
+      "filename": "Streets of Variety 2.dat",
+      "bytes": 6277816,
+      "sha256": "6a83372a0982b8ece8d7dafdc53179e070604ec6fdffd18a528d0adef06cdd78"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2868211514",
+      "title": "Streets of Variety 3",
+      "folder": "Streets of Variety 3",
+      "filename": "Streets of Variety 3.dat",
+      "bytes": 7511190,
+      "sha256": "0030f10c2c9ce1bf5c5d9c75c7fe3930fd74e9cdaede98c1116d1c4d0e78c8cc"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "1936178476",
+      "title": "Chunkmania",
+      "folder": "Chunkmania",
+      "filename": "Chunkmania.dat",
+      "bytes": 772393,
+      "sha256": "e705f052f514a10abcf954ac1783942c965c755c6f1f4897cd41d5c2ca2995d1"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "3628058422",
+      "title": "Kirby's Hideouts Chunk Pack V3.5",
+      "folder": "Kirby's Vanilla Hideouts",
+      "filename": "Kirby's Vanilla Hideouts.dat",
+      "bytes": 2295438,
+      "sha256": "3ea98d6a84c21070c0b1a088a137f68ee0597d7f883c6958edca4768a4483688"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2806212643",
+      "title": "Kirby's Vanilla Chunk Pack V3",
+      "folder": "Kirby's Vanilla Chunks",
+      "filename": "Kirby's Vanilla Chunks.dat",
+      "bytes": 7111151,
+      "sha256": "6af8ba539121a755a9c751639a347063eea2aea6c2ab598e6f006de19bd96fdd"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2588788796",
+      "title": "Elevators of Variety 2",
+      "folder": "Elevators of Variety 2",
+      "filename": "Elevators of Variety 2.dat",
+      "bytes": 285681,
+      "sha256": "04cd7ef0903767aad713df446362c5ad8926bfb2eb11e9d3913c5724badfa8c1"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "3122218817",
+      "title": "Mall Santa Minipack",
+      "folder": "Mall Santa Minipack",
+      "filename": "Mall Santa Minipack.dat",
+      "bytes": 786821,
+      "sha256": "539d09f1de5e3eb983e284857205084ae17746992f979153e573b15a503a5000"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2851981424",
+      "title": "Vendor Variety",
+      "folder": "Vendor Variety",
+      "filename": "Vendor Variety.dat",
+      "bytes": 5464811,
+      "sha256": "181a42d6478efcb3fe71771c1b46de6d7ce06ac9251d65f9b27fc31548941d49"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2669701792",
+      "title": "Elevator Centers of Variety",
+      "folder": "Elevator Centers of Variety",
+      "filename": "Elevator Centers of Variety.dat",
+      "bytes": 181025,
+      "sha256": "5312cafa2a94dc57e9276b7108011ad5abacfbdaff2d061858eeb83824254ad3"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2578164091",
+      "title": "Flavor Pack: Forgotten Corners",
+      "folder": "Flavor Pack Forgotten Corners",
+      "filename": "Flavor Pack Forgotten Corners.dat",
+      "bytes": 995612,
+      "sha256": "b2c12509ebcd0fb2bb3615caf2f37d95c43d17ce1b03b03ebcb8309a2a89031e"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "3020874564",
+      "title": "Flavor Pack: Beautification",
+      "folder": "Flavor Pack Beautification",
+      "filename": "Flavor Pack Beautification.dat",
+      "bytes": 1957765,
+      "sha256": "e285b07222b186090304a852063667e4d90863acbd07197c688d53fb7a8d2471"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2605307739",
+      "title": "Rott's Chunky Salsa",
+      "folder": "rotts-chunky-salsa",
+      "filename": "rotts-chunky-salsa.dat",
+      "bytes": 1311481,
+      "sha256": "d8dae834f9b03ea64842decb6fe955c8ac466c0cbe3da72da4b53955aa6584bf"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "2448107576",
+      "title": "New Types of Labs!",
+      "folder": "Lab_Expansion",
+      "filename": "Lab_Expansion.dat",
+      "bytes": 74099,
+      "sha256": "ac9b89f84d5820a8658b823ca1a7f5771bfff31076c531c9d4ca259e9b864235"
+    },
+    {
+      "category": "ChunkPacks",
+      "kind": "chunk_pack",
+      "workshop_id": "1991805272",
+      "title": "Quality Chunks by XShadow_of_TimeX",
+      "folder": "Quality Chunks by XShadow_of_TimeX",
+      "filename": "Quality Chunks by XShadow_of_TimeX.dat",
+      "bytes": 747750,
+      "sha256": "931e5bf001762e0f52d9bcb0bca6106589dd9ff000472a45b8f077b6b83760ed"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3858487528",
+      "title": "The Heretic",
+      "folder": "The Heretic",
+      "filename": "The Heretic.dat",
+      "bytes": 2131,
+      "sha256": "7ab8adae9868208e7a961aa803b919517582c24955c7ca4c01918ff5a1935ced"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3842205628",
+      "title": "The Ghost",
+      "folder": "The Ghost",
+      "filename": "The Ghost.dat",
+      "bytes": 1811,
+      "sha256": "fd7271720d39248a22228999d2a875e127c2a0f4ff8e224e44ab6ec8f152012f"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3828425933",
+      "title": "The Riot Guard",
+      "folder": "The Riot Guard",
+      "filename": "The Riot Guard.dat",
+      "bytes": 1838,
+      "sha256": "142a397fe84f7664662c613f0620fd03aca70517d7e7d5e518e54d39f3ca5922"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3718182932",
+      "title": "The Board of Investors",
+      "folder": "The Board of Investors",
+      "filename": "The Board of Investors.dat",
+      "bytes": 1916,
+      "sha256": "29edd64fb63879ecda6e59c11f735672f5b52ad70fba2a2fcb97a0b814115923"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3690910188",
+      "title": "The Co-Stars",
+      "folder": "The Co-Stars",
+      "filename": "The Co-Stars.dat",
+      "bytes": 1874,
+      "sha256": "1127687a01c97b725b9241414bb73fd1941c8e2b06d223e7300c6bea2a64935d"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3651560906",
+      "title": "The Death Knight",
+      "folder": "The Death Knight",
+      "filename": "The Death Knight.dat",
+      "bytes": 2088,
+      "sha256": "434f15f7396f385cd74b35cf2c2b037231b8265b4e669d3e12427a14da6fd00c"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3621384190",
+      "title": "The Diplomat",
+      "folder": "The Diplomat",
+      "filename": "The Diplomat.dat",
+      "bytes": 1973,
+      "sha256": "a8558beb07faf33e312f47dfe72095046b04c7a0fe15397e7a152743896dce4b"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3679579647",
+      "title": "Dr. Robotnik (Eggman)",
+      "folder": "Dr. Robotnik (Eggman)",
+      "filename": "Dr. Robotnik (Eggman).dat",
+      "bytes": 1855,
+      "sha256": "9127867ec7312dca71ddc0952f02ec04e8fb52c795532baf335bde68e9388ac0"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3766654971",
+      "title": "The Fellowship of the Rogue",
+      "folder": "The Fellowship of the Rogue",
+      "filename": "The Fellowship of the Rogue.dat",
+      "bytes": 2009,
+      "sha256": "5a2a945feae08f7624579c09de6d97eeccee843a59af8338c0856e7ec7bbd39c"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3743126174",
+      "title": "The Gourmet",
+      "folder": "The Gourmet",
+      "filename": "The Gourmet.dat",
+      "bytes": 1795,
+      "sha256": "af5dca1fb7759829fa5d5efe354ca10e208fd1fbf11a01a8ef7a57b1478ad7e2"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3805926092",
+      "title": "The Loyalty Shopper",
+      "folder": "The LoyaIty Shopper",
+      "filename": "The LoyaIty Shopper.dat",
+      "bytes": 1871,
+      "sha256": "12fc0d6e8ea0a3eaf2f1a58b3f6cf77b1bc84aa1ee363bd87e5bda009eb016de"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3776849742",
+      "title": "The Manager",
+      "folder": "The Manager",
+      "filename": "The Manager.dat",
+      "bytes": 1770,
+      "sha256": "f3fd87ba54b66c9425028d2b24782ccaed47272070b3d54e864dfe3c930f1387"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3725664981",
+      "title": "The Monster Hunter",
+      "folder": "The Monster Hunter",
+      "filename": "The Monster Hunter.dat",
+      "bytes": 1933,
+      "sha256": "59687f40da5d6b633631e05ce52fcaa7b04ee96b701845f6733e9292f3d3bba7"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3794277363",
+      "title": "The Necrons",
+      "folder": "The Necrons",
+      "filename": "The Necrons.dat",
+      "bytes": 1995,
+      "sha256": "638f35e23e1b9e5e0381f1f4465eff1a0958d2512365d4e818ccc5e277f67270"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3606007711",
+      "title": "The Overlord - SoR Edition",
+      "folder": "The Overlord",
+      "filename": "The Overlord.dat",
+      "bytes": 1940,
+      "sha256": "e8e06d6f6d0f689eec77937905028cb1ced8b99efa661fd5fda4f43cd66d9034"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3612103773",
+      "title": "The Pokéman™ Trainer",
+      "folder": "The Pokéman™ Trainer",
+      "filename": "The Pokéman™ Trainer.dat",
+      "bytes": 2099,
+      "sha256": "3dedb0fa167e44fb8a057b8fbd0debb24674ee9bec901b2d1b3a830d11ec1ce2"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3612103899",
+      "title": "The Pokéman™ Trainer REMIXED",
+      "folder": "The Pokéman™ Trainer REMIXED",
+      "filename": "The Pokéman™ Trainer REMIXED.dat",
+      "bytes": 2060,
+      "sha256": "1a04861a8437fe22043419a70fc49fed575c6d26f2894ba4fa0861dd5b17b0c1"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3732517003",
+      "title": "The Retributionist (Revised)",
+      "folder": "The Retributionist",
+      "filename": "The Retributionist.dat",
+      "bytes": 2088,
+      "sha256": "18254e5b5d9bb804c4c0e3d74c15781fa52592e6f307866400b60b5dfa417f9b"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3737318851",
+      "title": "The Super Collider",
+      "folder": "The Super Collider",
+      "filename": "The Super Collider.dat",
+      "bytes": 1807,
+      "sha256": "9ca577285609f87ef8d5fdd9fc586f3d43f36e0da72305c5869ab032e44d206c"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3756008241",
+      "title": "The Trapper",
+      "folder": "The Trapper",
+      "filename": "The Trapper.dat",
+      "bytes": 1938,
+      "sha256": "265936eef346f321566b58780e91c11e4ceecb426734d37fac38b12e4b91887f"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3712514879",
+      "title": "The Void Lord",
+      "folder": "The Void Lord",
+      "filename": "The Void Lord.dat",
+      "bytes": 2006,
+      "sha256": "64a5b11c14dc32c1166be4f20db5ec6ed31b96287aee14361e8db3f38d639dc5"
+    },
+    {
+      "category": "Characters",
+      "kind": "character",
+      "workshop_id": "3585307168",
+      "title": "The X-COM Operative",
+      "folder": "The X-COM Operative",
+      "filename": "The X-COM Operative.dat",
+      "bytes": 1794,
+      "sha256": "298a24e60a2e61a42564eba8820f62ecb868323abc1d1b36e37571f85ddd27c2"
+    }
+  ]
+}

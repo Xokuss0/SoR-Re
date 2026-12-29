@@ -1,0 +1,36 @@
+=== ui 20:35:45
+rc=0 ui
+=== legacy 20:36:12
+rc=0 legacy
+=== corridor-on 20:36:34
+rc=0 corridor-on
+=== corridor-off 20:37:31
+rc=0 corridor-off
+=== inpath-on 20:38:28
+rc=0 inpath-on
+=== inpath-off 20:39:29
+rc=0 inpath-off
+=== probe-off 20:40:31
+rc=0 probe-off
+=== probe-on 20:41:01
+rc=0 probe-on
+=== ui 20:41:32
+rc=0 ui
+=== legacy 20:42:03
+rc=0 legacy
+=== greet-on 20:42:27
+rc=0 greet-on
+=== greet-off 20:43:25
+rc=0 greet-off
+=== ambiance-on 20:44:15
+rc=0 ambiance-on
+=== ambiance-off 20:45:15
+rc=0 ambiance-off
+=== fight 20:46:05
+rc=0 fight
+=== probe6-on 20:46:56
+rc=0 probe6-on
+=== probe6-off 20:47:26
+rc=0 probe6-off
+=== greet-on 20:47:57
+rc=2 greet-on

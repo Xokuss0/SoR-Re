@@ -1,0 +1,425 @@
+Mono path[0] = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/Managed'
+Mono config path = '/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/etc'
+Preloaded 'libEOSSDK-Linux-Shipping.so'
+Preloaded 'libRakNet.so'
+Preloaded 'libsteam_api.so'
+Unable to preload the following plugins:
+	libEOSSDK-LinuxArm64-Shipping.so
+Input System module state changed to: Initialized.
+Display 0 'gamescope': 1280x800 (primary device).
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Desktop is 1280 x 800 @ 60 Hz
+Initialize engine version: 2022.3.60f1 (5f63fdee6d95)
+[Subsystems] Discovering subsystems at path /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Renderer: NVIDIA GeForce GTX 1650/PCIe/SSE2
+Vendor:   NVIDIA Corporation
+Version:  4.5.0 NVIDIA 620.85.02
+GLES:     0
+ GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragmen
+t_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoki
+ng_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_EXT_shader_realtime_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL
+_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_fee
+dback_overflow_query GL_ARB_transpose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 G
+L_EXT_gpu_program_parameters GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture
+_integer GL_EXT_texture_lod GL_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_x11_sync_object GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_b
+lend_equation_advanced GL_NV_blend_equation_advanced_coherent GL_NVX_blend_equation_advanced_multi_draw_buffers GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_clip_space_w_scaling GL_NV_command_list GL_NV_compute_program5 GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_conservative_raster_pre_snap GL_NV_conservative_raster_pre_snap_triangles GL_NV_conservative_raster_underestimation GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_barycentric GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geomet
+ry_shader4 GL_NV_geometry_shader_passthrough GL_NV_gpu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_mesh_shader GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_pixel_data_range GL_NV_point_sprite GL_NV_primitive_restart GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_representative_fragment_test GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_scissor_exclusive GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_float64 GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_NV_shader_storage_buffer_obje
+ct GL_NV_shader_subgroup_partitioned GL_NV_shader_texture_footprint GL_NV_shading_rate_image GL_NV_stereo_view_rendering GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vdpau_interop GL_NV_vdpau_interop2 GL_NV_vertex_array_range GL_NV_vertex_array_range2 GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_shader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR
+_blend_equation_advanced_coherent GL_OVR_multiview GL_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle 1039935560
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+Forced to initialize FMOD to to the device driver's system output rate 48000, this may impact performance and/or give inconsistent experiences compared to selected sample rate 48000
+FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+FMOD failed to initialize any audio devices, running on emulated software output with no sound. Please check your audio drivers and/or hardware for malfunction.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.064 seconds
+- Finished resetting the current domain, in  0.001 seconds
+OnLevelWasLoaded was found on LeanTween
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Default vsync count 1
+requesting resize 1280 x 800
+resizing window to 1280 x 800
+Desktop is 1280 x 800 @ 60 Hz
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Brain.Goals
+Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
+
+Serialization hierarchy:
+11: Goal.gc
+10: Goal.SubGoals
+9: Goal.SubGoals
+8: Goal.SubGoals
+7: Goal.SubGoals
+6: Goal.SubGoals
+5: Goal.SubGoals
+4: Goal.SubGoals
+3: Goal.SubGoals
+2: Goal.SubGoals
+1: Goal.SubGoals
+0: Goal.SubGoals
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+UnloadTime: 0.982740 ms
+[OfflineSave] New save root: /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild
+[OfflineSave] Steam save folder (read-only, never written): /tmp/replay14/s4/home-gang-off/.config/unity3d/Streets of Rogue/Streets of Rogue
+[OfflineSave] Local player identity: 8f7cb0e7-6933-4350-a436-43289bd552e8 (no SteamID)
+[OfflineSave] Autosave game/SavedGame.ssvsave (522359 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Migrated legacy file /tmp/replay14/s4/home-gang-off/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/SavedGame.dat -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/game/SavedGame.ssvsave
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/replay14/s4/home-gang-off/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameSettings.dat -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (282175 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Migrated legacy file /tmp/replay14/s4/home-gang-off/.config/unity3d/Streets of Rogue/Streets of Rogue/CloudData/GameUnlocks.dat -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Migrated legacy file /tmp/replay14/s4/home-gang-off/.config/unity3d/Streets of Rogue/Streets of Rogue/TechSettings.dat -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+[OfflineSave] Legacy migration complete: 4 file(s) copied to new format (Steam save folder untouched)
+[OfflineSave] Migration accepted via environment: 4 file(s) copied
+[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
+[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt)
+[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0
+[P2P] LAN discovery ready on UDP broadcast port 27016
+ThreadLog initialized.
+------- LOADED SCENE -------
+v99i
+Instantiate GameResources
+Instantiate ChunkLoadBasic
+Instantiate ChunkLoad
+Instantiate AudioHandler
+[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.
+Linux: Steam not initialized and GOG Galaxy SDK is unavailable; offline mode
+LOADTECHSETTINGS2: True
+LOADSETTINGS2: True
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
+Window Gain Focus
+Checking folder for DLC: /home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/Character Pack/: True
+Loaded Character Pack DLC (Folder)
+GC Network Manager Setup
+screen-fullscreen 0
+ResNum: 0
+640 - 480
+WaitForRealStart
+[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave
+Rewired: [WARNING] The Action "ChatJ" does not exist. You can create Actions in the editor.
+WaitForRealStart 2
+WaitForRealStart 3 False
+CURLEVEL_20: 9
+CURLEVEL_10: 10
+25%
+CURLEVEL_2: 10
+STARTING GAME
+CreateMultPlayerAgent Agent(Clone) (UnityEngine.GameObject) - 1
+37%
+GC RealAwake
+AwakenObjects
+WorldSpaceGUI Awake: Playerr (Agent) - 
+HideInventory Sound Debug: False - False - False - False - False - False
+LoadStuff2
+Letter Seed: xhbwcmkz
+Num Seed: -1710104706
+HEEERE4
+RANDOM SEED: xhbwcmkz - -1710104706
+LEVEL NUM: 10 - 10 (Endless)
+RANDOM NUMBER: 193 - False
+Set Level Theme: 3
+CREATING INITIAL MAP WITH SEED NUM: -1710104706 - UsedChunks Count: 85
+LEVEL SIZE: 40
+Random Number After CreateInitialMap: 319
+Player Info: Playerr (Agent) - Playerr - 0 - True -  - 1044
+RetrieveStats3: Playerr (Agent) - 1 - 
+Set BigQuest from SessionData: 1 - Playerr (Agent) - Hacker
+RetrieveStatusEffects3: Playerr (Agent) - 1 - 
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+RetrieveInventory3: Playerr (Agent) - 1 - 
+Money Test: Playerr (Agent) - 362
+Money Test 2: Playerr (Agent) - 0
+RetrieveStatusEffects4: 1 -  - Playerr (Agent)
+RetrievedAllData: Playerr (Agent) - 
+Set Level Theme: 3
+RANDOM NUMBER 1.4: 193
+RANDOM NUMBER 1.5: 846
+Spawners Length: 651
+RANDOM NUMBER 1.6: 954
+RANDOM NUMBER 2: 193
+RANDOM NUMBER 2.5: 193 - 133 - 0
+RANDOM NUMBER 3.5: 193
+RANDOM NUMBER 4: 193
+RANDOM NUMBER 4.5: 193
+RANDOM NUMBER 5: 572
+RANDOM NUMBER 6: 4
+RANDOM NUMBER 7: 481
+50% - RANDOM NUMBER 8: 951
+Hang Test 1 - True
+62% - SETUPMORE2
+Set Door Prison: Door (1157) (Door) - 1
+Set Door Prison: Door (1247) (Door) - 1
+Set Door Prison: Door (1252) (Door) - 22
+Set Door Prison: Door (1472) (Door) - 1
+FreeFromPrison: Door (1157) (Door) - 1 - False - Mall
+75% - SETUPMORE3
+1 True - True - True
+SETUPMORE3 2 True - True - True
+87% - SETUPMORE3_2
+Loading Power Boxes
+Loading Vending Machines
+Loading Trash Cans
+Loading Police Boxes
+Loading Alarm Buttons
+Loading Manholes
+Loading Fire Hydrants
+Loading Lamps
+Loading Ambient Objects
+Loading Slum Dwellers
+Loading Musician
+Loading Cops
+Loading Roving Gangs
+Loading Mafia
+Loading Object Agents
+Loading Recycled Agents: 10
+100% - SETUPMORE4
+SETUPMORE4_1 True
+SETUPMORE4_1.5
+CREATE: Destroy - QuestTarget - ExplodingBarrel (1273) (ExplodingBarrel)
+Set up quest
+CREATE: Kill - QuestTarget - Soldier (1129) (Agent)
+Set up quest
+Couldn't set up all quests
+SETUPMORE4_2
+FillChestAfterQuestAssigned: ChestBasic (1376) (ChestBasic) - FirstAidKit
+FillChestAfterQuestAssigned2: ChestBasic (1376) (ChestBasic) - Money
+FillChestAfterQuestAssigned: Safe (1566) (Safe) - BulletproofVest
+FillChestAfterQuestAssigned2: Safe (1566) (Safe) - Money
+SETUPMORE4_3
+SETUPMORE4_4
+SETUPMORE4_5
+SETUPMORE4_6
+SETUPMORE4_7
+SETUPMORE4_8
+SETUPMORE4_9
+SETUPMORE4_10
+SETUPMORE4_10.5
+SETUPMORE4_11
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 319222.
+Total: 234.852288 ms (FindLiveObjects: 19.276404 ms CreateObjectMapping: 5.786304 ms MarkObjects: 208.995459 ms  DeleteObjects: 0.793551 ms)
+
+SETUPMORE4_13 False
+SETUPMORE5
+FADE
+SetBigQuestStatus Playerr (Agent) - True - QuestFailed - 10 - 0
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3695 bytes) -> /tmp/replay14/s4/home-gang-off/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave
+Rewired: [WARNING] The Action "ChatAK" does not exist. You can create Actions in the editor.
+FADE2
+FADE5
+FADE6
+FADE7
+FADE9
+FADE10
+FADE11
+Money Test 3: Playerr (Agent) - 362
+[OfflineCuriosite] react t=26.313 mode=off agent=Guard2#-186864 pos=(47.35,19.42) noise=(50.36,17.17) dist=3.76 los=0 type= vol=1
+[OfflineCuriosite] sample t=26.313 agent=Guard2#-186864 pos=(47.35,19.42) noise=(50.36,17.17) dist=3.76 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=26.634 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,17.17) dist=3.76 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=26.955 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,17.17) dist=3.76 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=27.272 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,17.17) dist=3.76 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=27.592 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,17.17) dist=3.76 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=27.914 mode=off agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,19.14) dist=3.02 los=0 type= vol=1
+[OfflineCuriosite] sample t=27.914 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,19.14) dist=3.02 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=28.232 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,19.14) dist=3.02 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=28.549 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,19.14) dist=3.02 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=28.862 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,19.14) dist=3.02 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=29.183 mode=off agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,21.09) dist=3.44 los=0 type= vol=1
+[OfflineCuriosite] sample t=29.183 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,21.09) dist=3.44 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=29.499 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,21.09) dist=3.44 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=29.817 agent=Guard2#-186864 pos=(47.35,19.43) noise=(50.36,21.09) dist=3.44 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=30.659 mode=off agent=Guard2#-186864 pos=(48.29,19.51) noise=(50.36,23.04) dist=4.09 los=0 type= vol=1
+[OfflineCuriosite] sample t=30.659 agent=Guard2#-186864 pos=(48.29,19.51) noise=(50.36,23.04) dist=4.09 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=30.975 agent=Guard2#-186864 pos=(48.50,19.52) noise=(50.36,23.04) dist=3.99 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=31.287 agent=Guard2#-186864 pos=(48.51,19.52) noise=(50.36,23.04) dist=3.98 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=32.136 mode=off agent=Guard2#-186864 pos=(48.63,18.55) noise=(49.90,24.98) dist=6.55 los=0 type= vol=1
+[OfflineCuriosite] sample t=32.136 agent=Guard2#-186864 pos=(48.63,18.55) noise=(49.90,24.98) dist=6.55 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=32.450 agent=Guard2#-186864 pos=(48.63,18.34) noise=(49.90,24.98) dist=6.76 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=32.764 agent=Guard2#-186864 pos=(48.63,18.33) noise=(49.90,24.98) dist=6.77 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=36.508 mode=off agent=Cop#-421176 pos=(50.51,37.28) noise=(47.36,30.72) dist=7.28 los=1 type= vol=1
+[OfflineCuriosite] sample t=36.508 agent=Cop#-421176 pos=(50.51,37.28) noise=(47.36,30.72) dist=7.28 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=36.828 agent=Cop#-421176 pos=(50.51,37.46) noise=(47.36,30.72) dist=7.44 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=37.143 agent=Cop#-421176 pos=(50.51,37.47) noise=(47.36,30.72) dist=7.45 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=37.460 agent=Cop#-421176 pos=(50.51,37.47) noise=(47.36,30.72) dist=7.45 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=39.272 mode=off agent=Mafia#-431284 pos=(43.50,38.20) noise=(46.08,34.56) dist=4.46 los=0 type= vol=1
+[OfflineCuriosite] sample t=39.272 agent=Mafia#-431284 pos=(43.50,38.20) noise=(46.08,34.56) dist=4.46 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=39.289 mode=off agent=Mafia#-432728 pos=(43.50,38.87) noise=(46.08,34.56) dist=5.02 los=0 type= vol=1
+[OfflineCuriosite] sample t=39.289 agent=Mafia#-432728 pos=(43.50,38.87) noise=(46.08,34.56) dist=5.02 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=39.307 mode=off agent=Mafia#-434172 pos=(43.50,39.77) noise=(46.08,34.56) dist=5.81 los=0 type= vol=1
+[OfflineCuriosite] sample t=39.307 agent=Mafia#-434172 pos=(43.50,39.77) noise=(46.08,34.56) dist=5.81 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=39.307 mode=off agent=GangbangerB#-219834 pos=(41.41,37.74) noise=(46.08,34.56) dist=5.65 los=0 type= vol=1
+[OfflineCuriosite] sample t=39.307 agent=GangbangerB#-219834 pos=(41.41,37.74) noise=(46.08,34.56) dist=5.65 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=39.359 mode=off agent=Mafia#-429840 pos=(43.50,40.56) noise=(46.08,34.56) dist=6.54 los=0 type= vol=1
+[OfflineCuriosite] sample t=39.359 agent=Mafia#-429840 pos=(43.50,40.56) noise=(46.08,34.56) dist=6.54 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.588 agent=Mafia#-431284 pos=(43.50,38.02) noise=(46.08,34.56) dist=4.31 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.606 agent=Mafia#-432728 pos=(43.50,38.68) noise=(46.08,34.56) dist=4.86 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.624 agent=Mafia#-434172 pos=(43.50,39.58) noise=(46.08,34.56) dist=5.64 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.624 agent=GangbangerB#-219834 pos=(41.52,37.74) noise=(46.08,34.56) dist=5.56 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.678 agent=Mafia#-429840 pos=(43.50,40.38) noise=(46.08,34.56) dist=6.36 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.905 agent=Mafia#-431284 pos=(43.50,38.01) noise=(46.08,34.56) dist=4.30 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.923 agent=Mafia#-432728 pos=(43.50,38.67) noise=(46.08,34.56) dist=4.85 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.940 agent=Mafia#-434172 pos=(43.50,39.57) noise=(46.08,34.56) dist=5.63 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.940 agent=GangbangerB#-219834 pos=(41.53,37.74) noise=(46.08,34.56) dist=5.55 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=39.994 agent=Mafia#-429840 pos=(43.50,40.37) noise=(46.08,34.56) dist=6.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.223 agent=Mafia#-431284 pos=(43.50,38.01) noise=(46.08,34.56) dist=4.30 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.259 agent=Mafia#-434172 pos=(43.50,39.57) noise=(46.08,34.56) dist=5.63 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.259 agent=GangbangerB#-219834 pos=(41.53,37.74) noise=(46.08,34.56) dist=5.55 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.312 agent=Mafia#-429840 pos=(43.50,40.37) noise=(46.08,34.56) dist=6.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.540 agent=Mafia#-431284 pos=(43.50,38.01) noise=(46.08,34.56) dist=4.30 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.574 agent=Mafia#-434172 pos=(43.50,39.57) noise=(46.08,34.56) dist=5.63 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.574 agent=GangbangerB#-219834 pos=(41.53,37.74) noise=(46.08,34.56) dist=5.55 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.627 agent=Mafia#-429840 pos=(43.50,40.37) noise=(46.08,34.56) dist=6.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.854 agent=Mafia#-431284 pos=(43.50,38.01) noise=(46.08,34.56) dist=4.30 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.888 agent=GangbangerB#-219834 pos=(41.53,37.74) noise=(46.08,34.56) dist=5.55 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=40.939 agent=Mafia#-429840 pos=(43.50,40.37) noise=(46.08,34.56) dist=6.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=41.983 agent=Mafia#-434172 pos=43.50,38.23 d=1.55 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=WanderFar fdp=1 vel=0.00,-2.00 call=path
+[OfflineLaisserPasser] near t=42.000 agent=Mafia#-429840 pos=43.50,38.90 d=1.55 dot=0.00 dest=0.00,0.00 moving=1 pathing=1 has=1 null=0 goal=WanderFar fdp=1 vel=0.00,-2.00 call=path
+ADDRELHATE: Mafia (1807) (Agent) - Playerr (Agent)
+SETRELHATE: Cop (1789) (Agent) - Playerr (Agent)
+ADDRELHATE: Mafia (1801) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Cop (1789) (Agent) - Cop (1775) (Agent) - Playerr (Agent)
+SETRELHATE: Cop (1775) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1803) (Agent) - Playerr (Agent)
+SETRELHATE: Mafia (1803) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)
+SETRELHATE: Mafia (1805) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Mafia (1801) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1805) (Agent) - Playerr (Agent)
+HurtFriendCheck2: Mafia (1803) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)
+[OfflineCuriosite] react t=42.115 mode=off agent=DrugDealer#-149204 pos=(46.22,43.43) noise=(44.09,38.36) dist=5.50 los=1 type= vol=1
+[OfflineCuriosite] sample t=42.115 agent=DrugDealer#-149204 pos=(46.22,43.43) noise=(44.09,38.36) dist=5.50 goal=RotateToPosition phase=0 pathing=0 mode=off
+HurtFriendCheck2: Mafia (1805) (Agent) - Mafia (1807) (Agent) - Playerr (Agent)
+[OfflineCuriosite] react t=42.152 mode=off agent=UpperCruster#-373506 pos=(41.15,37.29) noise=(44.09,38.36) dist=3.13 los=0 type= vol=1
+[OfflineCuriosite] sample t=42.152 agent=UpperCruster#-373506 pos=(41.15,37.29) noise=(44.09,38.36) dist=3.13 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.152 mode=off agent=GangbangerB#-219834 pos=(41.58,35.60) noise=(44.09,38.36) dist=3.73 los=1 type= vol=1
+[OfflineCuriosite] sample t=42.152 agent=GangbangerB#-219834 pos=(41.58,35.60) noise=(44.09,38.36) dist=3.73 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.224 mode=off agent=DrugDealer#-149204 pos=(46.23,43.45) noise=(50.45,41.69) dist=4.57 los=1 type= vol=2
+[OfflineCuriosite] sample t=42.224 agent=DrugDealer#-149204 pos=(46.23,43.45) noise=(50.45,41.69) dist=4.57 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.258 mode=off agent=UpperCruster#-373506 pos=(41.26,37.37) noise=(50.45,41.69) dist=10.16 los=0 type= vol=2
+[OfflineCuriosite] sample t=42.258 agent=UpperCruster#-373506 pos=(41.26,37.37) noise=(50.45,41.69) dist=10.16 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.258 mode=off agent=Cop#-416844 pos=(47.92,48.36) noise=(50.45,41.69) dist=7.13 los=1 type= vol=2
+[OfflineCuriosite] sample t=42.258 agent=Cop#-416844 pos=(47.92,48.36) noise=(50.45,41.69) dist=7.13 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.329 mode=off agent=Slave#-370618 pos=(47.63,51.28) noise=(50.45,41.69) dist=10.00 los=1 type= vol=2
+[OfflineCuriosite] sample t=42.329 agent=Slave#-370618 pos=(47.63,51.28) noise=(50.45,41.69) dist=10.00 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.435 mode=off agent=DrugDealer#-149204 pos=(46.23,43.45) noise=(43.25,36.45) dist=7.61 los=1 type= vol=2
+[OfflineCuriosite] sample t=42.435 agent=DrugDealer#-149204 pos=(46.23,43.45) noise=(43.25,36.45) dist=7.61 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.471 agent=GangbangerB#-219834 pos=(41.58,35.42) noise=(44.09,38.36) dist=3.87 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.580 agent=UpperCruster#-373506 pos=(41.32,37.41) noise=(50.45,41.69) dist=10.08 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.580 agent=Cop#-416844 pos=(48.05,48.23) noise=(50.45,41.69) dist=6.97 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.580 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(45.44,39.68) dist=5.75 los=1 type= vol=1
+[OfflineCuriosite] sample t=42.580 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(45.44,39.68) dist=5.75 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.651 agent=Slave#-370618 pos=(47.76,51.17) noise=(50.45,41.69) dist=9.85 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.760 agent=DrugDealer#-149204 pos=(46.23,43.46) noise=(43.25,36.45) dist=7.61 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=42.795 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(48.90,40.69) dist=9.03 los=1 type= vol=2
+[OfflineCuriosite] sample t=42.795 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(48.90,40.69) dist=9.03 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=42.867 agent=DrugDealer#-149204 pos=46.23,43.46 d=1.54 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] sample t=42.902 agent=UpperCruster#-373506 pos=(41.32,37.41) noise=(50.45,41.69) dist=10.08 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=42.902 agent=Cop#-416844 pos=(48.05,48.23) noise=(50.45,41.69) dist=6.97 goal=Pause phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=42.967 agent=DrugDealer#-149204 pos=46.23,43.46 d=1.15 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] sample t=42.974 agent=Slave#-370618 pos=(47.77,51.16) noise=(50.45,41.69) dist=9.84 goal=Pause phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=43.067 agent=DrugDealer#-149204 pos=46.23,43.46 d=1.16 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] react t=43.080 mode=off agent=DrugDealer#-149204 pos=(46.23,43.46) noise=(43.79,35.13) dist=8.68 los=1 type= vol=2
+[OfflineCuriosite] sample t=43.080 agent=DrugDealer#-149204 pos=(46.23,43.46) noise=(43.79,35.13) dist=8.68 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.116 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.54,40.12) dist=9.25 los=0 type= vol=2
+[OfflineCuriosite] sample t=43.116 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.54,40.12) dist=9.25 goal=RotateToPosition phase=0 pathing=0 mode=off
+ADDRELHATE: DrugDealer (1120) (Agent) - Playerr (Agent)
+[OfflineCuriosite] sample t=43.225 agent=UpperCruster#-373506 pos=(41.33,37.41) noise=(50.45,41.69) dist=10.08 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=43.225 agent=Cop#-416844 pos=(48.05,48.23) noise=(50.45,41.69) dist=6.97 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=43.296 agent=Slave#-370618 pos=(47.77,51.16) noise=(50.45,41.69) dist=9.84 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=43.440 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.54,40.12) dist=9.25 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.511 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 los=0 type= vol=1
+[OfflineCuriosite] sample t=43.511 agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.545 mode=off agent=UpperCruster#-373506 pos=(41.40,37.49) noise=(46.72,42.88) dist=7.58 los=1 type= vol=1
+[OfflineCuriosite] sample t=43.545 agent=UpperCruster#-373506 pos=(41.40,37.49) noise=(46.72,42.88) dist=7.58 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=43.545 agent=Cop#-416844 pos=(48.05,48.23) noise=(50.45,41.69) dist=6.97 goal=none phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.615 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 los=0 type= vol=1
+[OfflineCuriosite] sample t=43.615 agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.650 mode=off agent=Cop#-416844 pos=(48.05,48.23) noise=(46.72,42.88) dist=5.51 los=0 type= vol=1
+[OfflineCuriosite] sample t=43.650 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.72,42.88) dist=5.51 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.723 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 los=0 type= vol=1
+[OfflineCuriosite] sample t=43.723 agent=Slave#-370618 pos=(47.77,51.16) noise=(46.72,42.88) dist=8.35 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.757 mode=off agent=Cop#-416844 pos=(48.05,48.23) noise=(49.76,39.94) dist=8.46 los=1 type= vol=2
+[OfflineCuriosite] sample t=43.757 agent=Cop#-416844 pos=(48.05,48.23) noise=(49.76,39.94) dist=8.46 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.757 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.76,39.94) dist=9.35 los=0 type= vol=2
+[OfflineCuriosite] sample t=43.757 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.76,39.94) dist=9.35 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=43.811 mode=off agent=UpperCruster#-369174 pos=(49.19,49.97) noise=(49.76,39.94) dist=10.05 los=1 type= vol=2
+[OfflineCuriosite] sample t=43.811 agent=UpperCruster#-369174 pos=(49.19,49.97) noise=(49.76,39.94) dist=10.05 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.042 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(49.12,40.80) dist=10.45 los=0 type= vol=2
+[OfflineCuriosite] sample t=44.042 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.12,40.80) dist=10.45 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.077 agent=Cop#-416844 pos=(48.05,48.23) noise=(49.76,39.94) dist=8.46 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.077 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.76,39.94) dist=9.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.129 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(49.76,39.94) dist=10.15 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.292 mode=off agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 los=0 type= vol=1
+[OfflineCuriosite] sample t=44.292 agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.361 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.12,40.80) dist=10.45 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.396 mode=off agent=Cop#-416844 pos=(48.05,48.23) noise=(46.10,39.60) dist=8.84 los=0 type= vol=2
+[OfflineCuriosite] sample t=44.396 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.10,39.60) dist=8.84 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.396 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.76,39.94) dist=9.35 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.448 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(49.76,39.94) dist=10.16 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.501 mode=off agent=Cop#-416844 pos=(48.05,48.23) noise=(46.35,39.36) dist=9.03 los=0 type= vol=2
+[OfflineCuriosite] sample t=44.501 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.35,39.36) dist=9.03 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.610 agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.610 mode=off agent=Cop#-416844 pos=(48.05,48.23) noise=(46.61,39.11) dist=9.23 los=0 type= vol=2
+[OfflineCuriosite] sample t=44.610 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.61,39.11) dist=9.23 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=44.679 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(49.83,40.79) dist=10.57 los=1 type= vol=2
+[OfflineCuriosite] sample t=44.679 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.83,40.79) dist=10.57 goal=RotateToPosition phase=0 pathing=0 mode=off
+Spill: Gravestone (1299) (Gravestone) - Money (714) (Item)
+[OfflineCuriosite] react t=44.713 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.83,40.79) dist=9.85 los=1 type= vol=2
+[OfflineCuriosite] sample t=44.713 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.83,40.79) dist=9.85 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.766 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(49.76,39.94) dist=10.16 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.926 agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.926 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.61,39.11) dist=9.23 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=44.997 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.83,40.79) dist=10.57 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.032 mode=off agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.87,41.12) dist=10.07 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.032 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.87,41.12) dist=10.07 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.084 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(49.76,39.94) dist=10.16 goal=Pause phase=0 pathing=0 mode=off
+SETRELHATE: Ghost (1867) (Agent) - Playerr (Agent)
+[OfflineCuriosite] sample t=45.246 agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.246 agent=Cop#-416844 pos=(48.05,48.23) noise=(46.61,39.11) dist=9.23 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.299 mode=off agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(45.44,45.42) dist=5.91 los=0 type= vol=1
+[OfflineCuriosite] sample t=45.299 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(45.44,45.42) dist=5.91 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.299 mode=off agent=Mafia#-438504 pos=(60.14,37.18) noise=(50.55,41.49) dist=10.51 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.299 agent=Mafia#-438504 pos=(60.14,37.18) noise=(50.55,41.49) dist=10.51 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.318 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.83,40.79) dist=10.57 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.355 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.87,41.12) dist=10.07 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.390 mode=off agent=Mafia#-437060 pos=(60.14,36.66) noise=(50.55,41.49) dist=10.74 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.390 agent=Mafia#-437060 pos=(60.14,36.66) noise=(50.55,41.49) dist=10.74 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.409 mode=off agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(50.55,41.49) dist=8.71 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.409 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(50.55,41.49) dist=8.71 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.513 mode=off agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(47.16,40.28) dist=9.98 los=0 type= vol=2
+[OfflineCuriosite] sample t=45.513 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(47.16,40.28) dist=9.98 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=45.533 agent=Cop#-416844 pos=48.05,48.23 d=1.54 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] sample t=45.566 agent=Cop#-408180 pos=(38.61,50.10) noise=(46.72,44.16) dist=10.05 goal=Pause phase=0 pathing=0 mode=off
+SETRELHATE: Cop (1783) (Agent) - Playerr (Agent)
+[OfflineCuriosite] react t=45.619 mode=off agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(46.71,40.12) dist=10.23 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.619 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(46.71,40.12) dist=10.23 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.619 agent=Mafia#-438504 pos=(60.14,37.37) noise=(50.55,41.49) dist=10.44 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.637 agent=Slave#-370618 pos=(47.77,51.16) noise=(49.83,40.79) dist=10.57 goal=Pause phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=45.650 agent=Slave#-370618 pos=47.77,51.16 d=1.58 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] sample t=45.672 agent=GangbangerB#-219834 pos=(41.58,35.41) noise=(49.87,41.12) dist=10.07 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] sample t=45.708 agent=Mafia#-437060 pos=(60.14,36.65) noise=(50.55,41.49) dist=10.74 goal=Pause phase=0 pathing=0 mode=off
+[OfflineCuriosite] react t=45.726 mode=off agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(38.61,50.10) dist=10.47 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.726 agent=UpperCruster#-369174 pos=(49.09,50.07) noise=(38.61,50.10) dist=10.47 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=45.750 agent=Slave#-370618 pos=47.77,51.16 d=0.68 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineLaisserPasser] near t=45.850 agent=Slave#-370618 pos=47.77,51.16 d=0.29 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] react t=45.940 mode=off agent=Mafia#-438504 pos=(60.14,37.38) noise=(50.23,41.39) dist=10.69 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.940 agent=Mafia#-438504 pos=(60.14,37.38) noise=(50.23,41.39) dist=10.69 goal=RotateToPosition phase=0 pathing=0 mode=off
+[OfflineLaisserPasser] near t=45.950 agent=Slave#-370618 pos=47.77,51.16 d=0.51 dot=0.00 dest=0.00,0.00 moving=0 pathing=0 has=0 null=1 goal=NoiseReact fdp=0 vel=0.00,0.00 call=path
+[OfflineCuriosite] react t=45.958 mode=off agent=Slave#-370618 pos=(47.77,51.16) noise=(43.15,41.86) dist=10.38 los=1 type= vol=2
+[OfflineCuriosite] sample t=45.958 agent=Slave#-370618 pos=(47.77,51.16) noise=(43.15,41.86) dist=10.38 goal=RotateToPosition phase=0 pathing=0 mode=off

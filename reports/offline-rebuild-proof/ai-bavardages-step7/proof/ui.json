@@ -1,0 +1,92 @@
+{
+  "session": "ui",
+  "shots": {
+    "ia-defaults": {
+      "file": "ui-01-ia-defaults.png",
+      "bytes": 407686,
+      "sha256": "627772995704ccac6e0ee85513b0f2108711da33849637f70cd811ed0f6749f9"
+    },
+    "chatter-on": {
+      "file": "ui-02-chatter-on.png",
+      "bytes": 251386,
+      "sha256": "d1c6f6c117253cedab10e71d9fdf9ae52f35a73359c84bdc7e1f0205dbf8481b"
+    },
+    "reset": {
+      "file": "ui-03-reset.png",
+      "bytes": 192413,
+      "sha256": "47d70d038cf5f8ff0cb9b825d6a776301d866ad523aff84344631595f3cb4bab"
+    },
+    "final": {
+      "file": "ui-04-final.png",
+      "bytes": 195827,
+      "sha256": "6a387639e469f37f5213ee5096150e313c26dfcd28fa681ec0e552684f39fdfc"
+    }
+  },
+  "loadAtStart": [
+    13.6513671875,
+    14.37255859375,
+    12.03271484375
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=1 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "prefs_defaults": {},
+  "prefs_classic_off": {
+    "sor.ai.classic": "0"
+  },
+  "prefs_chatter_on": {
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0"
+  },
+  "prefs_chatter_off": {
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "0"
+  },
+  "prefs_chatter_on_again": {
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0"
+  },
+  "prefs_after_reset": {
+    "sor.ai.ambiance": "0",
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "1",
+    "sor.ai.curiosite": "0",
+    "sor.ai.curiosity": "0",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.laisserpasser": "0",
+    "sor.ai.salutations": "0",
+    "sor.ai.temoignage": "0",
+    "sor.ai.yield": "0"
+  },
+  "prefs_final": {
+    "sor.ai.ambiance": "0",
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "0",
+    "sor.ai.curiosity": "0",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.laisserpasser": "0",
+    "sor.ai.salutations": "0",
+    "sor.ai.temoignage": "0",
+    "sor.ai.yield": "0"
+  },
+  "checks": {
+    "boot_defaults": true,
+    "texts_40_16": true,
+    "default_no_sor_keys": true,
+    "classic_off": true,
+    "chatter_on_logged": true,
+    "chatter_on": true,
+    "chatter_off": true,
+    "chatter_on_again": true,
+    "reset_all_zero": true,
+    "final_on": true,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/step7/proof/ui.game.log",
+  "log_sha256": "e8e1584cd956c9d8fd43439bbcb164de2ec54b6ab42544ae9cbe0cfbc42461a8"
+}

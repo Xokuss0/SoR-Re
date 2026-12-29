@@ -1,0 +1,2395 @@
+{
+  "elapsed_sec": 20.36,
+  "total_monobehaviours": 48751,
+  "decoded": 48365,
+  "failed": 386,
+  "per_source": {
+    "globalgamemanagers": {
+      "total": 0,
+      "ok": 0
+    },
+    "globalgamemanagers.assets": {
+      "total": 0,
+      "ok": 0
+    },
+    "level0": {
+      "total": 12214,
+      "ok": 12195
+    },
+    "level1": {
+      "total": 10,
+      "ok": 10
+    },
+    "level2": {
+      "total": 1,
+      "ok": 1
+    },
+    "level3": {
+      "total": 1,
+      "ok": 1
+    },
+    "resources.assets": {
+      "total": 17,
+      "ok": 16
+    },
+    "sharedassets0.assets": {
+      "total": 6464,
+      "ok": 6098
+    },
+    "sharedassets1.assets": {
+      "total": 30044,
+      "ok": 30044
+    },
+    "sharedassets2.assets": {
+      "total": 0,
+      "ok": 0
+    },
+    "sharedassets3.assets": {
+      "total": 0,
+      "ok": 0
+    }
+  },
+  "fail_by_class": {
+    "ObjectSprite :: ValueError: Negative length read from TypeTree": 178,
+    "Rewired.Data.Mapping.HardwareJoystickMap :: EOFError: read_i_array out of bounds": 158,
+    " :: ValueError: PPtr can't deref with m_PathID == 0!": 20,
+    "Rewired.Data.Mapping.HardwareJoystickMap :: EOFError: read_str out of bounds": 12,
+    "Rewired.Data.Mapping.HardwareJoystickMap :: EOFError: read_i out of bounds": 2,
+    "SessionDataBig :: ValueError: Negative length read from TypeTree": 1,
+    "Google2u.DescriptionNameDB :: EOFError: read_str out of bounds": 1,
+    "Google2u.ItemNameDB :: EOFError: read_str out of bounds": 1,
+    "Google2u.UnlockNameDB :: EOFError: read_str out of bounds": 1,
+    "Google2u.DialogueNameDB :: ValueError: Negative length read from TypeTree": 1,
+    "Google2u.InterfaceNameDB :: EOFError: read_str out of bounds": 1,
+    "Google2u.AgentNameDB :: EOFError: read_str out of bounds": 1,
+    "LoadLevel :: EOFError: read_str out of bounds": 1,
+    "Google2u.ObjectNameDB :: EOFError: read_str out of bounds": 1,
+    "Google2u.StatusEffectNameDB :: EOFError: read_str out of bounds": 1,
+    "CharacterSelect :: ValueError: read_u8 out of bounds": 1,
+    "TileInfo :: EOFError: read_i out of bounds": 1,
+    "Rewired.Data.Mapping.HardwareJoystickMap :: EOFError: read_f out of bounds": 1,
+    "AstarPath :: ValueError: Expected to read 5652 bytes, but only read 5324 bytes": 1,
+    "AstarPath :: ValueError: Expected to read 2188 bytes, but only read 1860 bytes": 1,
+    " :: AssertionError: failed to dump nodes raw": 1
+  },
+  "failures": [
+    {
+      "source": "level0",
+      "path_id": 19683,
+      "script_class": "SessionDataBig",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "level0",
+      "path_id": 19905,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 21379,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 23134,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 24093,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 24510,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 24936,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 25609,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "level0",
+      "path_id": 29659,
+      "script_class": "Google2u.DescriptionNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 29886,
+      "script_class": "Google2u.ItemNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 30191,
+      "script_class": "Google2u.UnlockNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 30196,
+      "script_class": "Google2u.DialogueNameDB",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "level0",
+      "path_id": 30285,
+      "script_class": "Google2u.InterfaceNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 30470,
+      "script_class": "Google2u.AgentNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 30879,
+      "script_class": "LoadLevel",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 31262,
+      "script_class": "Google2u.ObjectNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 31596,
+      "script_class": "Google2u.StatusEffectNameDB",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 31703,
+      "script_class": "CharacterSelect",
+      "error": "ValueError: read_u8 out of bounds"
+    },
+    {
+      "source": "level0",
+      "path_id": 31827,
+      "script_class": "TileInfo",
+      "error": "EOFError: read_i out of bounds"
+    },
+    {
+      "source": "resources.assets",
+      "path_id": 444,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48436,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48437,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48438,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48439,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48440,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48441,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48442,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48443,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48444,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48445,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48446,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48447,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48448,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48449,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48450,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48451,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48452,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48453,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48454,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48455,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48456,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48457,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48458,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48459,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48460,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48461,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48462,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48463,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48464,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48465,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48467,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48468,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48469,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48470,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48471,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48472,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48473,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48474,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48475,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48476,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48477,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48478,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48479,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48480,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48481,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48482,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48483,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48484,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48485,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48486,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48487,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48488,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48489,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48490,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48491,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48492,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48493,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48494,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48495,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48496,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48497,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48498,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48499,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48500,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48501,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48502,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48503,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48504,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48505,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48506,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48507,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48508,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48509,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48510,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48511,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48512,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48513,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48514,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48515,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48516,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48517,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48518,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48519,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48520,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48521,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48522,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48523,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48524,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48525,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48526,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48527,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48528,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48529,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48530,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48531,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48532,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48533,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48534,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48535,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48536,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48537,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48538,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48539,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48540,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48541,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48542,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48543,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_str out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48544,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48545,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48546,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48547,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48548,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48549,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48550,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48551,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48552,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48553,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48554,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48555,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48556,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48557,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48558,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48559,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48560,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48561,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48562,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_f out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48563,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48564,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48565,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48566,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48567,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48568,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48569,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48570,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48571,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48572,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48579,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48580,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48581,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48582,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48583,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48584,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48585,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48586,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48587,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48588,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48589,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48590,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48591,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48592,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48593,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48594,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48595,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48596,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48597,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48598,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48599,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48600,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48601,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48602,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48604,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48605,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48606,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48607,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48608,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48609,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48610,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48611,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48612,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48613,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48614,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48615,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48616,
+      "script_class": "Rewired.Data.Mapping.HardwareJoystickMap",
+      "error": "EOFError: read_i_array out of bounds"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 48969,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49052,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49055,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49058,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49062,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49068,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49071,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49074,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49079,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49080,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49081,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49084,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49086,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49087,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49090,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49091,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49092,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49093,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49096,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49098,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49099,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49105,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49108,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49109,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49111,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49113,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49114,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49115,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49116,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49119,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49120,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49122,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49128,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49130,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49131,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49132,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49133,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49134,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49135,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49140,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49141,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49142,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49143,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49146,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49147,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49149,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49151,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49152,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49159,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49161,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49163,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49164,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49165,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49169,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49172,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49175,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49176,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49177,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49180,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49182,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49184,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49185,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49186,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49187,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49188,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49189,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49191,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49193,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49194,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49195,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49197,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49202,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49207,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49210,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49211,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49215,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49217,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49218,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49408,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49435,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49438,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49475,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49557,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49558,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49559,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49561,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49562,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49563,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49567,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49570,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49571,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49574,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49575,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49578,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49592,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49593,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49705,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49706,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49794,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49835,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49836,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49837,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49838,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49839,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49840,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49841,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49842,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49855,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49872,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49876,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49955,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49989,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49990,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49991,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49992,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 49993,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50007,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50008,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50114,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50115,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50124,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50125,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50240,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50241,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50303,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50304,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50305,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50306,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50307,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50308,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50309,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50310,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50335,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50336,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50337,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50371,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50372,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50373,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50374,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50393,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50394,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50423,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50424,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50436,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50437,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50438,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50454,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50470,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50471,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50472,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50473,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50474,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50539,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50540,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50541,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50542,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50581,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50582,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50628,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50629,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50630,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50631,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50632,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50633,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50634,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50635,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50675,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50676,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50677,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50693,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50703,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50744,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50884,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 50885,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 51122,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 51471,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 51686,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 51838,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 52019,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 52597,
+      "script_class": "AstarPath",
+      "error": "ValueError: Expected to read 5652 bytes, but only read 5324 bytes"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 52598,
+      "script_class": "AstarPath",
+      "error": "ValueError: Expected to read 2188 bytes, but only read 1860 bytes"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 52613,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53001,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53002,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53003,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53364,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53406,
+      "script_class": "",
+      "error": "AssertionError: failed to dump nodes raw"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53751,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53776,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 53891,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 54046,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 54362,
+      "script_class": "",
+      "error": "ValueError: PPtr can't deref with m_PathID == 0!"
+    },
+    {
+      "source": "sharedassets0.assets",
+      "path_id": 54525,
+      "script_class": "ObjectSprite",
+      "error": "ValueError: Negative length read from TypeTree"
+    }
+  ],
+  "output": "/home/dadounipattate/SoR-RE/data/monobehaviours.jsonl.gz",
+  "output_bytes": 4072829
+}

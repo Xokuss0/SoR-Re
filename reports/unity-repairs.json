@@ -1,0 +1,2822 @@
+{
+  "generated_at_utc": "2026-12-29T01:52:31Z",
+  "status": "passed",
+  "errors": [],
+  "working_copy": "runtime/unity-project/ExportedProject",
+  "build_profile": "measurement",
+  "project_settings": {
+    "default_files_expected": [
+      "AudioManager.asset",
+      "ClusterInputManager.asset",
+      "DynamicsManager.asset",
+      "EditorBuildSettings.asset",
+      "EditorSettings.asset",
+      "GraphicsSettings.asset",
+      "InputManager.asset",
+      "MemorySettings.asset",
+      "NavMeshAreas.asset",
+      "Physics2DSettings.asset",
+      "PresetManager.asset",
+      "ProjectSettings.asset",
+      "ProjectVersion.txt",
+      "QualitySettings.asset",
+      "TagManager.asset",
+      "TimeManager.asset",
+      "UnityConnectSettings.asset",
+      "VersionControlSettings.asset",
+      "VFXManager.asset"
+    ],
+    "default_files_present": [
+      "AudioManager.asset",
+      "ClusterInputManager.asset",
+      "DynamicsManager.asset",
+      "EditorBuildSettings.asset",
+      "EditorSettings.asset",
+      "GraphicsSettings.asset",
+      "InputManager.asset",
+      "MemorySettings.asset",
+      "NavMeshAreas.asset",
+      "Physics2DSettings.asset",
+      "PresetManager.asset",
+      "ProjectSettings.asset",
+      "ProjectVersion.txt",
+      "QualitySettings.asset",
+      "TagManager.asset",
+      "TimeManager.asset",
+      "UnityConnectSettings.asset",
+      "VersionControlSettings.asset",
+      "VFXManager.asset"
+    ],
+    "missing_default_files": [],
+    "restored_this_run": [],
+    "restored_defaults": [
+      "ClusterInputManager.asset",
+      "MemorySettings.asset",
+      "PresetManager.asset",
+      "VersionControlSettings.asset"
+    ],
+    "restored_defaults_match_fresh_2022_3_60f1": {
+      "ClusterInputManager.asset": true,
+      "MemorySettings.asset": true,
+      "PresetManager.asset": true,
+      "VersionControlSettings.asset": true
+    },
+    "extra_files": [
+      "DelayedCallManager.asset",
+      "RuntimeInitializeOnLoadManager.asset",
+      "StreamingManager.asset"
+    ],
+    "file_count": 22,
+    "note": "Unity 2022.3.60f1 fresh defaults are 19 files and do not include PackageManagerSettings.asset. The four defaults absent from the AssetRipper export were ClusterInputManager.asset, MemorySettings.asset, PresetManager.asset and VersionControlSettings.asset; all four are present. An interactive graphical Editor open can add PackageManagerSettings.asset as an extra file."
+  },
+  "default_cursor": {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "setting": "defaultCursor",
+    "original_value": "{fileID: 2800000, guid: 40a7816c77e6d6b49b8efd741402184e, type: 3}",
+    "current_value": "{fileID: 0}",
+    "cleared": true,
+    "changed_this_run": false,
+    "asset": "Assets/Texture2D/NormalCursor.png",
+    "asset_guid": "40a7816c77e6d6b49b8efd741402184e",
+    "reason": "Unity 2022.3.60f1 on Linux segfaults at Editor startup in XcursorImageLoadCursor/XAddExtension via PlayerSettings::InitDefaultCursors when a cached Library resolves the custom default cursor and the Editor runs with -batchmode -nographics (UUM-142569). A fresh copy without Library does not resolve the imported cursor on its first startup. GameController calls MouseCursorSet.SetupCursors() to set the game's runtime cursors from GameResources.mouseCursors, and the NormalCursor asset and meta stay intact.",
+    "idempotent": true
+  },
+  "player_settings": {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "platform": "Standalone",
+    "scripting_backend": {
+      "key": "scriptingBackend",
+      "value": 0,
+      "name": "Mono2x",
+      "live_value": 0
+    },
+    "api_compatibility_level": {
+      "key": "apiCompatibilityLevelPerPlatform",
+      "value": 6,
+      "name": "NET_Standard",
+      "description": ".NET Standard 2.1",
+      "live_value": 6
+    },
+    "changed_this_run": false,
+    "idempotent": true,
+    "note": "Explicit Linux/Standalone overrides in ProjectSettings.asset: Mono scripting backend (Standalone: 0) and .NET Standard 2.1 API compatibility (Standalone: 6). Global apiCompatibilityLevel stays 3; Unity reads the Standalone override as value 6."
+  },
+  "unused_plugins": {
+    "archive_dir": "runtime/unity-project/ExportedProject/UnusedPlugins/EOS",
+    "archived_this_run": [],
+    "already_archived": [
+      "Assets/Plugins/ARM64/libEOSSDK-LinuxArm64-Shipping.so",
+      "Assets/Plugins/ARM64/libEOSSDK-LinuxArm64-Shipping.so.meta",
+      "Assets/Plugins/x86_64/libEOSSDK-Linux-Shipping.so",
+      "Assets/Plugins/x86_64/libEOSSDK-Linux-Shipping.so.meta"
+    ],
+    "archived_bytes": 0,
+    "status": "already_applied",
+    "changed_this_run": false
+  },
+  "shaders": {
+    "shader_files_total": 35,
+    "dummy_shaders_before": 35,
+    "dummy_shaders_after": 0,
+    "all_real": true,
+    "replaced": [
+      {
+        "path": "Assets/Resources/blendvertexcolor.shader",
+        "template": "scripts/unity_shaders/tk2d_blendvertexcolor.shader",
+        "bytes": 948,
+        "sha256": "abaca7a759ffd50b4c0d929a0bca51412d2e840538b284f9b3da7bc9181ffc5e",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sffoglayer.shader",
+        "template": "scripts/unity_shaders/sffoglayer.shader",
+        "bytes": 1239,
+        "sha256": "29744154446c8469d04aa49d84b7215f4c69248b92c5c2f8050aaada17cf941a",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sfhdrclamp.shader",
+        "template": "scripts/unity_shaders/sfhdrclamp.shader",
+        "bytes": 790,
+        "sha256": "ec3e6b649f4817dbe8532c1413d28eecf81ed848993d2618ecf537a710488807",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sflightblendlinear.shader",
+        "template": "scripts/unity_shaders/sflightblendlinear.shader",
+        "bytes": 892,
+        "sha256": "9980deec7d1a1fac0b2fa22839fc3d1e04cdf97ce410d64afd55e851488f4021",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sflightblendsoft.shader",
+        "template": "scripts/unity_shaders/sflightblendsoft.shader",
+        "bytes": 941,
+        "sha256": "a72c150eae1e216540b29133a468be1bf716e714b80e05633850c01ef4bb00cd",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sfshadowmask.shader",
+        "template": "scripts/unity_shaders/sfshadowmask.shader",
+        "bytes": 927,
+        "sha256": "fb3147d7e6126860383046066ff3f96ef8fcf01420d50d60bbef6514297d335f",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/sfsoftshadow.shader",
+        "template": "scripts/unity_shaders/sfsoftshadow.shader",
+        "bytes": 1649,
+        "sha256": "bef72379ce1823ad0cd0a0858dde04591844ef7a36efa68ed2fc459bcb700637",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/alphareplace.shader",
+        "template": "scripts/unity_shaders/alphareplace.shader",
+        "bytes": 791,
+        "sha256": "71ebb07e26de5f0773b5a7df1cc8111e7c420fd8e3eff83b1ee48be69c657f19",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/ambientlightcomputer.shader",
+        "template": "scripts/unity_shaders/ambientlightcomputer.shader",
+        "bytes": 2494,
+        "sha256": "acee99874a28baa03e3c0f238c0bc046402cb097c6ad44dd608fcf162192188f",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/fastblur.shader",
+        "template": "scripts/unity_shaders/fastblur.shader",
+        "bytes": 1717,
+        "sha256": "ce5b1afa0224fcabe54c6ea7b19d73edfa85b3e4fc715ef075a4ea0fe07d2216",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/light1.shader",
+        "template": "scripts/unity_shaders/light1.shader",
+        "bytes": 1750,
+        "sha256": "43864641e96788c5ecc9c480f3183ad7e4d2f5233633fa27a5162d993da39940",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/light20.shader",
+        "template": "scripts/unity_shaders/light20.shader",
+        "bytes": 946,
+        "sha256": "1b0c0e409812e68492e14b5f416d0db9685524e398674427b1be4d9d794fc6ea",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light30.shader",
+        "template": "scripts/unity_shaders/light30.shader",
+        "bytes": 948,
+        "sha256": "1869d1c1aa1edfc1a968ef1d11e659f765f7f84877e6ddc49a8bb5ec1f38691f",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light40.shader",
+        "template": "scripts/unity_shaders/light40.shader",
+        "bytes": 948,
+        "sha256": "c661fbbd45a12423291fce1f9b2696f62d74f2e5a060893d661169490c554eec",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light50.shader",
+        "template": "scripts/unity_shaders/light50.shader",
+        "bytes": 948,
+        "sha256": "dfed0f01c5bcbb10abb8403be1cfb8d5596923023cb9f6e88026e9019f5ffd12",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light60.shader",
+        "template": "scripts/unity_shaders/light60.shader",
+        "bytes": 948,
+        "sha256": "82043fe95c7b04067471c8d7332ff8cf579b0071157ae2514842e9798114b366",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light70.shader",
+        "template": "scripts/unity_shaders/light70.shader",
+        "bytes": 948,
+        "sha256": "32855dad18500d5994b67c6cfdc5cf56f368a3f1222ecb3059ec0701d75887a1",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light80.shader",
+        "template": "scripts/unity_shaders/light80.shader",
+        "bytes": 948,
+        "sha256": "a652463393df8cafb43b8edf4ad0d25990ac575b7e8fa79ca57a5bb9f13ace59",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light9.shader",
+        "template": "scripts/unity_shaders/light9.shader",
+        "bytes": 293,
+        "sha256": "61dae94284f8d830a968981db924a96bb8d740be1062d9889b66f7312d56fb9b",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/light90.shader",
+        "template": "scripts/unity_shaders/light90.shader",
+        "bytes": 948,
+        "sha256": "57d3341770237bcff586668b01dfc595380d38c0e945d5272a4253e584d82d68",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/lightauto.shader",
+        "template": "scripts/unity_shaders/lightauto.shader",
+        "bytes": 2328,
+        "sha256": "b431efde2dc40201ed3df5ff0ff9e1175b0794802b1fe94e50f7963c3e2f12aa",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/lightblender.shader",
+        "template": "scripts/unity_shaders/lightblender.shader",
+        "bytes": 785,
+        "sha256": "17a4dfd5df8a6ea19a8711ef2010c5245ff32bb8b9def850f17210bf10ab99d4",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/lightignoreobstacles.shader",
+        "template": "scripts/unity_shaders/lightignoreobstacles.shader",
+        "bytes": 1550,
+        "sha256": "e72c08fbb1c5c27e41e9dcd272759cb073966e1706ca9cae55c40142e30560e9",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/lightoverlay.shader",
+        "template": "scripts/unity_shaders/lightoverlay.shader",
+        "bytes": 2368,
+        "sha256": "ed5b5f81bafc8481721d565c0639cd0b551a379ea21e498874142540d054d054",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/lightoverlaysinglecamera.shader",
+        "template": "scripts/unity_shaders/lightoverlaysinglecamera.shader",
+        "bytes": 2438,
+        "sha256": "57b92531e91e21bea0677bd9ce7144d9838168b7536428d420f46659441e07c3",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/normalmap.shader",
+        "template": "scripts/unity_shaders/normalmap.shader",
+        "bytes": 1729,
+        "sha256": "147877203d5250a46c03e1e7a71b6e7d62da112a9af916747ac1209ea2d46613",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/normalmappedlight.shader",
+        "template": "scripts/unity_shaders/normalmappedlight.shader",
+        "bytes": 1577,
+        "sha256": "0ed801e866b0f16eadc67a4c358703d57a827190dfae3f28121202946d545f87",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/obstacletexturepostprocessor.shader",
+        "template": "scripts/unity_shaders/obstacletexturepostprocessor.shader",
+        "bytes": 840,
+        "sha256": "b04e0f0373a347988573f7bdbce5090ae2b9d5dd532bf6802fb559e809bd7838",
+        "changed": false
+      },
+      {
+        "path": "Assets/Resources/shaders/transparentdualcolornormalmapped.shader",
+        "template": "scripts/unity_shaders/transparentdualcolornormalmapped.shader",
+        "bytes": 1528,
+        "sha256": "4d3c6050df30550c9c805829713fb6baa9a262a2afbbb347cfd97f625f963cdc",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/transparentnormalmapped.shader",
+        "template": "scripts/unity_shaders/transparentnormalmapped.shader",
+        "bytes": 1184,
+        "sha256": "1fa8ce41a804c99df5dc9b91c1a56c183b33ba5ce9b05107c2700bacd65173db",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/transparentvertexcolor.shader",
+        "template": "scripts/unity_shaders/transparentvertexcolor.shader",
+        "bytes": 683,
+        "sha256": "f95c160b80b26c01439f70f67258195dfb8fd3a32efd16b0b6387d06d1890045",
+        "changed": true
+      },
+      {
+        "path": "Assets/Resources/shaders/unlittransparentdualcolor.shader",
+        "template": "scripts/unity_shaders/unlittransparentdualcolor.shader",
+        "bytes": 1387,
+        "sha256": "a63613e4f6980e931256521070937b51de3fa261647991660668cd878d82756e",
+        "changed": false
+      },
+      {
+        "path": "Assets/Shader/tk2d_BlendAdditiveVertexColor.shader",
+        "template": "scripts/unity_shaders/tk2d_blendadditivevertexcolor.shader",
+        "bytes": 943,
+        "sha256": "8dcc2bb1dc6b5c9f0bf9c6fbb05d12ae61e8b34a31e239a8702b52e1d8cf7a79",
+        "changed": false
+      },
+      {
+        "path": "Assets/Shader/tk2d_Depth Mask.shader",
+        "template": "scripts/unity_shaders/tk2d_depthmask.shader",
+        "bytes": 555,
+        "sha256": "c3a8b609161d9d23d1b01ffba597ba200e515f25bf19f51a77d6f45457c82090",
+        "changed": false
+      },
+      {
+        "path": "Assets/Shader/tk2d_LitBlendVertexColor.shader",
+        "template": "scripts/unity_shaders/tk2d_litblendvertexcolor.shader",
+        "bytes": 1139,
+        "sha256": "1fef3269d875244a64ce58947ac24e2efcd6099bb82c70c3bb5f8a800b160e37",
+        "changed": false
+      }
+    ],
+    "includes": [
+      {
+        "path": "Assets/Resources/shaders/LightBase.cginc",
+        "template": "scripts/unity_shaders/LightBase.cginc",
+        "bytes": 2764,
+        "sha256": "894d628033e91550ad3864e2724fa61c435e7d88465aa011a545c3605e88b8ef",
+        "changed": true
+      }
+    ],
+    "unmapped": [],
+    "dummy_remaining": []
+  },
+  "sprites": {
+    "script": "scripts/fix_unity_sprite_metadata.py",
+    "python": "venv/bin/python",
+    "returncode": 0,
+    "status": "passed",
+    "output": [
+      "sprites: originals=1082 exported=890 patched=0 unchanged=890 skipped=1 warnings=0",
+      "fields checked: atlasRectOffset=890, downscaleMultiplier=890, m_Border=890, m_Extrude=890, m_IsPolygon=890, m_Offset=890, m_Pivot=890, m_PixelsToUnits=890, m_Rect=890, settingsRaw=890, textureRect=890, textureRectOffset=890, uvTransform=890"
+    ]
+  },
+  "dlc_folder_fallback": {
+    "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+    "status": "already_applied",
+    "changed_this_run": false
+  },
+  "follower_plus": {
+    "source_template": "scripts/follower_plus/FollowerInventoryManagement.cs",
+    "status": "already_applied",
+    "changed_this_run": false,
+    "changes": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentInteractions.cs",
+        "patch": "determine_buttons_show_follower_inventory",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentInteractions.cs",
+        "patch": "pressed_button_show_follower_inventory",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentInteractions.cs",
+        "patch": "give_item_records_borrowed_item",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InvSlot.cs",
+        "patch": "buy_item_follower_inventory",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InvSlot.cs",
+        "patch": "update_inv_slot_follower_visuals",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "load_stuff_resets_follower_inventory_state",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "restart_game_clears_follower_leases",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "quit_to_main_menu_clears_follower_leases",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InvInterface.cs",
+        "patch": "tooltip_follower_inventory_action",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NameDB.cs",
+        "patch": "interface_name_show_follower_inventory",
+        "status": "already_applied",
+        "changed_this_run": false
+      }
+    ],
+    "source": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/FollowerInventoryManagement.cs",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "bytes": 5937,
+      "sha256": "815563dbba94221e1e50a919f3f27da460720716802c6dca4ebc3a506acc9a00"
+    },
+    "meta": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/FollowerInventoryManagement.cs.meta",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "guid": "e4870f23f8ccd3fdef0337238cf5fc43"
+    }
+  },
+  "cruelty_of_rogue": {
+    "source_template": "scripts/cruelty_of_rogue/CrueltyOfRogue.cs",
+    "status": "already_applied",
+    "changed_this_run": false,
+    "changes": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "register_cruelty_mutators",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NameDB.cs",
+        "patch": "cruelty_mutator_names_and_descriptions",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "setup_agent_stats_cruelty_mutators",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "set_endurance_insta_death",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Turret.cs",
+        "patch": "fire_gun_rocket_turret",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SkillPoints.cs",
+        "patch": "level_up_curse_no_full_heal",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SkillPoints.cs",
+        "patch": "level_up_curse_no_resurrect_heal",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/BasicAgent.cs",
+        "patch": "spawn_guard_maximum_security",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ItemFunctions.cs",
+        "patch": "determine_health_change_spoiled_expired",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ObjectReal.cs",
+        "patch": "vending_machine_malfunction_interact",
+        "status": "already_applied",
+        "changed_this_run": false
+      }
+    ],
+    "source": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CrueltyOfRogue.cs",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "bytes": 4400,
+      "sha256": "391a5507ffb6dd4e672c993659a6675f82b7ca25688a6e27bc83807fd89378e6"
+    },
+    "meta": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CrueltyOfRogue.cs.meta",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "guid": "cc2facfd680c92f1e50a24b265037c7b"
+    }
+  },
+  "random_chimp_event": {
+    "source_template": "scripts/random_chimp_event/RandomChimpEvent.cs",
+    "status": "already_applied",
+    "changed_this_run": false,
+    "changes": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "register_random_chimp_event_mutators",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NameDB.cs",
+        "patch": "random_chimp_event_names_and_descriptions",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "setup_agent_stats_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Relationships.cs",
+        "patch": "setup_relationship_original_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "setup_body_strings_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/RandomAgentWeapons.cs",
+        "patch": "fill_agent_weapons_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InvDatabase.cs",
+        "patch": "add_rand_weapon_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "setup_more3_3_random_chimp_event",
+        "status": "already_applied",
+        "changed_this_run": false
+      }
+    ],
+    "source": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/RandomChimpEvent.cs",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "bytes": 9816,
+      "sha256": "ecb0853cfc3797d601ae392865691aa047d9466f798186ff67fe1e91da5ae7a8"
+    },
+    "meta": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/RandomChimpEvent.cs.meta",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "guid": "3e8c0af9d552a1925e8a886386e94bd0"
+    }
+  },
+  "audio_optimization": {
+    "generated_at_utc": "2026-12-29T01:52:30Z",
+    "status": "passed",
+    "errors": [],
+    "policy": {
+      "source_codec": "ADPCM",
+      "target_codec": "Vorbis",
+      "target_quality": 0.5,
+      "min_duration_seconds": 2.0,
+      "preserve_load_type": true,
+      "preserve_preload_audio_data": true,
+      "preserve_source_wav": true,
+      "delete_sounds": false,
+      "note": "ADPCM -> Vorbis only for clips lasting >= 2.0 s; short SFX stay ADPCM; original 61 Vorbis clips (quality 0, Streaming) are untouched."
+    },
+    "audio_metas_total": 419,
+    "converted_this_run": 0,
+    "already_optimized": 70,
+    "converted_clips_total": 70,
+    "converted": [],
+    "already_optimized_clips": [
+      {
+        "name": "AgentRevive",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "ff7ba02770a4ee9b66971a5f633bdaa748d25e3873e7ffaf806fc5cd5d5017ec",
+        "status": "already_applied"
+      },
+      {
+        "name": "AirFiltrationAmbience",
+        "duration_seconds": 3.2507,
+        "source_bytes": 624172,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "b42fa80a2361863ba15639feda0bdcde5099765ffe78ba79e14b851656f483b5",
+        "status": "already_applied"
+      },
+      {
+        "name": "AlarmButton",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "48d44606a14645e01df4e2042607317c346af32408437e7742897720b5dbeb78",
+        "status": "already_applied"
+      },
+      {
+        "name": "BigUnlock",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "993793501236c2b8a67497afe046f6a512c3ed5310fe2d92b5b03e7c3a152a43",
+        "status": "already_applied"
+      },
+      {
+        "name": "Boombox2",
+        "duration_seconds": 3.8095,
+        "source_bytes": 672044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "1be0d35fe9ff8e9342619716b9a09b3ac05dd13a6f03281583adb364948d37d0",
+        "status": "already_applied"
+      },
+      {
+        "name": "CasinoAmbience",
+        "duration_seconds": 11.5,
+        "source_bytes": 2208044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "dda245ddc5ff8fa65d6f2473a69f654026576980b85bed8ac9b492aa5b54d9cc",
+        "status": "already_applied"
+      },
+      {
+        "name": "CavernAmbience",
+        "duration_seconds": 11.5,
+        "source_bytes": 2208044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "9a5e41d9f29d6f76f3e58ff458d94894c9b4588c6d9d28a6131f5ef1e91cf08e",
+        "status": "already_applied"
+      },
+      {
+        "name": "ChargeLaunch",
+        "duration_seconds": 2.1885,
+        "source_bytes": 386092,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "57bf73f5c264e99fdf7de18445a492da6155ba7fa89ba102ac32d2b74302c72c",
+        "status": "already_applied"
+      },
+      {
+        "name": "ChooseDisaster",
+        "duration_seconds": 5.001,
+        "source_bytes": 882220,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "94e8fba77c925a5bf0ec07389aa3d1e6df5ec22dc1e3912588b48e957f79f36f",
+        "status": "already_applied"
+      },
+      {
+        "name": "ChooseReward",
+        "duration_seconds": 3.8763,
+        "source_bytes": 683820,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "f746914b3f8849f2d6d3596a097a15bc19bae6463f54f3df4b8efcae2587a3c1",
+        "status": "already_applied"
+      },
+      {
+        "name": "ComputerAmbience",
+        "duration_seconds": 11.5,
+        "source_bytes": 2208044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "b25561e5d27982465fddbe04fb258d962f6bebf8dded8e1636cdab922e626ebb",
+        "status": "already_applied"
+      },
+      {
+        "name": "ConveyorBelt",
+        "duration_seconds": 4.0011,
+        "source_bytes": 705836,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "0b5ed7cdb2f64628f08d7c8dd3876bb19fcc813feb2ece807d47043542546d25",
+        "status": "already_applied"
+      },
+      {
+        "name": "CopBotCam",
+        "duration_seconds": 7.2507,
+        "source_bytes": 1392172,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "88fe15736dfbee0d7aacd740d1070d7208db3d8deefaf40ae246922071b2f66a",
+        "status": "already_applied"
+      },
+      {
+        "name": "Dizzy",
+        "duration_seconds": 2.2509,
+        "source_bytes": 397100,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "c93c504547b72c8bf4af422697b977e252bbe573cba0bceaff7d07c8233d97cb",
+        "status": "already_applied"
+      },
+      {
+        "name": "EscalatorAmbience",
+        "duration_seconds": 12.5,
+        "source_bytes": 2400044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "4a834a7277ac13b49d720fe22029f1e45928b19f5bb936fb8b06733a9691eac6",
+        "status": "already_applied"
+      },
+      {
+        "name": "ExplodeGiant",
+        "duration_seconds": 7.0966,
+        "source_bytes": 1251884,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "80799e4ce6f7c187e7df70ee4dbe697b0ac81ae2e4a2b9f8e19a8b59ad195528",
+        "status": "already_applied"
+      },
+      {
+        "name": "ExplosionEMP",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "f2f93001a81605a8faa58c4505374471c9af51f0908811a2107814bfcf72910c",
+        "status": "already_applied"
+      },
+      {
+        "name": "FireConstant",
+        "duration_seconds": 12.0004,
+        "source_bytes": 1058476,
+        "source_format_tag": 1,
+        "source_channels": 1,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "ddf6b100330861f69a2dcca8bac7eebacbf07d3822dcdea2fd643ff3df47df30",
+        "status": "already_applied"
+      },
+      {
+        "name": "FireExtinguisherLoop",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "9ca1acfd9d9bc2c4f26214aece79231e2e9d298114a23155781a6ce0e61bd26c",
+        "status": "already_applied"
+      },
+      {
+        "name": "FirePersist",
+        "duration_seconds": 10.4766,
+        "source_bytes": 1848108,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "e87ef43f10d6ce73a56a598447a89ebe3540263715ca44ee5e83c1f9d3e33789",
+        "status": "already_applied"
+      },
+      {
+        "name": "FlameThrowerLoop",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "b097027b26012f45742de31575c9fd2686156a1d7eae5d0b9db2d1a18a863983",
+        "status": "already_applied"
+      },
+      {
+        "name": "FlamethrowerFire-Old",
+        "duration_seconds": 13.501,
+        "source_bytes": 2381612,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "136bc63dab99603e4b5ee69b719cda0e737447153269ec93096e3944039aa12d",
+        "status": "already_applied"
+      },
+      {
+        "name": "FlamingBarrelCrackle",
+        "duration_seconds": 21.0,
+        "source_bytes": 4032044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "9b15a347221c49d02a90ef251f5dd21721090c9164de9d530b184fe5894c90bc",
+        "status": "already_applied"
+      },
+      {
+        "name": "FreezeRayFireOld",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "8a78d4beab337b18be047e2129e1e753b4cbf17ce7d6f7a29fad8ebb40c52f2b",
+        "status": "already_applied"
+      },
+      {
+        "name": "GasConstant",
+        "duration_seconds": 4.0011,
+        "source_bytes": 352940,
+        "source_format_tag": 1,
+        "source_channels": 1,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "856236ea7d314901255d111f2155f5e165034cd6f702077b1ae51376bdb97fc5",
+        "status": "already_applied"
+      },
+      {
+        "name": "GasSpawn",
+        "duration_seconds": 10.0005,
+        "source_bytes": 1764140,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "51841fad739c59984fe2602194ee7d9c2d4a84f9311abfac9acd9b08070f8478",
+        "status": "already_applied"
+      },
+      {
+        "name": "GeneratorAmbience",
+        "duration_seconds": 5.7507,
+        "source_bytes": 1104172,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "79c9553112888de6e18d89f9bbdda8b5dbca6d0b4f5f78ce5aa673c0338d5bdf",
+        "status": "already_applied"
+      },
+      {
+        "name": "GeneratorHiss",
+        "duration_seconds": 9.2507,
+        "source_bytes": 1776172,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "4315e412e68f7d746f641498148de1694dae389b648938ec6ec643680ce7279e",
+        "status": "already_applied"
+      },
+      {
+        "name": "GraveyardAmbience",
+        "duration_seconds": 13.0,
+        "source_bytes": 2496044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "a6d31a36ecd1f55c77edfa1cace138fbeda601d7ad1988df822fea478321a782",
+        "status": "already_applied"
+      },
+      {
+        "name": "GrillOperate",
+        "duration_seconds": 6.5,
+        "source_bytes": 1248044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "498216a0e40e6b469d4fe589b6ec9c1306e25aff8c94511e01f7114a3a2089d9",
+        "status": "already_applied"
+      },
+      {
+        "name": "Heal",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "b49d51fee7ef70133981fdaa5bb0c155257cabbcc4d2e73a7a96dac1b5e7a0ba",
+        "status": "already_applied"
+      },
+      {
+        "name": "Hypnotize",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "92cd79ef5f06767c162fbb7a7670808e0ea6994c9667298613da3a28d2577688",
+        "status": "already_applied"
+      },
+      {
+        "name": "Intro_Hit",
+        "duration_seconds": 6.7512,
+        "source_bytes": 1190956,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "a9032016fa3d43c1d434016870857f9ba2e4c6de762a7ad805b7f1761ed68881",
+        "status": "already_applied"
+      },
+      {
+        "name": "LamppostAmbience",
+        "duration_seconds": 9.0,
+        "source_bytes": 1728044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "dadc64fd29d7d5c1c1dcc08cca0336c005d08c59828899c377b3ee28f64de047",
+        "status": "already_applied"
+      },
+      {
+        "name": "LaserAmbience",
+        "duration_seconds": 17.0,
+        "source_bytes": 3264044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "07b1e7b22d8b67c3bb5b16b49cbbd0b465bbe0d2c671240dba478d3afc70a4e0",
+        "status": "already_applied"
+      },
+      {
+        "name": "LeafBlowerLoop",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "ffca685416c83c80a0dbf9d11d078af2867ea2ab06867640cd65b60b0f07ee5e",
+        "status": "already_applied"
+      },
+      {
+        "name": "LevelIntro",
+        "duration_seconds": 2.3067,
+        "source_bytes": 442924,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "bac08e940f52ae0c3bb36799692c4b948b7c31bff47f41d8b86a38d45991199d",
+        "status": "already_applied"
+      },
+      {
+        "name": "LevelUp",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "417d67a5cd4ed11113b0e6c0c3c7ddb4398a1cad1937fe0804ee9484b4614267",
+        "status": "already_applied"
+      },
+      {
+        "name": "LevelWarning",
+        "duration_seconds": 4.0011,
+        "source_bytes": 705836,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "5008be63056e1d1b95a00f59ff07c895d7ede35204e94b8cf3c66a9abf5684bd",
+        "status": "already_applied"
+      },
+      {
+        "name": "MineCart",
+        "duration_seconds": 4.0011,
+        "source_bytes": 705836,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "92d55b48102b046903dfb94daae4d1369eeca8c9a10dffdf2161b7f968574381",
+        "status": "already_applied"
+      },
+      {
+        "name": "MovieScreen",
+        "duration_seconds": 7.0,
+        "source_bytes": 1344044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "4142399e1be66086a69028ee4403bdf94c030ceb481d6ee522c0e5ac8977a552",
+        "status": "already_applied"
+      },
+      {
+        "name": "Operating",
+        "duration_seconds": 7.5,
+        "source_bytes": 1323052,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "194dc40b4e6126eff18f7e470c0508b81928045d0b1365e95d93f2d21c0fe83f",
+        "status": "already_applied"
+      },
+      {
+        "name": "OperatingArrest",
+        "duration_seconds": 6.0009,
+        "source_bytes": 1058604,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "021c1914927b0989acb9194cffb2caa6acab50b3b5a03bf71e8663d576657f0b",
+        "status": "already_applied"
+      },
+      {
+        "name": "OverclockedGeneratorAmbience",
+        "duration_seconds": 5.7507,
+        "source_bytes": 1104172,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "bf3a02d41932ce4f2aa444582fc4c81e18213dc53334f5c2889de6b4be8b43d4",
+        "status": "already_applied"
+      },
+      {
+        "name": "ParkAmbience",
+        "duration_seconds": 15.0,
+        "source_bytes": 2880044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "af5451c4bd7a11f8e17b6e724bea3f098855cca4b67ea159423227f8ca67b2c1",
+        "status": "already_applied"
+      },
+      {
+        "name": "PlayerDeath",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "171e30bdeee66558ce364ede5c8cc38f95222092758afaeea1055054a9fd1e72",
+        "status": "already_applied"
+      },
+      {
+        "name": "PowerBox",
+        "duration_seconds": 6.5,
+        "source_bytes": 1248044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "6d92b8b049ea199a06b6ca339f04034e318005f1dae8afbd3881760d0d437c7c",
+        "status": "already_applied"
+      },
+      {
+        "name": "QuestComplete",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "0d4f8634ca0c81803442d3b513d94b4c20dee9fbfa4bb4aff86313834afab832",
+        "status": "already_applied"
+      },
+      {
+        "name": "QuestCompleteBig",
+        "duration_seconds": 4.004,
+        "source_bytes": 706348,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "652ce3c5630a318af02fe3de236e191e569c55585a8b6cf9c455b682f803f662",
+        "status": "already_applied"
+      },
+      {
+        "name": "QuestFail",
+        "duration_seconds": 3.0012,
+        "source_bytes": 529452,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "90d3f146ef6c3e37424f44b0a31e74733cc1dbc631d71057d250ff4523c54c01",
+        "status": "already_applied"
+      },
+      {
+        "name": "RadiationBlast",
+        "duration_seconds": 4.0011,
+        "source_bytes": 705836,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "624cc7ef9baf3ccd09b04d4820752bc8b625192b78d657b0807bc509cff001b4",
+        "status": "already_applied"
+      },
+      {
+        "name": "ResearchGunLoop",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "f0d2f889bb70f6f52dcd60a82b0969552e5d3ab4ad42bcddf3328f904913b350",
+        "status": "already_applied"
+      },
+      {
+        "name": "RobotDeath",
+        "duration_seconds": 2.322,
+        "source_bytes": 409644,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "2044b5d2f4264fd2819defbe24a76fa373e156e1a1c5abadb3078de9e2209c73",
+        "status": "already_applied"
+      },
+      {
+        "name": "RocketLauncherFire",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "124465ebdbfba1426003111818cb3307dae290b91b0692ac69c1a33e3c4b9369",
+        "status": "already_applied"
+      },
+      {
+        "name": "SawBladeRun",
+        "duration_seconds": 4.0011,
+        "source_bytes": 705836,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "a5cfd592235ea36cfe307f394118ded7a014ef745e22910ed35e327b9881e7a0",
+        "status": "already_applied"
+      },
+      {
+        "name": "SecurityCamTurn",
+        "duration_seconds": 4.525,
+        "source_bytes": 798252,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "1291aa86f0f9e5bffca0de110ae1227c9783502af94d35240bd5ec56dd805c6d",
+        "status": "already_applied"
+      },
+      {
+        "name": "SelectCharacter",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "3df96879ffa6cae0df5b44c1b1b717ec7a76e2f9389a00e929934c01b62879bd",
+        "status": "already_applied"
+      },
+      {
+        "name": "SelectCharacter2",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "0b34038617a3e20e488dc3b273a6b39f14b0520c6ae18e7859d4d88b8f4585d8",
+        "status": "already_applied"
+      },
+      {
+        "name": "SelectCharacter3",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "d56e01cbf6e2acb405e38e9b08b56c68ed27a85087513f5d8e6e52c6bb24859e",
+        "status": "already_applied"
+      },
+      {
+        "name": "SelectCharacter4",
+        "duration_seconds": 2.5005,
+        "source_bytes": 441132,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "506b149b913155565326c140e10f9f641e6f2c9bc37891d744d74ebde9b07d94",
+        "status": "already_applied"
+      },
+      {
+        "name": "ShotgunFire",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "19602a3ae89770ba3a59bfd3c7c5a6cc423ccf81a908739e2b331c8fb7800bf9",
+        "status": "already_applied"
+      },
+      {
+        "name": "ShrinkRayFire",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "87ca81104fb37497fd58732f7105646813458c5e5af85f47d4052ae98ae69b33",
+        "status": "already_applied"
+      },
+      {
+        "name": "SpaAmbience",
+        "duration_seconds": 7.0,
+        "source_bytes": 1344044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "fdea8246b1cf043d7d426d47b130caa44d47c30baf41ec761077dfc3cd5cac44",
+        "status": "already_applied"
+      },
+      {
+        "name": "TVAmbience",
+        "duration_seconds": 3.5,
+        "source_bytes": 672044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "fa642b3fb1ea8c5d17dc7b9b37077f3414c202074fe56144af9c96486cb50284",
+        "status": "already_applied"
+      },
+      {
+        "name": "ThrowMoneyInWell",
+        "duration_seconds": 2.2509,
+        "source_bytes": 397100,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "3617190d246044a272e14779373a0ea858b1b1fd8d30291d5d43fb4a9119e3ba",
+        "status": "already_applied"
+      },
+      {
+        "name": "TitleScreenLogo",
+        "duration_seconds": 3.4641,
+        "source_bytes": 611116,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "e8c9112141d56e963084374b285b143d1cb753130ab60e2df54cc47c42ce25c6",
+        "status": "already_applied"
+      },
+      {
+        "name": "WaterBlastFire",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "0b69a94abcd5ac10c7bf415fdea1be244bd929bd33ecccd561083ab72cc73416",
+        "status": "already_applied"
+      },
+      {
+        "name": "WaterBlastLoop",
+        "duration_seconds": 2.0013,
+        "source_bytes": 353068,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "31d0f8db755191ba2b0caddfc8dcf08ffd72e97afccf75da8eeec23901e8990f",
+        "status": "already_applied"
+      },
+      {
+        "name": "WaterCannonLoop",
+        "duration_seconds": 14.0,
+        "source_bytes": 2688044,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 48000,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "d880704a7287f2b1ae2e4cece9bf1cfe72c87cb6238333b54a8d7e646077f773",
+        "status": "already_applied"
+      },
+      {
+        "name": "WaterFire",
+        "duration_seconds": 3.8893,
+        "source_bytes": 686124,
+        "source_format_tag": 1,
+        "source_channels": 2,
+        "source_sample_rate": 44100,
+        "loadType": "1",
+        "preloadAudioData": "1",
+        "meta_sha256": "e1e3ee8a7786246d3482a3f4c34c6b62426e311e78b42ce4c90586acd75be9c4",
+        "status": "already_applied"
+      }
+    ],
+    "skipped_short_adpcm_count": 288,
+    "original_vorbis_count": 61,
+    "original_vorbis_wav_bytes": 1446865328
+  },
+  "integrated_workshop_content": {
+    "source_template": "scripts/integrated_workshop_content/IntegratedWorkshopContent.cs",
+    "payload_manifest": "scripts/integrated_workshop_content/manifest.json",
+    "status": "already_applied",
+    "changed_this_run": false,
+    "changes": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "install_integrated_workshop_content_at_startup",
+        "status": "already_applied",
+        "changed_this_run": false
+      }
+    ],
+    "payload": {
+      "entries": 37,
+      "chunk_packs": 15,
+      "characters": 22,
+      "bytes": 36337097,
+      "compressed_bytes": 3642584,
+      "files_copied_this_run": 0,
+      "meta_files_written_this_run": 0,
+      "stale_files_removed": 0,
+      "meta_files": 77
+    },
+    "source": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/IntegratedWorkshopContent.cs",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "bytes": 10290,
+      "sha256": "32751d0f09506527e8f88d9ad0a6e799f0d27dbf35e3728aa91851faa9cb9167"
+    },
+    "meta": {
+      "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/IntegratedWorkshopContent.cs.meta",
+      "status": "already_applied",
+      "changed_this_run": false,
+      "guid": "a96aee20058be8da8594172aeb6b434a"
+    }
+  },
+  "offline_rebuild": {
+    "source_dir": "scripts/offline_rebuild",
+    "patches_file": "scripts/offline_rebuild/patches.json",
+    "build_profile": "measurement",
+    "file_count": 10,
+    "stale_measurement_files_removed": [],
+    "stale_profile_files_removed": [],
+    "patch_count": 159,
+    "streaming_assets": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
+        "template": "scripts/offline_rebuild/StreamingAssets/OfflineAI/repliques.txt",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 2251,
+        "sha256": "ca5dc9368c646e8d31a93c0ed5107736323e4092a8b2012fbb97db4905e769ff",
+        "guid": "a0e4356e1bf0bedc0703fffb0ece5c3b",
+        "folder_guid": "a1e3a9919627269a9002145aedd05080"
+      }
+    ],
+    "status": "applied",
+    "changed_this_run": true,
+    "files": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineSaveStore.cs",
+        "template": "scripts/offline_rebuild/OfflineSaveStore.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 36620,
+        "sha256": "a73fd762564d0639e4c721150e2029d964103115d0a2e36961857f8e72f4a006",
+        "guid": "78902385bc8bc200f9b1a1b2403c9c18"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineRuntime.cs",
+        "template": "scripts/offline_rebuild/OfflineRuntime.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 27403,
+        "sha256": "c732eb0ba0f4fbfad2a2e4a99c2e70ac8bc4b10af3e30aa5e5c8ac9ab6f556ba",
+        "guid": "e29f4f3f42e04f15d252dd19e06f0baa"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOptions.cs",
+        "template": "scripts/offline_rebuild/OfflineOptions.cs",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 24326,
+        "sha256": "c623df3822a710bb161ff8dcfa12d6a6fe057da168b8eba0fd7c09f6d2d5b6bd",
+        "guid": "99c94611cd25c8001c6f747480e837cd"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineFast.cs",
+        "template": "scripts/offline_rebuild/OfflineFast.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 2395,
+        "sha256": "b78be3aca2d4740552985934e8434507712bfaf6d5a91892f9d8d5ecc91df647",
+        "guid": "a6bdd6a851cccd446dbebec4b001d53d"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOverlay.cs",
+        "template": "scripts/offline_rebuild/OfflineOverlay.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 497,
+        "sha256": "0117190ef829170d86f55858c084de02edb63f31de18b23bb7501d70d57855f2",
+        "guid": "e0bbe6b1b13b221bde53a90b19aed9ba"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAI.cs",
+        "template": "scripts/offline_rebuild/OfflineAI.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 46202,
+        "sha256": "186bd49fb86f5e6c9e90f995cc5d31f7b8cccca8288f6327e47f200be6343cdf",
+        "guid": "738b4de85b27477adb1f1d628845e2c5"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineErrands.cs",
+        "template": "scripts/offline_rebuild/OfflineErrands.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 25473,
+        "sha256": "bf663f9f6af0d4dc60cef0ff7ba80144e02179807f9f331522e4388f866b1d72",
+        "guid": "eab7b76d09d95616b35ff528f92076de"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Updater.cs",
+        "template": "scripts/offline_rebuild/measurement/Updater.cs",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 23347,
+        "sha256": "44abf32d758d7615c3d050118a82e34077b9b033d99574c90dbcb3e7c54b0cff"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MeleeColliders.cs",
+        "template": "scripts/offline_rebuild/MeleeColliders.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 47107,
+        "sha256": "ecacb12d8ed7df670fd588f5cf6f9dd02c83d0cd92becba68699b9a924763b42"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
+        "template": "scripts/offline_rebuild/measurement/OfflinePerf.cs",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 40275,
+        "sha256": "5cccba5d430b5c4602f954041da39886f7e28494ed79fd17d34801179ab12738",
+        "guid": "251a20c89533d665627d7d675f105eaa"
+      }
+    ],
+    "patches": [
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "offline_save_init_in_awake",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "disable_steam_backend_by_default",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "invalidate2_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "create_saved_game_client_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "isvalid_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "isvalid2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "deplete_continue_exists_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "deplete_continue2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "deplete_continue2_write_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "save_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "load_exists_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "load2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "loadclient2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "save_settings_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "save_tech_settings_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "load_settings_exists_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "load_settings2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "load_tech_settings_exists_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "load_tech_settings2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "create_settings_file_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "create_tech_settings_file_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveLoad.cs",
+        "patch": "default_port_27015",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "set_achievement_store_locally",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "clear_achievement_store_locally",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "clear_achievement_light_store_locally",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "save_unlocks_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "load_unlocks_exists_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "load_unlocks2_read_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "load_unlocks2_fallback_write_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "copy_to_corrupted_noop",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Unlocks.cs",
+        "patch": "delete_unlock_data_use_offline_store",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+        "patch": "steam_callbacks_require_steam_init",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+        "patch": "get_id_local_identity_fallback",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+        "patch": "get_persona_name_local_fallback",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+        "patch": "notify_server_connect_handshake",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+        "patch": "notify_client_connect_handshake",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/NetworkManagerUWP.cs",
+        "patch": "disable_steam_in_network_manager_when_not_initialized",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "open_lan_menu_labels_ports_recent",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "host_port_validation",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "client_port_validation",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "notify_host_starting_before_start_host",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "notify_client_joining_before_start_client",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "check_for_lan_connect_timeout_and_handshake",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "notify_cancelled_on_cancel",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "autosave_on_quit_to_main_menu_singleplayer",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "lan_player_name_default",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_hold_fields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_hold_server_auth_and_release",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_hold_client_scene",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_hold_client_ready",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_server_ready_add_require_auth_flag",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_server_ignore_unauth_ready",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/GameAssemblies/Mirror/Mirror/NetworkManager.cs",
+        "patch": "p2p_server_ignore_unauth_addplayer",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InteractionHelper.cs",
+        "patch": "guard_update_interaction_helper_destroyed_agent",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Updater.cs",
+        "patch": "guard_update_interface_destroyed_agent",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Quests.cs",
+        "patch": "reuse_bigquest_update_temp_arrays",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "cache_waitforseconds_ai_offset_groups",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "cache_waitforseconds_ai_offset_groups_yield",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ObjectInfo.cs",
+        "patch": "cache_waitforseconds_objectinfo_checkdistance",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/BrainUpdate.cs",
+        "patch": "cache_waitforseconds_brain_nearbychecks_header",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/BrainUpdate.cs",
+        "patch": "cache_waitforseconds_brain_nearbychecks_yields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Fire.cs",
+        "patch": "cache_waitforseconds_fire_ownchecks",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/HealthBar.cs",
+        "patch": "cache_waitforseconds_healthbar_periodic",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "cache_waitforseconds_item_recharge",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "cache_waitforseconds_item_recharge_inverse",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/DartTrap.cs",
+        "patch": "cache_waitforseconds_darttrap",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Laser.cs",
+        "patch": "cache_waitforseconds_laser_waitactive",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Laser.cs",
+        "patch": "cache_waitforseconds_laser_findemitters",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Laser.cs",
+        "patch": "cache_waitforseconds_laser_findemitters_yield",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/FlameGrate.cs",
+        "patch": "cache_waitforseconds_flamegrate",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Movement.cs",
+        "patch": "cache_waitforseconds_movement_collision",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SecurityCam.cs",
+        "patch": "cache_waitforseconds_securitycam_myupdate",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SecurityCam.cs",
+        "patch": "cache_waitforseconds_securitycam_myupdate_yield",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/StatusEffects.cs",
+        "patch": "cache_waitforseconds_specialability_check",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/StatusEffects.cs",
+        "patch": "cache_waitforseconds_specialability_check_yield",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/QuestMarker.cs",
+        "patch": "cache_waitforseconds_questmarker_checkseen",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/QuestMarkerSmall.cs",
+        "patch": "cache_waitforseconds_questmarkersmall_wait",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/QuestMarkerText.cs",
+        "patch": "cache_waitforseconds_questmarkertext_wait",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_logical_and_custom_check",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_facial_hair_cached",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_facial_hair",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_cop_headpiece",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_hair_default",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_equipped_headpiece_check",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_hair_equipped",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_hair_unflagged",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "agent_hitbox_fast_concat_generic_debug_body",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CameraScript.cs",
+        "patch": "camera_script_camera_distance_zoom",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_sprite_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_empty_text_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_red_count_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_zero_scale_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_red_low_count_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/EquippedItemSlot.cs",
+        "patch": "equipped_item_slot_white_count_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_logical_and_flag2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_logical_and_dead_thrower",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_logical_and_killerthrower",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_update_shadow_cache_fields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_update_item_image_rotation_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_collision_detection_discrete",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "item_update_sprite_and_shadow_guards",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+        "patch": "sound_helper_reset_position_cache",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+        "patch": "sound_helper_position_cache_fields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+        "patch": "sound_helper_position_cache_update",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+        "patch": "steam_manager_initialized_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+        "patch": "steam_manager_optional_init",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+        "patch": "steam_manager_shutdown_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamManager.cs",
+        "patch": "steam_manager_callbacks_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+        "patch": "weapon_slot_sprite_enabled_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+        "patch": "weapon_slot_count_enabled_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+        "patch": "weapon_slot_count_color_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/WeaponSlot.cs",
+        "patch": "weapon_slot_count_disable_guards",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "offline_ai_init_in_awake",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+        "patch": "ai_curiosite_fields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+        "patch": "ai_curiosite_activate_branch",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+        "patch": "ai_curiosite_crime_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalNoiseReact.cs",
+        "patch": "ai_curiosite_goal_logic",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Relationships.cs",
+        "patch": "ai_temoignage_owncheck_crime",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Relationships.cs",
+        "patch": "ai_temoignage_owncheck_agent",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Relationships.cs",
+        "patch": "ai_temoignage_protect_owned",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Relationships.cs",
+        "patch": "ai_temoignage_hurtfriend2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Noise.cs",
+        "patch": "ai_temoignage_noise_owncheck",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Movement.cs",
+        "patch": "ai_laisserpasser_movement",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PathfindingAI.cs",
+        "patch": "ai_laisserpasser_path_hold",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "ai_ambiance_tick",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SpawnerMain.cs",
+        "patch": "ai_ambiance_noise",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "ai_chatter_tick",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "ai_errands_tick",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalBodyguardedDesire.cs",
+        "patch": "ai_errands_bodyguarded_employer",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+        "patch": "ai_errands_reach_object",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+        "patch": "ai_errands_reach_vendor",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GoalDetails.cs",
+        "patch": "ai_errands_finish",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "online_eos_refresh_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "online_eos_host_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "galaxy_offline_fallback_all_platforms",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "galaxy_always_disabled_all_platforms",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Rewired/Utils/ExternalTools.cs",
+        "patch": "external_tools_linux_input_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+        "patch": "steamgog_streaming_assets_dlc_lookup",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SteamGog.cs",
+        "patch": "steamgog_android_asset_dlc_lookup",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "menu_mobile_native_resolution",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "menu_skip_first_graphics_on_mobile",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "menu_mobile_skip_tutorial",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "menu_mobile_setresolution_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "menu_mobile_close_graphics_guard",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_fields",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_layer_read",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_image_rotation",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_specialdamage_guard",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_layer_ground_check",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_layer_ground_set",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_layer_wreckage_set",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_layer_airborne",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_tail_nextframe",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Item.cs",
+        "patch": "hotpath_item_lateupdate_image_pos",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "hotpath_agent_late_fields",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+        "patch": "hotpath_agent_late_oncamera",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "hotpath_agent_hitbox_anim_fields",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "hotpath_agent_hitbox_anim_updateanim",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
+        "patch": "hotpath_agent_hitbox_anim_reset",
+        "status": "applied",
+        "changed_this_run": true
+      }
+    ],
+    "persistent_data_path_redirect": {
+      "replacement": "OfflineSaveStore.DataRoot",
+      "files_changed_this_run": [],
+      "occurrences_replaced_this_run": 0
+    }
+  },
+  "missing_scripts": {
+    "before": {
+      "files": 7,
+      "references": 21,
+      "file_id_zero_references": 20,
+      "unresolved_guid_components": 1
+    },
+    "after": {
+      "files": 0,
+      "references": 0
+    },
+    "mapped": [],
+    "removed": [
+      {
+        "file": "Assets/GameObject/LevelEditorTile.prefab",
+        "component_file_id": "114884547391421755",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "LevelEditorTile",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileAgentObject.prefab",
+        "component_file_id": "114099118695303065",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "LevelEditorTileAgentObject",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFloorBottom.prefab",
+        "component_file_id": "114884547391421755",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "LevelEditorTileFloorBottom",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114589667821646929",
+        "game_object_file_id": "1730242686860875",
+        "game_object_name": "Floor",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114705390221481576",
+        "game_object_file_id": "1724804207875695",
+        "game_object_name": "Floor2",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114161607090078389",
+        "game_object_file_id": "1618682377417806",
+        "game_object_name": "Floor3",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114621510681728303",
+        "game_object_file_id": "1703437598541787",
+        "game_object_name": "Wall",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114969106005120503",
+        "game_object_file_id": "1884547391421755",
+        "game_object_name": "PatrolPoint",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114918264173551851",
+        "game_object_file_id": "1099118695303065",
+        "game_object_name": "Light",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114694121525821480",
+        "game_object_file_id": "1243736805655561",
+        "game_object_name": "Object",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/LevelEditorTileFull.prefab",
+        "component_file_id": "114217368724061974",
+        "game_object_file_id": "1061268324235159",
+        "game_object_name": "Agent",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; LevelEditorTile is a plain [Serializable] data class, not a MonoBehaviour, and no existing MonoBehaviour matches the legacy UI tile component; the prefab is only held by unused serialized fields in LevelEditor.prefab."
+      },
+      {
+        "file": "Assets/GameObject/XboxLiveServices.prefab",
+        "component_file_id": "114724804207875695",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "XboxLiveServices",
+        "original_script": "{fileID: -1377894317, guid: d98c1dd4008f04b2e9800998ecf8427e, type: 3}",
+        "reason": "Original MonoScript XboxLiveServicesSettings has an empty class/assembly and its GUID d98c1dd4008f04b2e9800998ecf8427e has no .meta in the project; the prefab is referenced only by an unused GameController field and has no recoverable existing MonoBehaviour target."
+      },
+      {
+        "file": "Assets/GameObject/XboxLiveServices.prefab",
+        "component_file_id": "114618682377417806",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "XboxLiveServices",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the prefab is referenced only by an unused GameController field and no existing MonoBehaviour matches the legacy Xbox Live service component."
+      },
+      {
+        "file": "Assets/Resources/Lights.prefab",
+        "component_file_id": "114703437598541787",
+        "game_object_file_id": "1709254077376921",
+        "game_object_name": "Lights",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the prefab has ParticleSystem + SortingOrderSetter and no existing MonoBehaviour type matches the missing legacy component; no asset references the prefab."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "19905",
+        "game_object_file_id": "90",
+        "game_object_name": "PlayerMarker2",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "21379",
+        "game_object_file_id": "870",
+        "game_object_name": "PlayerMarker5",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "23134",
+        "game_object_file_id": "1752",
+        "game_object_name": "PlayerMarker",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "24093",
+        "game_object_file_id": "2243",
+        "game_object_name": "StartingChunk",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "24510",
+        "game_object_file_id": "2463",
+        "game_object_name": "PlayerMarker3",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "24936",
+        "game_object_file_id": "2664",
+        "game_object_name": "PlayerMarker4",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      },
+      {
+        "file": "Assets/Scenes/MainGame.unity",
+        "component_file_id": "25609",
+        "game_object_file_id": "3013",
+        "game_object_name": "EndingChunk",
+        "original_script": "{fileID: 0}",
+        "reason": "Original m_Script was fileID 0 with no serialized fields; the original game baseline logs the same missing-script warning and no runtime class for it exists in the 26 assemblies. Removed instead of mapping it to an unrelated Mirror component."
+      }
+    ],
+    "mapped_count": 0,
+    "removed_count": 21,
+    "unresolved_guid_references_after": 0,
+    "unresolved_guid_references": [],
+    "remaining_missing_script_files": {}
+  },
+  "editor_scripts": {
+    "count": 3,
+    "scripts": [
+      {
+        "path": "Assets/Editor/UnityProjectValidation.cs",
+        "bytes": 30779,
+        "sha256": "f33dc72021add004dae1d4356f70b55e6e2650f2704a1514a1e83db812c080e4",
+        "changed": false,
+        "meta_path": "Assets/Editor/UnityProjectValidation.cs.meta",
+        "meta_created": false,
+        "meta_guid": "12abd2c99ef1481b0469efb094f94a08"
+      },
+      {
+        "path": "Assets/Editor/UnityBuildLinux.cs",
+        "bytes": 9758,
+        "sha256": "f46df52771bcd3962be8d3eec875502dd97a5a7dfa42d9d35d2d9b7cd16603ed",
+        "changed": false,
+        "meta_path": "Assets/Editor/UnityBuildLinux.cs.meta",
+        "meta_created": false,
+        "meta_guid": "34210ba4e77d96644d4010916d1cbbc4"
+      },
+      {
+        "path": "Assets/Editor/UnityBuildPlatform.cs",
+        "bytes": 16374,
+        "sha256": "9f094c60fce59fa67497101406e1f5b140fa78b66f110cf20033db215320df13",
+        "changed": false,
+        "meta_path": "Assets/Editor/UnityBuildPlatform.cs.meta",
+        "meta_created": false,
+        "meta_guid": "f7ee471b261abe6c168fe7c7684ee01e"
+      }
+    ]
+  }
+}

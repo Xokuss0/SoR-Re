@@ -1,0 +1,16 @@
+status=passed
+project settings: 22 files, missing defaults=0, restored this run=[]
+default cursor: cleared=True changed_this_run=False
+player settings: backend=0 (Mono2x) api=6 (NET_Standard) changed_this_run=False
+shaders: 35 files, dummy after=0, all_real=True
+sprites: originals=1082 exported=890 patched=0 unchanged=890 skipped=1 warnings=0
+dlc folder fallback: status=already_applied changed_this_run=False
+follower plus: status=already_applied applied=0 changed_this_run=False
+cruelty of rogue: status=already_applied patches=10/10 changed_this_run=False
+random chimp event: status=already_applied patches=8/8 changed_this_run=False
+integrated workshop content: status=already_applied patches=1/1 payload=37 files (15 chunk packs, 22 characters) copied_this_run=0 changed_this_run=False
+offline rebuild: status=applied files=9/9 patches=132/132 streaming=1/1 persistentDataPath->DataRoot files_changed=0 occurrences=0 changed_this_run=True
+missing scripts: mapped=0 removed=21 remaining=0 unresolved_guids=0
+editor scripts: 2 staged
+wrote reports/unity-repairs.json
+rc=0

@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-29T01:06:57Z",
+  "platform": "windows",
+  "label": "Windows x86_64 (Mono)",
+  "status": "passed",
+  "editor_build_status": "passed",
+  "editor_build_result": "Succeeded",
+  "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue.exe",
+  "output_bytes_kind": "exe_file_bytes",
+  "output_exists": true,
+  "checks": [
+    {
+      "name": "exe_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/windows-build/StreetsOfRogue.exe"
+    },
+    {
+      "name": "exe_is_pe",
+      "ok": true,
+      "detail": "4d5a"
+    },
+    {
+      "name": "exe_pe_machine_x64",
+      "ok": true,
+      "detail": "signature=50450000 machine=0x8664"
+    },
+    {
+      "name": "unityplayer_dll_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/windows-build/UnityPlayer.dll"
+    },
+    {
+      "name": "unityplayer_dll_is_pe",
+      "ok": true,
+      "detail": "4d5a"
+    },
+    {
+      "name": "data_directory_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/windows-build/StreetsOfRogue_Data"
+    },
+    {
+      "name": "managed_assembly_exists",
+      "ok": true,
+      "detail": "runtime/unity-project/windows-build/StreetsOfRogue_Data/Managed/Assembly-CSharp.dll"
+    },
+    {
+      "name": "managed_assembly_matches_build_report",
+      "ok": true,
+      "detail": "020601689f2c66a7db68fee05108aa2fa517fc3ca1baa8d51cc7f50b3d62173e"
+    },
+    {
+      "name": "mono_runtime_present",
+      "ok": true,
+      "detail": "MonoBleedingEdge"
+    },
+    {
+      "name": "windows_streaming_assets_dir",
+      "ok": true,
+      "detail": "/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/StreamingAssets/IntegratedWorkshopContent"
+    },
+    {
+      "name": "windows_entries_37_decompressed_sha256",
+      "ok": true,
+      "detail": "matched=37/37 missing=[] mismatched=[]"
+    },
+    {
+      "name": "windows_character_pack",
+      "ok": true,
+      "detail": "runtime/unity-project/windows-build/StreetsOfRogue_Data/StreamingAssets/Character Pack/CharacterPack.dat"
+    },
+    {
+      "name": "no_eos_native_plugin",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "editor_log_batchmode_clean_exit",
+      "ok": true,
+      "detail": "log=logs/unity-windows-build.log bytes=4220821"
+    },
+    {
+      "name": "editor_log_no_script_errors",
+      "ok": true,
+      "detail": "error CS count=0"
+    }
+  ],
+  "check_count": 15,
+  "checks_passed": 15,
+  "details": {
+    "data_directory": "runtime/unity-project/windows-build/StreetsOfRogue_Data",
+    "iwc": {
+      "matched": 37,
+      "expected": 37,
+      "missing": [],
+      "mismatched": []
+    },
+    "editor_log_sha256": "1c20d7a10375a87599f8c4463da0c897a30ed16303bf5d8a894663576fafba57"
+  },
+  "build_report": "reports/unity-windows-build.json",
+  "build_log": "logs/unity-windows-build.log",
+  "runtime_tested": true,
+  "runtime_evidence": "reports/multiplatform/windows-wine-smoke.json",
+  "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception ; pas de Windows natif ni de partie complete.",
+  "runtime_note": "Exécutable PE x86_64 vérifié statiquement ; smoke de démarrage sous Wine 11.23 (pas de Windows natif)."
+}

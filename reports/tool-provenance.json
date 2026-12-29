@@ -1,0 +1,60 @@
+{
+  "generated_by": "scripts/verify.py",
+  "assetripper": {
+    "install_path": "/home/dadounipattate/.local/share/re-tools/assetripper/2.0.0",
+    "files": {
+      "AssetRipper.GUI.Free": {
+        "bytes": 143583120,
+        "sha256": "21ce7e76ffc64b56bedc113fe12876c10fdfa6851872a33c70a2c659b33f25b0"
+      },
+      "compile_time.txt": {
+        "bytes": 29,
+        "sha256": "431d3267505a161b89dafeee260a34e202590fc5bc91ce523198f152b0b77bee"
+      },
+      "libcapstone.so": {
+        "bytes": 6874138,
+        "sha256": "e85e1ac723954c77843a89899e31853f7f92b6ce9fbbcb095c198b392eee6abb"
+      }
+    },
+    "file_checks": {
+      "AssetRipper.GUI.Free": true,
+      "libcapstone.so": true,
+      "compile_time.txt": true
+    },
+    "version_markers": [
+      "AssetRipper Version: 2.0.0.0",
+      "AssetRipper Build Type: Release Published",
+      "UTC Compile Time: Mon Aug 24 18:43:50 UTC 2026"
+    ],
+    "version_markers_found": true,
+    "compile_time_txt": "Mon Aug 24 18:43:50 UTC 2026",
+    "compile_time_matches_log": true,
+    "release_archive": {
+      "retained": false,
+      "sha256": null,
+      "note": "The release archive was checked at install time and was not retained. Installed executable/library hashes and version/build/compile-time markers are recorded here and verified from logs/assetripper.log."
+    }
+  },
+  "python": {
+    "venv_python_present": true,
+    "requirements_file": "scripts/requirements.txt",
+    "requirements_sha256": "63b17b0a3c692e9804276f6807d1a7b0727d6823b53b53966ab774cf528ec22a",
+    "requirements_pins": {
+      "archspec": "0.2.9",
+      "astc-encoder-py": "0.1.12",
+      "attrs": "26.1.0",
+      "brotli": "1.2.1",
+      "etcpak": "0.9.15",
+      "fmod_toolkit": "0.1.3",
+      "fsspec": "2026.9.0",
+      "lz4": "4.4.5",
+      "pillow": "12.3.0",
+      "pyfmodex": "0.7.2",
+      "texture2ddecoder": "1.0.6",
+      "tpk_ar": "0.2.4",
+      "TypeTreeGeneratorAPI": "0.0.10",
+      "UnityPy": "1.25.3"
+    },
+    "installed_mismatches": {}
+  }
+}

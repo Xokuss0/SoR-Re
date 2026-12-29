@@ -1,0 +1,1140 @@
+{
+  "session": "gang-on",
+  "mode": "on",
+  "shots": {
+    "sonar": {
+      "file": "gang-on-01-sonar.png",
+      "bytes": 572876,
+      "sha256": "0dab4099cc0f2faafb1dd4c102b1741f597d8bc7045562f7e851c56409496515"
+    },
+    "near": {
+      "file": "gang-on-02-near.png",
+      "bytes": 579729,
+      "sha256": "4b26adc51ac581fb4747ba792d2ba6bac7db513f0158565eb415d5d70230037b"
+    },
+    "hit0": {
+      "file": "gang-on-03-hit0.png",
+      "bytes": 649732,
+      "sha256": "99dad84a1b08995e53a02d4504cc80c513d42c8d6142ad9634491a812c0283be"
+    },
+    "hit1": {
+      "file": "gang-on-03-hit1.png",
+      "bytes": 468627,
+      "sha256": "d40eaf93ff452a6fc30d391cf7fb730653fdaac1e1b670cbf8f4548ca42fb15a"
+    },
+    "hit2": {
+      "file": "gang-on-03-hit2.png",
+      "bytes": 487181,
+      "sha256": "8389ae0e348544a01970fa0961a3dd4ddd103fcb64bcfc2f29510158d9058108"
+    },
+    "hit3": {
+      "file": "gang-on-03-hit3.png",
+      "bytes": 548908,
+      "sha256": "3065b138d8e86e2bdab6aeec5090472def07032b218dfd56b15ac712fb22572c"
+    }
+  },
+  "loadAtStart": [
+    2.568359375,
+    3.04296875,
+    3.37939453125
+  ],
+  "savePatchOffset": 6527,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=1 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=1",
+  "posStart": [
+    44.27,
+    6.73
+  ],
+  "posStreet": [
+    50.35,
+    15.26
+  ],
+  "sonar": [
+    {
+      "i": 0,
+      "pos": [
+        49.72,
+        15.25
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 1,
+      "pos": [
+        48.86,
+        16.93
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 2,
+      "pos": [
+        48.94,
+        18.27
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 3,
+      "pos": [
+        49.0,
+        19.59
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 4,
+      "pos": [
+        50.93,
+        21.76
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 5,
+      "pos": [
+        49.92,
+        25.94
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 6,
+      "pos": [
+        48.34,
+        27.52
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 7,
+      "pos": [
+        47.32,
+        28.87
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 8,
+      "pos": [
+        46.58,
+        30.53
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 9,
+      "pos": [
+        46.47,
+        32.82
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 10,
+      "pos": [
+        45.66,
+        34.72
+      ],
+      "mafia": {}
+    },
+    {
+      "i": 11,
+      "pos": [
+        44.78,
+        36.61
+      ],
+      "mafia": {
+        "-429840": [
+          43.5,
+          39.45
+        ],
+        "-431284": [
+          43.5,
+          39.76
+        ],
+        "-432728": [
+          43.5,
+          40.42
+        ],
+        "-434172": [
+          43.5,
+          40.92
+        ]
+      }
+    }
+  ],
+  "mafiaPositions": {
+    "-429840": [
+      43.5,
+      39.45
+    ],
+    "-431284": [
+      43.5,
+      39.76
+    ],
+    "-432728": [
+      43.5,
+      40.42
+    ],
+    "-434172": [
+      43.5,
+      40.92
+    ]
+  },
+  "target": [
+    43.5,
+    40.92
+  ],
+  "approach": [
+    {
+      "k": "w",
+      "from": [
+        44.78,
+        36.61
+      ],
+      "to": [
+        44.62,
+        37.42
+      ],
+      "moved": 0.970000000000006
+    },
+    {
+      "k": "w",
+      "from": [
+        44.62,
+        37.42
+      ],
+      "to": [
+        44.66,
+        38.15
+      ],
+      "moved": 0.769999999999996
+    },
+    {
+      "k": "w",
+      "from": [
+        44.67,
+        38.2
+      ],
+      "to": [
+        44.78,
+        39.17
+      ],
+      "moved": 1.0799999999999983
+    },
+    {
+      "k": "w",
+      "from": [
+        44.78,
+        39.17
+      ],
+      "to": [
+        44.65,
+        39.98
+      ],
+      "moved": 0.9399999999999977
+    },
+    {
+      "k": "a",
+      "from": [
+        44.65,
+        39.98
+      ],
+      "to": [
+        44.0,
+        40.03
+      ],
+      "moved": 0.7000000000000028
+    }
+  ],
+  "posNear": [
+    43.99,
+    40.24
+  ],
+  "hateBefore": [],
+  "hatedBefore": [],
+  "hits": [
+    {
+      "i": 0,
+      "temo": 33,
+      "hate": 8,
+      "hurt": 0,
+      "react": 20
+    },
+    {
+      "i": 1,
+      "temo": 1,
+      "hate": 1,
+      "hurt": 0,
+      "react": 4
+    },
+    {
+      "i": 2,
+      "temo": 0,
+      "hate": 0,
+      "hurt": 0,
+      "react": 6
+    },
+    {
+      "i": 3,
+      "temo": 2,
+      "hate": 0,
+      "hurt": 0,
+      "react": 2
+    }
+  ],
+  "hateAfter": [
+    "SETRELHATE: Mafia (1795) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1797) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1799) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: Mafia (1803) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1789) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1801) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1805) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1807) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1783) (Agent) - Playerr (Agent)"
+  ],
+  "hatedAfter": [
+    "Mafia (1795)",
+    "Mafia (1797)",
+    "Mafia (1799)",
+    "Mafia (1803)",
+    "Cop (1789)",
+    "Mafia (1801)",
+    "Mafia (1805)",
+    "Mafia (1807)",
+    "Cop (1783)"
+  ],
+  "newHate": [
+    "SETRELHATE: Mafia (1795) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1797) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1799) (Agent) - Playerr (Agent)",
+    "ADDRELHATE: Mafia (1803) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1789) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1801) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1805) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Mafia (1807) (Agent) - Playerr (Agent)",
+    "SETRELHATE: Cop (1783) (Agent) - Playerr (Agent)"
+  ],
+  "temoignageLines": [
+    "[OfflineTemoignage] member t=41.672 witness=Mafia#-425508 gang=4 agent=Mafia#-426952 dist=2.18 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] alert t=41.672 witness=Mafia#-425508 agent=Mafia#-426952 dist=2.18 via=sight",
+    "[OfflineTemoignage] member t=41.672 witness=Mafia#-425508 gang=4 agent=Mafia#-428396 dist=1.82 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] alert t=41.672 witness=Mafia#-425508 agent=Mafia#-428396 dist=1.82 via=sight",
+    "[OfflineTemoignage] witness t=41.672 witness=Mafia#-425508 gang=4 criminal=Hacker candidates=2 alerted=2",
+    "[OfflineTemoignage] skip t=41.672 witness=Mafia#-425508 criminal=Hacker reason=cooldown",
+    "[OfflineTemoignage] member t=41.701 witness=Mafia#-426952 gang=4 agent=Mafia#-425508 dist=1.88 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.701 witness=Mafia#-426952 gang=4 agent=Mafia#-428396 dist=0.30 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] witness t=41.701 witness=Mafia#-426952 gang=4 criminal=Hacker candidates=2 alerted=0",
+    "[OfflineTemoignage] member t=41.718 witness=Mafia#-428396 gang=4 agent=Mafia#-425508 dist=1.47 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.718 witness=Mafia#-428396 gang=4 agent=Mafia#-426952 dist=0.27 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] witness t=41.718 witness=Mafia#-428396 gang=4 criminal=Hacker candidates=2 alerted=0",
+    "[OfflineTemoignage] witness t=41.858 witness=Cop#-421176 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-429840 dist=0.29 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-429840 dist=0.29 via=sight",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-432728 dist=1.40 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-432728 dist=1.40 via=sight",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-434172 dist=1.91 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-434172 dist=1.91 via=sight",
+    "[OfflineTemoignage] witness t=41.874 witness=Mafia#-431284 gang=5 criminal=Hacker candidates=3 alerted=3",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-429840 dist=1.35 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-431284 dist=1.56 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-434172 dist=0.52 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] witness t=41.892 witness=Mafia#-432728 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-429840 dist=1.87 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-431284 dist=2.37 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-432728 dist=1.07 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] witness t=41.910 witness=Mafia#-434172 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-431284 dist=1.36 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-432728 dist=0.58 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-434172 dist=1.09 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] witness t=41.963 witness=Mafia#-429840 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] witness t=42.295 witness=DrugDealer#-149204 gang=0 criminal=Cop candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=43.502 witness=Cop#-416844 gang=0 criminal=Mafia candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=44.759 witness=Cop2#-443520 gang=0 criminal=DrugDealer candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=45.101 witness=Cop#-408180 gang=0 criminal=Mafia candidates=0 alerted=0"
+  ],
+  "temoignageWitness": [
+    "[OfflineTemoignage] witness t=41.672 witness=Mafia#-425508 gang=4 criminal=Hacker candidates=2 alerted=2",
+    "[OfflineTemoignage] witness t=41.701 witness=Mafia#-426952 gang=4 criminal=Hacker candidates=2 alerted=0",
+    "[OfflineTemoignage] witness t=41.718 witness=Mafia#-428396 gang=4 criminal=Hacker candidates=2 alerted=0",
+    "[OfflineTemoignage] witness t=41.858 witness=Cop#-421176 gang=0 criminal=Hacker candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=41.874 witness=Mafia#-431284 gang=5 criminal=Hacker candidates=3 alerted=3",
+    "[OfflineTemoignage] witness t=41.892 witness=Mafia#-432728 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] witness t=41.910 witness=Mafia#-434172 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] witness t=41.963 witness=Mafia#-429840 gang=5 criminal=Hacker candidates=3 alerted=0",
+    "[OfflineTemoignage] witness t=42.295 witness=DrugDealer#-149204 gang=0 criminal=Cop candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=43.502 witness=Cop#-416844 gang=0 criminal=Mafia candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=44.759 witness=Cop2#-443520 gang=0 criminal=DrugDealer candidates=0 alerted=0",
+    "[OfflineTemoignage] witness t=45.101 witness=Cop#-408180 gang=0 criminal=Mafia candidates=0 alerted=0"
+  ],
+  "temoignageMembers": [
+    "[OfflineTemoignage] member t=41.672 witness=Mafia#-425508 gang=4 agent=Mafia#-426952 dist=2.18 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] member t=41.672 witness=Mafia#-425508 gang=4 agent=Mafia#-428396 dist=1.82 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] member t=41.701 witness=Mafia#-426952 gang=4 agent=Mafia#-425508 dist=1.88 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.701 witness=Mafia#-426952 gang=4 agent=Mafia#-428396 dist=0.30 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.718 witness=Mafia#-428396 gang=4 agent=Mafia#-425508 dist=1.47 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.718 witness=Mafia#-428396 gang=4 agent=Mafia#-426952 dist=0.27 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-429840 dist=0.29 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-432728 dist=1.40 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] member t=41.874 witness=Mafia#-431284 gang=5 agent=Mafia#-434172 dist=1.91 los=1 hear=1 rel=Neutral tattled=0 alert=1",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-429840 dist=1.35 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-431284 dist=1.56 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.892 witness=Mafia#-432728 gang=5 agent=Mafia#-434172 dist=0.52 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-429840 dist=1.87 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-431284 dist=2.37 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.910 witness=Mafia#-434172 gang=5 agent=Mafia#-432728 dist=1.07 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-431284 dist=1.36 los=1 hear=1 rel=Hostile tattled=0 alert=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-432728 dist=0.58 los=1 hear=1 rel=Hostile tattled=1 alert=0",
+    "[OfflineTemoignage] member t=41.963 witness=Mafia#-429840 gang=5 agent=Mafia#-434172 dist=1.09 los=1 hear=1 rel=Hostile tattled=1 alert=0"
+  ],
+  "temoignageAlerts": [
+    "[OfflineTemoignage] alert t=41.672 witness=Mafia#-425508 agent=Mafia#-426952 dist=2.18 via=sight",
+    "[OfflineTemoignage] alert t=41.672 witness=Mafia#-425508 agent=Mafia#-428396 dist=1.82 via=sight",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-429840 dist=0.29 via=sight",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-432728 dist=1.40 via=sight",
+    "[OfflineTemoignage] alert t=41.874 witness=Mafia#-431284 agent=Mafia#-434172 dist=1.91 via=sight"
+  ],
+  "temoignageSkips": [
+    "[OfflineTemoignage] skip t=41.672 witness=Mafia#-425508 criminal=Hacker reason=cooldown"
+  ],
+  "gangAlerts": [
+    {
+      "t": "41.672",
+      "witness": "Mafia#-425508",
+      "gang": 4,
+      "criminal": "Hacker",
+      "candidates": 2,
+      "alerted": 2,
+      "members": [
+        {
+          "agent": "Mafia#-426952",
+          "dist": 2.18,
+          "los": 1,
+          "hear": 1,
+          "rel": "Neutral",
+          "tattled": 0,
+          "alert": 1
+        },
+        {
+          "agent": "Mafia#-428396",
+          "dist": 1.82,
+          "los": 1,
+          "hear": 1,
+          "rel": "Neutral",
+          "tattled": 0,
+          "alert": 1
+        }
+      ],
+      "alerts": [
+        {
+          "agent": "Mafia#-426952",
+          "dist": 2.18,
+          "via": "sight"
+        },
+        {
+          "agent": "Mafia#-428396",
+          "dist": 1.82,
+          "via": "sight"
+        }
+      ]
+    },
+    {
+      "t": "41.701",
+      "witness": "Mafia#-426952",
+      "gang": 4,
+      "criminal": "Hacker",
+      "candidates": 2,
+      "alerted": 0,
+      "members": [
+        {
+          "agent": "Mafia#-425508",
+          "dist": 1.88,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 0,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-428396",
+          "dist": 0.3,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "t": "41.718",
+      "witness": "Mafia#-428396",
+      "gang": 4,
+      "criminal": "Hacker",
+      "candidates": 2,
+      "alerted": 0,
+      "members": [
+        {
+          "agent": "Mafia#-425508",
+          "dist": 1.47,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 0,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-426952",
+          "dist": 0.27,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "t": "41.858",
+      "witness": "Cop#-421176",
+      "gang": 0,
+      "criminal": "Hacker",
+      "candidates": 0,
+      "alerted": 0,
+      "members": [],
+      "alerts": []
+    },
+    {
+      "t": "41.874",
+      "witness": "Mafia#-431284",
+      "gang": 5,
+      "criminal": "Hacker",
+      "candidates": 3,
+      "alerted": 3,
+      "members": [
+        {
+          "agent": "Mafia#-429840",
+          "dist": 0.29,
+          "los": 1,
+          "hear": 1,
+          "rel": "Neutral",
+          "tattled": 0,
+          "alert": 1
+        },
+        {
+          "agent": "Mafia#-432728",
+          "dist": 1.4,
+          "los": 1,
+          "hear": 1,
+          "rel": "Neutral",
+          "tattled": 0,
+          "alert": 1
+        },
+        {
+          "agent": "Mafia#-434172",
+          "dist": 1.91,
+          "los": 1,
+          "hear": 1,
+          "rel": "Neutral",
+          "tattled": 0,
+          "alert": 1
+        }
+      ],
+      "alerts": [
+        {
+          "agent": "Mafia#-429840",
+          "dist": 0.29,
+          "via": "sight"
+        },
+        {
+          "agent": "Mafia#-432728",
+          "dist": 1.4,
+          "via": "sight"
+        },
+        {
+          "agent": "Mafia#-434172",
+          "dist": 1.91,
+          "via": "sight"
+        }
+      ]
+    },
+    {
+      "t": "41.892",
+      "witness": "Mafia#-432728",
+      "gang": 5,
+      "criminal": "Hacker",
+      "candidates": 3,
+      "alerted": 0,
+      "members": [
+        {
+          "agent": "Mafia#-429840",
+          "dist": 1.35,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-431284",
+          "dist": 1.56,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 0,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-434172",
+          "dist": 0.52,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "t": "41.910",
+      "witness": "Mafia#-434172",
+      "gang": 5,
+      "criminal": "Hacker",
+      "candidates": 3,
+      "alerted": 0,
+      "members": [
+        {
+          "agent": "Mafia#-429840",
+          "dist": 1.87,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-431284",
+          "dist": 2.37,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 0,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-432728",
+          "dist": 1.07,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "t": "41.963",
+      "witness": "Mafia#-429840",
+      "gang": 5,
+      "criminal": "Hacker",
+      "candidates": 3,
+      "alerted": 0,
+      "members": [
+        {
+          "agent": "Mafia#-431284",
+          "dist": 1.36,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 0,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-432728",
+          "dist": 0.58,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        },
+        {
+          "agent": "Mafia#-434172",
+          "dist": 1.09,
+          "los": 1,
+          "hear": 1,
+          "rel": "Hostile",
+          "tattled": 1,
+          "alert": 0
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "t": "42.295",
+      "witness": "DrugDealer#-149204",
+      "gang": 0,
+      "criminal": "Cop",
+      "candidates": 0,
+      "alerted": 0,
+      "members": [],
+      "alerts": []
+    },
+    {
+      "t": "43.502",
+      "witness": "Cop#-416844",
+      "gang": 0,
+      "criminal": "Mafia",
+      "candidates": 0,
+      "alerted": 0,
+      "members": [],
+      "alerts": []
+    },
+    {
+      "t": "44.759",
+      "witness": "Cop2#-443520",
+      "gang": 0,
+      "criminal": "DrugDealer",
+      "candidates": 0,
+      "alerted": 0,
+      "members": [],
+      "alerts": []
+    },
+    {
+      "t": "45.101",
+      "witness": "Cop#-408180",
+      "gang": 0,
+      "criminal": "Mafia",
+      "candidates": 0,
+      "alerted": 0,
+      "members": [],
+      "alerts": []
+    }
+  ],
+  "hurtFriendLines": [],
+  "hurtAgents": [],
+  "neutralMembers": [],
+  "outOfRangeMembers": [],
+  "exception_count": 0,
+  "player_dead": true,
+  "checks": {
+    "boot_temoignage_1": true,
+    "mafia_sonar_found": true,
+    "zero_exceptions": true,
+    "witness_line_gang_nonzero": true,
+    "member_lines": true,
+    "alert_lines": true,
+    "alerted_positive": true,
+    "no_vanilla_hurtfriend_in_on": true,
+    "hostile_after_gt_before": true,
+    "hostile_after_mafia_ge_3": true
+  },
+  "summary": {
+    "mode": "on",
+    "boot": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=1 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=1",
+    "savePatchOffset": 6527,
+    "mafiaPositions": {
+      "-429840": [
+        43.5,
+        39.45
+      ],
+      "-431284": [
+        43.5,
+        39.76
+      ],
+      "-432728": [
+        43.5,
+        40.42
+      ],
+      "-434172": [
+        43.5,
+        40.92
+      ]
+    },
+    "target": [
+      43.5,
+      40.92
+    ],
+    "posNear": [
+      43.99,
+      40.24
+    ],
+    "hits": [
+      {
+        "i": 0,
+        "temo": 33,
+        "hate": 8,
+        "hurt": 0,
+        "react": 20
+      },
+      {
+        "i": 1,
+        "temo": 1,
+        "hate": 1,
+        "hurt": 0,
+        "react": 4
+      },
+      {
+        "i": 2,
+        "temo": 0,
+        "hate": 0,
+        "hurt": 0,
+        "react": 6
+      },
+      {
+        "i": 3,
+        "temo": 2,
+        "hate": 0,
+        "hurt": 0,
+        "react": 2
+      }
+    ],
+    "hatedBefore": [],
+    "hatedAfter": [
+      "Mafia (1795)",
+      "Mafia (1797)",
+      "Mafia (1799)",
+      "Mafia (1803)",
+      "Cop (1789)",
+      "Mafia (1801)",
+      "Mafia (1805)",
+      "Mafia (1807)",
+      "Cop (1783)"
+    ],
+    "hostileCount": {
+      "before": 0,
+      "after": 9,
+      "mafiaAfter": 7,
+      "copAfter": 2
+    },
+    "gangAlerts": [
+      {
+        "t": "41.672",
+        "witness": "Mafia#-425508",
+        "gang": 4,
+        "candidates": 2,
+        "alerted": 2,
+        "members": [
+          {
+            "agent": "Mafia#-426952",
+            "dist": 2.18,
+            "los": 1,
+            "hear": 1,
+            "rel": "Neutral",
+            "tattled": 0,
+            "alert": 1
+          },
+          {
+            "agent": "Mafia#-428396",
+            "dist": 1.82,
+            "los": 1,
+            "hear": 1,
+            "rel": "Neutral",
+            "tattled": 0,
+            "alert": 1
+          }
+        ],
+        "alerts": [
+          {
+            "agent": "Mafia#-426952",
+            "dist": 2.18,
+            "via": "sight"
+          },
+          {
+            "agent": "Mafia#-428396",
+            "dist": 1.82,
+            "via": "sight"
+          }
+        ]
+      },
+      {
+        "t": "41.701",
+        "witness": "Mafia#-426952",
+        "gang": 4,
+        "candidates": 2,
+        "alerted": 0,
+        "members": [
+          {
+            "agent": "Mafia#-425508",
+            "dist": 1.88,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 0,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-428396",
+            "dist": 0.3,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          }
+        ],
+        "alerts": []
+      },
+      {
+        "t": "41.718",
+        "witness": "Mafia#-428396",
+        "gang": 4,
+        "candidates": 2,
+        "alerted": 0,
+        "members": [
+          {
+            "agent": "Mafia#-425508",
+            "dist": 1.47,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 0,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-426952",
+            "dist": 0.27,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          }
+        ],
+        "alerts": []
+      },
+      {
+        "t": "41.858",
+        "witness": "Cop#-421176",
+        "gang": 0,
+        "candidates": 0,
+        "alerted": 0,
+        "members": [],
+        "alerts": []
+      },
+      {
+        "t": "41.874",
+        "witness": "Mafia#-431284",
+        "gang": 5,
+        "candidates": 3,
+        "alerted": 3,
+        "members": [
+          {
+            "agent": "Mafia#-429840",
+            "dist": 0.29,
+            "los": 1,
+            "hear": 1,
+            "rel": "Neutral",
+            "tattled": 0,
+            "alert": 1
+          },
+          {
+            "agent": "Mafia#-432728",
+            "dist": 1.4,
+            "los": 1,
+            "hear": 1,
+            "rel": "Neutral",
+            "tattled": 0,
+            "alert": 1
+          },
+          {
+            "agent": "Mafia#-434172",
+            "dist": 1.91,
+            "los": 1,
+            "hear": 1,
+            "rel": "Neutral",
+            "tattled": 0,
+            "alert": 1
+          }
+        ],
+        "alerts": [
+          {
+            "agent": "Mafia#-429840",
+            "dist": 0.29,
+            "via": "sight"
+          },
+          {
+            "agent": "Mafia#-432728",
+            "dist": 1.4,
+            "via": "sight"
+          },
+          {
+            "agent": "Mafia#-434172",
+            "dist": 1.91,
+            "via": "sight"
+          }
+        ]
+      },
+      {
+        "t": "41.892",
+        "witness": "Mafia#-432728",
+        "gang": 5,
+        "candidates": 3,
+        "alerted": 0,
+        "members": [
+          {
+            "agent": "Mafia#-429840",
+            "dist": 1.35,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-431284",
+            "dist": 1.56,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 0,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-434172",
+            "dist": 0.52,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          }
+        ],
+        "alerts": []
+      },
+      {
+        "t": "41.910",
+        "witness": "Mafia#-434172",
+        "gang": 5,
+        "candidates": 3,
+        "alerted": 0,
+        "members": [
+          {
+            "agent": "Mafia#-429840",
+            "dist": 1.87,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-431284",
+            "dist": 2.37,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 0,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-432728",
+            "dist": 1.07,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          }
+        ],
+        "alerts": []
+      },
+      {
+        "t": "41.963",
+        "witness": "Mafia#-429840",
+        "gang": 5,
+        "candidates": 3,
+        "alerted": 0,
+        "members": [
+          {
+            "agent": "Mafia#-431284",
+            "dist": 1.36,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 0,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-432728",
+            "dist": 0.58,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          },
+          {
+            "agent": "Mafia#-434172",
+            "dist": 1.09,
+            "los": 1,
+            "hear": 1,
+            "rel": "Hostile",
+            "tattled": 1,
+            "alert": 0
+          }
+        ],
+        "alerts": []
+      },
+      {
+        "t": "42.295",
+        "witness": "DrugDealer#-149204",
+        "gang": 0,
+        "candidates": 0,
+        "alerted": 0,
+        "members": [],
+        "alerts": []
+      },
+      {
+        "t": "43.502",
+        "witness": "Cop#-416844",
+        "gang": 0,
+        "candidates": 0,
+        "alerted": 0,
+        "members": [],
+        "alerts": []
+      },
+      {
+        "t": "44.759",
+        "witness": "Cop2#-443520",
+        "gang": 0,
+        "candidates": 0,
+        "alerted": 0,
+        "members": [],
+        "alerts": []
+      },
+      {
+        "t": "45.101",
+        "witness": "Cop#-408180",
+        "gang": 0,
+        "candidates": 0,
+        "alerted": 0,
+        "members": [],
+        "alerts": []
+      }
+    ],
+    "hurtFriendLines": [],
+    "hurtAgents": [],
+    "neutralMembers": [],
+    "outOfRangeMembers": [],
+    "checks": {
+      "boot_temoignage_1": true,
+      "mafia_sonar_found": true,
+      "zero_exceptions": true,
+      "witness_line_gang_nonzero": true,
+      "member_lines": true,
+      "alert_lines": true,
+      "alerted_positive": true,
+      "no_vanilla_hurtfriend_in_on": true,
+      "hostile_after_gt_before": true,
+      "hostile_after_mafia_ge_3": true
+    }
+  },
+  "log": "/tmp/sor-gang2/gang-on.game.log",
+  "log_sha256": "b62e4a7de78ec585bc93df0c2751df6838aa562a20cd8cffa4459a827b8c0e5b"
+}

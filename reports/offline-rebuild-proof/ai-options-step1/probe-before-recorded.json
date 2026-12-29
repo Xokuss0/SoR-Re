@@ -1,0 +1,65 @@
+{
+  "note": "PerfProbe 'avant' run of step 1, measured earlier in this session on the 112-patch measurement build (before adding OfflineAI.cs, the 3-page F1 menu and the offline_ai_init_in_awake patch). The raw JSON/logs lived in /tmp/sor-step1-proof and were lost when the desktop restarted between turns. Values below are the numbers reported by that run at the time; they are recorded here as summary evidence, not as raw probe output.",
+  "rawAvailable": false,
+  "rawLossReason": "Desktop restart cleared /tmp (including /tmp/sor-step1-proof).",
+  "measuredOn": "112-patch measurement build (pre-step-1), 15 s, settle 2 s, SOR_BENCH_ALLOC=1",
+  "metrics": {
+    "frames": 11214,
+    "fpsAvg": 747.488,
+    "fps1Low": 331.37,
+    "frameMsAvg": 1.33,
+    "frameMsP50": 1.248,
+    "frameMsP95": 1.793,
+    "frameMsP99": 2.409,
+    "frameMsWorst": 6.207,
+    "gcAllocBytesPerFrame": 19.4,
+    "gcAllocFrames": 357,
+    "gcCollections": {
+      "gen0": 0,
+      "gen1": 0,
+      "gen2": 0
+    },
+    "gcPauseCount": 0,
+    "gcPauseMsTotal": 0,
+    "gameStart": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47
+    }
+  },
+  "earlierAfterRunsRecorded": {
+    "note": "Three earlier 'apres' runs on the step-1 measurement build (same code as the final step-1 build, default prefs) were also reported earlier in the session; their raw files were lost in the same /tmp cleanup. They are listed for context only.",
+    "fpsAvg": [
+      646.362,
+      664.908,
+      667.156
+    ],
+    "frameMsAvg": [
+      1.538,
+      1.494,
+      1.49
+    ],
+    "frameMsP50": [
+      1.325,
+      1.341,
+      1.329
+    ],
+    "frameMsP99": [
+      3.959,
+      3.451,
+      3.621
+    ],
+    "gcAllocBytesPerFrame": [
+      20.757,
+      21.381,
+      20.657
+    ],
+    "gcCollections": 0,
+    "gcPauseCount": 0,
+    "gameStart": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47
+    }
+  }
+}

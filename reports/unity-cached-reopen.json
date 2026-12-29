@@ -1,0 +1,134 @@
+{
+  "generated_at_utc": "2026-12-18T17:16:47Z",
+  "status": "passed",
+  "errors": [],
+  "working_copy": "runtime/unity-project/ExportedProject",
+  "editor": "Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+  "unity_version": "2022.3.60f1",
+  "changeset": "5f63fdee6d95",
+  "library": {
+    "path": "runtime/unity-project/ExportedProject/Library",
+    "existed_before": true,
+    "existed_after": true,
+    "removed_before_launch": false,
+    "inode_before": 41832307,
+    "inode_after": 41832307,
+    "device_before": 54,
+    "device_after": 54,
+    "inode_preserved": true,
+    "marker_path": "runtime/unity-project/ExportedProject/Library/.sor-cached-reopen-marker",
+    "marker_created": true,
+    "marker_present_after_runs": true,
+    "marker_content_matches": true,
+    "marker_removed_after_check": true,
+    "note": "The cached Library directory inode/device and an in-Library survival marker were unchanged across every launch; Library/ was never removed or recreated."
+  },
+  "root_cause": "Unity 2022.3.60f1 on Linux segfaults in XAddExtension/XcursorImageLoadCursor from PlayerSettings::InitDefaultCursors when a cached Library resolves the custom PlayerSettings default cursor and the Editor runs with -batchmode -nographics (UUM-142569). A fresh copy without Library does not resolve the imported cursor on its first startup.",
+  "fix": "complete_unity_project.py clears ProjectSettings.asset defaultCursor to {fileID: 0}. The NormalCursor Texture2D asset/meta stay in the project and GameController calls MouseCursorSet.SetupCursors() to set the game's runtime cursors from GameResources.mouseCursors.",
+  "root_cause_evidence": {
+    "path": "logs/unity-cached-reopen-root-cause.log",
+    "exists": true,
+    "bytes": 4101,
+    "sha256": "a3842b3143bd89a966f0f509dd2cceb55b8626a07698150ddbc5ce9a686a5159",
+    "stack_symbols": {
+      "SIGSEGV": true,
+      "XAddExtension": true,
+      "_XcursorGetDisplayInfo": true,
+      "XcursorImageLoadCursor": true,
+      "Cursors::GenerateCursor": true,
+      "Cursors::InitializeCursors": true,
+      "PlayerSettings::InitDefaultCursors": true
+    },
+    "note": "gdb stack captured on the cached working copy with defaultCursor temporarily set to the imported NormalCursor to reproduce the pre-fix crash"
+  },
+  "run_count": 2,
+  "all_clean_batchmode_exit": true,
+  "runs": [
+    {
+      "run": 1,
+      "status": "passed",
+      "errors": [],
+      "log": "logs/unity-cached-reopen-1.log",
+      "log_exists": true,
+      "log_bytes": 50364,
+      "log_sha256": "f01b384a54e125ece4515bc57b98cf4532a316ddfc10dd438a902456ab66a875",
+      "library_marker_present_after_run": true,
+      "launch": {
+        "cmd": [
+          "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+          "-batchmode",
+          "-nographics",
+          "-projectPath",
+          "/home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject",
+          "-logFile",
+          "/home/dadounipattate/SoR-RE/logs/unity-cached-reopen-1.log",
+          "-quit"
+        ],
+        "exit_code": 0,
+        "elapsed_sec": 7.73,
+        "timed_out": false,
+        "nographics": true,
+        "xdg_config_isolated": true,
+        "xdg_config_cleanup_ok": true,
+        "display": ":0",
+        "wayland_display": "wayland-1",
+        "note": "cached reopen check: -batchmode -nographics on existing Library; defaultCursor cleared for UUM-142569; temp XDG_CONFIG_HOME protects live game prefs"
+      },
+      "metrics": {
+        "unity_version_line": true,
+        "project_loaded": true,
+        "nographics_null_device": true,
+        "tundra_build_success": true,
+        "clean_batchmode_exit": true,
+        "entitlement_resolved": true,
+        "script_errors": 0,
+        "import_errors": 0,
+        "compiler_errors_present": false
+      },
+      "crash_hits": []
+    },
+    {
+      "run": 2,
+      "status": "passed",
+      "errors": [],
+      "log": "logs/unity-cached-reopen-2.log",
+      "log_exists": true,
+      "log_bytes": 50308,
+      "log_sha256": "c896ab1611e3c8bfcbdcef187a14384b77d09e9371e24dd80ba9bf1f5ea78d03",
+      "library_marker_present_after_run": true,
+      "launch": {
+        "cmd": [
+          "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+          "-batchmode",
+          "-nographics",
+          "-projectPath",
+          "/home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject",
+          "-logFile",
+          "/home/dadounipattate/SoR-RE/logs/unity-cached-reopen-2.log",
+          "-quit"
+        ],
+        "exit_code": 0,
+        "elapsed_sec": 7.63,
+        "timed_out": false,
+        "nographics": true,
+        "xdg_config_isolated": true,
+        "xdg_config_cleanup_ok": true,
+        "display": ":0",
+        "wayland_display": "wayland-1",
+        "note": "cached reopen check: -batchmode -nographics on existing Library; defaultCursor cleared for UUM-142569; temp XDG_CONFIG_HOME protects live game prefs"
+      },
+      "metrics": {
+        "unity_version_line": true,
+        "project_loaded": true,
+        "nographics_null_device": true,
+        "tundra_build_success": true,
+        "clean_batchmode_exit": true,
+        "entitlement_resolved": true,
+        "script_errors": 0,
+        "import_errors": 0,
+        "compiler_errors_present": false
+      },
+      "crash_hits": []
+    }
+  ]
+}

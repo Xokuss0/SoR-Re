@@ -1,0 +1,5 @@
+editor=/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity
+build_profile=measurement output=runtime/unity-project/linux-build-measure/StreetsOfRogueLinux.x86_64
+[build] status=passed exit=0 elapsed=186.56s result=Succeeded standalone_backend=0 standalone_api=6 errors=39 warnings=2852 size=347420183 exe=14720B shader_errors=0
+[launch] status=passed stop=boot_markers_seen_and_settled elapsed=6.82s markers_at=2.5s entry=True other_exceptions=0 galaxy_exceptions=0 crash_markers=0 unexpected_errors=0
+overall_status=passed

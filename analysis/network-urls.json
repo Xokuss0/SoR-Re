@@ -1,0 +1,2132 @@
+{
+  "total": 176,
+  "by_category": {
+    "discord": 2,
+    "google-forms": 2,
+    "mailchimp/forms": 3,
+    "official": 7,
+    "other": 149,
+    "steam": 10,
+    "twitch": 3
+  },
+  "urls": [
+    {
+      "url": "https://discord.gg/ZbZ2sh4",
+      "domain": "discord.gg",
+      "category": "discord",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:13"
+      ]
+    },
+    {
+      "url": "https://discord.gg/ucsAHt62eB",
+      "domain": "discord.gg",
+      "category": "discord",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13147"
+      ]
+    },
+    {
+      "url": "https://forms.gle/eRBC8CKx3MethMju6",
+      "domain": "forms.gle",
+      "category": "google-forms",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13214"
+      ]
+    },
+    {
+      "url": "https://forms.gle/unSATh1hRyEczkidA",
+      "domain": "forms.gle",
+      "category": "google-forms",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13206"
+      ]
+    },
+    {
+      "url": "http://mattdabrowski.net/MailScript.php",
+      "domain": "mattdabrowski.net",
+      "category": "mailchimp/forms",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/FeedbackForm.cs:29"
+      ]
+    },
+    {
+      "url": "http://mattdabrowski.net/MailScript.php?message=",
+      "domain": "mattdabrowski.net",
+      "category": "mailchimp/forms",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/FeedbackForm.cs:152"
+      ]
+    },
+    {
+      "url": "https://tinybuild.us7.list-manage.com/subscribe?u=7c5ba06b8b6710be2a32d1afc&id=e02414faa4",
+      "domain": "tinybuild.us7.list-manage.com",
+      "category": "mailchimp/forms",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13220"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.com",
+      "domain": "streetsofrogue.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13112"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.com/currentBuild.html",
+      "domain": "streetsofrogue.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:1305"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.com/currentBuildBeta.html",
+      "domain": "streetsofrogue.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:1306",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:1334"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.com/sordownloads.html",
+      "domain": "streetsofrogue.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13117"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.com/sordownloadsbeta.html",
+      "domain": "streetsofrogue.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13172"
+      ]
+    },
+    {
+      "url": "http://streetsofrogue.gamepedia.com/Streets_of_Rogue_Wiki",
+      "domain": "streetsofrogue.gamepedia.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13142"
+      ]
+    },
+    {
+      "url": "https://streetsofrogue.tumblr.com/troubleshooting",
+      "domain": "streetsofrogue.tumblr.com",
+      "category": "official",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13152"
+      ]
+    },
+    {
+      "url": "ap1-mm.unet.unity3d.com",
+      "domain": "ap1-mm.unet.unity3d.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3630",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3634"
+      ]
+    },
+    {
+      "url": "eu1-mm.unet.unity3d.com",
+      "domain": "eu1-mm.unet.unity3d.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3627",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3634"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/docs/graph-updates.php#direct",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/PathProcessor.cs:232"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_astar_path.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/AstarPath.cs:13"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_a_i_destination_setter.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AIDestinationSetter.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_a_i_lerp.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AILerp.cs:11"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_advanced_smooth.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AdvancedSmooth.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_alternative_path.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AlternativePath.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_animation_link.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AnimationLink.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_astar_debugger.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/AstarDebugger.cs:10"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_block_manager.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/BlockManager.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_dynamic_grid_obstacle.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/DynamicGridObstacle.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_animation_link_traverser.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/AnimationLinkTraverser.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_astar3_d_button.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/Astar3DButton.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_astar_smooth_follow2.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/AstarSmoothFollow2.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_bezier_mover.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/BezierMover.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_door_controller.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/DoorController.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_example_mover.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/ExampleMover.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_group_controller.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/GroupController.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_hexagon_trigger.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/HexagonTrigger.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_lightweight_r_v_o.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/LightweightRVO.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_local_space_rich_a_i.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/LocalSpaceRichAI.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_manual_r_v_o_agent.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/ManualRVOAgent.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_mecanim_bridge.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/MecanimBridge.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_mine_bot_a_i.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/MineBotAI.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_mine_bot_animation.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/MineBotAnimation.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_object_placer.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/ObjectPlacer.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_path_types_demo.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/PathTypesDemo.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_procedural_world.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/ProceduralWorld.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_r_v_o_agent_placer.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/RVOAgentPlacer.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_r_v_o_example_agent.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/RVOExampleAgent.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_turn_based_a_i.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/TurnBasedAI.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_turn_based_door.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/TurnBasedDoor.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_examples_1_1_turn_based_manager.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/TurnBasedManager.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_funnel_modifier.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/FunnelModifier.cs:10"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_graph_update_scene.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/GraphUpdateScene.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_legacy_1_1_legacy_a_i_path.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Legacy/LegacyAIPath.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_legacy_1_1_legacy_r_v_o_controller.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Legacy/LegacyRVOController.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_legacy_1_1_legacy_rich_a_i.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Legacy/LegacyRichAI.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_local_space_graph.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/LocalSpaceGraph.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_navmesh_add.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NavmeshAdd.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_navmesh_clamp.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NavmeshClamp.cs:5"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_navmesh_cut.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NavmeshCut.cs:10"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_node_link.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NodeLink.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_node_link2.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NodeLink2.cs:10"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_node_link3.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/NodeLink3.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_patrol.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/Patrol.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_procedural_grid_mover.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/ProceduralGridMover.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_r_v_o_1_1_r_v_o_controller.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.RVO/RVOController.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_r_v_o_1_1_r_v_o_navmesh.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.RVO/RVONavmesh.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_r_v_o_1_1_r_v_o_simulator.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.RVO/RVOSimulator.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_r_v_o_1_1_r_v_o_square_obstacle.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.RVO/RVOSquareObstacle.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_radius_modifier.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RadiusModifier.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_raycast_modifier.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RaycastModifier.cs:11"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_recast_mesh_obj.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RecastMeshObj.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_recast_tile_update.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RecastTileUpdate.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_recast_tile_update_handler.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RecastTileUpdateHandler.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_relevant_graph_surface.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/RelevantGraphSurface.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_seeker.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/Seeker.cs:9"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_simple_smooth_modifier.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/SimpleSmoothModifier.cs:11"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_single_node_blocker.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/SingleNodeBlocker.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_target_mover.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/TargetMover.cs:6"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_tile_handler_helper.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/TileHandlerHelper.cs:8"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_pathfinding_1_1_unity_reference_helper.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding/UnityReferenceHelper.cs:7"
+      ]
+    },
+    {
+      "url": "http://arongranberg.com/astar/documentation/stable/class_snap_to_node.php",
+      "domain": "arongranberg.com",
+      "category": "other",
+      "ascii_dlls": [
+        "AstarPathfindingProject.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/AstarPathfindingProject/Pathfinding.Examples/SnapToNode.cs:6"
+      ]
+    },
+    {
+      "url": "http://craigbarnes.bandcamp.com/",
+      "domain": "craigbarnes.bandcamp.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13167"
+      ]
+    },
+    {
+      "url": "http://eepurl.com/cdJn_X",
+      "domain": "eepurl.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13122"
+      ]
+    },
+    {
+      "url": "http://facebook.com/streetsofrogue",
+      "domain": "facebook.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13127"
+      ]
+    },
+    {
+      "url": "http://goo.gl/Mj9XpS",
+      "domain": "goo.gl",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:32"
+      ]
+    },
+    {
+      "url": "http://goo.gl/QkE2sN",
+      "domain": "goo.gl",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:30"
+      ]
+    },
+    {
+      "url": "http://guavaman.com/rewired",
+      "domain": "guavaman.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Rewired_Core/Rewired/Consts.cs:539",
+        "src/raw/Rewired_Core/Rewired/ControllerTemplateMap.cs:244",
+        "src/raw/Rewired_Core/Rewired/CalibrationMap.cs:253",
+        "src/raw/Rewired_Core/Rewired/ControllerMap.cs:3236",
+        "src/raw/Rewired_Core/Rewired/InputBehavior.cs:509",
+        "src/raw/Rewired_Core/Rewired/ControllerMapEnabler.cs:1195",
+        "src/raw/Rewired_Core/Rewired/ControllerMapLayoutManager.cs:1066",
+        "src/raw/Rewired_Core/Rewired.Utils.Classes.Data/SerializedObject.cs:798"
+      ]
+    },
+    {
+      "url": "http://guavaman.com/schemas/rewired/",
+      "domain": "guavaman.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Rewired_Core/Rewired/Consts.cs:541",
+        "src/raw/Rewired_Core/Rewired/ControllerTemplateMap.cs:244",
+        "src/raw/Rewired_Core/Rewired/CalibrationMap.cs:253",
+        "src/raw/Rewired_Core/Rewired/ControllerMap.cs:3236",
+        "src/raw/Rewired_Core/Rewired/InputBehavior.cs:509",
+        "src/raw/Rewired_Core/Rewired/ControllerMapEnabler.cs:1195",
+        "src/raw/Rewired_Core/Rewired/ControllerMapLayoutManager.cs:1066"
+      ]
+    },
+    {
+      "url": "http://james.newtonking.com/projects/json",
+      "domain": "james.newtonking.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:29",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:121",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:131",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:157",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:350",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:554",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:563",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:706",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:707",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:709",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:771",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:791"
+      ]
+    },
+    {
+      "url": "http://static-cdn.jtvnw.net/emoticons/v1/:emote_id/:size",
+      "domain": "static-cdn.jtvnw.net",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/TwitchChatter/TwitchChatter/TwitchEmoteCache.cs:13"
+      ]
+    },
+    {
+      "url": "http://twitter.com/madguy90",
+      "domain": "twitter.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13132"
+      ]
+    },
+    {
+      "url": "http://www.codeplex.com/DotNetZip",
+      "domain": "www.codeplex.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Pathfinding.Ionic.Zip.Reduced.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Pathfinding.Ionic.Zip.Reduced/Properties/AssemblyInfo.cs:7"
+      ]
+    },
+    {
+      "url": "http://www.w3.org/2000/xmlns/",
+      "domain": "www.w3.org",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:98",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:108",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:296",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:350",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:709",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/XmlNodeConverter.cs:1018"
+      ]
+    },
+    {
+      "url": "http://www.w3.org/2001/XMLSchema-instance",
+      "domain": "www.w3.org",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Rewired_Core/Rewired/ControllerTemplateMap.cs:237",
+        "src/raw/Rewired_Core/Rewired/CalibrationMap.cs:246",
+        "src/raw/Rewired_Core/Rewired/ControllerMap.cs:3229",
+        "src/raw/Rewired_Core/Rewired/InputBehavior.cs:502",
+        "src/raw/Rewired_Core/Rewired/ControllerMapEnabler.cs:1188",
+        "src/raw/Rewired_Core/Rewired/ControllerMapLayoutManager.cs:1059"
+      ]
+    },
+    {
+      "url": "https://api.edgegap.com/v1/lobbies",
+      "domain": "api.edgegap.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "sources": [
+        "src/raw/Mirror.Transports/Edgegap/LobbyApi.cs:222"
+      ]
+    },
+    {
+      "url": "https://api.edgegap.com/v1/lobbies/",
+      "domain": "api.edgegap.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "sources": [
+        "src/raw/Mirror.Transports/Edgegap/LobbyApi.cs:242"
+      ]
+    },
+    {
+      "url": "https://api.edgegap.com/v1/lobbies:deploy",
+      "domain": "api.edgegap.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "sources": [
+        "src/raw/Mirror.Transports/Edgegap/LobbyApi.cs:284"
+      ]
+    },
+    {
+      "url": "https://api.edgegap.com/v1/lobbies:terminate",
+      "domain": "api.edgegap.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "sources": [
+        "src/raw/Mirror.Transports/Edgegap/LobbyApi.cs:264"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/lists/crosstales-42213?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:11"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/26255?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:25",
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:20"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/32034?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:33"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/368?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:23"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/41068?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:35"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/41993?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:27"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/60040?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:41"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/61617?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:43"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/74688?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:31"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/98711?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:37"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/98713?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:29",
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseHelper.cs:298",
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseHelper.cs:341"
+      ]
+    },
+    {
+      "url": "https://assetstore.unity.com/packages/slug/98714?aid=1011lNGT",
+      "domain": "assetstore.unity.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:39"
+      ]
+    },
+    {
+      "url": "https://github.com/MirrorNetworking/Mirror/issues/3427",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkTransformBase.cs:48"
+      ]
+    },
+    {
+      "url": "https://github.com/MirrorNetworking/bc-csharp",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.BouncyCastle.Cryptography.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.BouncyCastle.Cryptography/Properties/AssemblyInfo.cs:18"
+      ]
+    },
+    {
+      "url": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/54",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": []
+    },
+    {
+      "url": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/65",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": []
+    },
+    {
+      "url": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity/issues/8",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": []
+    },
+    {
+      "url": "https://github.com/sousapedro/Newtonsoft.Json-for-Unity.git",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Newtonsoft.Json/Properties/AssemblyInfo.cs:28"
+      ]
+    },
+    {
+      "url": "https://github.com/vis2k/Telepathy/blob/master/README.md",
+      "domain": "github.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/Mirror/TelepathyTransport.cs:8"
+      ]
+    },
+    {
+      "url": "https://localhost/MailScript.php",
+      "domain": "localhost",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MailScript.cs:41",
+        "src/raw/Assembly-CSharp/MailScript.cs:113"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-animator",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkAnimator.cs:11"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-authenticators",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkAuthenticator.cs:6"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-authenticators/basic-authenticator",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Authenticators.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Authenticators/Mirror.Authenticators/BasicAuthenticator.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-authenticators/device-authenticator",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Authenticators.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Authenticators/Mirror.Authenticators/DeviceAuthenticator.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-discovery",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror.Discovery/NetworkDiscoveryHUD.cs:8",
+        "src/raw/Mirror.Components/Mirror.Discovery/NetworkDiscoveryBase.cs:10"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-identity",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkIdentity.cs:13"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-lerp-rigidbody",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/NetworkLerpRigidbodyCustom.cs:6"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-manager",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkManager.cs:12"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-manager-hud",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkManagerHUD.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-ping-display",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkPingDisplay.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-room-manager",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkLobbyManager.cs:7",
+        "src/raw/Mirror.Components/Mirror/NetworkRoomManager.cs:9"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-room-player",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkLobbyPlayer.cs:8",
+        "src/raw/Mirror.Components/Mirror/NetworkRoomPlayer.cs:10"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-start-position",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkStartPosition.cs:7"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/components/network-statistics",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/NetworkStatistics.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/guides/interest-management",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll",
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/InterestManagement.cs:7",
+        "src/raw/Mirror/Mirror/InterestManagementBase.cs:6",
+        "src/raw/Mirror.Components/Mirror/DistanceInterestManagementCustomRange.cs:7",
+        "src/raw/Mirror.Components/Mirror/NetworkMatch.cs:8",
+        "src/raw/Mirror.Components/Mirror/NetworkTeam.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/guides/networkbehaviour",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror/Mirror/NetworkBehaviour.cs:10"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/manual/general/lag-compensation",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Components.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Components/Mirror/LagCompensator.cs:8"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/manual/transports/edgegap-transports/edgegap-relay",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/Edgegap/EdgegapLobbyKcpTransport.cs:9",
+        "src/raw/Mirror.Transports/Edgegap/EdgegapKcpTransport.cs:10"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/manual/transports/encryption-transport",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/Mirror.Transports.Encryption/EncryptionTransport.cs:9",
+        "src/raw/Mirror.Transports/Mirror.Transports.Encryption/ThreadedEncryptionKcpTransport.cs:12"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/manual/transports/websockets-transport",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/Mirror.SimpleWeb/SimpleWebTransport.cs:10"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/transports/kcp-transport",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/kcp2k/KcpTransport.cs:10",
+        "src/raw/Mirror.Transports/kcp2k/ThreadedKcpTransport.cs:9"
+      ]
+    },
+    {
+      "url": "https://mirror-networking.gitbook.io/docs/transports/latency-simulaton-transport",
+      "domain": "mirror-networking.gitbook.io",
+      "category": "other",
+      "ascii_dlls": [
+        "Mirror.Transports.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Mirror.Transports/Mirror/LatencySimulation.cs:8"
+      ]
+    },
+    {
+      "url": "https://twitter.com/crosstales",
+      "domain": "twitter.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:17"
+      ]
+    },
+    {
+      "url": "https://wj.qq.com/s2/12080711/e19a/",
+      "domain": "wj.qq.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13210"
+      ]
+    },
+    {
+      "url": "https://www.assetstore.unity3d.com/#!/content/26255?aid=1011lNGT",
+      "domain": "www.assetstore.unity3d.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:22"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:9"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/en/portfolio//badwordfilter/",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:34"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/assets/bwf_versions.txt",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:24"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/BadWordFilter-doc.pdf",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:28"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_b_w_f_manager.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF/BWFManager.cs:14"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_data_1_1_source.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Data/Source.cs:7"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_manager_1_1_bad_word_manager.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Manager/BadWordManager.cs:13"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_manager_1_1_capitalization_manager.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Manager/CapitalizationManager.cs:11"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_manager_1_1_domain_manager.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Manager/DomainManager.cs:13"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_manager_1_1_punctuation_manager.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Manager/PunctuationManager.cs:11"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_provider_1_1_bad_word_provider_text.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Provider/BadWordProviderText.cs:13"
+      ]
+    },
+    {
+      "url": "https://www.crosstales.com/media/data/assets/badwordfilter/api/class_crosstales_1_1_b_w_f_1_1_provider_1_1_domain_provider_text.html",
+      "domain": "www.crosstales.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Provider/DomainProviderText.cs:13"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/crosstales/",
+      "domain": "www.facebook.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:15"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/company/crosstales",
+      "domain": "www.linkedin.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:21"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/store/productid/9p8sgx1v7nng",
+      "domain": "www.microsoft.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13189"
+      ]
+    },
+    {
+      "url": "https://www.newtonsoft.com/jsonschema",
+      "domain": "www.newtonsoft.com",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json/JsonValidatingReader.cs:14",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchema.cs:10",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchemaGenerator.cs:12",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchemaNodeCollection.cs:6",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchemaResolver.cs:7",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchemaType.cs:6",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/JsonSchemaWriter.cs:9",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/UndefinedSchemaIdHandling.cs:5",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/ValidationEventArgs.cs:6",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/ValidationEventHandler.cs:5",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/Extensions.cs:8",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Schema/Extensions.cs:11"
+      ]
+    },
+    {
+      "url": "https://www.nuget.org/packages/Newtonsoft.Json.Bson",
+      "domain": "www.nuget.org",
+      "category": "other",
+      "ascii_dlls": [
+        "Newtonsoft.Json.dll"
+      ],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Converters/BsonObjectIdConverter.cs:8",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Bson/BsonObjectId.cs:6",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Bson/BsonReader.cs:10",
+        "src/raw/Newtonsoft.Json/Newtonsoft.Json.Bson/BsonWriter.cs:9"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/c/Crosstales",
+      "domain": "www.youtube.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.Common.Util/BaseConstants.cs:19"
+      ]
+    },
+    {
+      "url": "https://youtu.be/W8FxFlIObWM?list=PLgtonIOr6Tb41XTMeeZ836tjHlKgOO84S",
+      "domain": "youtu.be",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:38"
+      ]
+    },
+    {
+      "url": "https://youtu.be/pXICeRKaRPM?list=PLgtonIOr6Tb41XTMeeZ836tjHlKgOO84S",
+      "domain": "youtu.be",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp-firstpass.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp-firstpass/Crosstales.BWF.Util/Constants.cs:36"
+      ]
+    },
+    {
+      "url": "mm.unet.unity3d.com",
+      "domain": "mm.unet.unity3d.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3621",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3634",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3636"
+      ]
+    },
+    {
+      "url": "us1-mm.unet.unity3d.com",
+      "domain": "us1-mm.unet.unity3d.com",
+      "category": "other",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3624",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:3634"
+      ]
+    },
+    {
+      "url": "http://steamcommunity.com/app/512900/discussions/",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:11176",
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13162"
+      ]
+    },
+    {
+      "url": "http://steamcommunity.com/games/512900/announcements/",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13137"
+      ]
+    },
+    {
+      "url": "http://steamcommunity.com/sharedfiles/workshoplegalagreement",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/CharacterCreation.cs:6691",
+        "src/raw/Assembly-CSharp/LevelEditor.cs:10454"
+      ]
+    },
+    {
+      "url": "http://store.steampowered.com/app/512900/",
+      "domain": "store.steampowered.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13157"
+      ]
+    },
+    {
+      "url": "https://steamcommunity.com/app/512900/discussions/0/1696046342852778210/",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13177"
+      ]
+    },
+    {
+      "url": "https://steamcommunity.com/app/512900/discussions/1/350544200754984690/",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:6225"
+      ]
+    },
+    {
+      "url": "https://steamcommunity.com/app/512900/workshop/",
+      "domain": "steamcommunity.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13182"
+      ]
+    },
+    {
+      "url": "https://store.steampowered.com/app/1285810/Streets_of_Rogue_Character_Pack/",
+      "domain": "store.steampowered.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13193"
+      ]
+    },
+    {
+      "url": "https://store.steampowered.com/app/2165810/Streets_of_Rogue_2/",
+      "domain": "store.steampowered.com",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:13199"
+      ]
+    },
+    {
+      "url": "steam://url/CommunityFilePage/",
+      "domain": "url",
+      "category": "steam",
+      "ascii_dlls": [],
+      "utf16_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/SteamGog.cs:840"
+      ]
+    },
+    {
+      "url": "http://twitchapps.com/tmi",
+      "domain": "twitchapps.com",
+      "category": "twitch",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/Assembly-CSharp/MenuGUI.cs:11213"
+      ]
+    },
+    {
+      "url": "https://twitchapps.com/tmi/",
+      "domain": "twitchapps.com",
+      "category": "twitch",
+      "ascii_dlls": [
+        "Assembly-CSharp.dll"
+      ],
+      "utf16_dlls": [
+        "TwitchChatter.dll"
+      ],
+      "sources": [
+        "src/raw/Assembly-CSharp/TwitchChatClient.cs:10",
+        "src/raw/TwitchChatter/TwitchChatter/TwitchChatClientInternal.cs:316"
+      ]
+    },
+    {
+      "url": "irc.chat.twitch.tv",
+      "domain": "irc.chat.twitch.tv",
+      "category": "twitch",
+      "ascii_dlls": [],
+      "utf16_dlls": [],
+      "sources": [
+        "src/raw/TwitchChatter/TwitchChatter/TwitchChatServerConnection.cs:25"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "generated_epoch": 1797362897.855593,
+  "elapsed_sec": 1.73,
+  "expected_total": 181372,
+  "rows": 181372,
+  "total_matches": true,
+  "type_counts": {
+    "MonoBehaviour": 48751,
+    "GameObject": 33442,
+    "Transform": 26855,
+    "MeshFilter": 24182,
+    "MeshRenderer": 24129,
+    "RectTransform": 6587,
+    "CanvasRenderer": 5905,
+    "CanvasGroup": 3150,
+    "MonoScript": 2997,
+    "Texture2D": 1132,
+    "Sprite": 1082,
+    "BoxCollider2D": 755,
+    "AudioClip": 419,
+    "Canvas": 414,
+    "Rigidbody2D": 299,
+    "CircleCollider2D": 183,
+    "AnimationClip": 169,
+    "ParticleSystem": 154,
+    "ParticleSystemRenderer": 154,
+    "SpriteRenderer": 123,
+    "Light": 112,
+    "Animator": 102,
+    "Material": 53,
+    "Shader": 42,
+    "TextAsset": 31,
+    "AnimatorController": 29,
+    "Camera": 24,
+    "Font": 14,
+    "AudioListener": 12,
+    "FlareLayer": 12,
+    "PreloadData": 5,
+    "AudioMixerGroupController": 5,
+    "BoxCollider": 5,
+    "RenderSettings": 4,
+    "LightmapSettings": 4,
+    "NavMeshSettings": 4,
+    "LightingSettings": 4,
+    "PhysicsMaterial2D": 3,
+    "AudioSource": 2,
+    "PlayerSettings": 1,
+    "InputManager": 1,
+    "TagManager": 1,
+    "AudioManager": 1,
+    "ScriptMapper": 1,
+    "MonoManager": 1,
+    "GraphicsSettings": 1,
+    "TimeManager": 1,
+    "DelayedCallManager": 1,
+    "PhysicsManager": 1,
+    "BuildSettings": 1,
+    "QualitySettings": 1,
+    "ResourceManager": 1,
+    "NavMeshProjectSettings": 1,
+    "Physics2DSettings": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "UnityConnectSettings": 1,
+    "StreamingManager": 1,
+    "VFXManager": 1,
+    "AudioLowPassFilter": 1,
+    "AudioMixerController": 1,
+    "AudioMixerSnapshotController": 1,
+    "VideoPlayer": 1
+  },
+  "expected_type_counts_match": true,
+  "expected_type_detail": {
+    "MonoBehaviour": {
+      "expected": 48751,
+      "actual": 48751,
+      "match": true
+    },
+    "GameObject": {
+      "expected": 33442,
+      "actual": 33442,
+      "match": true
+    },
+    "Transform": {
+      "expected": 26855,
+      "actual": 26855,
+      "match": true
+    },
+    "MeshFilter": {
+      "expected": 24182,
+      "actual": 24182,
+      "match": true
+    },
+    "MeshRenderer": {
+      "expected": 24129,
+      "actual": 24129,
+      "match": true
+    },
+    "RectTransform": {
+      "expected": 6587,
+      "actual": 6587,
+      "match": true
+    },
+    "CanvasRenderer": {
+      "expected": 5905,
+      "actual": 5905,
+      "match": true
+    },
+    "CanvasGroup": {
+      "expected": 3150,
+      "actual": 3150,
+      "match": true
+    },
+    "MonoScript": {
+      "expected": 2997,
+      "actual": 2997,
+      "match": true
+    },
+    "Texture2D": {
+      "expected": 1132,
+      "actual": 1132,
+      "match": true
+    },
+    "Sprite": {
+      "expected": 1082,
+      "actual": 1082,
+      "match": true
+    },
+    "BoxCollider2D": {
+      "expected": 755,
+      "actual": 755,
+      "match": true
+    },
+    "AudioClip": {
+      "expected": 419,
+      "actual": 419,
+      "match": true
+    },
+    "Canvas": {
+      "expected": 414,
+      "actual": 414,
+      "match": true
+    },
+    "Rigidbody2D": {
+      "expected": 299,
+      "actual": 299,
+      "match": true
+    },
+    "CircleCollider2D": {
+      "expected": 183,
+      "actual": 183,
+      "match": true
+    },
+    "AnimationClip": {
+      "expected": 169,
+      "actual": 169,
+      "match": true
+    },
+    "ParticleSystem": {
+      "expected": 154,
+      "actual": 154,
+      "match": true
+    },
+    "Animator": {
+      "expected": 102,
+      "actual": 102,
+      "match": true
+    },
+    "Material": {
+      "expected": 53,
+      "actual": 53,
+      "match": true
+    },
+    "Shader": {
+      "expected": 42,
+      "actual": 42,
+      "match": true
+    },
+    "TextAsset": {
+      "expected": 31,
+      "actual": 31,
+      "match": true
+    },
+    "AnimatorController": {
+      "expected": 29,
+      "actual": 29,
+      "match": true
+    },
+    "Camera": {
+      "expected": 24,
+      "actual": 24,
+      "match": true
+    },
+    "Font": {
+      "expected": 14,
+      "actual": 14,
+      "match": true
+    },
+    "Mesh": {
+      "expected": 0,
+      "actual": 0,
+      "match": true
+    }
+  },
+  "extra_types_not_in_expected_list": {
+    "PlayerSettings": 1,
+    "InputManager": 1,
+    "TagManager": 1,
+    "AudioManager": 1,
+    "ScriptMapper": 1,
+    "MonoManager": 1,
+    "GraphicsSettings": 1,
+    "TimeManager": 1,
+    "DelayedCallManager": 1,
+    "PhysicsManager": 1,
+    "BuildSettings": 1,
+    "QualitySettings": 1,
+    "ResourceManager": 1,
+    "NavMeshProjectSettings": 1,
+    "Physics2DSettings": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "UnityConnectSettings": 1,
+    "StreamingManager": 1,
+    "VFXManager": 1,
+    "PreloadData": 5,
+    "AudioListener": 12,
+    "AudioSource": 2,
+    "RenderSettings": 4,
+    "FlareLayer": 12,
+    "LightmapSettings": 4,
+    "AudioLowPassFilter": 1,
+    "NavMeshSettings": 4,
+    "ParticleSystemRenderer": 154,
+    "SpriteRenderer": 123,
+    "LightingSettings": 4,
+    "PhysicsMaterial2D": 3,
+    "AudioMixerController": 1,
+    "AudioMixerGroupController": 5,
+    "AudioMixerSnapshotController": 1,
+    "BoxCollider": 5,
+    "Light": 112,
+    "VideoPlayer": 1
+  },
+  "per_source": {
+    "globalgamemanagers": {
+      "objects": 19,
+      "types": {
+        "AudioManager": 1,
+        "BuildSettings": 1,
+        "DelayedCallManager": 1,
+        "GraphicsSettings": 1,
+        "InputManager": 1,
+        "MonoManager": 1,
+        "NavMeshProjectSettings": 1,
+        "Physics2DSettings": 1,
+        "PhysicsManager": 1,
+        "PlayerSettings": 1,
+        "QualitySettings": 1,
+        "ResourceManager": 1,
+        "RuntimeInitializeOnLoadManager": 1,
+        "ScriptMapper": 1,
+        "StreamingManager": 1,
+        "TagManager": 1,
+        "TimeManager": 1,
+        "UnityConnectSettings": 1,
+        "VFXManager": 1
+      }
+    },
+    "globalgamemanagers.assets": {
+      "objects": 3002,
+      "types": {
+        "Material": 1,
+        "MonoScript": 2996,
+        "PreloadData": 1,
+        "Shader": 1,
+        "Sprite": 1,
+        "Texture2D": 2
+      }
+    },
+    "level0": {
+      "objects": 31827,
+      "types": {
+        "Animator": 47,
+        "AudioListener": 10,
+        "AudioLowPassFilter": 1,
+        "AudioSource": 1,
+        "BoxCollider2D": 28,
+        "Camera": 20,
+        "Canvas": 394,
+        "CanvasGroup": 2678,
+        "CanvasRenderer": 4932,
+        "CircleCollider2D": 11,
+        "FlareLayer": 10,
+        "GameObject": 5674,
+        "LightingSettings": 1,
+        "LightmapSettings": 1,
+        "MeshFilter": 43,
+        "MeshRenderer": 43,
+        "MonoBehaviour": 12214,
+        "NavMeshSettings": 1,
+        "ParticleSystem": 1,
+        "ParticleSystemRenderer": 1,
+        "RectTransform": 5503,
+        "RenderSettings": 1,
+        "Rigidbody2D": 36,
+        "SpriteRenderer": 5,
+        "Transform": 171
+      }
+    },
+    "level1": {
+      "objects": 38,
+      "types": {
+        "AudioListener": 1,
+        "Camera": 1,
+        "Canvas": 1,
+        "CanvasRenderer": 2,
+        "FlareLayer": 1,
+        "GameObject": 9,
+        "LightingSettings": 1,
+        "LightmapSettings": 1,
+        "MonoBehaviour": 10,
+        "NavMeshSettings": 1,
+        "RectTransform": 3,
+        "RenderSettings": 1,
+        "Transform": 6
+      }
+    },
+    "level2": {
+      "objects": 12,
+      "types": {
+        "AudioListener": 1,
+        "Camera": 1,
+        "FlareLayer": 1,
+        "GameObject": 2,
+        "LightingSettings": 1,
+        "LightmapSettings": 1,
+        "MonoBehaviour": 1,
+        "NavMeshSettings": 1,
+        "RenderSettings": 1,
+        "Transform": 2
+      }
+    },
+    "level3": {
+      "objects": 11,
+      "types": {
+        "GameObject": 3,
+        "LightingSettings": 1,
+        "LightmapSettings": 1,
+        "MonoBehaviour": 1,
+        "NavMeshSettings": 1,
+        "RenderSettings": 1,
+        "Transform": 3
+      }
+    },
+    "resources.assets": {
+      "objects": 450,
+      "types": {
+        "BoxCollider2D": 1,
+        "Camera": 1,
+        "GameObject": 17,
+        "Material": 9,
+        "MeshFilter": 5,
+        "MeshRenderer": 5,
+        "MonoBehaviour": 17,
+        "ParticleSystem": 7,
+        "ParticleSystemRenderer": 7,
+        "Rigidbody2D": 1,
+        "Shader": 26,
+        "Sprite": 162,
+        "SpriteRenderer": 2,
+        "TextAsset": 3,
+        "Texture2D": 170,
+        "Transform": 17
+      }
+    },
+    "sharedassets0.assets": {
+      "objects": 54866,
+      "types": {
+        "AnimationClip": 169,
+        "Animator": 55,
+        "AnimatorController": 29,
+        "AudioClip": 419,
+        "AudioMixerController": 1,
+        "AudioMixerGroupController": 5,
+        "AudioMixerSnapshotController": 1,
+        "AudioSource": 1,
+        "BoxCollider": 5,
+        "BoxCollider2D": 726,
+        "Camera": 1,
+        "Canvas": 19,
+        "CanvasGroup": 472,
+        "CanvasRenderer": 971,
+        "CircleCollider2D": 172,
+        "Font": 14,
+        "GameObject": 11922,
+        "Light": 112,
+        "Material": 43,
+        "MeshFilter": 9399,
+        "MeshRenderer": 9346,
+        "MonoBehaviour": 6464,
+        "MonoScript": 1,
+        "ParticleSystem": 146,
+        "ParticleSystemRenderer": 146,
+        "PhysicsMaterial2D": 3,
+        "PreloadData": 1,
+        "RectTransform": 1081,
+        "Rigidbody2D": 262,
+        "Shader": 15,
+        "Sprite": 919,
+        "SpriteRenderer": 116,
+        "TextAsset": 28,
+        "Texture2D": 960,
+        "Transform": 10841,
+        "VideoPlayer": 1
+      }
+    },
+    "sharedassets1.assets": {
+      "objects": 91145,
+      "types": {
+        "GameObject": 15815,
+        "MeshFilter": 14735,
+        "MeshRenderer": 14735,
+        "MonoBehaviour": 30044,
+        "PreloadData": 1,
+        "Transform": 15815
+      }
+    },
+    "sharedassets2.assets": {
+      "objects": 1,
+      "types": {
+        "PreloadData": 1
+      }
+    },
+    "sharedassets3.assets": {
+      "objects": 1,
+      "types": {
+        "PreloadData": 1
+      }
+    }
+  },
+  "unique_inventory_script_classes": 425,
+  "monoscripts_actual": 2997,
+  "monoscripts_referenced_by_mb": 426,
+  "monoscripts_unreferenced": [
+    [
+      "globalgamemanagers.assets",
+      6
+    ],
+    [
+      "globalgamemanagers.assets",
+      8
+    ],
+    [
+      "globalgamemanagers.assets",
+      9
+    ],
+    [
+      "globalgamemanagers.assets",
+      10
+    ],
+    [
+      "globalgamemanagers.assets",
+      11
+    ],
+    [
+      "globalgamemanagers.assets",
+      12
+    ],
+    [
+      "globalgamemanagers.assets",
+      13
+    ],
+    [
+      "globalgamemanagers.assets",
+      14
+    ],
+    [
+      "globalgamemanagers.assets",
+      15
+    ],
+    [
+      "globalgamemanagers.assets",
+      16
+    ],
+    [
+      "globalgamemanagers.assets",
+      17
+    ],
+    [
+      "globalgamemanagers.assets",
+      18
+    ],
+    [
+      "globalgamemanagers.assets",
+      19
+    ],
+    [
+      "globalgamemanagers.assets",
+      21
+    ],
+    [
+      "globalgamemanagers.assets",
+      22
+    ],
+    [
+      "globalgamemanagers.assets",
+      23
+    ],
+    [
+      "globalgamemanagers.assets",
+      24
+    ],
+    [
+      "globalgamemanagers.assets",
+      25
+    ],
+    [
+      "globalgamemanagers.assets",
+      26
+    ],
+    [
+      "globalgamemanagers.assets",
+      27
+    ],
+    [
+      "globalgamemanagers.assets",
+      28
+    ],
+    [
+      "globalgamemanagers.assets",
+      29
+    ],
+    [
+      "globalgamemanagers.assets",
+      30
+    ],
+    [
+      "globalgamemanagers.assets",
+      31
+    ],
+    [
+      "globalgamemanagers.assets",
+      32
+    ],
+    [
+      "globalgamemanagers.assets",
+      33
+    ],
+    [
+      "globalgamemanagers.assets",
+      34
+    ],
+    [
+      "globalgamemanagers.assets",
+      37
+    ],
+    [
+      "globalgamemanagers.assets",
+      38
+    ],
+    [
+      "globalgamemanagers.assets",
+      39
+    ],
+    [
+      "globalgamemanagers.assets",
+      40
+    ],
+    [
+      "globalgamemanagers.assets",
+      41
+    ],
+    [
+      "globalgamemanagers.assets",
+      42
+    ],
+    [
+      "globalgamemanagers.assets",
+      43
+    ],
+    [
+      "globalgamemanagers.assets",
+      44
+    ],
+    [
+      "globalgamemanagers.assets",
+      45
+    ],
+    [
+      "globalgamemanagers.assets",
+      47
+    ],
+    [
+      "globalgamemanagers.assets",
+      48
+    ],
+    [
+      "globalgamemanagers.assets",
+      49
+    ],
+    [
+      "globalgamemanagers.assets",
+      50
+    ],
+    [
+      "globalgamemanagers.assets",
+      51
+    ],
+    [
+      "globalgamemanagers.assets",
+      52
+    ],
+    [
+      "globalgamemanagers.assets",
+      53
+    ],
+    [
+      "globalgamemanagers.assets",
+      54
+    ],
+    [
+      "globalgamemanagers.assets",
+      55
+    ],
+    [
+      "globalgamemanagers.assets",
+      56
+    ],
+    [
+      "globalgamemanagers.assets",
+      57
+    ],
+    [
+      "globalgamemanagers.assets",
+      58
+    ],
+    [
+      "globalgamemanagers.assets",
+      59
+    ],
+    [
+      "globalgamemanagers.assets",
+      60
+    ]
+  ],
+  "mb_missing_script": 20,
+  "mb_without_script": 1,
+  "mb_script_resolve_fail": 0,
+  "peek_name_fail": 0,
+  "read_errors": [],
+  "characterpack_probe": {
+    "path": "/home/dadounipattate/.local/share/Steam/steamapps/common/Streets of Rogue/Character Pack/CharacterPack.dat",
+    "exists": true,
+    "size": 390260,
+    "first32_hex": "2001202020ffffffff01202020202020200c022020200f417373656d626c792d",
+    "sha256_prefix": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
+    "unitypy_objects": 0,
+    "unitypy_types": {},
+    "utf16_markers": []
+  }
+}

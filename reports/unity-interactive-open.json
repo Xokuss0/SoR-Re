@@ -1,0 +1,137 @@
+{
+  "generated_at_utc": "2026-12-17T19:55:18Z",
+  "status": "passed",
+  "errors": [],
+  "working_copy": "runtime/unity-project/ExportedProject",
+  "editor": "Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+  "unity_version": "2022.3.60f1",
+  "changeset": "5f63fdee6d95",
+  "log": {
+    "path": "logs/unity-interactive-open.log",
+    "exists": true,
+    "bytes": 138422,
+    "sha256": "818e501bbe46bc8aac5c4b759338ddd0a7f11c6e9be3ed2821dde9cfce645b61"
+  },
+  "launch": {
+    "mode": "interactive_gui",
+    "batch_mode": false,
+    "nographics": false,
+    "launch_cli": "Unity -openfile",
+    "openfile_scene": "Assets/Scenes/StartScreen.unity",
+    "cli_openfile_in_log": true,
+    "log_batch_mode_no": true,
+    "window_protocol": "",
+    "desktop": "1280 x 800 @ 60 Hz",
+    "opengl_version": "4.5",
+    "window_title": "Unity - ExportedProject - StartScreen - Windows, Mac, Linux - Unity 2022.3.60f1 <OpenGL 4.5>",
+    "window_geometry": {
+      "width": 875,
+      "height": 800
+    },
+    "project_loaded": true,
+    "project_load_seconds": 8.016,
+    "scene_opening_seconds": 3.239212529,
+    "project_info": {
+      "type": "ProjectInfo",
+      "version": 2,
+      "phase": "Immediate",
+      "time": 1797536308361,
+      "processId": 824203,
+      "projectLoad": 8.016498412,
+      "projectInit": 3.746330153,
+      "templateInit": 0.0,
+      "packageManagerInit": 0.132598915,
+      "assetDatabaseInit": 0.100617886,
+      "globalIlluminationInit": 0.00157123,
+      "assembliesLoad": 0.443501517,
+      "unityExtensionsInit": 0.003347031,
+      "assetDatabaseRefresh": 0.0,
+      "sceneOpening": 3.239212529
+    },
+    "editor_info": {
+      "type": "EditorInfo",
+      "version": 2,
+      "phase": "Immediate",
+      "time": 1797536308361,
+      "processId": 824203,
+      "editorVersion": "2022.3.60f1 (5f63fdee6d95)",
+      "branch": "2022.3/staging",
+      "buildType": "Release",
+      "platform": "Linux"
+    },
+    "entitlement_resolved": true,
+    "mode_loaded": true,
+    "xdg_config_isolated": true,
+    "temp_config_path": "/tmp/sor-unity-gui-config",
+    "temp_config_removed": true,
+    "live_prefs_path": "~/.config/unity3d/Streets of Rogue/Streets of Rogue/prefs",
+    "live_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+    "sample_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+    "live_prefs_unchanged": true
+  },
+  "scene": {
+    "path": "Assets/Scenes/StartScreen.unity",
+    "name": "StartScreen",
+    "opening_project_via_file": "/home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject/Assets/Scenes/StartScreen.unity",
+    "opening_marker": "Opening scene 'Assets/Scenes/StartScreen.unity'",
+    "loaded_marker": "Loaded scene 'Assets/Scenes/StartScreen.unity'",
+    "opened": true,
+    "loaded": true,
+    "scene_opening_seconds": 3.239212529,
+    "window_title_shows_scene": true,
+    "launch_via_unity_cli_openfile": true
+  },
+  "console": {
+    "errors": 0,
+    "warnings": 2,
+    "warning_log_occurrences": 2,
+    "warning_message": "OnLevelWasLoaded was found on LeanTween",
+    "observed_in": "logs/unity-interactive-open-console.png"
+  },
+  "log_metrics": {
+    "crash_hits": [],
+    "xadd_extension_present": false,
+    "xcursor_image_load_cursor_present": false,
+    "script_errors": 0,
+    "import_errors": 0,
+    "shader_errors": 0,
+    "compiler_errors_present": false,
+    "project_loading_completed": true,
+    "scene_open_marker_present": true,
+    "scene_loaded_marker_present": true,
+    "cli_openfile_present": true
+  },
+  "exit": {
+    "method": "File > Exit menu",
+    "exit_code": 0,
+    "clean": true
+  },
+  "library": {
+    "path": "runtime/unity-project/ExportedProject/Library",
+    "exists_after": true,
+    "reused_existing": true,
+    "note": "The graphical Editor opened the existing cached Library; the project loaded in 8.016 seconds."
+  },
+  "project_settings_added_by_interactive_editor": [
+    "PackageManagerSettings.asset"
+  ],
+  "screenshots": [
+    {
+      "view": "scene",
+      "path": "logs/unity-interactive-open.png",
+      "width": 875,
+      "height": 800,
+      "bytes": 101109,
+      "sha256": "6d60d64af073daddaea6e76c325447a091092a7cdc5597273dd50323ba746e49"
+    },
+    {
+      "view": "console",
+      "path": "logs/unity-interactive-open-console.png",
+      "width": 875,
+      "height": 800,
+      "bytes": 36301,
+      "sha256": "40d859a09df1f0403ba3d46cbbd7436653daf7011915137656ee8e88e1b375f4"
+    }
+  ],
+  "note": "Interactive graphical Editor launched through Unity CLI -openfile; opened and loaded a real exported scene with no SIGSEGV/Xcursor/compile/import errors; Console showed 0 errors and 2 LeanTween deprecation warnings; Editor exited cleanly through File > Exit."
+}

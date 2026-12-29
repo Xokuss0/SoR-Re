@@ -1,0 +1,43 @@
+{
+  "session": "legacy",
+  "shots": {
+    "fallback-on": {
+      "file": "legacy-01-on.png",
+      "bytes": 410393,
+      "sha256": "b8eb357c5582ecee471b29f76bce1ddedef3d03423aa4dd89cabaf0890f691b5"
+    }
+  },
+  "loadAtStart": [
+    11.58740234375,
+    9.9775390625,
+    7.1298828125
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=1 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=1 ambiance=1",
+  "prefs_boot": {
+    "sor.ai.ambient": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.greetings": "1"
+  },
+  "prefs_off": {
+    "sor.ai.ambiance": "0",
+    "sor.ai.ambient": "0",
+    "sor.ai.classic": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.salutations": "0"
+  },
+  "prefs_on": {
+    "sor.ai.ambiance": "1",
+    "sor.ai.ambient": "1",
+    "sor.ai.classic": "0",
+    "sor.ai.greetings": "1",
+    "sor.ai.salutations": "1"
+  },
+  "checks": {
+    "boot_fallback_on": true,
+    "off_both_zero": true,
+    "on_both_one": true,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/step7/proof/regression/legacy.game.log",
+  "log_sha256": "ce8f5d332d3d56317509a118f82aeef03548af83eda88d6a22a9b45ac1cdebb3"
+}

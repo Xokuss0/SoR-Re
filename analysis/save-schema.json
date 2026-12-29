@@ -1,0 +1,5602 @@
+{
+  "generated_from": [
+    "analysis/code-index.jsonl",
+    "data/saves/save-summary.json",
+    "reports/save-dump-summary.json"
+  ],
+  "save_related_classes": {
+    "AgentRels": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "alignedList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "loyalList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "friendlyList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "submissiveList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "neutralList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "annoyedList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "hostileList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        }
+      ],
+      "field_count": 7,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "CampaignData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "campaignName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "campaignDescription",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "numLevels",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "levelNameList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "levelThemeList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "levelList",
+          "type": "System.Collections.Generic.List`1<LevelData>",
+          "attributes": []
+        },
+        {
+          "name": "chunkPackToCampaignList",
+          "type": "System.Collections.Generic.List`1<ChunkPackData>",
+          "attributes": []
+        },
+        {
+          "name": "mutatorList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "useOnlyChunkPacks",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "character",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "character2",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "character3",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "character4",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterData",
+          "type": "SaveCharacterData",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterData2",
+          "type": "SaveCharacterData",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterData3",
+          "type": "SaveCharacterData",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterData4",
+          "type": "SaveCharacterData",
+          "attributes": []
+        },
+        {
+          "name": "publishedFileID",
+          "type": "Steamworks.PublishedFileId_t",
+          "attributes": []
+        },
+        {
+          "name": "publishedFileName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "versionNum",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 20,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "ChunkData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "chunkName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "shape",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "functionType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "spawnerList",
+          "type": "System.Collections.Generic.List`1<SpawnerBasic>",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterList",
+          "type": "System.Collections.Generic.List`1<SaveCharacterData>",
+          "attributes": []
+        },
+        {
+          "name": "userCreated",
+          "type": "bool",
+          "attributes": []
+        }
+      ],
+      "field_count": 7,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "ChunkPackData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "chunkPackName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chunkPackDescription",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chunkList",
+          "type": "System.Collections.Generic.List`1<ChunkData>",
+          "attributes": []
+        },
+        {
+          "name": "publishedFileID",
+          "type": "Steamworks.PublishedFileId_t",
+          "attributes": []
+        },
+        {
+          "name": "publishedFileName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "versionNum",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 6,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "Color32Light": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "r",
+          "type": "byte",
+          "attributes": []
+        },
+        {
+          "name": "g",
+          "type": "byte",
+          "attributes": []
+        },
+        {
+          "name": "b",
+          "type": "byte",
+          "attributes": []
+        },
+        {
+          "name": "a",
+          "type": "byte",
+          "attributes": []
+        }
+      ],
+      "field_count": 4,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "ConfigSaveData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "configName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "configType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "activeElements",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        }
+      ],
+      "field_count": 3,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "ControllerScheme": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "leftKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "rightKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "downKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "upKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "aimLeftKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "aimRightKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "aimDownKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "aimUpKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectLeftKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectRightKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectDownKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectUpKey",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectNext",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "selectPrev",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "attack",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "cancel",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "specialAbility",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "interact",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "inventory",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "quests",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "stats",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "useItem",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "useHealth",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "itemA",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "itemB",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "itemX",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "itemY",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "item1",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "item2",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "item3",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "item4",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "item5",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "menu",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chat",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chatA",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 35,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "EndStats": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "killed",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "knockedOut",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "indirectlyKilled",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "innocentsKilled",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "angered",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "damageTaken",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "timeTaken",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "gunsUsed",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "meleeUsed",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "destruction",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "stoleItems",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "treasuresFound",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "moneyFound",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "moneySpent",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemsUsed",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 15,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "HighScore": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "skillPoints",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "skillLevel",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "agentName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "finalFloor",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "finalFloorText",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "timeTaken",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "timeTakenText",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "deathMethod",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "deathKiller",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 9,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "InvItemLight": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "invItemID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemNetID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "invItemName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "invItemRealName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "invItemDescription",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "spriteName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "invItemCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "equipped",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "hierarchy",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "hierarchy2",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "itemValue",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "slotNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "autoSortToolbarSlot",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "initCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "initCountAI",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "rewardCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "maxAmmo",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "lowCountThreshold",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "stackable",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "stackableContents",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canRepeatInShop",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "nonStackableInShop",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "specialDamage",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "incendiaryDamage",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "throwDistance",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "throwDamage",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "throwExtraDist",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "touchDamage",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "otherDamage",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "meleeDamage",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "meleeNoHit",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "nonLethal",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "hasCharges",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "startingItem",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canBeUsedOnDoor",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canBeUsedOnWindow",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canBeUsedOnSafe",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canBeUsedOnComputer",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "isKey",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "isSafeCombination",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "notInLoadoutMachine",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "noCountText",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "doesNoDamage",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "rapidFire",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "shortRangeProjectile",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "longerRapidFire",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "noRefills",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantStoreInATMMachine",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "itemType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "weaponCode",
+          "type": "weaponType",
+          "attributes": []
+        },
+        {
+          "name": "specificChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "specificSector",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "healthChange",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "statusEffect",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "goesInToolbar",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantBeCloned",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "dontAutomaticallySelect",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "thiefCantSteal",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "dontSelectNPC",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "isWeapon",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "isArmor",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "isArmorHead",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questItem",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questItemCanBuy",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "permanentHeadPiece",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "behindHair",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantShowHair",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantShowHairAtAll",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "destroyAtLevelEnd",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "specialMeleeTexture",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "doSpill",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canHaveStartingOwner",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "stealable",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "used",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "addedToMoneyCount",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "noSoundOnAgentHit",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "weaponToBeLoaded",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "reactOnTouch",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "noShadow",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "canCatchFire",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "rechargingItem",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "rechargeAmount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "rechargeAmountInverse",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "treasureVal",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "canHaveExtraAmmo",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "identifiedContents",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantDrop",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantDropNPC",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantDropSpecificCharacter",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "characterExclusive",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "characterExclusiveSpecificCharacter",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "hitSoundType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "armorDepletionType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "startingChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "ownerID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "canFix",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "tiedToItemCode",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "Categories",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "contents",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "chunks",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "sectors",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "speedMod",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "strengthMod",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "accuracyMod",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "enduranceMod",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "shadowOffset",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chanceToWear",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "gunKnockback",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "justAddedForNewCharacterEveryLevel",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "dontFlash",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "colliderSize",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 111,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "LevelData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "levelName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "levelTitle",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chunkList",
+          "type": "System.Collections.Generic.List`1<ChunkData>",
+          "attributes": []
+        },
+        {
+          "name": "chunkTiles",
+          "type": "System.Collections.Generic.List`1<LevelEditorTileChunk>",
+          "attributes": []
+        },
+        {
+          "name": "levelFeatures",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "levelMutators",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "levelDisaster",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "levelMusic",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "levelDifficulty",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "randomizeLevelContent",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "randomizeQuests",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "allowTeleport",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "levelTheme",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 13,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "LevelEditorTileChunk": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "tileFilled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "posX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "posY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "tileName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "rotation",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "directionX",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "directionY",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chunkID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chunkShape",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chunkMainTile",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "specificQuest",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 12,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "QuestLight": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "questType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questFlavor",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questText",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questGiverID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "hasQuestGiver",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questGiverName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questGiverPosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questGiverPosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questEnderID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "hasQuestEnder",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questEnderName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questEnderPosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questEnderPosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "playerID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "questTarget1ID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "questTarget2ID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "questTarget3ID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "questTarget1Type",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget2Type",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget3Type",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget1NameReal",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget2NameReal",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget3NameReal",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTarget1PosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTarget2PosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTarget3PosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTarget1PosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTarget2PosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTarget3PosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "questTargetDestroyed",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "questTargetDead",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "questTargetZombified",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "targetItem",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "questTargetName1",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTargetName2",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questTargetName3",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "reward1",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "reward2",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "startingItem1",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "startingItem2",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "chunkQuestGiver",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chunkQuestEnder",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "chunkTarget",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "totalTargets",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "targetIDName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "tookRetrieveTarget",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questStatus",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questStatusCode",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "wasAccepted",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "failureReason",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "questSlotNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "playerTally",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "itemsDestroyed",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "chosenChunkID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "ownerID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "ownerIDs",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "discovered",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "setTeleportOnce",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "killedOnQuest",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "angeredOnQuest",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "boughtItem",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "questNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "extraVar",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 63,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "RandomElement": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "rName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "rChance",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 2,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "RandomList": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "rName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "rCategory",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "rObjectType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "elementList",
+          "type": "System.Collections.Generic.List`1<RandomElement>",
+          "attributes": []
+        },
+        {
+          "name": "elementListDefinition",
+          "type": "System.Collections.Generic.List`1<RandomElement>",
+          "attributes": []
+        }
+      ],
+      "field_count": 5,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SaveCharacterData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "characterName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "characterDescription",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "bodyType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "bodyColorName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "hairType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "hairColorName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "facialHair",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "skinColorName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "legsColorName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "eyesType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "eyesColorName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "endurance",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "strength",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "accuracy",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "speed",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "specialAbility",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "bigQuest",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "traits",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "items",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "startingHeadPiece",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "exceededPoints",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "publishedFileID",
+          "type": "Steamworks.PublishedFileId_t",
+          "attributes": []
+        }
+      ],
+      "field_count": 22,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SaveGameData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "invalidate",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "randomSeedLetter",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "randomSeedNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "gameCode",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "filled",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "agentName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "agentOriginalName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "gender",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "firstName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "lastName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "health",
+          "type": "float[]",
+          "attributes": []
+        },
+        {
+          "name": "healthMax",
+          "type": "float[]",
+          "attributes": []
+        },
+        {
+          "name": "ghost",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "zombified",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "loud",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "shapeShifter",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "electronic",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "bodyGuarded",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "inhuman",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "preventStatusEffects",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "preventsMindControl",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "wontFlee",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "mustFlee",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "beast",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "enforcer",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "firefighter",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "shirtless",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "pantsless",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "scary",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "scary2",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "ownersNotHostile",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "bigCollider",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "hasMindControl",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "bodyguardedWantsRevenge",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "feelingLucky",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "feelingUnlucky",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "confused",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "diminutive",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "upperCrusty",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "aboveTheLaw",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "copsDontCare",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "superSpecialAbility",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "hardToSeeFromDistance",
+          "type": "float[]",
+          "attributes": []
+        },
+        {
+          "name": "timeSinceLastTookDrugs",
+          "type": "float[]",
+          "attributes": []
+        },
+        {
+          "name": "enduranceStatDefault",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "enduranceStatMod",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "speedMax",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "speedStatDefault",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "speedStatMod",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "strength",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "strengthMax",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "strengthStatDefault",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "strengthStatMod",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "accuracyStatDefault",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "accuracyStatMod",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "critChance",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "employerNum",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "debtAmount",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "revenueAmount",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "investment",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "specialAbilityCount",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "levelsGained",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "deathMethod",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "deathMethodItem",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "deathMethodObject",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "deathKiller",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "modMeleeSkill",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "modGunSkill",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "modToughness",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "modVigilant",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "playerColor",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "statusEffectList",
+          "type": "System.Collections.Generic.List`1<StatusEffectLight>[]",
+          "attributes": []
+        },
+        {
+          "name": "traitList",
+          "type": "System.Collections.Generic.List`1<Trait>[]",
+          "attributes": []
+        },
+        {
+          "name": "invItemList",
+          "type": "System.Collections.Generic.List`1<InvItemLight>[]",
+          "attributes": []
+        },
+        {
+          "name": "shownTraits",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        },
+        {
+          "name": "equippedWeapon",
+          "type": "InvItemLight[]",
+          "attributes": []
+        },
+        {
+          "name": "equippedSpecialAbility",
+          "type": "InvItemLight[]",
+          "attributes": []
+        },
+        {
+          "name": "equippedArmor",
+          "type": "InvItemLight[]",
+          "attributes": []
+        },
+        {
+          "name": "equippedArmorHead",
+          "type": "InvItemLight[]",
+          "attributes": []
+        },
+        {
+          "name": "defaultArmorHead",
+          "type": "InvItemLight[]",
+          "attributes": []
+        },
+        {
+          "name": "skillPoints",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "skillLevel",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "electionScore",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "electionBribedMob",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "setInitialCategories",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "category1",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "category2",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "category3",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "drankAlcoholicBeverages",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "firesExtinguished",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "mechHealth",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "usedOnlyFists",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "bigQuest",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "bigQuestStatusGame",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "bigQuestStatusTheme",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "bigQuestCountGame",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "bigQuestCountTheme",
+          "type": "int[]",
+          "attributes": []
+        },
+        {
+          "name": "gangbangersKilled",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "gravestonesDestroyed",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "timeTakenTotal",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "stockPrice",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "currentStockPrice",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "skinColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "skinColorName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "hairColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "hairColorName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "facialHairColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "facialHairColorName",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "bodyColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "legsColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "eyesColor",
+          "type": "Color32Light[]",
+          "attributes": []
+        },
+        {
+          "name": "hairType",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "facialHairType",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "headPieceType",
+          "type": "string[]",
+          "attributes": []
+        },
+        {
+          "name": "canHaveFacialHair",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "cantShowHairUnderHeadPiece",
+          "type": "bool[]",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterData",
+          "type": "SaveCharacterData[]",
+          "attributes": []
+        },
+        {
+          "name": "endStats",
+          "type": "EndStats[]",
+          "attributes": []
+        },
+        {
+          "name": "syringesIdentified",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "syringeReferences",
+          "type": "System.Collections.Generic.List`1<SyringeReference>",
+          "attributes": []
+        },
+        {
+          "name": "syringeColorsAvailable",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "questItemsGiven",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "usedChunks",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "challenges",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "originalChallenges",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "randomListTableKeys",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "randomListTableObjects",
+          "type": "System.Collections.Generic.List`1<RandomList>",
+          "attributes": []
+        },
+        {
+          "name": "randomListTableStaticKeys",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "randomListTableStaticObjects",
+          "type": "System.Collections.Generic.List`1<RandomList>",
+          "attributes": []
+        },
+        {
+          "name": "coopMode",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "fourPlayerMode",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "threePlayer",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "multiplayerMode",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "curLevel",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "curLevelEndless",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "curLevelActual",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "didCanalHoles",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "levelTheme",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "useCustomLevelChunks",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "campaignName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "chunkPackNames",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "useOnlyChunkPackChunks",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "loadoutsForMachine1",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "loadoutsForMachine2",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "loadoutsForMachine3",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "loadoutsForMachine4",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "characterStartingItems1",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "characterStartingItems2",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "characterStartingItems3",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "characterStartingItems4",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "continues",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 151,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SaveTileData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "saveWorldDataWall",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataWall>",
+          "attributes": []
+        },
+        {
+          "name": "saveWorldDataFloor",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataFloor>",
+          "attributes": []
+        },
+        {
+          "name": "saveWorldDataObject",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataObject>",
+          "attributes": []
+        },
+        {
+          "name": "saveWorldDataAgent",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataAgent>",
+          "attributes": []
+        },
+        {
+          "name": "saveWorldDataItem",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataItem>",
+          "attributes": []
+        },
+        {
+          "name": "saveWorldDataLight",
+          "type": "System.Collections.Generic.Dictionary`2<string, WorldDataLight>",
+          "attributes": []
+        },
+        {
+          "name": "streamingChunkObjectIDScattered",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "questLights",
+          "type": "System.Collections.Generic.List`1<QuestLight>",
+          "attributes": []
+        }
+      ],
+      "field_count": 8,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SettingsSaveData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "musicVolume",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "SFXVolume",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "gameLanguage",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "screenShakeDisabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "screenShakeHalved",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "freezeFramesDisabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "damageNumbersDisabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "objectGlowDisabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "autoSortInventory",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "autoAim",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "trackpadMode",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "showPlayerIdentifier",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "noShowNPCIdentifier",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "timerOn",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "profanityFilter",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "pvp",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "slowMotionMenus",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "slowMotionCinematic",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "autoEquipWeapons",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "bloodEnabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "soundWhenUnfocused",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "alienFXEnabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "fontSelection",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "endLevelTimer",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "splitScreenMode",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "splitScreenModeFourPlayer",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "cameraSpeedKeyboard",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "cameraSpeedG1",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "cameraSpeedG2",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "cameraSpeedG3",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "cameraSpeedG4",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "vibrationG1",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "vibrationG2",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "vibrationG3",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "vibrationG4",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "buttonImagesG1",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "buttonImagesG2",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "buttonImagesG3",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "buttonImagesG4",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "swapMouseButtons",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "minimapSetting",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "twitchOn",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "twitchName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "twitchChannel",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "twitchOAuth",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "twitchVoteDuration",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "twitchTraits",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "twitchLevelFeelings",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "twitchRewards",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "fanTranslationsOn",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "specialCharacterSizeFitting",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "usePolishCharacters",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "regionSetting",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "joystickAssignments",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "earlyProTips",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "proTips",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "finishedEarlyProTips",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "multLANPlayerName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multLANLevelSetting",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multInternetLevelSetting",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multHostPort",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multIPAddress",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multClientPort",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multGameTitle",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multPassword",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multPlayerLimit",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "multFilter",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 67,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SpawnerBasic": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "spawnerName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "spawnerType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "spawnerID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "levelEditorSpawner",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "startingChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "oneOfEachChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "oneOfEachScene",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "allOrNothingChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "allOrNothingScene",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "multipleInChunk",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "multipleInScene",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "scenarioChunk",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "scenarioChoice",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "scenarioScene",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "scenarioYes",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "scenarioYes2",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "allOrNothingYes",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "allOrNothingYes2",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "mustSpawn",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "skipRotations",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "totalNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "simplePosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "simplePosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "myPosX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "myPosY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "myScaleX",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "myScaleY",
+          "type": "float",
+          "attributes": []
+        },
+        {
+          "name": "leftPos",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "rightPos",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "topPos",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "bottomPos",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "spawnChance",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "spawnChance2",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "spawnChance3",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "important",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "ownerID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "ownedByID",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "extraVar",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "extraVarString",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "extraVarString2",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "extraVarString3",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "extraVarString4",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "spawned",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkN",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkS",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkE",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkW",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkNE",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkNW",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkSE",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "chunkSW",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "prison",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "floorLayer",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "defaultGoal",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "protectsProperty",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "patrolNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "lightSize",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "lightSizeMedX",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "lightSizeMedY",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "onlyFull",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "onlyMed",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "pointNum",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 65,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "StatusEffectLight": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "statusEffectName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "curTime",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "prevTime",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "onDisplay",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "startTime",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "infiniteTime",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "keepBetweenLevels",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "dontRemoveOnDeath",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "removeOnKnockout",
+          "type": "bool",
+          "attributes": []
+        }
+      ],
+      "field_count": 9,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "Steamworks.PublishedFileId_t": {
+      "assembly": "com.rlabrecque.steamworks.net",
+      "kind": "struct",
+      "base": "System.ValueType",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "Invalid",
+          "type": "Steamworks.PublishedFileId_t",
+          "attributes": []
+        },
+        {
+          "name": "m_PublishedFileId",
+          "type": "ulong",
+          "attributes": []
+        }
+      ],
+      "field_count": 2,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "ulong"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "ToString",
+          "return": "string",
+          "parameters": [],
+          "attributes": []
+        },
+        {
+          "name": "Equals",
+          "return": "bool",
+          "parameters": [
+            {
+              "name": "other",
+              "type": "object"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "GetHashCode",
+          "return": "int",
+          "parameters": [],
+          "attributes": []
+        },
+        {
+          "name": "op_Equality",
+          "return": "bool",
+          "parameters": [
+            {
+              "name": "x",
+              "type": "Steamworks.PublishedFileId_t"
+            },
+            {
+              "name": "y",
+              "type": "Steamworks.PublishedFileId_t"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "op_Inequality",
+          "return": "bool",
+          "parameters": [
+            {
+              "name": "x",
+              "type": "Steamworks.PublishedFileId_t"
+            },
+            {
+              "name": "y",
+              "type": "Steamworks.PublishedFileId_t"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "op_Explicit",
+          "return": "Steamworks.PublishedFileId_t",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "ulong"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "op_Explicit",
+          "return": "ulong",
+          "parameters": [
+            {
+              "name": "that",
+              "type": "Steamworks.PublishedFileId_t"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "Equals",
+          "return": "bool",
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Steamworks.PublishedFileId_t"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "CompareTo",
+          "return": "int",
+          "parameters": [
+            {
+              "name": "other",
+              "type": "Steamworks.PublishedFileId_t"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": ".cctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "SyringeReference": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "myEffect",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "myColor",
+          "type": "string",
+          "attributes": []
+        }
+      ],
+      "field_count": 2,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "TechSettingsSaveData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "setupFirstTime",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "lightingType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "vSyncEnabled",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "softwareCursor",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "monitorNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "resNum",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "fullScreen",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "fullScreenMode",
+          "type": "UnityEngine.FullScreenMode",
+          "attributes": []
+        },
+        {
+          "name": "player1Controller",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "player2Controller",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "player1Keyboard",
+          "type": "ControllerScheme",
+          "attributes": []
+        },
+        {
+          "name": "player1Gamepad",
+          "type": "ControllerScheme",
+          "attributes": []
+        },
+        {
+          "name": "player2Gamepad",
+          "type": "ControllerScheme",
+          "attributes": []
+        },
+        {
+          "name": "currentVersion",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "saveSlot",
+          "type": "int",
+          "attributes": []
+        }
+      ],
+      "field_count": 15,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "Trait": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "traitName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "requiresUpdates",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "addedInGame",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "upgradedOriginalTrait",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "justAddedForNewCharacterEveryLevel",
+          "type": "bool",
+          "attributes": []
+        }
+      ],
+      "field_count": 5,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "Unlock": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "extraCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "homeBaseCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "agentCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "bigQuestCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "challengeCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "floorCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "traitCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "traitCountCharacterCreation",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "abilityCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemCountCharacterCreation",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "itemCountFree",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "loadoutCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "achievementCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "unlockName",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "unlockNameType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "unlockDescriptionType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "unlockType",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "unlocked",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "nowAvailable",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "onlyInCharacterCreation",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "removeInMech",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "freeItem",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "notActive",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "unavailable",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "removal",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "replacing",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "isUpgrade",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantSwap",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "cantLose",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "dcUnlock",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "progressCount",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "progressList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "agents",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "categories",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "specialAbilities",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "leadingTraits",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "leadingItems",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "leadingBigQuests",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "prerequisites",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "cancellations",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "recommendations",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "upgrade",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "cost",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "cost2",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "cost3",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "notOnClient",
+          "type": "bool",
+          "attributes": []
+        }
+      ],
+      "field_count": 47,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "myName",
+              "type": "string"
+            },
+            {
+              "name": "myType",
+              "type": "string"
+            },
+            {
+              "name": "isUnlocked",
+              "type": "bool"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "myName",
+              "type": "string"
+            },
+            {
+              "name": "myType",
+              "type": "string"
+            },
+            {
+              "name": "isUnlocked",
+              "type": "bool"
+            },
+            {
+              "name": "myCost",
+              "type": "int"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "myName",
+              "type": "string"
+            },
+            {
+              "name": "myType",
+              "type": "string"
+            },
+            {
+              "name": "isUnlocked",
+              "type": "bool"
+            },
+            {
+              "name": "myCost",
+              "type": "int"
+            },
+            {
+              "name": "myCost2",
+              "type": "int"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "myName",
+              "type": "string"
+            },
+            {
+              "name": "myType",
+              "type": "string"
+            },
+            {
+              "name": "isUnlocked",
+              "type": "bool"
+            },
+            {
+              "name": "myCost",
+              "type": "int"
+            },
+            {
+              "name": "myCost2",
+              "type": "int"
+            },
+            {
+              "name": "myCost3",
+              "type": "int"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "CreateUnlock",
+          "return": "void",
+          "parameters": [
+            {
+              "name": "myName",
+              "type": "string"
+            },
+            {
+              "name": "myType",
+              "type": "string"
+            },
+            {
+              "name": "isUnlocked",
+              "type": "bool"
+            },
+            {
+              "name": "myCost",
+              "type": "int"
+            },
+            {
+              "name": "myCost2",
+              "type": "int"
+            },
+            {
+              "name": "myCost3",
+              "type": "int"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "CompareTo",
+          "return": "int",
+          "parameters": [
+            {
+              "name": "otherUnlock",
+              "type": "Unlock"
+            }
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    "UnlockSaveData": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "unlocks",
+          "type": "System.Collections.Generic.List`1<Unlock>",
+          "attributes": []
+        },
+        {
+          "name": "highScores",
+          "type": "System.Collections.Generic.List`1<HighScore>",
+          "attributes": []
+        },
+        {
+          "name": "customCharacterSlots",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "storedItem",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "storedItem2",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "storedItem3",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "storedItem4",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "storedItem5",
+          "type": "InvItemLight",
+          "attributes": []
+        },
+        {
+          "name": "totalDeaths",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "totalWins",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "totalGamesPlayed",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "nuggets",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "lastDailyRun",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "finishedTutorial",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "viewedReadThis",
+          "type": "bool",
+          "attributes": []
+        },
+        {
+          "name": "currentVersion",
+          "type": "string",
+          "attributes": []
+        },
+        {
+          "name": "loadoutList",
+          "type": "System.Collections.Generic.List`1<Unlock>[]",
+          "attributes": []
+        },
+        {
+          "name": "rewardConfigConsoleList",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        },
+        {
+          "name": "traitConfigConsoleList",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        },
+        {
+          "name": "mutatorConfigConsoleList",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        }
+      ],
+      "field_count": 20,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataAgent": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "saveToFile",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "agentNameList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "deadList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "disappearedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "healthList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "wandererList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "angleList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "streamingChunkObjectIDList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "relsList",
+          "type": "System.Collections.Generic.List`1<AgentRels>",
+          "attributes": []
+        },
+        {
+          "name": "originalPosListX",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "originalPosListY",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "newPosListX",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "newPosListY",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "invItemList",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        },
+        {
+          "name": "invItemCountList",
+          "type": "System.Collections.Generic.List`1<int>[]",
+          "attributes": []
+        }
+      ],
+      "field_count": 17,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataFloor": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "destroyedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "floorTypeList",
+          "type": "System.Collections.Generic.List`1<floorMaterialType>",
+          "attributes": []
+        }
+      ],
+      "field_count": 4,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataItem": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "itemNameList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "itemCountList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "streamingChunkObjectIDList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        }
+      ],
+      "field_count": 5,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataLight": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "destroyedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        }
+      ],
+      "field_count": 3,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataObject": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<float>",
+          "attributes": []
+        },
+        {
+          "name": "objectNameList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "wallDownListX",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "wallDownListY",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "intList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "intList2",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "stringList",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "stringList2",
+          "type": "System.Collections.Generic.List`1<string>",
+          "attributes": []
+        },
+        {
+          "name": "boolList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "boolList2",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "boolList3",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "boolList4",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "destroyedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "disappearedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "functionalList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "playerAddedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "damageTotalList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "streamingChunkObjectIDList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "invItemList",
+          "type": "System.Collections.Generic.List`1<string>[]",
+          "attributes": []
+        },
+        {
+          "name": "invItemCountList",
+          "type": "System.Collections.Generic.List`1<int>[]",
+          "attributes": []
+        }
+      ],
+      "field_count": 21,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "WorldDataWall": {
+      "assembly": "Assembly-CSharp",
+      "kind": "class",
+      "base": "System.Object",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "xList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "yList",
+          "type": "System.Collections.Generic.List`1<int>",
+          "attributes": []
+        },
+        {
+          "name": "destroyedList",
+          "type": "System.Collections.Generic.List`1<bool>",
+          "attributes": []
+        },
+        {
+          "name": "wallTypeList",
+          "type": "System.Collections.Generic.List`1<wallMaterialType>",
+          "attributes": []
+        }
+      ],
+      "field_count": 4,
+      "methods": [
+        {
+          "name": ".ctor",
+          "return": "void",
+          "parameters": [],
+          "attributes": []
+        }
+      ]
+    },
+    "floorMaterialType": {
+      "assembly": "Assembly-CSharp",
+      "kind": "enum",
+      "base": "System.Enum",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "value__",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "None",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "ClearFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Water",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Ice",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Hole",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Normal",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "MetalFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "GreyTile",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "PurpleRug",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "BlueRug",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DarkBlueRug",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "GreenRug",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "RedRug",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "BathroomTile",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Checkerboard",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "OfficeFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "CasinoFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "HideoutFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "BankFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "HospitalFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "ArmoryFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "PoliceStationFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "FactoryFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DrugDenFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "PrisonFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "CaveFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DirtFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Bathhouse",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DanceFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Gym",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Mall",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Posh",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "WoodClean",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "WoodSlats",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Bridge",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "IceRink",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Pool",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Canal",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "FlamePit",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "ConveyorBelt",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "CityParkFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "CleanTiles",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DirtyTiles",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DanceFloorRaised",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "CleanTilesRaised",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "ArenaFloor",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "SmallTiles",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "ElectronicPlates",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "SolidPlates",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "MetalPlates",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Muted",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Facility",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Checkerboard2",
+          "type": "floorMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "BrickIndoor",
+          "type": "floorMaterialType",
+          "attributes": []
+        }
+      ],
+      "field_count": 55,
+      "methods": []
+    },
+    "questStatusType": {
+      "assembly": "Assembly-CSharp",
+      "kind": "enum",
+      "base": "System.Enum",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "value__",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "NotAccepted",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "Accepted",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "Done",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "Failed",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "Completed",
+          "type": "questStatusType",
+          "attributes": []
+        },
+        {
+          "name": "None",
+          "type": "questStatusType",
+          "attributes": []
+        }
+      ],
+      "field_count": 7,
+      "methods": []
+    },
+    "wallMaterialType": {
+      "assembly": "Assembly-CSharp",
+      "kind": "enum",
+      "base": "System.Enum",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "value__",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "None",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Normal",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Wood",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Border",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Steel",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Glass",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Door",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "DoorOpen",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Window",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "Bars",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "BarbedWire",
+          "type": "wallMaterialType",
+          "attributes": []
+        },
+        {
+          "name": "LockdownWall",
+          "type": "wallMaterialType",
+          "attributes": []
+        }
+      ],
+      "field_count": 13,
+      "methods": []
+    },
+    "weaponType": {
+      "assembly": "Assembly-CSharp",
+      "kind": "enum",
+      "base": "System.Enum",
+      "attributes": [],
+      "fields": [
+        {
+          "name": "value__",
+          "type": "int",
+          "attributes": []
+        },
+        {
+          "name": "None",
+          "type": "weaponType",
+          "attributes": []
+        },
+        {
+          "name": "WeaponProjectile",
+          "type": "weaponType",
+          "attributes": []
+        },
+        {
+          "name": "WeaponThrown",
+          "type": "weaponType",
+          "attributes": []
+        },
+        {
+          "name": "WeaponMelee",
+          "type": "weaponType",
+          "attributes": []
+        }
+      ],
+      "field_count": 5,
+      "methods": []
+    }
+  },
+  "class_count": 37,
+  "save_samples_summary": {
+    "BackupGameSettings.json": {
+      "root_type": "SettingsSaveData",
+      "bytes": 2391,
+      "top_keys": 68,
+      "array_lengths": {
+        "joystickAssignments": 5
+      }
+    },
+    "BackupGameSettings2.json": {
+      "root_type": "SettingsSaveData",
+      "bytes": 2391,
+      "top_keys": 68,
+      "array_lengths": {
+        "joystickAssignments": 5
+      }
+    },
+    "BackupGameUnlocks.json": {
+      "root_type": "UnlockSaveData",
+      "bytes": 211262,
+      "top_keys": 21,
+      "array_lengths": {
+        "unlocks": 534,
+        "customCharacterSlots": 16,
+        "loadoutList": 30
+      }
+    },
+    "BackupGameUnlocks2.json": {
+      "root_type": "UnlockSaveData",
+      "bytes": 211239,
+      "top_keys": 21,
+      "array_lengths": {
+        "unlocks": 534,
+        "customCharacterSlots": 16,
+        "loadoutList": 30
+      }
+    },
+    "BackupSavedGame.json": {
+      "root_type": "SaveGameData",
+      "bytes": 390650,
+      "top_keys": 152,
+      "array_lengths": {
+        "filled": 30,
+        "agentName": 30,
+        "agentOriginalName": 30,
+        "gender": 30,
+        "firstName": 30,
+        "lastName": 30,
+        "health": 30,
+        "healthMax": 30,
+        "ghost": 30,
+        "zombified": 30,
+        "loud": 30,
+        "shapeShifter": 30,
+        "electronic": 30,
+        "bodyGuarded": 30,
+        "inhuman": 30,
+        "preventStatusEffects": 30,
+        "preventsMindControl": 30,
+        "wontFlee": 30,
+        "mustFlee": 30,
+        "beast": 30,
+        "enforcer": 30,
+        "firefighter": 30,
+        "shirtless": 30,
+        "pantsless": 30,
+        "scary": 30,
+        "scary2": 30,
+        "ownersNotHostile": 30,
+        "bigCollider": 30,
+        "hasMindControl": 30,
+        "bodyguardedWantsRevenge": 30,
+        "feelingLucky": 30,
+        "feelingUnlucky": 30,
+        "confused": 30,
+        "diminutive": 30,
+        "upperCrusty": 30,
+        "aboveTheLaw": 30,
+        "copsDontCare": 30,
+        "superSpecialAbility": 30,
+        "hardToSeeFromDistance": 30,
+        "timeSinceLastTookDrugs": 30,
+        "enduranceStatDefault": 30,
+        "enduranceStatMod": 30,
+        "speedMax": 30,
+        "speedStatDefault": 30,
+        "speedStatMod": 30,
+        "strength": 30,
+        "strengthMax": 30,
+        "strengthStatDefault": 30,
+        "strengthStatMod": 30,
+        "accuracyStatDefault": 30,
+        "accuracyStatMod": 30,
+        "critChance": 30,
+        "employerNum": 30,
+        "debtAmount": 30,
+        "revenueAmount": 30,
+        "investment": 30,
+        "specialAbilityCount": 30,
+        "levelsGained": 30,
+        "deathMethod": 30,
+        "deathMethodItem": 30,
+        "deathMethodObject": 30,
+        "deathKiller": 30,
+        "modMeleeSkill": 30,
+        "modGunSkill": 30,
+        "modToughness": 30,
+        "modVigilant": 30,
+        "statusEffectList": 30,
+        "traitList": 30,
+        "invItemList": 30,
+        "shownTraits": 30,
+        "equippedWeapon": 30,
+        "equippedSpecialAbility": 30,
+        "equippedArmor": 30,
+        "equippedArmorHead": 30,
+        "defaultArmorHead": 30,
+        "skillPoints": 30,
+        "skillLevel": 30,
+        "electionScore": 30,
+        "electionBribedMob": 30,
+        "setInitialCategories": 30,
+        "category1": 30,
+        "category2": 30,
+        "category3": 30,
+        "drankAlcoholicBeverages": 30,
+        "firesExtinguished": 30,
+        "mechHealth": 30,
+        "usedOnlyFists": 30,
+        "bigQuest": 30,
+        "bigQuestStatusGame": 30,
+        "bigQuestStatusTheme": 30,
+        "bigQuestCountGame": 30,
+        "bigQuestCountTheme": 30,
+        "skinColor": 30,
+        "skinColorName": 30,
+        "hairColor": 30,
+        "hairColorName": 30,
+        "facialHairColor": 30,
+        "facialHairColorName": 30,
+        "bodyColor": 30,
+        "legsColor": 30,
+        "eyesColor": 30,
+        "hairType": 30,
+        "facialHairType": 30,
+        "headPieceType": 30,
+        "canHaveFacialHair": 30,
+        "cantShowHairUnderHeadPiece": 30,
+        "customCharacterData": 30,
+        "endStats": 30,
+        "syringesIdentified": 2,
+        "syringeReferences": 20,
+        "syringeColorsAvailable": 2,
+        "usedChunks": 96,
+        "randomListTableKeys": 836,
+        "randomListTableObjects": 836,
+        "randomListTableStaticKeys": 836,
+        "randomListTableStaticObjects": 836,
+        "characterStartingItems1": 4
+      }
+    },
+    "BackupSavedGame2.json": {
+      "root_type": "SaveGameData",
+      "bytes": 391950,
+      "top_keys": 152,
+      "array_lengths": {
+        "filled": 30,
+        "agentName": 30,
+        "agentOriginalName": 30,
+        "gender": 30,
+        "firstName": 30,
+        "lastName": 30,
+        "health": 30,
+        "healthMax": 30,
+        "ghost": 30,
+        "zombified": 30,
+        "loud": 30,
+        "shapeShifter": 30,
+        "electronic": 30,
+        "bodyGuarded": 30,
+        "inhuman": 30,
+        "preventStatusEffects": 30,
+        "preventsMindControl": 30,
+        "wontFlee": 30,
+        "mustFlee": 30,
+        "beast": 30,
+        "enforcer": 30,
+        "firefighter": 30,
+        "shirtless": 30,
+        "pantsless": 30,
+        "scary": 30,
+        "scary2": 30,
+        "ownersNotHostile": 30,
+        "bigCollider": 30,
+        "hasMindControl": 30,
+        "bodyguardedWantsRevenge": 30,
+        "feelingLucky": 30,
+        "feelingUnlucky": 30,
+        "confused": 30,
+        "diminutive": 30,
+        "upperCrusty": 30,
+        "aboveTheLaw": 30,
+        "copsDontCare": 30,
+        "superSpecialAbility": 30,
+        "hardToSeeFromDistance": 30,
+        "timeSinceLastTookDrugs": 30,
+        "enduranceStatDefault": 30,
+        "enduranceStatMod": 30,
+        "speedMax": 30,
+        "speedStatDefault": 30,
+        "speedStatMod": 30,
+        "strength": 30,
+        "strengthMax": 30,
+        "strengthStatDefault": 30,
+        "strengthStatMod": 30,
+        "accuracyStatDefault": 30,
+        "accuracyStatMod": 30,
+        "critChance": 30,
+        "employerNum": 30,
+        "debtAmount": 30,
+        "revenueAmount": 30,
+        "investment": 30,
+        "specialAbilityCount": 30,
+        "levelsGained": 30,
+        "deathMethod": 30,
+        "deathMethodItem": 30,
+        "deathMethodObject": 30,
+        "deathKiller": 30,
+        "modMeleeSkill": 30,
+        "modGunSkill": 30,
+        "modToughness": 30,
+        "modVigilant": 30,
+        "statusEffectList": 30,
+        "traitList": 30,
+        "invItemList": 30,
+        "shownTraits": 30,
+        "equippedWeapon": 30,
+        "equippedSpecialAbility": 30,
+        "equippedArmor": 30,
+        "equippedArmorHead": 30,
+        "defaultArmorHead": 30,
+        "skillPoints": 30,
+        "skillLevel": 30,
+        "electionScore": 30,
+        "electionBribedMob": 30,
+        "setInitialCategories": 30,
+        "category1": 30,
+        "category2": 30,
+        "category3": 30,
+        "drankAlcoholicBeverages": 30,
+        "firesExtinguished": 30,
+        "mechHealth": 30,
+        "usedOnlyFists": 30,
+        "bigQuest": 30,
+        "bigQuestStatusGame": 30,
+        "bigQuestStatusTheme": 30,
+        "bigQuestCountGame": 30,
+        "bigQuestCountTheme": 30,
+        "skinColor": 30,
+        "skinColorName": 30,
+        "hairColor": 30,
+        "hairColorName": 30,
+        "facialHairColor": 30,
+        "facialHairColorName": 30,
+        "bodyColor": 30,
+        "legsColor": 30,
+        "eyesColor": 30,
+        "hairType": 30,
+        "facialHairType": 30,
+        "headPieceType": 30,
+        "canHaveFacialHair": 30,
+        "cantShowHairUnderHeadPiece": 30,
+        "customCharacterData": 30,
+        "endStats": 30,
+        "syringesIdentified": 2,
+        "syringeReferences": 20,
+        "syringeColorsAvailable": 2,
+        "questItemsGiven": 4,
+        "usedChunks": 76,
+        "randomListTableKeys": 836,
+        "randomListTableObjects": 836,
+        "randomListTableStaticKeys": 836,
+        "randomListTableStaticObjects": 836,
+        "characterStartingItems1": 4
+      }
+    },
+    "BackupTechSettings.json": {
+      "root_type": "TechSettingsSaveData",
+      "bytes": 2275,
+      "top_keys": 16,
+      "array_lengths": {}
+    },
+    "BackupTechSettings2.json": {
+      "root_type": "TechSettingsSaveData",
+      "bytes": 2275,
+      "top_keys": 16,
+      "array_lengths": {}
+    },
+    "GameSettings.json": {
+      "root_type": "SettingsSaveData",
+      "bytes": 2391,
+      "top_keys": 68,
+      "array_lengths": {
+        "joystickAssignments": 5
+      }
+    },
+    "GameUnlocks.json": {
+      "root_type": "UnlockSaveData",
+      "bytes": 211262,
+      "top_keys": 21,
+      "array_lengths": {
+        "unlocks": 534,
+        "customCharacterSlots": 16,
+        "loadoutList": 30
+      }
+    },
+    "SavedGame.json": {
+      "root_type": "SaveGameData",
+      "bytes": 391359,
+      "top_keys": 152,
+      "array_lengths": {
+        "filled": 30,
+        "agentName": 30,
+        "agentOriginalName": 30,
+        "gender": 30,
+        "firstName": 30,
+        "lastName": 30,
+        "health": 30,
+        "healthMax": 30,
+        "ghost": 30,
+        "zombified": 30,
+        "loud": 30,
+        "shapeShifter": 30,
+        "electronic": 30,
+        "bodyGuarded": 30,
+        "inhuman": 30,
+        "preventStatusEffects": 30,
+        "preventsMindControl": 30,
+        "wontFlee": 30,
+        "mustFlee": 30,
+        "beast": 30,
+        "enforcer": 30,
+        "firefighter": 30,
+        "shirtless": 30,
+        "pantsless": 30,
+        "scary": 30,
+        "scary2": 30,
+        "ownersNotHostile": 30,
+        "bigCollider": 30,
+        "hasMindControl": 30,
+        "bodyguardedWantsRevenge": 30,
+        "feelingLucky": 30,
+        "feelingUnlucky": 30,
+        "confused": 30,
+        "diminutive": 30,
+        "upperCrusty": 30,
+        "aboveTheLaw": 30,
+        "copsDontCare": 30,
+        "superSpecialAbility": 30,
+        "hardToSeeFromDistance": 30,
+        "timeSinceLastTookDrugs": 30,
+        "enduranceStatDefault": 30,
+        "enduranceStatMod": 30,
+        "speedMax": 30,
+        "speedStatDefault": 30,
+        "speedStatMod": 30,
+        "strength": 30,
+        "strengthMax": 30,
+        "strengthStatDefault": 30,
+        "strengthStatMod": 30,
+        "accuracyStatDefault": 30,
+        "accuracyStatMod": 30,
+        "critChance": 30,
+        "employerNum": 30,
+        "debtAmount": 30,
+        "revenueAmount": 30,
+        "investment": 30,
+        "specialAbilityCount": 30,
+        "levelsGained": 30,
+        "deathMethod": 30,
+        "deathMethodItem": 30,
+        "deathMethodObject": 30,
+        "deathKiller": 30,
+        "modMeleeSkill": 30,
+        "modGunSkill": 30,
+        "modToughness": 30,
+        "modVigilant": 30,
+        "statusEffectList": 30,
+        "traitList": 30,
+        "invItemList": 30,
+        "shownTraits": 30,
+        "equippedWeapon": 30,
+        "equippedSpecialAbility": 30,
+        "equippedArmor": 30,
+        "equippedArmorHead": 30,
+        "defaultArmorHead": 30,
+        "skillPoints": 30,
+        "skillLevel": 30,
+        "electionScore": 30,
+        "electionBribedMob": 30,
+        "setInitialCategories": 30,
+        "category1": 30,
+        "category2": 30,
+        "category3": 30,
+        "drankAlcoholicBeverages": 30,
+        "firesExtinguished": 30,
+        "mechHealth": 30,
+        "usedOnlyFists": 30,
+        "bigQuest": 30,
+        "bigQuestStatusGame": 30,
+        "bigQuestStatusTheme": 30,
+        "bigQuestCountGame": 30,
+        "bigQuestCountTheme": 30,
+        "skinColor": 30,
+        "skinColorName": 30,
+        "hairColor": 30,
+        "hairColorName": 30,
+        "facialHairColor": 30,
+        "facialHairColorName": 30,
+        "bodyColor": 30,
+        "legsColor": 30,
+        "eyesColor": 30,
+        "hairType": 30,
+        "facialHairType": 30,
+        "headPieceType": 30,
+        "canHaveFacialHair": 30,
+        "cantShowHairUnderHeadPiece": 30,
+        "customCharacterData": 30,
+        "endStats": 30,
+        "syringesIdentified": 2,
+        "syringeReferences": 20,
+        "syringeColorsAvailable": 2,
+        "questItemsGiven": 2,
+        "usedChunks": 85,
+        "randomListTableKeys": 836,
+        "randomListTableObjects": 836,
+        "randomListTableStaticKeys": 836,
+        "randomListTableStaticObjects": 836,
+        "characterStartingItems1": 4
+      }
+    },
+    "TechSettings.json": {
+      "root_type": "TechSettingsSaveData",
+      "bytes": 2275,
+      "top_keys": 16,
+      "array_lengths": {}
+    }
+  },
+  "notes": [
+    "All save roots are [Serializable] classes serialized by System.Runtime.Serialization.Formatters.Binary.BinaryFormatter (Mono).",
+    "CharacterPackData is not present in any of the 26 decompiled assemblies; CharacterPack.dat root carries that name but is not a BinaryFormatter type."
+  ]
+}

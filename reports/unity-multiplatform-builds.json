@@ -1,0 +1,145 @@
+{
+  "generated_at_utc": "2026-12-29T01:06:58Z",
+  "host_os": "Linux (CachyOS)",
+  "editor": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
+  "editor_version": "2022.3.60f1",
+  "linux_pipeline": "scripts/unity_validate_and_build.py (validation + build + launch Linux)",
+  "requested_platforms": [
+    "windows",
+    "macos",
+    "android",
+    "ios"
+  ],
+  "platforms": {
+    "windows": {
+      "status": "passed",
+      "label": "Windows x86_64 (Mono)",
+      "build_report": "reports/unity-windows-build.json",
+      "verification_report": "reports/unity-windows-verification.json",
+      "build_log": "logs/unity-windows-build.log",
+      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue.exe",
+      "output_bytes": 666624,
+      "checks_passed": 15,
+      "check_count": 15,
+      "output_bytes_kind": "exe_file_bytes",
+      "runtime_tested": true,
+      "runtime_evidence": "reports/multiplatform/windows-wine-smoke.json",
+      "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception ; pas de Windows natif ni de partie complete.",
+      "modules": {
+        "WindowsStandaloneSupport": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport",
+          "exists": true
+        }
+      }
+    },
+    "macos": {
+      "status": "passed",
+      "label": "macOS (.app, Mono)",
+      "build_report": "reports/unity-macos-build.json",
+      "verification_report": "reports/unity-macos-verification.json",
+      "build_log": "logs/unity-macos-build.log",
+      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/macos-build/StreetsOfRogue.app",
+      "output_bytes": 198789469,
+      "checks_passed": 17,
+      "check_count": 17,
+      "output_bytes_kind": "app_bundle_tree_bytes",
+      "runtime_tested": false,
+      "runtime_evidence": null,
+      "runtime_scope": null,
+      "modules": {
+        "MacStandaloneSupport": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/MacStandaloneSupport",
+          "exists": true
+        }
+      }
+    },
+    "android": {
+      "status": "passed",
+      "label": "Android APK (IL2CPP arm64-v8a)",
+      "build_report": "reports/unity-android-build.json",
+      "verification_report": "reports/unity-android-verification.json",
+      "build_log": "logs/unity-android-build.log",
+      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/android-build/StreetsOfRogue.apk",
+      "output_bytes": 177367329,
+      "checks_passed": 20,
+      "check_count": 20,
+      "output_bytes_kind": "apk_file_bytes",
+      "runtime_tested": true,
+      "runtime_evidence": "reports/multiplatform/android-device-smoke.json",
+      "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
+      "modules": {
+        "AndroidPlayer": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer",
+          "exists": true
+        },
+        "AndroidPlayer/SDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+          "exists": true
+        },
+        "AndroidPlayer/NDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK",
+          "exists": true
+        },
+        "AndroidPlayer/OpenJDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK",
+          "exists": true
+        }
+      }
+    },
+    "ios": {
+      "status": "passed",
+      "label": "iOS Xcode project (IL2CPP)",
+      "build_report": "reports/unity-ios-build.json",
+      "verification_report": "reports/unity-ios-verification.json",
+      "build_log": "logs/unity-ios-build.log",
+      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/ios-build",
+      "output_bytes": 1546511264,
+      "checks_passed": 17,
+      "check_count": 17,
+      "output_bytes_kind": "xcode_project_tree_bytes",
+      "runtime_tested": false,
+      "runtime_evidence": null,
+      "runtime_scope": null,
+      "modules": {
+        "iOSSupport": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/iOSSupport",
+          "exists": true
+        }
+      }
+    }
+  },
+  "linux": {
+    "status": "passed",
+    "label": "Linux x86_64 (Mono)",
+    "build_report": "reports/unity-linux-build.json",
+    "launch_report": "reports/unity-linux-launch.json",
+    "build_log": "logs/unity-linux-build.log",
+    "launch_log": "logs/unity-linux-launch.log",
+    "output_path": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
+    "output_bytes": 176461992,
+    "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+    "managed_assembly_sha256": "c3c079f195d1eced60c6700765cf0b2771038b762a5a4153ec2b300b3fbc005e",
+    "output_bytes_kind": "build_tree_bytes",
+    "runtime_tested": true,
+    "runtime_evidence": "reports/unity-linux-launch.json",
+    "runtime_scope": "Validation et lancement headless Linux : menu principal, 37/37 IWC, profil desktop, 0 exception ; gameplay et FPS non re-mesures.",
+    "launch_stop_reason": "boot_markers_seen_and_settled",
+    "launch_markers_seen_at_sec": 2.75,
+    "iwc_verified_entries": 37
+  },
+  "status": "passed",
+  "runtime_tested": true,
+  "runtime_tested_scope": {
+    "linux": "headless launch to main menu + 37/37 IWC + 0 exception",
+    "windows": "Wine 11.23 headless: boot to main menu, 37 IWC files present, Galaxy disabled, 0 exception",
+    "android": "device: cold start, main menu, Options>Graphics 1600x720, 37 .dat, 32 characters (6 DLC); gameplay/touch/FPS untested",
+    "macos": "not run (no macOS host)",
+    "ios": "not built/signed/run (no macOS/Xcode)"
+  },
+  "limits": [
+    "La validation du script pour Windows/macOS/Android/iOS est statique (structure, binaires, signature APK, 37 contenus décompressés vérifiés par SHA256) ; les preuves d'exécution Windows (Wine) et Android (appareil) viennent de rapports de smoke séparés lus par le script.",
+    "iOS : Unity Linux peut générer le projet Xcode ; la compilation IPA, la signature et l'exécution exigent macOS + Xcode.",
+    "Les bibliothèques natives Rewired Windows/macOS/Android/iOS ne sont pas fournies par l'export Linux d'origine ; Rewired retombe sur l'entrée Unity (clavier/souris limité, pas de tactile dédié).",
+    "Aucun plugin natif RakNet/Steam n'est embarqué sur ces cibles : le mode hors ligne fonctionne sans, le multijoueur en ligne/LAN n'est pas garanti."
+  ]
+}

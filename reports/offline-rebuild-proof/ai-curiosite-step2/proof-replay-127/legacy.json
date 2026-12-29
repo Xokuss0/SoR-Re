@@ -1,0 +1,59 @@
+{
+  "session": "legacy",
+  "loadAtStart": [
+    7.83349609375,
+    5.45947265625,
+    3.89990234375
+  ],
+  "samplesHash": {
+    "files": 14,
+    "sha256": "aed359b453f738d400a193d452ec39ab8d97e1b71560574cc9e8da792c108378"
+  },
+  "log": "/tmp/replay14/s2/legacy.game.log",
+  "log_sha256": "39e3f49531d96f52ab3a7f01328d01b400f332b7842c61fafe70d24a5e7af30b",
+  "home": "/tmp/replay14/s2/home-legacy",
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=1 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=1 temoignage=0 salutations=0 ambiance=0",
+  "shots": {
+    "legacy-01-ia-fallback-on": {
+      "file": "legacy-01-ia-fallback-on.png",
+      "bytes": 410568,
+      "sha256": "700c85aee7d8e99de87c519df9823a78bd60f542b66d76fb5b1f4c5255d680ba"
+    },
+    "legacy-02-ia-fallback-off": {
+      "file": "legacy-02-ia-fallback-off.png",
+      "bytes": 433494,
+      "sha256": "8d9f22942a99231e2a6ef5912b5d790f9815ea5dcc595011c74826ca3c59c093"
+    }
+  },
+  "prefs_boot": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosity": "1"
+  },
+  "prefs_off": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "0",
+    "sor.ai.curiosity": "0"
+  },
+  "prefs_on": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1"
+  },
+  "checks": {
+    "boot_fallback_curiosite1": true,
+    "mirror_written_zero": true,
+    "mirror_written_one": true
+  },
+  "exception_count": 0,
+  "exception_lines": [],
+  "prefs": {
+    "sor.ai.classic": "0",
+    "sor.ai.curiosite": "1",
+    "sor.ai.curiosity": "1"
+  },
+  "loadAtEnd": [
+    7.87451171875,
+    5.611328125,
+    3.9833984375
+  ]
+}

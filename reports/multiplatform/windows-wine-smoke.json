@@ -1,0 +1,34 @@
+{
+  "platform": "windows",
+  "method": "Wine 11.23 + gamescope headless (prefix Wine isole dans /tmp, HOME isole)",
+  "result": "boot_ok",
+  "saw_boot": true,
+  "window_gain_focus": true,
+  "iwc_log": "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=0, characters copied=0 (deja installes au lancement precedent)",
+  "galaxy_log": "Offline mode: Steam not initialized and GOG Galaxy SDK disabled",
+  "exceptions_seen": 0,
+  "runtime_tested": true,
+  "limits": [
+    "Test de demarrage sous Wine uniquement, pas sur Windows natif.",
+    "Pas de mesure de FPS ni de test de partie complete."
+  ],
+  "log_sha256": "36991c4294b47a2b6ab1d7129e1fa04d91def4d4d383cdf8c1e7665c4c2a8b77",
+  "log_bytes": 7940,
+  "markers_seen": [
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited",
+    "------- LOADED SCENE -------",
+    "Offline mode: Steam not initialized and GOG Galaxy SDK disabled",
+    "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=0, characters copied=0",
+    "Window Gain Focus"
+  ],
+  "fallback_library_missing": [
+    "LightFX.dll"
+  ],
+  "warnings_seen": [
+    "Rewired: The Action \"ChatJ\" does not exist."
+  ],
+  "fallback_handler_lines": 24,
+  "rerun_after_144_patches": true,
+  "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception ; pas de Windows natif ni de partie complete.",
+  "iwc_installed_dat_count": 37
+}

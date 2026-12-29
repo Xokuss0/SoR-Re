@@ -1,0 +1,291 @@
+{
+  "generated_at_utc": "2026-12-28T23:10:52Z",
+  "scope": "Optimisation globale 28 dec. 2026 : taille du build, profil mobile 60 FPS, code mort, verification.",
+  "size": {
+    "before": {
+      "build_tree_bytes": 347684888,
+      "build_tree_files": 238,
+      "report_total_size_bytes": 347404188,
+      "assembly_csharp_sha256": "02d15e6e583bc0eb3b322a6c10733837840288c818615e7bfd3ec583f925c9af"
+    },
+    "after": {
+      "build_tree_bytes": 176462097,
+      "build_tree_files": 221,
+      "after_launch_tree_bytes": 176462105,
+      "after_launch_tree_files": 222,
+      "report_total_size_bytes": 176181405,
+      "assembly_csharp_sha256": "d3f9d3cdd90ca6463bd49510856ad620a13dae16a6c0b026ef2a1612828de1ba",
+      "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8"
+    },
+    "build_tree_bytes_saved": 171222791,
+    "build_tree_percent_saved": 49.25,
+    "report_bytes_saved": 171222783,
+    "report_percent_saved": 49.29,
+    "note": "build_tree is the pre-launch count from the build report (221 files); the smoke launch creates unity.lock (8 bytes), giving 222 files / 176462105 bytes.",
+    "eos_plugins_archived_bytes": 54330775,
+    "integrated_workshop_content": {
+      "raw_bytes": 36337097,
+      "compressed_bytes": 3642584,
+      "saved_bytes": 32694513,
+      "files": 37,
+      "chunk_packs": 15,
+      "characters": 22
+    },
+    "lz4hc_data_unity3d_bytes": 10356854,
+    "remaining_largest": [
+      {
+        "path": "StreetsOfRogueLinux_Data/sharedassets0.resource",
+        "bytes": 70633376,
+        "note": "audio Vorbis deja compresse"
+      },
+      {
+        "path": "UnityPlayer.so",
+        "bytes": 32920480,
+        "note": "runtime Unity 2022.3.60f1"
+      },
+      {
+        "path": "StreetsOfRogueLinux_Data/Managed (total)",
+        "bytes": 46311424,
+        "note": "assemblies managees (total dossier Managed)"
+      }
+    ]
+  },
+  "perf_runs": {
+    "baseline-1": {
+      "json": "reports/perf-runs/opt-2026-12-28-baseline-1.json",
+      "json_sha256": "f8065624b86ad051c6b04dbea46124f3c28bc5ed29395dfffc5b141b3e1af570",
+      "game_log": "reports/perf-runs/opt-2026-12-28-baseline-1.game.log",
+      "game_log_sha256": "cf948bd9747b8053cfb5575e71fc4abf263b8f56983650d36e9281dad0c4adcd",
+      "durationSeconds": 60.003,
+      "fpsAvg": 651.712,
+      "fps1Low": 264.385,
+      "frameMsAvg": 1.532,
+      "frameMsP95": 2.181,
+      "frameMsP99": 2.989,
+      "frameMsWorst": 7.954,
+      "gcAllocBytesPerFrame": 8.368,
+      "gcCollections": {
+        "gen0": 0,
+        "gen1": 0,
+        "gen2": 0
+      },
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "load": {
+        "titleExitToReadyMs": 2576.037,
+        "transitionToReadyMs": -1,
+        "readyRealtime": 12.074
+      },
+      "log_sha256_driver": null,
+      "measurement_build_tree_bytes": null,
+      "note": "pre-change baseline measurement build"
+    },
+    "opt-default-1": {
+      "json": "reports/perf-runs/opt-2026-12-28-opt-default-1.json",
+      "json_sha256": "74a62aa8b4d82d2d7dcb1e410d6f2d0bbd63d358dba99b8b17fc223b7db582f6",
+      "game_log": "reports/perf-runs/opt-2026-12-28-opt-default-1.game.log",
+      "game_log_sha256": "a95bbf8c15beb81a5588902397e0abd887f3458a8dadbf0288c0afc90551f122",
+      "durationSeconds": 60.003,
+      "fpsAvg": 613.203,
+      "fps1Low": 261.162,
+      "frameMsAvg": 1.628,
+      "frameMsP95": 2.418,
+      "frameMsP99": 3.232,
+      "frameMsWorst": 9.92,
+      "gcAllocBytesPerFrame": 10.159,
+      "gcCollections": {
+        "gen0": 0,
+        "gen1": 0,
+        "gen2": 0
+      },
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "load": {
+        "titleExitToReadyMs": 2688.242,
+        "transitionToReadyMs": -1,
+        "readyRealtime": 12.462
+      },
+      "log_sha256_driver": null,
+      "measurement_build_tree_bytes": null,
+      "note": "intermediate measurement build"
+    },
+    "opt-mobile-1": {
+      "json": "reports/perf-runs/opt-2026-12-28-opt-mobile-1.json",
+      "json_sha256": "121f46c6e5e43b230906ce796ee3c9a3ecce3898f8f4a285893e317821941e11",
+      "game_log": "reports/perf-runs/opt-2026-12-28-opt-mobile-1.game.log",
+      "game_log_sha256": "7b46b39d2450d76e7682e2704adac7d8b34e7d0d47f21930e6a0586e84cc29e2",
+      "durationSeconds": 30.005,
+      "fpsAvg": 59.791,
+      "fps1Low": 56.756,
+      "frameMsAvg": 16.67,
+      "frameMsP95": 16.965,
+      "frameMsP99": 17.299,
+      "frameMsWorst": 18.402,
+      "gcAllocBytesPerFrame": 48.223,
+      "gcCollections": {
+        "gen0": 0,
+        "gen1": 0,
+        "gen2": 0
+      },
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "load": {
+        "titleExitToReadyMs": 2726.252,
+        "transitionToReadyMs": -1,
+        "readyRealtime": 12.632
+      },
+      "log_sha256_driver": null,
+      "measurement_build_tree_bytes": null,
+      "note": "intermediate measurement build"
+    },
+    "opt-default-2": {
+      "json": "reports/perf-runs/opt-2026-12-28-opt-default-2.json",
+      "json_sha256": "80def15bfa91d53da83487d4e4a8180262016b59162e18b4c4e7ab4909909936",
+      "game_log": "reports/perf-runs/opt-2026-12-28-opt-default-2.game.log",
+      "game_log_sha256": "71df2cc38e00c3e3702bc2d1a715043f9a6140e90e944d174c9ae51053748363",
+      "durationSeconds": 60.002,
+      "fpsAvg": 573.033,
+      "fps1Low": 191.395,
+      "frameMsAvg": 1.741,
+      "frameMsP95": 3.14,
+      "frameMsP99": 4.26,
+      "frameMsWorst": 10.92,
+      "gcAllocBytesPerFrame": 8.108,
+      "gcCollections": {
+        "gen0": 0,
+        "gen1": 0,
+        "gen2": 0
+      },
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "load": {
+        "titleExitToReadyMs": 2991.085,
+        "transitionToReadyMs": -1,
+        "readyRealtime": 12.671
+      },
+      "log_sha256_driver": null,
+      "measurement_build_tree_bytes": 176493493,
+      "note": "current measurement build (post audit fixes)"
+    },
+    "opt-mobile-2": {
+      "json": "reports/perf-runs/opt-2026-12-28-opt-mobile-2.json",
+      "json_sha256": "b3628760984d0b32613498c2113b50cfc52a95641c88e179d8f6825048fa586e",
+      "game_log": "reports/perf-runs/opt-2026-12-28-opt-mobile-2.game.log",
+      "game_log_sha256": "ba355761032d8327522b1de2d604859b49b66af3fde52e935dc563381cf6e265",
+      "durationSeconds": 30.003,
+      "fpsAvg": 59.761,
+      "fps1Low": 56.665,
+      "frameMsAvg": 16.674,
+      "frameMsP95": 17.044,
+      "frameMsP99": 17.355,
+      "frameMsWorst": 18.806,
+      "gcAllocBytesPerFrame": 48.928,
+      "gcCollections": {
+        "gen0": 0,
+        "gen1": 0,
+        "gen2": 0
+      },
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "load": {
+        "titleExitToReadyMs": 3345.553,
+        "transitionToReadyMs": -1,
+        "readyRealtime": 13.142
+      },
+      "log_sha256_driver": null,
+      "measurement_build_tree_bytes": 176493493,
+      "note": "current measurement build (post audit fixes)"
+    }
+  },
+  "perf_note": "Scene niveau 7, HOME isole, gamescope headless 1280x800, build de mesure. La charge de fond de la machine (Freebuff, Discord, navigateur, Steam : load average 3,5 a 9) a varie ; les FPS absolus desktop ne sont pas comparables strictement et aucun gain FPS desktop n est revendique. Les essais -2 sont sur le build de mesure final (post correctifs). Profil mobile force par SOR_MOBILE_PROFILE=1 : cible 60 FPS atteinte (59,761 moyen, 1% low 56,665) avec 0 GC ; le budget mobile reel reste non mesure.",
+  "mobile_persistence": {
+    "env_semantics": "SOR_MOBILE_PROFILE=1 simule Application.isMobilePlatform : le 1er lancement applique et sauvegarde le profil, le 2e lancement relit les prefs sauvegardees.",
+    "measurement_run1_log": "reports/perf-runs/opt-2026-12-28-mobile-persist-1.game.log",
+    "measurement_run2_log": "reports/perf-runs/opt-2026-12-28-mobile-persist-2.game.log",
+    "final_run2_log": "reports/perf-runs/opt-2026-12-28-mobile-persist-final-2.game.log",
+    "run1_applied": "quality=Fastest particles=50% camera=1.0 aiDiv=3 vSync=0 maxFps=60",
+    "run2_defaults": "quality=Fastest particles=50% camera=1.0 aiDiv=3 maxFps=60 (pas de ligne mobile profile applied)",
+    "exceptions": 0
+  },
+  "audit_fixes": [
+    "Deux gardes ajoutees dans MenuGUI.cs via patches.json (134 patches) : les boucles EOS RefreshMatches2 et PressedStartHostMatch2 attendent au maximum 60 images puis annulent proprement si EOSSDKComponent.Initialized reste faux (evite une boucle infinie depuis que les .so EOS sont archives).",
+    "SOR_MOBILE_PROFILE=1 simule la plateforme mobile (1er lancement applique, 2e relit les prefs) ; branche de persistance testee sur build mesure et build final.",
+    "Verificateur : echec explicite si un plugin EOS supprime reapparait dans Data/Plugins ou Assets/Plugins ; scripts/verify.py attend 2 plugins natifs.",
+    "IntegratedWorkshopContent.cs : le message d erreur nomme la source reelle (.dat ou .dat.gz) ; complete_unity_project.py ne recompresse plus les .dat.gz deja a jour."
+  ],
+  "validation": {
+    "final_build_report": "reports/unity-linux-build.json",
+    "final_build_status": "passed",
+    "final_build_tree": {
+      "files": 221,
+      "bytes": 176462097
+    },
+    "final_total_size_bytes": 176181405,
+    "final_launch_report": "reports/unity-linux-launch.json",
+    "final_launch_status": "passed",
+    "measure_build_report": "reports/unity-linux-build-measure.json",
+    "measure_build_status": "passed",
+    "measure_build_tree": {
+      "files": 221,
+      "bytes": 176493493
+    },
+    "measure_total_size_bytes": 176212801,
+    "measure_launch_report": "reports/unity-linux-launch-measure.json",
+    "measure_launch_status": "passed",
+    "native_plugins_deployed": [
+      "libRakNet.so",
+      "libsteam_api.so"
+    ],
+    "removed_unused_native_plugins_in_build": [],
+    "removed_unused_native_plugins_in_project": [],
+    "integrated_workshop_matches_manifest": true,
+    "integrated_workshop_project_verified": 37,
+    "integrated_workshop_installed_home_verified": 37,
+    "final_smoke_log": "reports/perf-runs/opt-2026-12-28-final-smoke.game.log",
+    "final_smoke_log_sha256": "ac095436c0e4d5d8cb8ed953d4ce99ca1c0c0ac4c1e8a28fcfc3918c3599b746",
+    "final_smoke_screenshots": [
+      "reports/perf-runs/opt-2026-12-28-final-menu.png",
+      "reports/perf-runs/opt-2026-12-28-final-level7.png",
+      "reports/perf-runs/opt-2026-12-28-final-options-display.png",
+      "reports/perf-runs/opt-2026-12-28-final-options-mobile.png"
+    ],
+    "final_smoke": {
+      "level7_loaded": true,
+      "integrated_workshop_ready": "15 chunk packs, 22 characters",
+      "preloaded": [
+        "libRakNet.so",
+        "libsteam_api.so"
+      ],
+      "f1_mobile_profile_applied": "quality=Fastest particles=50% camera=1.0 aiDiv=3 vSync=0 maxFps=60",
+      "exceptions": 0,
+      "errors": 0
+    },
+    "desktop_defaults_log": "quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0"
+  },
+  "limits": [
+    "Aucun module Android/iOS installe dans Unity 2022.3.60f1 (LinuxStandaloneSupport seul) et aucun appareil mobile : les 60 FPS mobiles reels ne sont pas mesures.",
+    "Le profil mobile (Fastest, particules 50 %, IA 1 image sur 3, cible 60 FPS, vSync 0) est verifie sur Linux avec SOR_MOBILE_PROFILE=1 (2 lancements) et via le bouton F1 ; le cap 60 FPS fonctionne, le budget CPU/GPU mobile reel reste a valider sur device.",
+    "Les FPS desktop dependent de la charge de fond ; les essais apres optimisation restent a 573-613 FPS moyen, 0 GC et 0 pause GC ; aucun gain FPS desktop mesurable n est revendique.",
+    "La taille restante est dominee par l audio Vorbis (~70,6 Mo), UnityPlayer.so (32,9 Mo) et les assemblies managees (~46,3 Mo)."
+  ],
+  "files_sha256": {
+    "scripts/complete_unity_project.py": "71b3767682fa180bc0f953dfeb59416980d9e80cb69aef9ea9cfee5a1b861a49",
+    "scripts/integrated_workshop_content/IntegratedWorkshopContent.cs": "233fbe034fbef590351cc72d1211beb4194e217b9eae3de9fd6a6539e6b30c05",
+    "scripts/offline_rebuild/OfflineOptions.cs": "dfb824d6955a7ae5282e3b435cc348bde968a243aae142d1b0b31d2b2ae0698b",
+    "scripts/offline_rebuild/OfflineRuntime.cs": "c732eb0ba0f4fbfad2a2e4a99c2e70ac8bc4b10af3e30aa5e5c8ac9ab6f556ba",
+    "scripts/offline_rebuild/Updater.cs": "813e484d8646c064bd229aaa8852a79987b7d69e3d7cb468871bb43ee51db53c",
+    "scripts/offline_rebuild/measurement/Updater.cs": "44abf32d758d7615c3d050118a82e34077b9b033d99574c90dbcb3e7c54b0cff",
+    "scripts/offline_rebuild/measurement/OfflinePerf.cs": "6d4404857790d62c055fc6a65fe2a0a0dc8b9123c34d375cb7b6a0ba83c3b01b",
+    "scripts/offline_rebuild/patches.json": "b56acf22bbd5b82382b4d562fc8f24bcf41577b8b150b316c6ad89e5d63676c8",
+    "scripts/unity_editor/UnityBuildLinux.cs": "f46df52771bcd3962be8d3eec875502dd97a5a7dfa42d9d35d2d9b7cd16603ed",
+    "scripts/unity_validate_and_build.py": "3dfc07ff1e28f2965ac42279a0fb79cbdf015c3b21596651c925c56d262b27dc",
+    "scripts/verify.py": "649bf1ab67e57ca8710c0d60b92e375c1c6dec28505e472923e89bb4ad668649",
+    "reports/unity-linux-build.json": "622346de70eb29d848bd70ee2a16836f2474d26187e6adc1a7f399ccb0365d23",
+    "reports/unity-linux-build-measure.json": "0e3335f1b30b50b129eddc5b57871639db2ff2e65b22ac2289a87550b243f0b8",
+    "reports/unity-linux-launch.json": "f2fffa64bbd7dbbcaa9edc6a026f9ba7ccae6a6fa780cc3b855c36f520d99ab9",
+    "reports/unity-linux-launch-measure.json": "480c8c8ac53250b3678876d6c4a854c54e4c679a7e33b42b979fdce863804e11",
+    "reports/unity-repairs.json": "d935f74d6ec43d67e16fe57c9ab4a61817f617748a39b1b47a29565f3a35477e",
+    "reports/perf-runs/opt-2026-12-28-opt-default-2.json": "80def15bfa91d53da83487d4e4a8180262016b59162e18b4c4e7ab4909909936",
+    "reports/perf-runs/opt-2026-12-28-opt-mobile-2.json": "b3628760984d0b32613498c2113b50cfc52a95641c88e179d8f6825048fa586e"
+  }
+}

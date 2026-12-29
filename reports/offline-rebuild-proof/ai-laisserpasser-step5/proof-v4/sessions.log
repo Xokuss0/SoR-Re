@@ -1,0 +1,36 @@
+=== ui 23:35:52 UTC
+rc=0 ui (10/10)
+=== legacy 23:36:20 UTC
+rc=0 legacy (4/4)
+=== corridor-on 23:36:42 UTC
+rc=0 corridor-on (8/8)
+=== corridor-off 23:37:39 UTC
+rc=0 corridor-off (8/8)
+=== inpath-on 23:38:36 UTC
+rc=0 inpath-on (8/8)
+=== inpath-off 23:39:39 UTC
+rc=0 inpath-off (9/9)
+=== probe-off 23:40:40 UTC
+rc=0 probe-off (0 exception)
+=== probe-on 23:41:11 UTC
+rc=0 probe-on (0 exception)
+Regression etapes 1, 2, 4, 6 sur le meme build final (sessions UI/legacy, voir regression/regression.log) :
+=== s1-toggles (etape 1) 23:45 UTC
+rc=0 s1-toggles (9/9)
+=== s1-persist-reset (etape 1) 23:45 UTC
+rc=0 s1-persist-reset (3/3)
+=== s1-relaunch (etape 1) 23:46 UTC
+rc=0 s1-relaunch (2/2)
+=== s2-ui1 (etape 2) 23:46 UTC
+rc=2 s2-ui1 (13/15 ; 2 faux attendus connus du harnais : ssvsave_unchanged_since_seed=false, ssvsave_contains_sor_ai=false)
+=== s2-ui2 + legacy (etape 2) 23:47 UTC
+rc=0 s2-ui2-legacy (ui2 1/1 ; legacy 3/3)
+=== s4-ui (etape 4) 23:42 UTC
+rc=0 s4-ui (10/10)
+=== s4-legacy (etape 4) 23:42 UTC
+rc=0 s4-legacy (4/4)
+=== s6-ui (etape 6) 23:42 UTC
+rc=0 s6-ui (13/13)
+=== s6-legacy (etape 6) 23:43 UTC
+rc=0 s6-legacy (4/4)
+Note : chemins /tmp/step5/... dans les JSON et journaux = sandbox de travail supprime apres copie dans ce dossier. Les JSON/out gardent le chemin du log joue ; la copie est <nom>.game.log dans ce dossier.

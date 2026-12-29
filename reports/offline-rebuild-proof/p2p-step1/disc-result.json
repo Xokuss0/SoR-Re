@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-20T17:47:56Z",
+  "build": {
+    "exeSha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
+    "dllSha256": "af091d7a692006d118c23c8566ec7b5a7c0449f196aabf6e9b4206c7c4d2e896",
+    "txtSha256": "107f75d6221d55b15ce1ee86fb62bee1e49d71f7b46941ef558a295990de3ad2"
+  },
+  "compatible": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "hostReady": true,
+        "discovered": false,
+        "hostDisplay": ":2"
+      },
+      {
+        "attempt": 2,
+        "hostReady": true,
+        "discovered": true,
+        "hostDisplay": ":2"
+      }
+    ],
+    "clientDisplay": ":1",
+    "attempt": 2,
+    "discoveredLine": [
+      "[P2P] LAN discovery found host 127.0.0.1:27015 (hotetest - v99i, compatible=True)"
+    ],
+    "modsLine": [
+      "[OfflineSave] Mods/custom content hash: mods-v1:a05bfda85ae77868f1a6eafa3d0e5cfb2c72cd07d5fbf2628a7a0caaeecf1c35 (37 file(s))"
+    ],
+    "hostSelfDiscovered": false,
+    "hostLog": "/tmp/sor-p2p-disc/out/step1-p2p-disc-compatible-host.game.log",
+    "log": "/tmp/sor-p2p-disc/out/step1-p2p-disc-compatible.game.log",
+    "shot": {
+      "file": "step1-p2p-disc-compatible.png",
+      "bytes": 58643,
+      "sha256": "42b218f847e87804eb548a5ced501863a7df5ab7b976aabb2101bc81e976fc3c"
+    }
+  },
+  "incompatible": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "hostReady": true,
+        "discovered": true,
+        "hostDisplay": ":2"
+      }
+    ],
+    "clientDisplay": ":1",
+    "attempt": 1,
+    "discoveredLine": [
+      "[P2P] LAN discovery found host 127.0.0.1:27015 (hotetest - v99i (incompatible), compatible=False)"
+    ],
+    "modsLine": [
+      "[OfflineSave] Mods/custom content hash: mods-v1:7fc225dd3f1ef22abc86662236bbbdd8409b72892fc62dda7f61181901dc561d (38 file(s))"
+    ],
+    "hostSelfDiscovered": false,
+    "hostLog": "/tmp/sor-p2p-disc/out/step1-p2p-disc-incompatible-host.game.log",
+    "log": "/tmp/sor-p2p-disc/out/step1-p2p-disc-incompatible.game.log",
+    "shot": {
+      "file": "step1-p2p-disc-incompatible.png",
+      "bytes": 58511,
+      "sha256": "283aaa130111680a4395b0920394dc51aa44c47ac199d206e10f8eb56fb09164"
+    }
+  }
+}

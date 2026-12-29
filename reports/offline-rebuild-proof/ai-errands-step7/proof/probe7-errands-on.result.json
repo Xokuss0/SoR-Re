@@ -1,0 +1,75 @@
+{
+  "name": "probe7-errands-on",
+  "on": true,
+  "loadStart": [
+    12.6904296875,
+    11.79248046875,
+    10.75146484375
+  ],
+  "prefs": {
+    "sor.ai.classic": "0",
+    "sor.ai.errands": "1"
+  },
+  "loadEnd": [
+    11.0185546875,
+    11.45068359375,
+    10.6689453125
+  ],
+  "data": {
+    "frames": 8355,
+    "fpsAvg": 556.937,
+    "fps1Low": 239.496,
+    "frameMsAvg": 1.784,
+    "frameMsP50": 1.666,
+    "frameMsP95": 2.685,
+    "frameMsP99": 3.497,
+    "frameMsWorst": 6.53,
+    "gcAllocBytesPerFrame": 23.484,
+    "gcAllocFrames": 324,
+    "gcCollections": {
+      "gen0": 0,
+      "gen1": 0,
+      "gen2": 0
+    },
+    "gcPauseCount": 0,
+    "gcPauseMsTotal": 0,
+    "durationSeconds": 15.002,
+    "sceneStable": true
+  },
+  "game": {
+    "start": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 16,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    },
+    "end": {
+      "curLevel": 7,
+      "agents": 43,
+      "objectsUpdate": 47,
+      "items": 19,
+      "playerHealth": 74,
+      "playerHealthMax": 80,
+      "playerX": 44.8,
+      "playerY": 15.44,
+      "skillLevel": 5,
+      "skillPoints": 10860
+    }
+  },
+  "exceptions": 0,
+  "prefs_boot_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=1 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "errandLines": 0,
+  "checks": {
+    "probe_done": true,
+    "zero_exceptions": true,
+    "prefs_on": true
+  },
+  "log": "/tmp/errands17/proof/probe7-errands-on.game.log",
+  "log_sha256": "db9f71aedb85faebb5ad05d2dd24ca3c6937a09df854cb6aa55f2c293030f50b"
+}

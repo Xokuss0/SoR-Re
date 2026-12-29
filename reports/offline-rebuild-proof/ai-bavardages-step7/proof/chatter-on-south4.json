@@ -1,0 +1,181 @@
+{
+  "session": "chatter-on",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 2,
+      "path": "/tmp/step7b/chatter-on-02-bubble.png",
+      "line": "[OfflineBavardage] say t=55.702 sinceLoad=55.70 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.27 text=Il parait que ca bouge dans le coin."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/step7b/chatter-on-03-bubble.png",
+      "line": "[OfflineBavardage] say t=56.955 sinceLoad=56.96 agent=Gangbanger#-331862 partner=Gangbanger#-328974 kind=reponse cat=bavardage_reponse d=1.23 text=M'en parle pas."
+    }
+  ],
+  "loadAtStart": [
+    7.13720703125,
+    3.9296875,
+    1.87060546875
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=1 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "e474dd7a073e59bda19118e4aca3fde996cdec9d41bc97a538b8dd1174eeef52",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "05d8df34aeb8f023433791cebc0240ef8e1fc288a88aec585f0e7a35dfcd5e84",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "b5fb95706ead89a567e5edde395b239e7e1f583a31abda9189405570428c6afa",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "3a27ad4b2f8486ac580dd4a22dd2526a093359fdc384532f26c9b5d281546bd4",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "5c503e16e67989f329b2ba28185493e098deb85d5dd4f2e798fd76fb7b7d46f3",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "0a57603b03c84cbb7857884a71decef4d03f8145fe473db6ecdc9dee6f6d1aae",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "bavLines": [
+    "[OfflineBavardage] pair t=20.547 a=Gangbanger#-328974 b=Gangbanger#-331862 d=0.10 next=8.86",
+    "[OfflineBavardage] say t=20.798 sinceLoad=20.80 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.23 text=Tu as vu ce qui se passe en ville ?",
+    "[OfflineBavardage] cancel t=22.051 agent=Gangbanger#-331862 reason=state",
+    "[OfflineBavardage] say t=55.702 sinceLoad=55.70 agent=Gangbanger#-328974 partner=Gangbanger#-331862 kind=ouverture cat=bavardage_ouverture d=0.27 text=Il parait que ca bouge dans le coin.",
+    "[OfflineBavardage] say t=56.955 sinceLoad=56.96 agent=Gangbanger#-331862 partner=Gangbanger#-328974 kind=reponse cat=bavardage_reponse d=1.23 text=M'en parle pas."
+  ],
+  "pairLines": [
+    "[OfflineBavardage] pair t=20.547 a=Gangbanger#-328974 b=Gangbanger#-331862 d=0.10 next=8.86"
+  ],
+  "says": [
+    {
+      "text": "Tu as vu ce qui se passe en ville ?",
+      "t": 20.798,
+      "sinceLoad": 20.8,
+      "agent": "Gangbanger#-328974",
+      "partner": "Gangbanger#-331862",
+      "kind": "ouverture",
+      "cat": "bavardage_ouverture",
+      "d": 0.23,
+      "next": null
+    },
+    {
+      "text": "Il parait que ca bouge dans le coin.",
+      "t": 55.702,
+      "sinceLoad": 55.7,
+      "agent": "Gangbanger#-328974",
+      "partner": "Gangbanger#-331862",
+      "kind": "ouverture",
+      "cat": "bavardage_ouverture",
+      "d": 0.27,
+      "next": null
+    },
+    {
+      "text": "M'en parle pas.",
+      "t": 56.955,
+      "sinceLoad": 56.96,
+      "agent": "Gangbanger#-331862",
+      "partner": "Gangbanger#-328974",
+      "kind": "reponse",
+      "cat": "bavardage_reponse",
+      "d": 1.23,
+      "next": null
+    }
+  ],
+  "sayCount": 3,
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "e474dd7a073e59bda19118e4aca3fde996cdec9d41bc97a538b8dd1174eeef52",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "05d8df34aeb8f023433791cebc0240ef8e1fc288a88aec585f0e7a35dfcd5e84",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "b5fb95706ead89a567e5edde395b239e7e1f583a31abda9189405570428c6afa",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "3a27ad4b2f8486ac580dd4a22dd2526a093359fdc384532f26c9b5d281546bd4",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "5c503e16e67989f329b2ba28185493e098deb85d5dd4f2e798fd76fb7b7d46f3",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "0a57603b03c84cbb7857884a71decef4d03f8145fe473db6ecdc9dee6f6d1aae",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "ouvertureCount": 2,
+  "reponseCount": 1,
+  "unmatchedReplies": [],
+  "exchangeGaps": [
+    34.904
+  ],
+  "pairGaps": {
+    "Gangbanger#-328974+Gangbanger#-331862": 34.904
+  },
+  "minGapPerAgent": {
+    "Gangbanger#-328974": 34.904
+  },
+  "sameNpcUnderBubble": [],
+  "outOfRange": [],
+  "firstSinceLoad": 20.8,
+  "kinds": [
+    "ouverture",
+    "reponse"
+  ],
+  "cats": [
+    "bavardage_ouverture",
+    "bavardage_reponse"
+  ],
+  "badCats": [],
+  "checks": {
+    "boot_chatter_1": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "exchange_opening_then_reply": true,
+    "within_3u": true,
+    "first_exchange_ge_8s": true,
+    "global_gap_ge_6s": true,
+    "same_pair_cooldown_ge_30s": true,
+    "one_bubble_per_npc": true,
+    "only_chatter_categories": true,
+    "bubble_screenshots": true,
+    "player_alive": true
+  },
+  "log": "/tmp/step7b/chatter-on.game.log",
+  "log_sha256": "56fb3849c34d32ee9e057ac1b13383169ac89d23209c87c2c322abda62dce81f"
+}
