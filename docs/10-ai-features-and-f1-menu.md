@@ -17,6 +17,10 @@ offline patches and proved in `reports/offline-rebuild-proof.json` (steps `aiOpt
 Settings apply live (no restart), and the feature texts live in an external `repliques.txt`
 file (40 lines, 16 categories) so they can be edited without recompiling.
 
+The menu uses a HUD-like skin since 30 Dec. 2026: the game pixel font (`gc.munroFont`), a dark panel
+with a pale border, white/grey text and the health-bar yellow for the active tab and enabled toggles
+(screenshots: `reports/opt-ui/f1-*-hud.png`).
+
 ## Optional NPC behaviours
 
 | Toggle | Behaviour | Key facts |
