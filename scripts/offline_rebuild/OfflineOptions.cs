@@ -98,8 +98,27 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private static GUIContent hintContent;
 	private static GUIStyle hintStyle;
 	private static GUIStyle titleStyle;
+	private static GUIStyle headerStyle;
 	private static GUIStyle smallStyle;
 	private static GUIStyle smallWrapStyle;
+	private static GUIStyle boxStyle;
+	private static GUIStyle buttonStyle;
+	private static GUIStyle buttonAccentStyle;
+	private static Font cachedFont;
+	private static Texture2D boxTex;
+	private static Texture2D buttonTex;
+	private static Texture2D buttonHoverTex;
+	private static Texture2D buttonActiveTex;
+	private static Texture2D accentTex;
+	private static Texture2D accentHoverTex;
+	private static Texture2D accentActiveTex;
+	// HUD palette (sampled from the in-game HUD): dark panel, pale border, white text, health-bar yellow accent.
+	private static readonly Color HudPanel = new Color(0.045f, 0.055f, 0.075f, 0.95f);
+	private static readonly Color HudBorder = new Color(0.82f, 0.85f, 0.90f, 1f);
+	private static readonly Color HudText = new Color(0.96f, 0.96f, 0.97f, 1f);
+	private static readonly Color HudHint = new Color(0.72f, 0.76f, 0.83f, 1f);
+	private static readonly Color HudAccent = new Color(0.97f, 0.79f, 0.18f, 1f);
+	private static readonly Color HudAccentText = new Color(0.08f, 0.08f, 0.10f, 1f);
 	private static readonly string[] ParticleSteps = new string[] { "25 %", "50 %", "75 %", "100 % (defaut)" };
 	private static readonly float[] ParticleValues = new float[] { 0.25f, 0.5f, 0.75f, 1f };
 	private static readonly string[] CameraSteps = new string[] { "0.8x", "0.9x", "1.0x (defaut)", "1.1x", "1.2x", "1.3x" };
@@ -522,45 +541,120 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		}
 	}
 
+	private static Font GameFont()
+	{
+		GameController gc = GameController.gameController;
+		if (gc != null)
+		{
+			if (gc.munroFont != null)
+			{
+				return gc.munroFont;
+			}
+			if (gc.joystixFont != null)
+			{
+				return gc.joystixFont;
+			}
+		}
+		return GUI.skin != null ? GUI.skin.font : null;
+	}
+
+	private static Texture2D MakeSkinTexture(Color fill, Color border)
+	{
+		Texture2D tex = new Texture2D(4, 4, TextureFormat.RGBA32, false);
+		tex.hideFlags = HideFlags.HideAndDontSave;
+		tex.filterMode = FilterMode.Point;
+		tex.wrapMode = TextureWrapMode.Clamp;
+		for (int y = 0; y < 4; y++)
+		{
+			for (int x = 0; x < 4; x++)
+			{
+				bool edge = x == 0 || y == 0 || x == 3 || y == 3;
+				tex.SetPixel(x, y, edge ? border : fill);
+			}
+		}
+		tex.Apply();
+		return tex;
+	}
+
+	private static GUIStyle MakeHudButton(Texture2D normal, Texture2D hover, Texture2D active, Color textColor, Font font, int size)
+	{
+		GUIStyle style = new GUIStyle();
+		style.font = font;
+		style.fontSize = size;
+		style.alignment = TextAnchor.MiddleCenter;
+		style.normal.background = normal;
+		style.normal.textColor = textColor;
+		style.hover.background = hover;
+		style.hover.textColor = textColor;
+		style.active.background = active;
+		style.active.textColor = textColor;
+		style.focused.background = normal;
+		style.focused.textColor = textColor;
+		style.border = new RectOffset(1, 1, 1, 1);
+		style.padding = new RectOffset(2, 2, 2, 2);
+		return style;
+	}
+
+	private static GUIStyle MakeHudLabel(Font font, int size, Color color, TextAnchor anchor)
+	{
+		GUIStyle style = new GUIStyle();
+		style.font = font;
+		style.fontSize = size;
+		style.alignment = anchor;
+		style.normal.textColor = color;
+		style.clipping = TextClipping.Clip;
+		style.wordWrap = false;
+		return style;
+	}
+
 	private static void EnsureStyles()
 	{
+		Font font = GameFont();
 		if (hintContent == null)
 		{
 			hintContent = new GUIContent("Options [F1]");
-			hintStyle = new GUIStyle(GUI.skin.label);
-			hintStyle.fontSize = 12;
-			hintStyle.normal.textColor = new Color(0.85f, 0.85f, 0.6f, 0.75f);
 		}
-		if (titleStyle == null)
+		if (titleStyle != null && cachedFont == font)
 		{
-			titleStyle = new GUIStyle(GUI.skin.label);
-			titleStyle.fontStyle = FontStyle.Bold;
+			return;
 		}
-		if (smallStyle == null)
+		// First call or the game font became available/changed: (re)build the HUD-like skin once.
+		cachedFont = font;
+		if (boxTex == null)
 		{
-			smallStyle = new GUIStyle(GUI.skin.label);
-			smallStyle.fontSize = 11;
+			boxTex = MakeSkinTexture(HudPanel, HudBorder);
+			buttonTex = MakeSkinTexture(new Color(0.13f, 0.15f, 0.19f, 0.96f), new Color(0.72f, 0.76f, 0.82f, 1f));
+			buttonHoverTex = MakeSkinTexture(new Color(0.19f, 0.22f, 0.28f, 0.98f), new Color(0.90f, 0.93f, 0.97f, 1f));
+			buttonActiveTex = MakeSkinTexture(new Color(0.26f, 0.30f, 0.38f, 1f), new Color(0.95f, 0.97f, 1f, 1f));
+			accentTex = MakeSkinTexture(HudAccent, new Color(1f, 0.93f, 0.70f, 1f));
+			accentHoverTex = MakeSkinTexture(new Color(1f, 0.86f, 0.30f, 1f), new Color(1f, 0.97f, 0.85f, 1f));
+			accentActiveTex = MakeSkinTexture(new Color(0.85f, 0.68f, 0.10f, 1f), new Color(1f, 0.93f, 0.70f, 1f));
 		}
-		if (smallWrapStyle == null)
-		{
-			smallWrapStyle = new GUIStyle(GUI.skin.label);
-			smallWrapStyle.fontSize = 11;
-			smallWrapStyle.wordWrap = true;
-		}
+		boxStyle = new GUIStyle();
+		boxStyle.normal.background = boxTex;
+		boxStyle.border = new RectOffset(1, 1, 1, 1);
+		boxStyle.padding = new RectOffset(0, 0, 0, 0);
+		titleStyle = MakeHudLabel(font, 13, HudText, TextAnchor.MiddleLeft);
+		headerStyle = MakeHudLabel(font, 15, HudAccent, TextAnchor.MiddleCenter);
+		hintStyle = MakeHudLabel(font, 10, new Color(HudAccent.r, HudAccent.g, HudAccent.b, 0.85f), TextAnchor.MiddleLeft);
+		smallStyle = MakeHudLabel(font, 10, HudHint, TextAnchor.MiddleLeft);
+		smallWrapStyle = MakeHudLabel(font, 10, HudHint, TextAnchor.UpperLeft);
+		smallWrapStyle.wordWrap = true;
+		buttonStyle = MakeHudButton(buttonTex, buttonHoverTex, buttonActiveTex, HudText, font, 12);
+		buttonAccentStyle = MakeHudButton(accentTex, accentHoverTex, accentActiveTex, HudAccentText, font, 12);
+	}
+
+	private static bool DrawButton(Rect rect, string text, bool accent = false)
+	{
+		return GUI.Button(rect, text, accent ? buttonAccentStyle : buttonStyle);
 	}
 
 	private void DrawTab(float x, float y, float width, string label, int index)
 	{
-		Color oldColor = GUI.backgroundColor;
-		if (page == index)
-		{
-			GUI.backgroundColor = new Color(0.55f, 0.80f, 0.55f, 1f);
-		}
-		if (GUI.Button(new Rect(x, y, width, 28f), label))
+		if (DrawButton(new Rect(x, y, width, 28f), label, page == index))
 		{
 			page = index;
 		}
-		GUI.backgroundColor = oldColor;
 	}
 
 	private void DrawFeatureRow(float x, float w, float cy, string title, string hint, string key)
@@ -569,19 +663,10 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		bool on = FeatureStoredOn(key);
 		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), title, titleStyle);
 		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), hint, smallStyle);
-		bool oldEnabled = GUI.enabled;
-		Color oldColor = GUI.backgroundColor;
-		GUI.enabled = !classic;
-		if (on)
-		{
-			GUI.backgroundColor = new Color(0.55f, 0.82f, 0.55f, 1f);
-		}
-		if (GUI.Button(new Rect(x + w - 140f, cy + 3f, 96f, 26f), on ? "Oui" : "Non"))
+		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), on ? "Oui" : "Non", on))
 		{
 			SetFeature(key, !on);
 		}
-		GUI.backgroundColor = oldColor;
-		GUI.enabled = oldEnabled;
 	}
 
 	private void DrawClassicRow(float x, float w, float cy)
@@ -589,16 +674,10 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		bool classic = OfflineAI.ClassicMode;
 		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), "11. IA classique (comportement d'origine)", titleStyle);
 		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), "Oui = tous les interrupteurs ci-dessus a Non ; Non = reglages individuels.", smallStyle);
-		Color oldColor = GUI.backgroundColor;
-		if (classic)
-		{
-			GUI.backgroundColor = new Color(0.55f, 0.80f, 0.85f, 1f);
-		}
-		if (GUI.Button(new Rect(x + w - 140f, cy + 3f, 96f, 26f), classic ? "Oui" : "Non"))
+		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), classic ? "Oui" : "Non", classic))
 		{
 			SetClassic(!classic);
 		}
-		GUI.backgroundColor = oldColor;
 	}
 
 	private void DrawDisplayPage(float x, float y, float w, float h)
@@ -607,11 +686,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		string[] qnames = QualitySettings.names;
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Qualite graphique : " + qnames[Mathf.Clamp(QualityLevel, 0, qnames.Length - 1)] + "   (defaut : " + qnames[Mathf.Clamp(OriginalQualityLevel, 0, qnames.Length - 1)] + ")", titleStyle);
 		cy += 24f;
-		if (GUI.Button(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetQuality(QualityLevel - 1);
 		}
-		if (GUI.Button(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
 		{
 			SetQuality(QualityLevel + 1);
 		}
@@ -621,11 +700,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		int pi = IndexOfFloat(ParticleValues, ParticleLimit);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Limite de particules : " + ParticleSteps[pi], titleStyle);
 		cy += 24f;
-		if (GUI.Button(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetParticles(ParticleValues[(pi + ParticleValues.Length - 1) % ParticleValues.Length]);
 		}
-		if (GUI.Button(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
 		{
 			SetParticles(ParticleValues[(pi + 1) % ParticleValues.Length]);
 		}
@@ -635,11 +714,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		int ci = IndexOfFloat(CameraValues, CameraDistance);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Distance camera (zoom) : " + CameraSteps[ci], titleStyle);
 		cy += 24f;
-		if (GUI.Button(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetCamera(CameraValues[(ci + CameraValues.Length - 1) % CameraValues.Length]);
 		}
-		if (GUI.Button(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
 		{
 			SetCamera(CameraValues[(ci + 1) % CameraValues.Length]);
 		}
@@ -649,11 +728,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		int ai = IndexOfInt(AiValues, AiTickDivisor);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Frequence ticks IA : " + AiSteps[ai], titleStyle);
 		cy += 24f;
-		if (GUI.Button(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetAi(AiValues[(ai + AiValues.Length - 1) % AiValues.Length]);
 		}
-		if (GUI.Button(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
 		{
 			SetAi(AiValues[(ai + 1) % AiValues.Length]);
 		}
@@ -663,26 +742,26 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		int fi = IndexOfInt(FpsValues, MaxFps);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "FPS max : " + FpsSteps[fi], titleStyle);
 		cy += 24f;
-		if (GUI.Button(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetFps(FpsValues[(fi + FpsValues.Length - 1) % FpsValues.Length]);
 		}
-		if (GUI.Button(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
 		{
 			SetFps(FpsValues[(fi + 1) % FpsValues.Length]);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "Application.targetFrameRate (Illimite = defaut).", smallStyle);
 		cy += 46f;
 
-		if (GUI.Button(new Rect(x + 24f, cy, 160f, 30f), "Valeurs par defaut"))
+		if (DrawButton(new Rect(x + 24f, cy, 160f, 30f), "Valeurs par defaut"))
 		{
 			ResetDefaults();
 		}
-		if (GUI.Button(new Rect(x + 192f, cy, 210f, 30f), "Profil mobile 60 FPS"))
+		if (DrawButton(new Rect(x + 192f, cy, 210f, 30f), "Profil mobile 60 FPS"))
 		{
 			ApplyMobilePreset();
 		}
-		if (GUI.Button(new Rect(x + w - 144f, cy, 120f, 30f), "Fermer [F1]"))
+		if (DrawButton(new Rect(x + w - 144f, cy, 120f, 30f), "Fermer [F1]"))
 		{
 			menuOpen = false;
 		}
@@ -700,12 +779,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		DrawClassicRow(x, w, cy);
 
 		float by = y + h - 60f;
-		if (GUI.Button(new Rect(x + 24f, by, 190f, 30f), "IA classique (tout a Non)"))
+		if (DrawButton(new Rect(x + 24f, by, 190f, 30f), "IA classique (tout a Non)"))
 		{
 			SetClassic(true);
 		}
 		GUI.Label(new Rect(x + 226f, by + 7f, 200f, 20f), "prefs sor.ai.* (pas .ssvsave)", smallStyle);
-		if (GUI.Button(new Rect(x + w - 144f, by, 120f, 30f), "Fermer [F1]"))
+		if (DrawButton(new Rect(x + w - 144f, by, 120f, 30f), "Fermer [F1]"))
 		{
 			menuOpen = false;
 		}
@@ -740,7 +819,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			GUI.Label(new Rect(x + 24f, cy, w - 48f, 34f), "Categories : " + OfflineAI.TextCategorySummary, smallWrapStyle);
 		}
 		cy += 36f;
-		if (GUI.Button(new Rect(x + 24f, cy, 190f, 30f), "Recharger les textes"))
+		if (DrawButton(new Rect(x + 24f, cy, 190f, 30f), "Recharger les textes"))
 		{
 			OfflineAI.ReloadTexts();
 			UnityEngine.Debug.Log("[OfflineOptions] textes recharges");
@@ -748,7 +827,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		GUI.Label(new Rect(x + 226f, cy + 7f, w - 250f, 20f), "Fichier externe, modifiable sans rebuild.", smallStyle);
 		GUI.Label(new Rect(x + 24f, cy + 42f, w - 48f, 20f), "Les interrupteurs 7, 8 et 9 sont les memes que sur la page IA.", smallStyle);
 
-		if (GUI.Button(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), "Fermer [F1]"))
+		if (DrawButton(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), "Fermer [F1]"))
 		{
 			menuOpen = false;
 		}
@@ -774,7 +853,8 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		float h = 464f;
 		float x = (Screen.width - w) * 0.5f;
 		float y = (Screen.height - h) * 0.5f;
-		GUI.Box(new Rect(x, y, w, h), "OPTIONS - Streets of Rogue");
+		GUI.Box(new Rect(x, y, w, h), GUIContent.none, boxStyle);
+		GUI.Label(new Rect(x + 16f, y + 6f, w - 32f, 20f), "OPTIONS - Streets of Rogue", headerStyle);
 		DrawTab(x + 24f, y + 30f, 150f, "Affichage", PageDisplay);
 		DrawTab(x + 182f, y + 30f, 150f, "IA", PageAi);
 		DrawTab(x + 340f, y + 30f, 150f, "Ambiance", PageAmbiance);
