@@ -1,0 +1,259 @@
+{
+  "session": "friendly-on",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 1,
+      "path": "/tmp/ambcat3/friendly-on-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=15.431 agent=Hacker#-335402 kind=salutation cat=salutation_amicale rel=Aligned d=0.71 text=Ca fait plaisir."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/ambcat3/friendly-on-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=19.444 agent=Hacker#-336846 kind=salutation cat=salutation_amicale rel=Aligned d=0.29 text=Ca fait plaisir."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/ambcat3/friendly-on-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=23.458 agent=Hacker#-335402 kind=ambiance cat=ambiance_calme rel=Aligned d=0.25 ctx=out/n1 text=Encore une journee tranquille."
+    },
+    {
+      "n": 4,
+      "path": "/tmp/ambcat3/friendly-on-04-bubble.png",
+      "line": "[OfflineAmbiance] say t=27.473 agent=Hacker#-336846 kind=ambiance cat=evenement_bruit rel=Aligned d=1.22 ctx=out/n1 text=C'etait quoi ce bruit ?"
+    }
+  ],
+  "loadAtStart": [
+    2.8935546875,
+    6.0126953125,
+    8.40966796875
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=1 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=1 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b7b7289930a879890430b8111153b21de7c8af9ba4b56936d356b35d0b7b404b",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c6055890c360d41bcff2ffeef4290ef68600e9a33e5844f65845c114f07cad34",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "20330ab0e4572c5080d4cc8b5b35f61d886ebbbcc7b49dbeef2095fdf11c6977",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e768d3fe49aa08ac5f6db4ad2eaaee4e2f156d897be0518f5762d64b5343b15e",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "9d3407fcfaf7ea5a3a232446df2b4f5537f853271e603835319501471ecde9de",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "4a07bfe8ebb4d1473906ddb010732ed310d3484ee65e93e5ed57be7eb91bd77b",
+      "contains_sor_ai": false
+    }
+  },
+  "startShot": {
+    "file": "friendly-on-00-start.png",
+    "bytes": 199424,
+    "sha256": "6efa9c43913e2ae90f4815552a0a93117b172371ea4344b0efca8285a9fb0e7c"
+  },
+  "phoneKey": "2",
+  "shotFields": {
+    "text": "C'etait quoi ce bruit ?",
+    "t": 27.473,
+    "agent": "Hacker#-336846",
+    "kind": "ambiance",
+    "cat": "evenement_bruit",
+    "rel": "Aligned",
+    "d": 1.22
+  },
+  "saysBeforeNoise": 2,
+  "elevatorShot": {
+    "file": "friendly-on-00-elevator.png",
+    "bytes": 177155,
+    "sha256": "b422bd32c7074ee152100c9793c8ad527664cf0e94ff1aaeb8f0ede31e1b6c6a"
+  },
+  "swingCount": 1,
+  "endShot": {
+    "file": "friendly-on-99-end.png",
+    "bytes": 147674,
+    "sha256": "0d3bc2f9a47b0ffe7912a4bcf4bbb69f0887cd12b18933b9ad6748243b35697f"
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=15.431 agent=Hacker#-335402 kind=salutation cat=salutation_amicale rel=Aligned d=0.71 text=Ca fait plaisir.",
+    "[OfflineAmbiance] say t=19.444 agent=Hacker#-336846 kind=salutation cat=salutation_amicale rel=Aligned d=0.29 text=Ca fait plaisir.",
+    "[OfflineAmbiance] say t=23.458 agent=Hacker#-335402 kind=ambiance cat=ambiance_calme rel=Aligned d=0.25 ctx=out/n1 text=Encore une journee tranquille.",
+    "[OfflineAmbiance] say t=27.473 agent=Hacker#-336846 kind=ambiance cat=evenement_bruit rel=Aligned d=1.22 ctx=out/n1 text=C'etait quoi ce bruit ?"
+  ],
+  "says": [
+    {
+      "text": "Ca fait plaisir.",
+      "t": 15.431,
+      "agent": "Hacker#-335402",
+      "kind": "salutation",
+      "cat": "salutation_amicale",
+      "rel": "Aligned",
+      "d": 0.71
+    },
+    {
+      "text": "Ca fait plaisir.",
+      "t": 19.444,
+      "agent": "Hacker#-336846",
+      "kind": "salutation",
+      "cat": "salutation_amicale",
+      "rel": "Aligned",
+      "d": 0.29
+    },
+    {
+      "text": "Encore une journee tranquille.",
+      "t": 23.458,
+      "agent": "Hacker#-335402",
+      "kind": "ambiance",
+      "cat": "ambiance_calme",
+      "rel": "Aligned",
+      "d": 0.25
+    },
+    {
+      "text": "C'etait quoi ce bruit ?",
+      "t": 27.473,
+      "agent": "Hacker#-336846",
+      "kind": "ambiance",
+      "cat": "evenement_bruit",
+      "rel": "Aligned",
+      "d": 1.22
+    }
+  ],
+  "kinds": [
+    "ambiance",
+    "salutation"
+  ],
+  "cats": [
+    "ambiance_calme",
+    "evenement_bruit",
+    "salutation_amicale"
+  ],
+  "rels": [
+    "Aligned"
+  ],
+  "sayCount": 4,
+  "catMismatch": [],
+  "friendlySays": [
+    {
+      "text": "Ca fait plaisir.",
+      "t": 15.431,
+      "agent": "Hacker#-335402",
+      "kind": "salutation",
+      "cat": "salutation_amicale",
+      "rel": "Aligned",
+      "d": 0.71
+    },
+    {
+      "text": "Ca fait plaisir.",
+      "t": 19.444,
+      "agent": "Hacker#-336846",
+      "kind": "salutation",
+      "cat": "salutation_amicale",
+      "rel": "Aligned",
+      "d": 0.29
+    }
+  ],
+  "friendlyAgents": [
+    "Hacker#-335402",
+    "Hacker#-336846"
+  ],
+  "noiseSays": [
+    {
+      "text": "C'etait quoi ce bruit ?",
+      "t": 27.473,
+      "agent": "Hacker#-336846",
+      "kind": "ambiance",
+      "cat": "evenement_bruit",
+      "rel": "Aligned",
+      "d": 1.22
+    }
+  ],
+  "gapsGlobal": [
+    4.013,
+    4.014,
+    4.015
+  ],
+  "minGapGlobal": 4.013,
+  "minGapPerAgent": {
+    "Hacker#-335402": 8.027,
+    "Hacker#-336846": 8.029
+  },
+  "agentsSaid": [
+    "Hacker#-335402",
+    "Hacker#-336846"
+  ],
+  "salOutOfRange": [],
+  "ambOutOfRange": [],
+  "sameNpcUnderBubble": [],
+  "muteCount": 4,
+  "combatMutes": [],
+  "muteAgents": [
+    "Cannibal"
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b7b7289930a879890430b8111153b21de7c8af9ba4b56936d356b35d0b7b404b",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "c6055890c360d41bcff2ffeef4290ef68600e9a33e5844f65845c114f07cad34",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "20330ab0e4572c5080d4cc8b5b35f61d886ebbbcc7b49dbeef2095fdf11c6977",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "e768d3fe49aa08ac5f6db4ad2eaaee4e2f156d897be0518f5762d64b5343b15e",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "9d3407fcfaf7ea5a3a232446df2b4f5537f853271e603835319501471ecde9de",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "4a07bfe8ebb4d1473906ddb010732ed310d3484ee65e93e5ed57be7eb91bd77b",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "boot_both_on": true,
+    "friendly_greeting_logged": true,
+    "category_matches_rel": true,
+    "noise_line_logged": true,
+    "bubble_screenshots": true,
+    "no_combat": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "global_gap_ge_4s": true,
+    "same_npc_spacing": true,
+    "salutation_in_range": true,
+    "ambiance_in_range": true
+  },
+  "log": "/tmp/ambcat3/friendly-on.game.log",
+  "log_sha256": "53938f9e8aed64fb4082e17d47acf6bc4dc417803ba23d8d2dfb92cd4fcaf3fd"
+}

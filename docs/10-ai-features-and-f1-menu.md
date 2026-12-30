@@ -29,7 +29,7 @@ with a pale border, white/grey text and the health-bar yellow for the active tab
 | `sor.ai.temoignage` | Gang alert on witness | A crime no longer turns the whole gang hostile; direct witnesses become hostile and alert nearby allies (sight 9 u / hearing 6 u) via `SetRel Hateful` + `SetRelHate 5` + `TattleOnAgent`, with no chain propagation (2 s cooldown per witness) |
 | `sor.ai.laisserpasser` | Let others pass | A moving NPC stops 0.8–1.1 u in front of the player instead of walking through them; v4 fixed the v3 detection bug and dropped the deadly-push patch |
 | `sor.ai.salutations` | Greetings | Speech bubble driven by the social link between agents |
-| `sor.ai.ambiance` | Ambient lines | Contextual one-liners; never in combat, one bubble per NPC, 4 s minimum global gap |
+| `sor.ai.ambiance` | Ambient lines | Contextual one-liners: recent noise -> alert (danger nearby or speaker hostile/annoyed) -> `metier_*` -> indoors/outdoors -> busy (>= 4 neighbours within 7 u) / calm (<= 1) / outdoor; never in combat, one bubble per NPC, 4 s minimum global gap |
 | `sor.ai.chatter` | Neighbour chatter | Two idle non-player NPCs within 3 u exchange an opening line and a reply (+1.2 s); first exchange ≥ 8 s after load, 8–18 s delay per pair |
 | `sor.ai.errands` | Civilian small wants | An idle civilian rarely leaves to do a vanilla errand (`UseToilet`, `UseATM`, `GetDrink`, `GetSupplies`, `GetDrugs`) at a real target 2.5–10 u away, exactly like vanilla |
 
@@ -55,8 +55,11 @@ All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is draw
 
 Open observations, tracked as tasks: the "noise in view" curiosity proof still needs a real
 window (the level-10 scene had a solid steel wall), the Friendly/Loyal greeting branches need
-cloned aligned NPCs, some ambiance categories were never observed in game, and the gang-member
-out-of-sight case is not yet proved. The `OfflineAI` split into modules and the duplicated
+cloned aligned NPCs, and the gang-member out-of-sight case is not yet proved. Ambiance categories
+(30 Dec. 2026): `ambiance_ville` and `ambiance_calme` are now reachable and observed in game
+(see `reports/offline-rebuild-proof/ai-ambiance-categories/`), `ambiance_alerte` has a code path
+but was not emitted yet (danger was only seen inside the 12 s noise window), and `metier_cop`,
+`metier_slumdweller`, `lieu_interieur` are still not observed. The `OfflineAI` split into modules and the duplicated
 menu labels / ambiance dictionaries are done (30 Dec. 2026).
 
 ## References

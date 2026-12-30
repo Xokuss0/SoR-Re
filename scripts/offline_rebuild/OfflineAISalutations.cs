@@ -33,9 +33,50 @@ public static partial class OfflineAI
 		return "salutation_neutre";
 	}
 
-	/// <summary>Context category (idea 9): recent loud noise, class (metier_*), place, else calm.</summary>
+	/// <summary>Context category (idea 9): recent loud noise, alert (danger nearby or speaker hostile/annoyed
+	/// toward the player), class (metier_*), place, then outdoor mood: busy street (ambiance_ville,
+	/// >= 4 neighbours), calm (ambiance_calme, <= 1 neighbour), else lieu_exterieur.</summary>
 	private static string AmbianceCategory(Agent agent)
 	{
+		GameController gc = GameController.gameController;
+		bool danger = false;
+		if (gc != null && gc.playerAgent != null)
+		{
+			relStatus rel = agent.relationships.GetRelCode(gc.playerAgent);
+			if (rel == relStatus.Hostile || rel == relStatus.Annoyed)
+			{
+				danger = true;
+			}
+		}
+		int neighbors = 0;
+		bool indoors = gc != null && gc.tileInfo != null && gc.tileInfo.IsIndoors(agent.tr.position);
+		if (gc != null && gc.agentList != null)
+		{
+			float px = agent.tr.position.x;
+			float py = agent.tr.position.y;
+			float r2 = AmbianceContextRange * AmbianceContextRange;
+			List<Agent> list = gc.agentList;
+			for (int i = 0; i < list.Count; i++)
+			{
+				Agent other = list[i];
+				if (other == null || other == agent || other.isPlayer != 0 || other.dead || other.ghost || other.objectAgent)
+				{
+					continue;
+				}
+				float ox = other.tr.position.x - px;
+				float oy = other.tr.position.y - py;
+				if (ox * ox + oy * oy > r2)
+				{
+					continue;
+				}
+				neighbors++;
+				if (!danger && (other.inCombat || other.mostRecentGoalCode == goalType.Battle || other.mostRecentGoalCode == goalType.Flee || other.mostRecentGoalCode == goalType.FleeDanger))
+				{
+					danger = true;
+				}
+			}
+		}
+		ambianceDebugCtx = (indoors ? "in" : "out") + "/n" + neighbors + (danger ? "/danger" : "");
 		if (Time.time - ambianceEventTime <= AmbianceEventWindow)
 		{
 			float ex = ambianceEventPos.x - agent.tr.position.x;
@@ -44,6 +85,10 @@ public static partial class OfflineAI
 			{
 				return "evenement_bruit";
 			}
+		}
+		if (danger && GetLines("ambiance_alerte") != null)
+		{
+			return "ambiance_alerte";
 		}
 		string name = agent.agentName;
 		if (!string.IsNullOrEmpty(name))
@@ -54,14 +99,24 @@ public static partial class OfflineAI
 				return jobCat;
 			}
 		}
-		GameController gc = GameController.gameController;
-		if (gc != null && gc.tileInfo != null && gc.tileInfo.IsIndoors(agent.tr.position) && GetLines("lieu_interieur") != null)
+		if (indoors && GetLines("lieu_interieur") != null)
 		{
 			return "lieu_interieur";
 		}
-		if (GetLines("lieu_exterieur") != null)
+		if (!indoors)
 		{
-			return "lieu_exterieur";
+			if (neighbors >= AmbianceCityMinNeighbors && GetLines("ambiance_ville") != null)
+			{
+				return "ambiance_ville";
+			}
+			if (neighbors <= AmbianceCalmMaxNeighbors && GetLines("ambiance_calme") != null)
+			{
+				return "ambiance_calme";
+			}
+			if (GetLines("lieu_exterieur") != null)
+			{
+				return "lieu_exterieur";
+			}
 		}
 		return "ambiance_calme";
 	}
@@ -123,7 +178,7 @@ public static partial class OfflineAI
 		agent.Say(text);
 		if (TraceTemoignage)
 		{
-			Debug.Log("[OfflineAmbiance] say t=" + Time.time.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + " agent=" + agent.agentName + "#" + agent.GetInstanceID() + " kind=" + kind + " cat=" + category + " rel=" + rel + " d=" + d.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + " text=" + text);
+			Debug.Log("[OfflineAmbiance] say t=" + Time.time.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + " agent=" + agent.agentName + "#" + agent.GetInstanceID() + " kind=" + kind + " cat=" + category + " rel=" + rel + " d=" + d.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) + (kind == "ambiance" ? " ctx=" + ambianceDebugCtx : "") + " text=" + text);
 		}
 	}
 

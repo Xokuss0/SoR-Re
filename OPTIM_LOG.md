@@ -1522,3 +1522,21 @@ build with 163 patches (`reports/opt-hotpath/measure3/`): FPS 744.0 → 755.1 (+
 0.611 → 0.575 µs (−6%), `ItemLateUpdate` 0.135 → 0.105 µs (−22%). The 164-patch build was rebuilt
 (measurement + final) with `unity_validate_and_build.py`; its benchmark run (`measure4/`) hit heavy
 external machine load (FPS 148–658) and is invalid for FPS. Patches: 164/164 applied.
+
+## STEP 21 — Idea 9: ambiance context categories (`ambiance_calme`, `ambiance_ville`, `ambiance_alerte`) (30 dec. 2026)
+
+`AmbianceCategory` (`scripts/offline_rebuild/OfflineAISalutations.cs`) had no code path for `ambiance_ville`,
+`ambiance_alerte` or a reachable `ambiance_calme` (`lieu_exterieur` was always returned first). New priority:
+`evenement_bruit` > `ambiance_alerte` (speaker Hostile/Annoyed toward the player, or another non-player NPC
+within 7 u in combat / goal Battle-Flee-FleeDanger) > `metier_*` > `lieu_interieur` > outdoors: `ambiance_ville`
+(>= 4 neighbours within 7 u) / `ambiance_calme` (<= 1 neighbour) / `lieu_exterieur` (2-3) > `ambiance_calme`
+fallback. Constants `AmbianceContextRange = 7`, `AmbianceCityMinNeighbors = 4`, `AmbianceCalmMaxNeighbors = 1`.
+Trace (`SOR_AI_TRACE=1`): ambiance say lines add `ctx=<in|out>/n<neighbours>[/danger]`.
+
+Final build (164/164 patches, `[build] status=passed`, `[launch] status=passed`, 164,610,831 B,
+2026-12-30T20:52:09Z, DLL `814bb61b…`). Evidence `reports/offline-rebuild-proof/ai-ambiance-categories/proof/`:
+`ambiance_calme` observed (friendly-on clone `ctx=out/n1` t=23.458; ambiance-on Bartender t=28.900/41.706),
+`ambiance_ville` observed (ambiance-on Gangbanger `ctx=out/n4` t=57.934 « Cette ville devient folle. »,
+Bartender `ctx=out/n4` t=66.046), danger flag reached (`context-on` DrugDealer `ctx=in/n2/danger` t=54.846) but
+`ambiance_alerte` never emitted (the 12 s noise window won, then the player died). Still open: `ambiance_alerte`,
+`metier_cop`, `metier_slumdweller`, `lieu_interieur`. Proof JSON: `aiAmbianceCategories`.

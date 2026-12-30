@@ -11584,5 +11584,57 @@
         }
       }
     }
+  },
+  "aiAmbianceCategories": {
+    "date": "2026-12-30",
+    "scope": "Idea 9: code paths added for ambiance_ville / ambiance_alerte / ambiance_calme in AmbianceCategory (priority: evenement_bruit > ambiance_alerte > metier_* > lieu_interieur > outdoor: ambiance_ville (>=4 neighbours within 7 u) / ambiance_calme (<=1 neighbour) / lieu_exterieur (2-3) > ambiance_calme fallback). Alerte = speaker Hostile/Annoyed toward the player OR another non-player NPC within 7 u in combat or goal Battle/Flee/FleeDanger.",
+    "constants": {
+      "AmbianceContextRange": 7,
+      "AmbianceCityMinNeighbors": 4,
+      "AmbianceCalmMaxNeighbors": 1
+    },
+    "trace": {
+      "SOR_AI_TRACE": "1",
+      "field": "ctx=<in|out>/n<neighbours>[/danger] added before text= on ambiance say lines only"
+    },
+    "build": {
+      "patches": "164/164",
+      "profile": "final",
+      "status": "passed",
+      "launch": "passed",
+      "size": 164610831,
+      "generatedAtUtc": "2026-12-30T20:52:09Z",
+      "assemblyCSharpSha256": "814bb61ba2e293ec00d5cea6967bb005e20d109b2fda50e2a595c1bdf3ee0f53"
+    },
+    "observed": {
+      "ambiance_calme": [
+        "friendly-on t=23.458 Hacker#-335402 ctx=out/n1 \"Encore une journee tranquille.\"",
+        "ambiance-on t=28.900 and t=41.706 Bartender#-278320 ctx=out/n1"
+      ],
+      "ambiance_ville": [
+        "ambiance-on t=57.934 Gangbanger#-328988 ctx=out/n4 \"Cette ville devient folle.\"",
+        "ambiance-on t=66.046 Bartender#-278320 ctx=out/n4 \"Trop de bruit pour moi.\""
+      ],
+      "dangerFlagReached": "context-on t=54.846 DrugDealer#-151128 evenement_bruit ctx=in/n2/danger (noise window won, then player died)"
+    },
+    "notObserved": [
+      "ambiance_alerte (danger reached but only inside the 12 s noise window; player died)",
+      "metier_cop",
+      "metier_slumdweller",
+      "lieu_interieur"
+    ],
+    "sessions": {
+      "friendly-on": "all checks true",
+      "ambiance-on": "all checks true",
+      "context-on": "ambiance checks true; no_player_death false"
+    },
+    "harness": "reports/offline-rebuild-proof/ai-ambiance-categories/ambiance_context_harness.py (reuses step6_harness.py)",
+    "evidenceDir": "reports/offline-rebuild-proof/ai-ambiance-categories/proof",
+    "evidenceFiles": 29,
+    "limits": [
+      "ambiance_alerte never emitted (noise priority + player death)",
+      "ambiance_ville seen once (Gangbanger group n4)",
+      "metier_cop/slumdweller/lieu_interieur not observed"
+    ]
   }
 }

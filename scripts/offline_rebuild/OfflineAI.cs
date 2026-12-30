@@ -66,6 +66,12 @@ public static partial class OfflineAI
 	public const float AmbiancePollInterval = 0.25f;
 	public const float AmbianceEventWindow = 12f;
 	public const float AmbianceEventRange = 10f;
+	// Outdoor mood (idea 9, ambiance_alerte / ambiance_ville / ambiance_calme): other NPCs within 7 u.
+	// Danger = one of them in combat or Battle/Flee, or the speaker is hostile/annoyed toward the player;
+	// busy = at least 4 neighbours; calm = at most 1 neighbour; 2-3 neighbours = lieu_exterieur.
+	public const float AmbianceContextRange = 7f;
+	public const int AmbianceCityMinNeighbors = 4;
+	public const int AmbianceCalmMaxNeighbors = 1;
 	// Step 7 "Bavardages entre voisins" tuning (used by ChatterTick).
 	public const float ChatterPairRange = 3f;
 	public const float ChatterMinDelay = 8f;
@@ -100,6 +106,8 @@ public static partial class OfflineAI
 	private static readonly Dictionary<int, AmbianceState> ambianceStates = new Dictionary<int, AmbianceState>();
 	private static float ambianceEventTime = -999f;
 	private static Vector3 ambianceEventPos;
+	// Trace only (SOR_AI_TRACE=1): context of the last AmbianceCategory call (in/out, neighbours, danger).
+	private static string ambianceDebugCtx = "-";
 
 	private static bool textsInitialized;
 	private static bool textsAvailable;
