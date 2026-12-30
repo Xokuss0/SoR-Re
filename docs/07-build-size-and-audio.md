@@ -1,7 +1,7 @@
 # Build Size and Audio
 
 This document covers the build-size reduction from 176 MB to 164.6 MB and the audio work behind part of
-it. Journal entry: [`../OPTIM_LOG.md`](../OPTIM_LOG.md) (ÉTAPE 18 and related steps).
+it. Journal entry: [`../OPTIM_LOG.md`](../OPTIM_LOG.md) (STEP 18 and related steps).
 
 ## Results
 
@@ -44,7 +44,7 @@ Further size work would need per-file usage evidence, with the plugins and hashe
 
 - [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — the build step that produces these artifacts.
 - [`08-multiplatform-ports.md`](08-multiplatform-ports.md) — platforms still pending an audio-optimized rebuild.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — ÉTAPE 18 (audio + strip, measured numbers).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 18 (audio + strip, measured numbers).
 - [`../reports/audio-optimization.json`](../reports/audio-optimization.json),
   [`../reports/unity-linux-binary-strip.json`](../reports/unity-linux-binary-strip.json),
   [`../reports/unity-linux-binary-strip-measurement.json`](../reports/unity-linux-binary-strip-measurement.json)

@@ -57,7 +57,7 @@ referenced in the table below).
 | [08 · Multi-platform ports](docs/08-multiplatform-ports.md) | Windows, Android on-device test, retired macOS/iOS |
 | [09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md) | `verify.py` suite, hash manifests, reproduction commands |
 | [10 · AI features and F1 menu](docs/10-ai-features-and-f1-menu.md) | F1 in-game menu and the optional `sor.ai.*` NPC behaviours |
-| [OPTIM_LOG.md](OPTIM_LOG.md) | The optimization journal: every step, fix and measured number (ÉTAPES 0–20) |
+| [OPTIM_LOG.md](OPTIM_LOG.md) | The optimization journal: every step, fix and measured number (STEPS 0–20) |
 
 ## Repository layout
 
@@ -65,7 +65,7 @@ referenced in the table below).
 ~/SoR-RE/
 ├── README.md            this presentation
 ├── docs/                English documentation (see table above)
-├── OPTIM_LOG.md         optimization journal (ÉTAPES 0–20, measured numbers)
+├── OPTIM_LOG.md         optimization journal (STEPS 0–20, measured numbers)
 ├── analysis/            detailed reverse-engineering reports + manifests + JSON/CSV deliverables
 ├── reports/             machine-readable proof reports + screenshots (perf-runs/, multiplatform/, opt-hotpath/)
 ├── scripts/             all pipeline scripts, patches (scripts/offline_rebuild/patches.json), bench harness

@@ -1,7 +1,7 @@
 # Multi-Platform Ports
 
 Status of the Windows and Android ports, and the retired macOS/iOS targets. Journal entry:
-[`../OPTIM_LOG.md`](../OPTIM_LOG.md) (ÉTAPE 19). Build reports: `reports/unity-multiplatform-builds.json`,
+[`../OPTIM_LOG.md`](../OPTIM_LOG.md) (STEP 19). Build reports: `reports/unity-multiplatform-builds.json`,
 per-platform `reports/unity-*-build.json` and `reports/unity-*-verification.json`.
 
 ## Windows
@@ -48,7 +48,7 @@ Windows and Android exclusively.
 
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the audio/strip work the ports must pick up.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — verification suite.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — ÉTAPE 19 (multi-platform builds and device test).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 19 (multi-platform builds and device test).
 - [`../reports/unity-multiplatform-builds.json`](../reports/unity-multiplatform-builds.json),
   [`../reports/unity-windows-build.json`](../reports/unity-windows-build.json),
   [`../reports/unity-android-build.json`](../reports/unity-android-build.json),

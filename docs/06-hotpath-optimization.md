@@ -2,7 +2,7 @@
 
 This document describes the in-game hot-path optimization work: profiling, a runtime toggle, 15 patches,
 a standalone benchmark harness and the A/B measurements. Journal entry: [`../OPTIM_LOG.md`](../OPTIM_LOG.md)
-(ÉTAPE 20). Raw numbers: `reports/opt-hotpath/`.
+(STEP 20). Raw numbers: `reports/opt-hotpath/`.
 
 ## 1. Profiling
 
@@ -104,7 +104,7 @@ sessions recorded 0 GC pauses and ~18–82 bytes allocated per frame in both arm
 - [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — how patches are applied.
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the final build the patches ship in.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — how to re-run checks.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — ÉTAPE 20 (full protocol and limits).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits).
 - [`../scripts/bench_scene.py`](../scripts/bench_scene.py),
   [`../scripts/offline_rebuild/OfflineOptions.cs`](../scripts/offline_rebuild/OfflineOptions.cs),
   [`../scripts/offline_rebuild/measurement/OfflinePerf.cs`](../scripts/offline_rebuild/measurement/OfflinePerf.cs)
