@@ -1,0 +1,138 @@
+{
+  "generated_at_utc": "2026-12-30",
+  "build_dll_sha256": null,
+  "protocol": "ABBA 4 fresh processes, 45 s each, same measurement build (DLL 13fc00ee...), nice -10, load average 1.9-8.6",
+  "runs": {
+    "m2a-ref": {
+      "fpsAvg": 723.258,
+      "fps1Low": 193.446,
+      "frameMsAvg": 1.38,
+      "frameMsP99": 2.69,
+      "frameMsWorst": 34.6,
+      "gcAllocBytesPerFrame": 207.985,
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "hotpath": "0"
+    },
+    "m2a-opt": {
+      "fpsAvg": 791.707,
+      "fps1Low": 356.081,
+      "frameMsAvg": 1.261,
+      "frameMsP99": 2.047,
+      "frameMsWorst": 8.601,
+      "gcAllocBytesPerFrame": 205.83,
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "hotpath": "15"
+    },
+    "m2b-opt": {
+      "fpsAvg": 798.501,
+      "fps1Low": 341.033,
+      "frameMsAvg": 1.25,
+      "frameMsP99": 2.147,
+      "frameMsWorst": 9.498,
+      "gcAllocBytesPerFrame": 205.745,
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "hotpath": "15"
+    },
+    "m2b-ref": {
+      "fpsAvg": 748.338,
+      "fps1Low": 180.226,
+      "frameMsAvg": 1.334,
+      "frameMsP99": 2.582,
+      "frameMsWorst": 56.231,
+      "gcAllocBytesPerFrame": 207.99,
+      "gcPauseCount": 0,
+      "sceneStable": true,
+      "hotpath": "0"
+    }
+  },
+  "timings": {
+    "UpdateItems.UpdateItem": {
+      "ref_us": [
+        0.833,
+        0.791
+      ],
+      "opt_us": [
+        0.387,
+        0.385
+      ],
+      "delta_pct": [
+        -53.5,
+        -51.3
+      ],
+      "median_ref_us": 0.812,
+      "median_opt_us": 0.386
+    },
+    "LateUpdateAgents.AgentLateUpdate": {
+      "ref_us": [
+        0.608,
+        0.596
+      ],
+      "opt_us": [
+        0.529,
+        0.547
+      ],
+      "delta_pct": [
+        -13.0,
+        -8.2
+      ],
+      "median_ref_us": 0.602,
+      "median_opt_us": 0.538
+    },
+    "UpdateAgents.UpdateAnim": {
+      "ref_us": [
+        3.237,
+        2.98
+      ],
+      "opt_us": [
+        0.971,
+        0.97
+      ],
+      "delta_pct": [
+        -70.0,
+        -67.4
+      ],
+      "median_ref_us": 3.109,
+      "median_opt_us": 0.97
+    },
+    "LateUpdateItems.ItemLateUpdate": {
+      "ref_us": [
+        0.142,
+        0.142
+      ],
+      "opt_us": [
+        0.095,
+        0.095
+      ],
+      "delta_pct": [
+        -33.1,
+        -33.1
+      ],
+      "median_ref_us": 0.142,
+      "median_opt_us": 0.095
+    }
+  },
+  "pairs": [
+    {
+      "ref": "m2a-ref",
+      "opt": "m2a-opt",
+      "fps_pct": 9.5,
+      "fps1low_pct": 84.1,
+      "p99_ms_pct": -23.9
+    },
+    {
+      "ref": "m2b-ref",
+      "opt": "m2b-opt",
+      "fps_pct": 6.7,
+      "fps1low_pct": 89.2,
+      "p99_ms_pct": -16.8
+    }
+  ],
+  "medians": {
+    "ref_fps": 735.798,
+    "opt_fps": 795.104,
+    "fps_pct": 8.1
+  }
+}

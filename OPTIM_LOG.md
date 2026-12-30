@@ -1496,3 +1496,16 @@ therefore the end-to-end FPS delta is not attributable beyond noise (forward 3 p
 The wrapped script time only weighs ~0,14–0,19 ms of an image of ~2 ms: expected CPU-bound gain ~1–2%.
 The deltas µs/call and topTimings are consistent on all runs → **the 15 patches are
 kept active by default** (`SOR_HOTPATH=15`) in the final build.
+
+**Re-measurement of 30 Dec. 2026 (same measurement build, low load).** ABBA, 4 fresh processes of 45 s,
+`SOR_HOTPATH` 0 vs 15, `nice -10`, load 1.9–8.6 (`reports/opt-hotpath/measure2/`, `summary.json`):
+
+| Pair (order) | ref FPS | opt FPS | Δ FPS | 1 % low ref → opt | p99 ms ref → opt |
+|---|---|---|---|---|---|
+| A (ref → opt) | 723.3 | 791.7 | **+9.5%** | 193.4 → 356.1 (+84%) | 2.69 → 2.05 (−24%) |
+| B (opt → ref) | 748.3 | 798.5 | **+6.7%** | 180.2 → 341.0 (+89%) | 2.58 → 2.15 (−17%) |
+
+Mean FPS 735.8 → 795.1 (+8.1%). Opt is faster in both run orders. µs/call medians: `UpdateItem`
+0.812 → 0.386 (−52%), `UpdateAnim` 3.109 → 0.970 (−69%), `ItemLateUpdate` 0.142 → 0.095 (−33%),
+`AgentLateUpdate` 0.602 → 0.538 (−11%). 0 GC pauses in both arms. **Conclusion:** the hot-path
+gain is real and measurable on the same build once machine load is low.

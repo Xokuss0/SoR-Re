@@ -87,10 +87,29 @@ the timing deltas (`UpdateItem` −39.1%, `UpdateAnim` −60.3%, `ItemLateUpdate
 `AgentLateUpdate` +0.8% ≈ noise) but its per-block FPS is too noisy to conclude (medians 475.1 ref vs
 461.3 opt). GC: 0 pauses, ~18–82 bytes/frame, identical in both arms.
 
+### Same-build re-measurement (2026-12-30, low machine load)
+
+A second ABBA pass on the same measurement build (DLL `13fc00ee…`, 159 patches, `SOR_HOTPATH`
+0 vs 15, 45 s per fresh process, `nice -10`, machine load 1.9–8.6 instead of 5–9) removes the
+shared-machine noise from the earlier session. Raw runs and summary:
+`reports/opt-hotpath/measure2/` (`m2a-ref`, `m2a-opt`, `m2b-opt`, `m2b-ref`, `summary.json`).
+
+| Pair (order) | ref FPS | opt FPS | Δ FPS | 1% low ref → opt | p99 ms ref → opt |
+|---|---|---|---|---|---|
+| A (ref → opt) | 723.3 | 791.7 | **+9.5%** | 193.4 → 356.1 (+84%) | 2.69 → 2.05 (−24%) |
+| B (opt → ref) | 748.3 | 798.5 | **+6.7%** | 180.2 → 341.0 (+89%) | 2.58 → 2.15 (−17%) |
+
+Mean FPS: 735.8 ref vs 795.1 opt (+8.1%). Both pairs show opt faster regardless of run order.
+Per-call medians in the same runs: `UpdateItem` 0.812 → 0.386 µs (−52%), `UpdateAnim`
+3.109 → 0.970 µs (−69%), `ItemLateUpdate` 0.142 → 0.095 µs (−33%), `AgentLateUpdate`
+0.602 → 0.538 µs (−11%). 0 GC pauses in both arms.
+
 ## 6. Decision
 
-Per-call and timing deltas are consistent across all runs while end-to-end FPS is dominated by machine
-noise, so **the 15 patches are kept active by default** (`SOR_HOTPATH=15`) in the final build.
+Per-call and timing deltas are consistent across all runs. The 2026-12-29 pass at high machine load was
+dominated by noise; the 2026-12-30 low-load ABBA pass at the same build confirms a real end-to-end gain
+(+8.1% mean FPS, +84–89% 1% low, −17–24% p99). **The 15 patches are kept active by default**
+(`SOR_HOTPATH=15`) in the final build.
 
 ![Level 7 gameplay during the final run](../reports/perf-runs/opt-2026-12-28-final-level7.png)
 ![Display options page](../reports/perf-runs/opt-2026-12-28-final-options-display.png)

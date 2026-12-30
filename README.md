@@ -28,8 +28,9 @@ modified; every run uses workspace copies and isolated save directories.
   lines, neighbour chatter, civilian small wants — see
   [docs/10-ai-features-and-f1-menu.md](docs/10-ai-features-and-f1-menu.md).
 - **Hot-path optimization** with a runtime toggle (`SOR_HOTPATH`, 15 patches):
-  A/B measured on the same build — per-call `UpdateItem` −52 %, `UpdateAnim`
-  −61…−76 %; median FPS 464.9 → 505.8 (+8.8 %, within shared-machine noise, see
+  A/B measured on the same build — per-call `UpdateItem` −52 %, `UpdateAnim` −69 %,
+  `AgentLateUpdate` −11 %, `ItemLateUpdate` −33 %; low-load ABBA runs: mean FPS
+  735.8 → 795.1 (+8.1 %), 1% low +84–89 %, p99 −17–24 % (see
   [docs/06-hotpath-optimization.md](docs/06-hotpath-optimization.md)).
 - **Multi-platform builds**: Windows (Wine smoke test), Android (tested on a real
   device: boot, menu, saves; touch gameplay controls not yet built). macOS/iOS
