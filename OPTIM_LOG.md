@@ -1561,3 +1561,31 @@ Final build: 164/164 patches, `[build] status=passed`, `[launch] status=passed`,
 checks true (level + 3 F1 pages + bubble screenshots; say text of each language observed; zero
 exceptions; .ssvsave intact, no sor.ai). Proof JSON: `aiLocalization`. Limits: CJK IMGUI labels
 need an OS CJK font; LAN overlay not translated; F1 menu still an overlay.
+
+## STEP 23 - M07: F1 menu moved into a new "Offline options" row of the game Settings screen (31 dec. 2026)
+
+F1 removed (`Input.GetKeyDown(KeyCode.F1)` and the "Options [F1]" pre-load hint deleted).
+`OfflineOptions.EnsureSettingsTab()` clones the `LanguagesButton` row of `MenuGUI.settingsContent`
+at runtime (`OfflineButton`, own `onClick` -> `OpenSettingsOverlay`, label forced each frame from
+`OfflineLang.T("settings_tab")` because `MenuButtonHelper.SetupText3` writes `E_OfflineButton`,
+per-language font via `OfflineLang.MenuFont`), places it on the last row and moves
+`DoneButtonSettings` one 80 px row down (still inside the 640 px content). Opening hides the
+Settings children except `SettingsBackground` (click blocker); the overlay's last button is
+**Back** (`OfflineLang.T("back")`) and restores the children, then selects the new row.
+`settings` stays active so the game's Escape/Done path runs `CloseSettings`; `Update` sees
+`settings.activeSelf == false` and closes the overlay (`settings tab closed by game`).
+`OfflineLang.cs`: 50 keys x 8 languages (`settings_tab`, `back` added). `patches.json`:
++3 MenuGUI patches (`offline_settings_tab_down`, `offline_settings_tab_up`,
+`offline_settings_tab_select` -> `OfflineOptions.PressedSettingsTab()`), 167/167 applied.
+Prefs and switch code unchanged.
+
+Final build: 167/167 patches, `[build] status=passed`, `[launch] status=passed`, 164,678,405 B,
+`generated_at_utc` 2026-12-30T23:39:09Z, DLL 8,717,824 B `b93cbed2...`. Harness
+`reports/offline-rebuild-proof/ai-settings-tab/settings_tab_harness.py` (title screen, 1280x800):
+exit 0, all 9 checks true - row added log, row visible between Languages and Done, overlay opens
+(log `settings tab opened`), 3 pages screenshots, AI page "Classic AI" Yes->No writes
+`sor.ai.classic=0` + log `[OfflineOptions] ai.classic=0`, No->Yes writes `classic=1`, Back returns
+to the Settings list (`settings tab closed`), F1 does nothing, Escape closes overlay + Settings
+(`settings tab closed by game`), 0 exception, no `sor.ai` in .ssvsave. Proof JSON:
+`aiSettingsTab`. Limits: in-game pause Settings screen and SelectUp/SelectDown focus moves not
+run in the harness.

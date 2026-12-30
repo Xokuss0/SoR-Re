@@ -1,0 +1,142 @@
+{
+  "session": "settings-tab",
+  "shots": [],
+  "loadAtStart": [
+    10.7021484375,
+    18.51513671875,
+    14.27392578125
+  ],
+  "shot_title": {
+    "file": "settings-tab-01-title.png",
+    "bytes": 56785,
+    "sha256": "4ac907e87e9e8203baddbe7b6ac57a4c4044b0aacf301c6d05c3d36cd7704e8e"
+  },
+  "log_has_tab_added": true,
+  "shot_settings": {
+    "file": "settings-tab-02-settings.png",
+    "bytes": 32803,
+    "sha256": "9a36ce1ba96cddd6219ced1ae13005eb2e5e5abc51fb0a0adadae5140b21e76d"
+  },
+  "rowClicked": 536,
+  "opened1": 1,
+  "shot_display": {
+    "file": "settings-tab-03-display.png",
+    "bytes": 69475,
+    "sha256": "9388d367696a4e67e17b49c6aad0b83df1930a0e62ce1edc0b4e924beaf8e2ef"
+  },
+  "shot_ai": {
+    "file": "settings-tab-04-ai.png",
+    "bytes": 71669,
+    "sha256": "79ff5cb83d9a45ff321c6d2e17ced4b4a4daf226834956cc2b1b3637c7dedb7c"
+  },
+  "shot_amb": {
+    "file": "settings-tab-05-ambiance.png",
+    "bytes": 68023,
+    "sha256": "b1319beb26ceb90fbc9ccb916ff7035984479f09030fa4859334b9267e3fb38f"
+  },
+  "prefs_before": {},
+  "prefs_after_on": {
+    "sor.ai.classic": "0"
+  },
+  "prefs_after_off": {
+    "sor.ai.ambiance": "0",
+    "sor.ai.ambient": "0",
+    "sor.ai.chatter": "0",
+    "sor.ai.classic": "1",
+    "sor.ai.curiosite": "0",
+    "sor.ai.curiosity": "0",
+    "sor.ai.errands": "0",
+    "sor.ai.gangAlert": "0",
+    "sor.ai.greetings": "0",
+    "sor.ai.laisserpasser": "0",
+    "sor.ai.salutations": "0",
+    "sor.ai.temoignage": "0",
+    "sor.ai.yield": "0"
+  },
+  "shot_ai_toggled": {
+    "file": "settings-tab-06-ai-after-toggle.png",
+    "bytes": 71662,
+    "sha256": "303819433f4a5319105298aac2d9b71a69908a5452721beb96555bdde8112c7e"
+  },
+  "shot_back": {
+    "file": "settings-tab-07-back-settings.png",
+    "bytes": 32780,
+    "sha256": "ecba647523be7ac169999c3eb9d98e499a53ff058bb95f2942080c059708987e"
+  },
+  "shot_f1": {
+    "file": "settings-tab-08-after-f1.png",
+    "bytes": 32772,
+    "sha256": "25b9ea6d7c6cb71077ec80291d8d57492cd0270474305ac8d2731c14f080bc7b"
+  },
+  "shot_reopen": {
+    "file": "settings-tab-09-reopen.png",
+    "bytes": 69475,
+    "sha256": "9388d367696a4e67e17b49c6aad0b83df1930a0e62ce1edc0b4e924beaf8e2ef"
+  },
+  "shot_escape": {
+    "file": "settings-tab-10-after-escape.png",
+    "bytes": 56883,
+    "sha256": "cce9d87aa5db44d3554b90d7c173e51d6465f34cb96d93b886f2783d5047a926"
+  },
+  "log_lines": [
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[OfflineOptions] settings tab added (OfflineButton)",
+    "[OfflineOptions] settings tab opened",
+    "[OfflineOptions] ai.classic=0",
+    "[OfflineOptions] ai.classic=1 (tous les interrupteurs IA a 0)",
+    "[OfflineOptions] settings tab closed",
+    "[OfflineOptions] settings tab opened",
+    "[OfflineOptions] settings tab closed by game"
+  ],
+  "exception_count": 0,
+  "ssvsave_snapshot": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "3713af921e5f15c6aa1daa5d83c0774e4e915767c72d0fe0ff4781f11109ab9b",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b7bb84754ef639e536660f8c8d1ff6924192465c55bbeba7bb4d75dd8418f097",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "a322878f52d93e5ad837385830ed9d2bb749646d94bfdc571342b595b074eaf9",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "4a4263e271797e873e23a31f5e0081f8803ea066fff78f7c7a91b35f46d1c31f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "805fddc883770b8aa14ae9960dd8243697e9e67cff4e8bf6a0650c9c0d702245",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "52707c25024c1cffa7fd0b4cc2060923f232b6eb29299e77b68cffdac543806f",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_no_sor_ai": true,
+  "closed1": 1,
+  "opened_after_f1": 1,
+  "closed_by_game": true,
+  "opened_total": 2,
+  "checks": {
+    "tab_added_log": true,
+    "overlay_opened_from_settings": true,
+    "classic_switch_prefs": true,
+    "classic_switch_log": true,
+    "back_returns_to_settings": true,
+    "f1_does_nothing": true,
+    "escape_closes_overlay_and_settings": true,
+    "zero_exceptions": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/sor-tab/settings-tab.game.log",
+  "log_sha256": "cfa1069d8ee28c598244cc87127f63e31d9d2e8b086de85cfc866e0f3506aba2"
+}

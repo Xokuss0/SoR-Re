@@ -51,11 +51,30 @@ All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is draw
   (2026-12-23). The BepInEx harness used for these observations is described in
   [`05-runtime-validation.md`](05-runtime-validation.md).
 
+## Settings tab instead of F1 (30 Dec. 2026)
+
+The F1 key no longer opens the menu and the "Options [F1]" hint is gone. The same 3-page overlay now
+opens from a new row **Offline options** in the game's Settings screen (title screen: Settings,
+between Languages and Done). `OfflineOptions.EnsureSettingsTab` clones the `LanguagesButton` row at
+runtime (`OfflineButton`, same `MenuButtonHelper`, its own `onClick`), forces the label from
+`OfflineLang.T("settings_tab")` each frame (the game's `SetupText3` would put `E_OfflineButton`),
+moves Done one 80 px row down, hides the Settings children except `SettingsBackground` while the
+overlay is open, and gives the overlay a **Back** button (`OfflineLang.T("back")`) instead of
+Close. The Settings object stays active: Escape/Done go through the game's own `CloseSettings` and
+`Update` sees `settings.activeSelf == false` to close the overlay too (`settings tab closed by
+game`). Three MenuGUI patches (`offline_settings_tab_down/up/select`, 167/167 patches) add the row
+to keyboard/gamepad navigation (`SelectDown`, `SelectUp`, `SelectButton` →
+`OfflineOptions.PressedSettingsTab()`). Prefs and switch code are unchanged. Evidence: title screen
+sessions in `reports/offline-rebuild-proof/ai-settings-tab/` (proof JSON `aiSettingsTab`): row
+visible, overlay opens, classic AI switch writes `sor.ai.classic=0` then `1`, Back returns to the
+list with the row selected, F1 does nothing, Escape closes overlay and Settings, 0 exception.
+Limits: the in-game pause Settings screen and keyboard focus movement were not run in the harness.
+
 ## Languages (30 Dec. 2026)
 
 The game translates its own text into the 8 `gameLanguage` values (`english`, `french`, `german`,
 `spanish`, `brazilian`, `russian`, `schinese`, `koreana`). The offline additions now follow the
-same language: `OfflineLang.cs` holds the 48 F1 menu strings for all 8 languages and picks the
+same language: `OfflineLang.cs` holds the 50 offline menu strings for all 8 languages and picks the
 menu font (Munro, Munro expanded for accented Latin, Russian font, dynamic OS CJK font);
 `OfflineOptions.cs` takes every label, hint, tab, button and status line from `OfflineLang.T`.
 `repliques.txt` uses `categorie[@langue]|texte`: a plain line is the English default and fallback,

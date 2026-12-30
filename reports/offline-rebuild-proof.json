@@ -11723,5 +11723,39 @@
       "OfflineRuntime LAN overlay strings were not translated (outside the task scope).",
       "F1 menu is still an F1 overlay; moving it into the Settings screen is still open."
     ]
+  },
+  "aiSettingsTab": {
+    "date": "2026-12-31",
+    "feature": "M07 - F1 menu moved into a new 'Offline options' row of the game Settings screen",
+    "status": "passed",
+    "evidenceDir": "reports/offline-rebuild-proof/ai-settings-tab",
+    "harness": "reports/offline-rebuild-proof/ai-settings-tab/settings_tab_harness.py",
+    "buildDllSha256": "b93cbed2dc238abf5f7147d9ef49d4316a9ca9b8a56216cedb32df9c50b43d5a",
+    "checks": {
+      "tab_added_log": true,
+      "overlay_opened_from_settings": true,
+      "classic_switch_prefs": true,
+      "classic_switch_log": true,
+      "back_returns_to_settings": true,
+      "f1_does_nothing": true,
+      "escape_closes_overlay_and_settings": true,
+      "zero_exceptions": true,
+      "ssvsave_no_sor_ai": true
+    },
+    "logLines": [
+      "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+      "[OfflineOptions] settings tab added (OfflineButton)",
+      "[OfflineOptions] settings tab opened",
+      "[OfflineOptions] ai.classic=0",
+      "[OfflineOptions] ai.classic=1 (tous les interrupteurs IA a 0)",
+      "[OfflineOptions] settings tab closed",
+      "[OfflineOptions] settings tab opened",
+      "[OfflineOptions] settings tab closed by game"
+    ],
+    "limits": [
+      "in-game pause Settings screen not exercised (same MenuGUI instance, same injected row)",
+      "SelectUp/SelectDown keyboard transitions not pressed in harness"
+    ],
+    "proof": "reports/offline-rebuild-proof/ai-settings-tab/README.md"
   }
 }

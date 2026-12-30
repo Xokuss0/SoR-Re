@@ -90,6 +90,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	};
 
 	private bool menuOpen;
+	private bool openedFromSettings;
+	private GameObject settingsTabButton;
+	private MenuGUI settingsMenu;
+	private readonly List<GameObject> settingsHiddenChildren = new List<GameObject>();
+	private readonly List<bool> settingsHiddenStates = new List<bool>();
+	private string settingsTabLabel = "";
 	private int page;
 	private bool qualityChanged;
 	private float nextParticleScan;
@@ -528,28 +534,244 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.F1))
-		{
-			menuOpen = !menuOpen;
-		}
+		EnsureSettingsTab();
 		if (!menuOpen && ParticleLimit < 0.999f && Time.unscaledTime >= nextParticleScan)
 		{
 			nextParticleScan = Time.unscaledTime + 3f;
 			ApplyParticleLimit();
 		}
+		// The game closed its Settings screen (Done, Escape, language change...) while our tab was open.
+		if (menuOpen && openedFromSettings && settingsMenu != null && (settingsMenu.settings == null || !settingsMenu.settings.activeSelf))
+		{
+			RestoreSettingsChildren();
+			openedFromSettings = false;
+			menuOpen = false;
+			UnityEngine.Debug.Log("[OfflineOptions] settings tab closed by game");
+		}
 		if (optionsOverlay != null)
 		{
 			bool needOverlay = menuOpen;
-			if (!needOverlay)
-			{
-				GameController g = GameController.gameController;
-				needOverlay = g == null || !g.loadComplete;
-			}
 			if (optionsOverlay.enabled != needOverlay)
 			{
 				optionsOverlay.enabled = needOverlay;
 			}
 		}
+	}
+
+	// ----- New tab in the game Settings screen (no F1 key: the overlay opens from that tab) -----
+
+	private void EnsureSettingsTab()
+	{
+		GameController gc = GameController.gameController;
+		if (gc == null || gc.menuGUI == null)
+		{
+			return;
+		}
+		if (settingsTabButton != null)
+		{
+			UpdateSettingsTabLabel(gc);
+			return;
+		}
+		MenuGUI menu = gc.menuGUI;
+		if (menu.settingsContent == null)
+		{
+			return;
+		}
+		Transform content = menu.settingsContent.transform;
+		Transform existing = content.Find("OfflineButton");
+		if (existing != null)
+		{
+			settingsTabButton = existing.gameObject;
+			settingsMenu = menu;
+			UpdateSettingsTabLabel(gc);
+			return;
+		}
+		Transform template = content.Find("LanguagesButton");
+		if (template == null)
+		{
+			template = content.Find("AudioButton");
+		}
+		if (template == null)
+		{
+			template = content.Find("DoneButtonSettings");
+		}
+		if (template == null)
+		{
+			return;
+		}
+		GameObject clone = UnityEngine.Object.Instantiate(template.gameObject, content);
+		clone.name = "OfflineButton";
+		// New row at the last position (where Done was), Done moved one 80 px row down (still inside the 640 px content).
+		Transform done = content.Find("DoneButtonSettings");
+		float spacing = 80f;
+		if (done != null)
+		{
+			float doneY = ((RectTransform)done).anchoredPosition.y;
+			RectTransform cloneRect = clone.GetComponent<RectTransform>();
+			if (cloneRect != null)
+			{
+				cloneRect.anchoredPosition = new Vector2(cloneRect.anchoredPosition.x, doneY);
+			}
+			RectTransform doneRect = done.GetComponent<RectTransform>();
+			if (doneRect != null)
+			{
+				doneRect.anchoredPosition = new Vector2(doneRect.anchoredPosition.x, doneY - spacing);
+			}
+		}
+		UnityEngine.UI.Button button = clone.GetComponent<UnityEngine.UI.Button>();
+		if (button != null)
+		{
+			button.onClick = new UnityEngine.UI.Button.ButtonClickedEvent();
+			button.onClick.AddListener(OnSettingsTabClicked);
+		}
+		settingsTabButton = clone;
+		settingsMenu = menu;
+		UpdateSettingsTabLabel(gc);
+		UnityEngine.Debug.Log("[OfflineOptions] settings tab added (OfflineButton)");
+	}
+
+	private void UpdateSettingsTabLabel(GameController gc)
+	{
+		if (settingsTabButton == null)
+		{
+			return;
+		}
+		string label = OfflineLang.T("settings_tab");
+		Transform textT = settingsTabButton.transform.Find("Text");
+		if (textT == null)
+		{
+			return;
+		}
+		UnityEngine.UI.Text text = textT.GetComponent<UnityEngine.UI.Text>();
+		if (text == null)
+		{
+			return;
+		}
+		// The game's MenuButtonHelper.SetupText3 fills unknown button names with an "E_<name>"
+		// placeholder (once, at start and on language change): force our label back every frame.
+		if (text.text != label)
+		{
+			text.text = label;
+			settingsTabLabel = label;
+		}
+		if (settingsTabLabel == label)
+		{
+			Font want = OfflineLang.MenuFont(gc, text.font);
+			if (want != null && text.font != want)
+			{
+				text.font = want;
+			}
+		}
+	}
+
+	/// <summary>Called by the cloned Settings button onClick (mouse click on "Offline options").</summary>
+	private void OnSettingsTabClicked()
+	{
+		OpenSettingsOverlay();
+	}
+
+	/// <summary>Called by MenuGUI.SelectButton (case "OfflineButton", keyboard/gamepad UISubmit).</summary>
+	public static void PressedSettingsTab()
+	{
+		if (instance != null)
+		{
+			instance.OpenSettingsOverlay();
+		}
+	}
+
+	public void OpenSettingsOverlay()
+	{
+		GameController gc = GameController.gameController;
+		if (gc == null || gc.menuGUI == null || gc.menuGUI.settings == null)
+		{
+			return;
+		}
+		if (menuOpen && openedFromSettings)
+		{
+			return;
+		}
+		settingsMenu = gc.menuGUI;
+		HideSettingsChildren(settingsMenu.settings.transform);
+		menuOpen = true;
+		openedFromSettings = true;
+		page = PageDisplay;
+		if (gc.audioHandler != null && gc.playerAgent != null)
+		{
+			try
+			{
+				gc.audioHandler.PlayMust(gc.playerAgent, "OpenMenu");
+			}
+			catch
+			{
+			}
+		}
+		UnityEngine.Debug.Log("[OfflineOptions] settings tab opened");
+	}
+
+	/// <summary>Hides the game Settings panel children (keeps "SettingsBackground" as a click blocker); the
+	/// Settings object stays active so the game Escape/Done logic closes it normally.</summary>
+	private void HideSettingsChildren(Transform settingsRoot)
+	{
+		settingsHiddenChildren.Clear();
+		settingsHiddenStates.Clear();
+		for (int i = 0; i < settingsRoot.childCount; i++)
+		{
+			Transform child = settingsRoot.GetChild(i);
+			if (child == null || child.name == "SettingsBackground")
+			{
+				continue;
+			}
+			settingsHiddenChildren.Add(child.gameObject);
+			settingsHiddenStates.Add(child.gameObject.activeSelf);
+			child.gameObject.SetActive(false);
+		}
+	}
+
+	private void RestoreSettingsChildren()
+	{
+		for (int i = 0; i < settingsHiddenChildren.Count; i++)
+		{
+			if (settingsHiddenChildren[i] != null)
+			{
+				settingsHiddenChildren[i].SetActive(settingsHiddenStates[i]);
+			}
+		}
+		settingsHiddenChildren.Clear();
+		settingsHiddenStates.Clear();
+	}
+
+	private void CloseOverlay()
+	{
+		if (openedFromSettings)
+		{
+			RestoreSettingsChildren();
+			openedFromSettings = false;
+			menuOpen = false;
+			if (settingsMenu != null && settingsMenu.settings != null && settingsMenu.settings.activeSelf && settingsTabButton != null)
+			{
+				UnityEngine.UI.Selectable sel = settingsTabButton.GetComponent<UnityEngine.UI.Selectable>();
+				if (sel != null)
+				{
+					if (settingsMenu.curSelected != null)
+					{
+						MenuButtonHelper helper = settingsMenu.curSelected.GetComponent<MenuButtonHelper>();
+						if (helper != null)
+						{
+							helper.mouseEnteredSlot = false;
+						}
+					}
+					settingsMenu.curSelected = sel;
+				}
+			}
+			UnityEngine.Debug.Log("[OfflineOptions] settings tab closed");
+			return;
+		}
+		menuOpen = false;
+	}
+
+	private string CloseLabel()
+	{
+		return OfflineLang.T(openedFromSettings ? "back" : "close");
 	}
 
 	private static Font GameFont()
@@ -777,9 +999,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			ApplyMobilePreset();
 		}
-		if (DrawButton(new Rect(x + w - 144f, cy, 120f, 30f), OfflineLang.T("close")))
+		if (DrawButton(new Rect(x + w - 144f, cy, 120f, 30f), CloseLabel()))
 		{
-			menuOpen = false;
+			CloseOverlay();
 		}
 		GUI.Label(new Rect(x + 24f, cy + 34f, w - 48f, 18f), OfflineLang.T("display_footer"), smallStyle);
 	}
@@ -800,9 +1022,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetClassic(true);
 		}
 		GUI.Label(new Rect(x + 226f, by + 7f, 200f, 20f), OfflineLang.T("prefs_note"), smallStyle);
-		if (DrawButton(new Rect(x + w - 144f, by, 120f, 30f), OfflineLang.T("close")))
+		if (DrawButton(new Rect(x + w - 144f, by, 120f, 30f), CloseLabel()))
 		{
-			menuOpen = false;
+			CloseOverlay();
 		}
 	}
 
@@ -843,9 +1065,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		GUI.Label(new Rect(x + 226f, cy + 7f, w - 250f, 20f), OfflineLang.T("amb_reload_hint"), smallStyle);
 		GUI.Label(new Rect(x + 24f, cy + 42f, w - 48f, 20f), OfflineLang.T("amb_note"), smallStyle);
 
-		if (DrawButton(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), OfflineLang.T("close")))
+		if (DrawButton(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), CloseLabel()))
 		{
-			menuOpen = false;
+			CloseOverlay();
 		}
 	}
 
@@ -854,15 +1076,6 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		EnsureStyles();
 		if (!menuOpen)
 		{
-			GameController gcNow = GameController.gameController;
-			if (gcNow != null && gcNow.loadComplete)
-			{
-				return;
-			}
-			if (Event.current != null && Event.current.type == EventType.Repaint)
-			{
-				GUI.Label(new Rect(8f, 8f, 140f, 22f), hintContent, hintStyle);
-			}
 			return;
 		}
 		float w = 640f;
