@@ -1,0 +1,163 @@
+{
+  "session": "i18n-koreana",
+  "language": "koreana",
+  "shots": [
+    {
+      "file": "i18n-koreana-00-level.png",
+      "bytes": 201328,
+      "sha256": "69bd9b0423d56f3fb1b545b3a4d19abb521cad0ace2a1a3dd0ee7e41c3fa9f7b"
+    },
+    {
+      "file": "i18n-koreana-01-display.png",
+      "bytes": 159416,
+      "sha256": "ffaa1a2bde7e46f2a782599bfb35aff0cf96f43cd2d6c20ece34a5e0f6d68a85"
+    },
+    {
+      "file": "i18n-koreana-02-ai.png",
+      "bytes": 311602,
+      "sha256": "a2ca85bab02a5ed1c23f46852752cd828ed4d045a8f8c7b40c9e2c2e10a4feed"
+    },
+    {
+      "file": "i18n-koreana-03-ambiance.png",
+      "bytes": 325104,
+      "sha256": "05d149b79430fe78be532f4e5a7a24d02ee99994de7fd2c6e0a80f98dbcae9d6"
+    },
+    {
+      "n": 1,
+      "path": "/tmp/i18n/i18n-koreana-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=20.127 agent=Thief#-167328 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=본 것도 들은 것도 없어."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/i18n/i18n-koreana-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=35.924 agent=Thief#-167328 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=이 근처엔 있지 않는 게 좋아."
+    }
+  ],
+  "loadAtStart": [
+    7.42578125,
+    9.45703125,
+    9.591796875
+  ],
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "db1701552b2fcadbb904fdc3965138e40adbbf4547f078aed3bcabd6d6fc9cd5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b65223d1831398d20a212378a23ac7106b65bda68e7abfe803aa64678ae47ccd",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "76c6b8560314288390086b99a0bc723d86a1cd425864734675d1be8fdd2a619f",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "97f86bb42edc18f05aa0b3e4627053b24314098d2eb1f2947c49a41fbf539b3f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "95f98bc635a1085492120ec5f507d9abf58fe2eec92b4300bf1790ae97f42fa4",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "af5a71baf3f5872513495c0e671daa701727470d1326bf59476aecb907b7d1aa",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "이 근처엔 있지 않는 게 좋아.",
+    "t": 35.924,
+    "agent": "Thief#-167328",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 7.2
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=20.127 agent=Thief#-167328 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=본 것도 들은 것도 없어.",
+    "[OfflineAmbiance] say t=35.924 agent=Thief#-167328 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=이 근처엔 있지 않는 게 좋아."
+  ],
+  "says": [
+    {
+      "text": "본 것도 들은 것도 없어.",
+      "t": 20.127,
+      "agent": "Thief#-167328",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "이 근처엔 있지 않는 게 좋아.",
+      "t": 35.924,
+      "agent": "Thief#-167328",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    }
+  ],
+  "sayCount": 2,
+  "cats": [
+    "metier_thief"
+  ],
+  "foreignTexts": [],
+  "ownTexts": [
+    "본 것도 들은 것도 없어.",
+    "이 근처엔 있지 않는 게 좋아."
+  ],
+  "textesLine": "[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320",
+  "langLine": "[OfflineAI] langue active=koreana lignes=40",
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "db1701552b2fcadbb904fdc3965138e40adbbf4547f078aed3bcabd6d6fc9cd5",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "b65223d1831398d20a212378a23ac7106b65bda68e7abfe803aa64678ae47ccd",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "76c6b8560314288390086b99a0bc723d86a1cd425864734675d1be8fdd2a619f",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "97f86bb42edc18f05aa0b3e4627053b24314098d2eb1f2947c49a41fbf539b3f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "95f98bc635a1085492120ec5f507d9abf58fe2eec92b4300bf1790ae97f42fa4",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "af5a71baf3f5872513495c0e671daa701727470d1326bf59476aecb907b7d1aa",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "textes_line_lang": true,
+    "active_lang_40": true,
+    "say_lines_present": true,
+    "say_texts_in_language": true,
+    "zero_exceptions": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/i18n/i18n-koreana.game.log",
+  "log_sha256": "d396bdf7c74da367b82a425d9e9a8e34a7d6c858a331f9e254be641a809d5373"
+}

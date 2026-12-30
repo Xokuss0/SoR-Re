@@ -1,0 +1,178 @@
+{
+  "session": "i18n-french",
+  "language": "french",
+  "shots": [
+    {
+      "file": "i18n-french-00-level.png",
+      "bytes": 201590,
+      "sha256": "220f799bb6b75c7b1edd809376ae6b16ea46a963d045fb602a328a41c1dd5b82"
+    },
+    {
+      "file": "i18n-french-01-display.png",
+      "bytes": 135646,
+      "sha256": "dd887112b125aee49224f8ac9e9d7c59fb29ccc761d6b52bb0e4c6c2437bcaf3"
+    },
+    {
+      "file": "i18n-french-02-ai.png",
+      "bytes": 282459,
+      "sha256": "b11b3231a358fe757d8112be24ddf5e9461c24e61de1be20503e843871b7dc2c"
+    },
+    {
+      "file": "i18n-french-03-ambiance.png",
+      "bytes": 307843,
+      "sha256": "223918124e737bd683b0a70663ecdf1abfc35dec6a0a50f8b113a77980534d0e"
+    },
+    {
+      "n": 1,
+      "path": "/tmp/i18n/i18n-french-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=21.701 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Rien vu, rien entendu."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/i18n/i18n-french-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=37.498 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Faut pas rester dans le coin."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/i18n/i18n-french-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=46.772 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Rien vu, rien entendu."
+    }
+  ],
+  "loadAtStart": [
+    10.73828125,
+    12.04443359375,
+    10.14404296875
+  ],
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "77554de862b4232d58592eef53544a84d2c69274b3b301fbb88ce43c771c34a2",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "4321ea66d9a735c402df97c24751150b715047a589681530d85ca72cd7c72c8b",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "09bf35fb23a1b1265b5c8d2ad69cac0c2e18d71dfbe7b0eb19ce214b52df6aa9",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "3ae4e65ae58152f68f9a4455eb7cac33c841367936cd0f49a41c41527b8368c0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "f8947b4743bdf61914984ff101986d930dcd501cd6840dfeab62b1e4209f1720",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "ba336d6ab34cac99837fbed49f628a4979e26d5b5a5c251bc0ba661d33097ea3",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "Rien vu, rien entendu.",
+    "t": 46.772,
+    "agent": "Thief#-167280",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 7.2
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=21.701 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Rien vu, rien entendu.",
+    "[OfflineAmbiance] say t=37.498 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Faut pas rester dans le coin.",
+    "[OfflineAmbiance] say t=46.772 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Rien vu, rien entendu."
+  ],
+  "says": [
+    {
+      "text": "Rien vu, rien entendu.",
+      "t": 21.701,
+      "agent": "Thief#-167280",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "Faut pas rester dans le coin.",
+      "t": 37.498,
+      "agent": "Thief#-167280",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "Rien vu, rien entendu.",
+      "t": 46.772,
+      "agent": "Thief#-167280",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    }
+  ],
+  "sayCount": 3,
+  "cats": [
+    "metier_thief"
+  ],
+  "foreignTexts": [],
+  "ownTexts": [
+    "Faut pas rester dans le coin.",
+    "Rien vu, rien entendu."
+  ],
+  "textesLine": "[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320",
+  "langLine": "[OfflineAI] langue active=french lignes=40",
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "77554de862b4232d58592eef53544a84d2c69274b3b301fbb88ce43c771c34a2",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "4321ea66d9a735c402df97c24751150b715047a589681530d85ca72cd7c72c8b",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "09bf35fb23a1b1265b5c8d2ad69cac0c2e18d71dfbe7b0eb19ce214b52df6aa9",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "3ae4e65ae58152f68f9a4455eb7cac33c841367936cd0f49a41c41527b8368c0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "f8947b4743bdf61914984ff101986d930dcd501cd6840dfeab62b1e4209f1720",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "ba336d6ab34cac99837fbed49f628a4979e26d5b5a5c251bc0ba661d33097ea3",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "textes_line_lang": true,
+    "active_lang_40": true,
+    "say_lines_present": true,
+    "say_texts_in_language": true,
+    "zero_exceptions": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/i18n/i18n-french.game.log",
+  "log_sha256": "f9245e0e76062e573136f579e3ae12b9c27bed1035a57ffbc95dec0b769dcd65"
+}

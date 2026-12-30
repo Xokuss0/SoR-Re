@@ -119,26 +119,37 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private static readonly Color HudHint = new Color(0.72f, 0.76f, 0.83f, 1f);
 	private static readonly Color HudAccent = new Color(0.97f, 0.79f, 0.18f, 1f);
 	private static readonly Color HudAccentText = new Color(0.08f, 0.08f, 0.10f, 1f);
-	private static readonly string[] ParticleSteps = new string[] { "25 %", "50 %", "75 %", "100 % (defaut)" };
+	private static readonly string[] ParticleSteps = new string[] { "25 %", "50 %", "75 %", "100 %" };
 	private static readonly float[] ParticleValues = new float[] { 0.25f, 0.5f, 0.75f, 1f };
-	private static readonly string[] CameraSteps = new string[] { "0.8x", "0.9x", "1.0x (defaut)", "1.1x", "1.2x", "1.3x" };
+	private static readonly string[] CameraSteps = new string[] { "0.8x", "0.9x", "1.0x", "1.1x", "1.2x", "1.3x" };
 	private static readonly float[] CameraValues = new float[] { 0.8f, 0.9f, 1f, 1.1f, 1.2f, 1.3f };
-	private static readonly string[] AiSteps = new string[] { "33 %", "50 %", "100 % (defaut)" };
+	private static readonly string[] AiSteps = new string[] { "33 %", "50 %", "100 %" };
 	private static readonly int[] AiValues = new int[] { 3, 2, 1 };
-	private static readonly string[] FpsSteps = new string[] { "Illimite (defaut)", "30", "60", "120", "144", "240" };
+	private static readonly string[] FpsSteps = new string[] { "30", "60", "120", "144", "240" };
 	private static readonly int[] FpsValues = new int[] { 0, 30, 60, 120, 144, 240 };
+
+	// Step label with the translated "(default)" suffix on the default step.
+	private static string WithDefault(string label, bool isDefault)
+	{
+		return isDefault ? label + " (" + OfflineLang.T("default") + ")" : label;
+	}
+
+	private static string FpsStepLabel(int index)
+	{
+		return WithDefault(index == 0 ? OfflineLang.T("unlimited") : FpsSteps[index - 1], index == 0);
+	}
 
 	// Shared feature rows (title, hint, pref key): page IA shows all 7, page Ambiance repeats rows 5-7.
 	private sealed class FeatureRow
 	{
-		public readonly string Title;
-		public readonly string Hint;
+		public readonly string TitleKey;
+		public readonly string HintKey;
 		public readonly string Key;
 
-		public FeatureRow(string title, string hint, string key)
+		public FeatureRow(string titleKey, string hintKey, string key)
 		{
-			Title = title;
-			Hint = hint;
+			TitleKey = titleKey;
+			HintKey = hintKey;
 			Key = key;
 		}
 	}
@@ -146,13 +157,13 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private const int AmbianceFeatureStart = 4;
 	private static readonly FeatureRow[] FeatureRows = new FeatureRow[]
 	{
-		new FeatureRow("1. Curiosite prudente", "S'arrete a distance, regarde le bruit, avance seulement s'il voit.", OfflineAI.PrefCuriosite),
-		new FeatureRow("4. Laisser passer", "Attend ou s'ecarte quand le joueur bloque un passage etroit.", OfflineAI.PrefLaisserPasser),
-		new FeatureRow("5. Petites envies des civils", "Courses rares des civils (boire, DAB, toilettes, provisions).", OfflineAI.PrefErrands),
-		new FeatureRow("6. Alerte de gang sur temoignage", "Seuls les temoins alertent leurs allies proches, pas tout le gang.", OfflineAI.PrefTemoignage),
-		new FeatureRow("7. Salutations selon le lien social", "Salutation adaptee au lien (amical, neutre, hostile).", OfflineAI.PrefSalutations),
-		new FeatureRow("8. Bavardages entre voisins", "Deux civils inactifs echangent quelques mots, sans effet sur le jeu.", OfflineAI.PrefChatter),
-		new FeatureRow("9. Repliques d'ambiance contextuelles", "Repliques contextuelles (metier, lieu, evenement), textes dans repliques.txt.", OfflineAI.PrefAmbiance)
+		new FeatureRow("f1_title", "f1_hint", OfflineAI.PrefCuriosite),
+		new FeatureRow("f2_title", "f2_hint", OfflineAI.PrefLaisserPasser),
+		new FeatureRow("f3_title", "f3_hint", OfflineAI.PrefErrands),
+		new FeatureRow("f4_title", "f4_hint", OfflineAI.PrefTemoignage),
+		new FeatureRow("f5_title", "f5_hint", OfflineAI.PrefSalutations),
+		new FeatureRow("f6_title", "f6_hint", OfflineAI.PrefChatter),
+		new FeatureRow("f7_title", "f7_hint", OfflineAI.PrefAmbiance)
 	};
 
 	public static void Ensure()
@@ -544,18 +555,23 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private static Font GameFont()
 	{
 		GameController gc = GameController.gameController;
+		Font baseFont = null;
 		if (gc != null)
 		{
 			if (gc.munroFont != null)
 			{
-				return gc.munroFont;
+				baseFont = gc.munroFont;
 			}
-			if (gc.joystixFont != null)
+			else if (gc.joystixFont != null)
 			{
-				return gc.joystixFont;
+				baseFont = gc.joystixFont;
 			}
 		}
-		return GUI.skin != null ? GUI.skin.font : null;
+		if (baseFont == null && GUI.skin != null)
+		{
+			baseFont = GUI.skin.font;
+		}
+		return OfflineLang.MenuFont(gc, baseFont);
 	}
 
 	private static Texture2D MakeSkinTexture(Color fill, Color border)
@@ -612,8 +628,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		Font font = GameFont();
 		if (hintContent == null)
 		{
-			hintContent = new GUIContent("Options [F1]");
+			hintContent = new GUIContent("");
 		}
+		hintContent.text = OfflineLang.T("hint");
 		if (titleStyle != null && cachedFont == font)
 		{
 			return;
@@ -657,13 +674,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		}
 	}
 
-	private void DrawFeatureRow(float x, float w, float cy, string title, string hint, string key)
+	private void DrawFeatureRow(float x, float w, float cy, string titleKey, string hintKey, string key)
 	{
-		bool classic = OfflineAI.ClassicMode;
 		bool on = FeatureStoredOn(key);
-		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), title, titleStyle);
-		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), hint, smallStyle);
-		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), on ? "Oui" : "Non", on))
+		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), OfflineLang.T(titleKey), titleStyle);
+		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), OfflineLang.T(hintKey), smallStyle);
+		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), OfflineLang.T(on ? "yes" : "no"), on))
 		{
 			SetFeature(key, !on);
 		}
@@ -672,9 +688,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private void DrawClassicRow(float x, float w, float cy)
 	{
 		bool classic = OfflineAI.ClassicMode;
-		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), "11. IA classique (comportement d'origine)", titleStyle);
-		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), "Oui = tous les interrupteurs ci-dessus a Non ; Non = reglages individuels.", smallStyle);
-		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), classic ? "Oui" : "Non", classic))
+		GUI.Label(new Rect(x + 24f, cy, w - 190f, 20f), OfflineLang.T("classic_title"), titleStyle);
+		GUI.Label(new Rect(x + 24f, cy + 18f, w - 190f, 16f), OfflineLang.T("classic_hint"), smallStyle);
+		if (DrawButton(new Rect(x + w - 140f, cy + 3f, 96f, 26f), OfflineLang.T(classic ? "yes" : "no"), classic))
 		{
 			SetClassic(!classic);
 		}
@@ -684,7 +700,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	{
 		float cy = y + 64f;
 		string[] qnames = QualitySettings.names;
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Qualite graphique : " + qnames[Mathf.Clamp(QualityLevel, 0, qnames.Length - 1)] + "   (defaut : " + qnames[Mathf.Clamp(OriginalQualityLevel, 0, qnames.Length - 1)] + ")", titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("quality") + ": " + qnames[Mathf.Clamp(QualityLevel, 0, qnames.Length - 1)] + "   (" + OfflineLang.T("default") + ": " + qnames[Mathf.Clamp(OriginalQualityLevel, 0, qnames.Length - 1)] + ")", titleStyle);
 		cy += 24f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
@@ -694,11 +710,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			SetQuality(QualityLevel + 1);
 		}
-		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "Change QualitySettings (ombres, AA, textures, lumiere).", smallStyle);
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("quality_hint"), smallStyle);
 		cy += 42f;
 
 		int pi = IndexOfFloat(ParticleValues, ParticleLimit);
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Limite de particules : " + ParticleSteps[pi], titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("particles") + ": " + WithDefault(ParticleSteps[pi], pi == ParticleSteps.Length - 1), titleStyle);
 		cy += 24f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
@@ -708,11 +724,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			SetParticles(ParticleValues[(pi + 1) % ParticleValues.Length]);
 		}
-		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "Plafonne ParticleSystem.maxParticles (100 % = defaut).", smallStyle);
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("particles_hint"), smallStyle);
 		cy += 42f;
 
 		int ci = IndexOfFloat(CameraValues, CameraDistance);
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Distance camera (zoom) : " + CameraSteps[ci], titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("camera") + ": " + WithDefault(CameraSteps[ci], ci == 2), titleStyle);
 		cy += 24f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
@@ -722,11 +738,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			SetCamera(CameraValues[(ci + 1) % CameraValues.Length]);
 		}
-		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "Multiplie orthographicSize (1.0x = defaut).", smallStyle);
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("camera_hint"), smallStyle);
 		cy += 42f;
 
 		int ai = IndexOfInt(AiValues, AiTickDivisor);
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Frequence ticks IA : " + AiSteps[ai], titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("aiticks") + ": " + WithDefault(AiSteps[ai], ai == AiSteps.Length - 1), titleStyle);
 		cy += 24f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
@@ -736,11 +752,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			SetAi(AiValues[(ai + 1) % AiValues.Length]);
 		}
-		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "IA des PNJ etalee sur 1, 2 ou 3 images (100 % = defaut).", smallStyle);
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("aiticks_hint"), smallStyle);
 		cy += 42f;
 
 		int fi = IndexOfInt(FpsValues, MaxFps);
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "FPS max : " + FpsSteps[fi], titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("maxfps") + ": " + FpsStepLabel(fi), titleStyle);
 		cy += 24f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
@@ -750,22 +766,22 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			SetFps(FpsValues[(fi + 1) % FpsValues.Length]);
 		}
-		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), "Application.targetFrameRate (Illimite = defaut).", smallStyle);
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("maxfps_hint"), smallStyle);
 		cy += 46f;
 
-		if (DrawButton(new Rect(x + 24f, cy, 160f, 30f), "Valeurs par defaut"))
+		if (DrawButton(new Rect(x + 24f, cy, 160f, 30f), OfflineLang.T("defaults_btn")))
 		{
 			ResetDefaults();
 		}
-		if (DrawButton(new Rect(x + 192f, cy, 210f, 30f), "Profil mobile 60 FPS"))
+		if (DrawButton(new Rect(x + 192f, cy, 210f, 30f), OfflineLang.T("mobile_btn")))
 		{
 			ApplyMobilePreset();
 		}
-		if (DrawButton(new Rect(x + w - 144f, cy, 120f, 30f), "Fermer [F1]"))
+		if (DrawButton(new Rect(x + w - 144f, cy, 120f, 30f), OfflineLang.T("close")))
 		{
 			menuOpen = false;
 		}
-		GUI.Label(new Rect(x + 24f, cy + 34f, w - 48f, 18f), "Sauvegarde : prefs (pas .ssvsave) - Profil mobile : Fastest, particules 50 %, IA 1 image sur 3, 60 FPS.", smallStyle);
+		GUI.Label(new Rect(x + 24f, cy + 34f, w - 48f, 18f), OfflineLang.T("display_footer"), smallStyle);
 	}
 
 	private void DrawAiPage(float x, float y, float w, float h)
@@ -773,18 +789,18 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		float cy = y + 64f;
 		for (int i = 0; i < FeatureRows.Length; i++)
 		{
-			DrawFeatureRow(x, w, cy, FeatureRows[i].Title, FeatureRows[i].Hint, FeatureRows[i].Key);
+			DrawFeatureRow(x, w, cy, FeatureRows[i].TitleKey, FeatureRows[i].HintKey, FeatureRows[i].Key);
 			cy += 40f;
 		}
 		DrawClassicRow(x, w, cy);
 
 		float by = y + h - 60f;
-		if (DrawButton(new Rect(x + 24f, by, 190f, 30f), "IA classique (tout a Non)"))
+		if (DrawButton(new Rect(x + 24f, by, 190f, 30f), OfflineLang.T("classic_btn")))
 		{
 			SetClassic(true);
 		}
-		GUI.Label(new Rect(x + 226f, by + 7f, 200f, 20f), "prefs sor.ai.* (pas .ssvsave)", smallStyle);
-		if (DrawButton(new Rect(x + w - 144f, by, 120f, 30f), "Fermer [F1]"))
+		GUI.Label(new Rect(x + 226f, by + 7f, 200f, 20f), OfflineLang.T("prefs_note"), smallStyle);
+		if (DrawButton(new Rect(x + w - 144f, by, 120f, 30f), OfflineLang.T("close")))
 		{
 			menuOpen = false;
 		}
@@ -795,39 +811,39 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		float cy = y + 64f;
 		for (int i = AmbianceFeatureStart; i < FeatureRows.Length; i++)
 		{
-			DrawFeatureRow(x, w, cy, FeatureRows[i].Title, FeatureRows[i].Hint, FeatureRows[i].Key);
+			DrawFeatureRow(x, w, cy, FeatureRows[i].TitleKey, FeatureRows[i].HintKey, FeatureRows[i].Key);
 			cy += 40f;
 		}
 		cy += 4f;
 
 		OfflineAI.EnsureTextsLoaded();
-		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Textes d'ambiance : " + OfflineAI.TextRelativePath, titleStyle);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("amb_texts") + OfflineAI.TextRelativePath, titleStyle);
 		cy += 24f;
 		string status;
 		if (OfflineAI.TextsAvailable)
 		{
-			status = "Texte charge : " + OfflineAI.TextLineCount + " repliques, " + OfflineAI.TextCategoryCount + " categories.";
+			status = OfflineLang.Arg(OfflineLang.Arg(OfflineLang.T("amb_loaded"), OfflineAI.CurrentLanguageLineCount), OfflineAI.TextCategoryCount);
 		}
 		else
 		{
-			status = "Fichier absent ou vide : aucun texte (le jeu continue normalement).";
+			status = OfflineLang.T("amb_missing");
 		}
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), status, smallStyle);
 		cy += 20f;
 		if (OfflineAI.TextCategoryCount > 0)
 		{
-			GUI.Label(new Rect(x + 24f, cy, w - 48f, 34f), "Categories : " + OfflineAI.TextCategorySummary, smallWrapStyle);
+			GUI.Label(new Rect(x + 24f, cy, w - 48f, 34f), OfflineLang.T("amb_categories") + OfflineAI.TextCategorySummary, smallWrapStyle);
 		}
 		cy += 36f;
-		if (DrawButton(new Rect(x + 24f, cy, 190f, 30f), "Recharger les textes"))
+		if (DrawButton(new Rect(x + 24f, cy, 190f, 30f), OfflineLang.T("amb_reload_btn")))
 		{
 			OfflineAI.ReloadTexts();
 			UnityEngine.Debug.Log("[OfflineOptions] textes recharges");
 		}
-		GUI.Label(new Rect(x + 226f, cy + 7f, w - 250f, 20f), "Fichier externe, modifiable sans rebuild.", smallStyle);
-		GUI.Label(new Rect(x + 24f, cy + 42f, w - 48f, 20f), "Les interrupteurs 7, 8 et 9 sont les memes que sur la page IA.", smallStyle);
+		GUI.Label(new Rect(x + 226f, cy + 7f, w - 250f, 20f), OfflineLang.T("amb_reload_hint"), smallStyle);
+		GUI.Label(new Rect(x + 24f, cy + 42f, w - 48f, 20f), OfflineLang.T("amb_note"), smallStyle);
 
-		if (DrawButton(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), "Fermer [F1]"))
+		if (DrawButton(new Rect(x + w - 144f, y + h - 60f, 120f, 30f), OfflineLang.T("close")))
 		{
 			menuOpen = false;
 		}
@@ -854,10 +870,10 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		float x = (Screen.width - w) * 0.5f;
 		float y = (Screen.height - h) * 0.5f;
 		GUI.Box(new Rect(x, y, w, h), GUIContent.none, boxStyle);
-		GUI.Label(new Rect(x + 16f, y + 6f, w - 32f, 20f), "OPTIONS - Streets of Rogue", headerStyle);
-		DrawTab(x + 24f, y + 30f, 150f, "Affichage", PageDisplay);
-		DrawTab(x + 182f, y + 30f, 150f, "IA", PageAi);
-		DrawTab(x + 340f, y + 30f, 150f, "Ambiance", PageAmbiance);
+		GUI.Label(new Rect(x + 16f, y + 6f, w - 32f, 20f), OfflineLang.T("header"), headerStyle);
+		DrawTab(x + 24f, y + 30f, 150f, OfflineLang.T("tab_display"), PageDisplay);
+		DrawTab(x + 182f, y + 30f, 150f, OfflineLang.T("tab_ai"), PageAi);
+		DrawTab(x + 340f, y + 30f, 150f, OfflineLang.T("tab_ambiance"), PageAmbiance);
 
 		if (page == PageAi)
 		{

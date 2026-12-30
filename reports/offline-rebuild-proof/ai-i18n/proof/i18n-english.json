@@ -1,0 +1,177 @@
+{
+  "session": "i18n-english",
+  "language": "english",
+  "shots": [
+    {
+      "file": "i18n-english-00-level.png",
+      "bytes": 199041,
+      "sha256": "3de821a39ea42c6600d85ef684a98e0d7b11511a5dd620843ffab331c782bf95"
+    },
+    {
+      "file": "i18n-english-01-display.png",
+      "bytes": 131060,
+      "sha256": "bff601bfd00783ee89a3417565b768231c229ffb133ce92c0589c76b5d8f155f"
+    },
+    {
+      "file": "i18n-english-02-ai.png",
+      "bytes": 275605,
+      "sha256": "ec08ebb7cee490dbdd5d8d5baa68b0ce77acc738f69dbaa1f07ac0b6c0282cc5"
+    },
+    {
+      "file": "i18n-english-03-ambiance.png",
+      "bytes": 299921,
+      "sha256": "3990c7cec7ed945ad49cff78d4bbd3748afee3cd00966acd2297d840fbc88d1e"
+    },
+    {
+      "n": 1,
+      "path": "/tmp/i18n/i18n-english-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=21.410 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/i18n/i18n-english-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=37.204 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/i18n/i18n-english-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=46.484 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing."
+    }
+  ],
+  "loadAtStart": [
+    8.85498046875,
+    11.7734375,
+    9.91845703125
+  ],
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b05de3e13882528faf8b792c2ae0dd53e5c30ac5e94a0246ddf621b0bd1bb013",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "a72391276b40589abdaf021c198707acc888fac3133c950c53f02ae631670383",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "07fbd9fab0cc2aeae5c3c2752513ffd8b6ee6dc2ea2d32ac86e617fc281eceac",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "c8c5e76f832e43502523d9775337846960b4f010e48dafddd3d9769161f1b45a",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "e4fd59638771810b74fa9b743844f932b322d4fcd2455ccb1346aac05deb49bf",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "bd7d33c3ba93ff0334bd1c11432f8453413f3e62ac529fadfa9352e91fb5bd8c",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "Saw nothing, heard nothing.",
+    "t": 46.484,
+    "agent": "Thief#-167560",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 7.2
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=21.410 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing.",
+    "[OfflineAmbiance] say t=37.204 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing.",
+    "[OfflineAmbiance] say t=46.484 agent=Thief#-167560 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Saw nothing, heard nothing."
+  ],
+  "says": [
+    {
+      "text": "Saw nothing, heard nothing.",
+      "t": 21.41,
+      "agent": "Thief#-167560",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "Saw nothing, heard nothing.",
+      "t": 37.204,
+      "agent": "Thief#-167560",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "Saw nothing, heard nothing.",
+      "t": 46.484,
+      "agent": "Thief#-167560",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    }
+  ],
+  "sayCount": 3,
+  "cats": [
+    "metier_thief"
+  ],
+  "foreignTexts": [],
+  "ownTexts": [
+    "Saw nothing, heard nothing."
+  ],
+  "textesLine": "[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320",
+  "langLine": "[OfflineAI] langue active=english lignes=40",
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b05de3e13882528faf8b792c2ae0dd53e5c30ac5e94a0246ddf621b0bd1bb013",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "a72391276b40589abdaf021c198707acc888fac3133c950c53f02ae631670383",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "07fbd9fab0cc2aeae5c3c2752513ffd8b6ee6dc2ea2d32ac86e617fc281eceac",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "c8c5e76f832e43502523d9775337846960b4f010e48dafddd3d9769161f1b45a",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "e4fd59638771810b74fa9b743844f932b322d4fcd2455ccb1346aac05deb49bf",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "bd7d33c3ba93ff0334bd1c11432f8453413f3e62ac529fadfa9352e91fb5bd8c",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "textes_line_lang": true,
+    "active_lang_40": true,
+    "say_lines_present": true,
+    "say_texts_in_language": true,
+    "zero_exceptions": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/i18n/i18n-english.game.log",
+  "log_sha256": "8c8f6fa867f606fab85ceca9e470e7d9117be8d555eb7f8ddff94794234b0f33"
+}

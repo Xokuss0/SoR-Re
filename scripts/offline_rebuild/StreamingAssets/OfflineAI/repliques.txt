@@ -1,54 +1,337 @@
 # Repliques pour les options IA / Ambiance du build hors ligne Streets of Rogue.
 # Fichier externe : modifiable sans reconstruire le jeu.
 # Recharger a chaud : F1 > Ambiance > Recharger les textes.
-# Format : categorie|texte   (une replique par ligne ; les lignes # sont ignorees)
+# Format : categorie[@langue]|texte   (une replique par ligne ; les lignes # sont ignorees)
+#   categorie|texte        = texte par defaut (anglais, aussi repli si la langue manque)
+#   categorie@langue|texte = texte pour une langue du jeu
+# Langues : english, french, german, spanish, brazilian, russian, schinese, koreana
 # Si ce fichier est absent ou vide : aucun texte n'est affiche, le jeu continue.
-# Textes en ASCII simple (la police du jeu n'affiche pas les accents).
+# UTF-8 : accents, cyrillique, chinois et coreen sont permis (police adaptee a la langue).
 
 # --- Idee 7 : salutations selon le lien social ---
-salutation_neutre|Bonjour.
-salutation_neutre|Salut.
-salutation_neutre|Bonne journee.
-salutation_amicale|Content de te voir.
-salutation_amicale|Salut, l'ami.
-salutation_amicale|Ca fait plaisir.
-salutation_hostile|T'as rien a faire ici.
-salutation_hostile|Degage.
-salutation_hostile|Je te surveille.
+salutation_neutre|Hello.
+salutation_neutre|Hi.
+salutation_neutre|Have a good day.
+salutation_neutre@french|Bonjour.
+salutation_neutre@french|Salut.
+salutation_neutre@french|Bonne journée.
+salutation_neutre@german|Hallo.
+salutation_neutre@german|Hi.
+salutation_neutre@german|Einen schönen Tag.
+salutation_neutre@spanish|Hola.
+salutation_neutre@spanish|Buenas.
+salutation_neutre@spanish|Que tengas buen día.
+salutation_neutre@brazilian|Olá.
+salutation_neutre@brazilian|Oi.
+salutation_neutre@brazilian|Tenha um bom dia.
+salutation_neutre@russian|Привет.
+salutation_neutre@russian|Здравствуйте.
+salutation_neutre@russian|Хорошего дня.
+salutation_neutre@schinese|你好。
+salutation_neutre@schinese|嗨。
+salutation_neutre@schinese|祝你有美好的一天。
+salutation_neutre@koreana|안녕하세요.
+salutation_neutre@koreana|안녕.
+salutation_neutre@koreana|좋은 하루 보내세요.
+salutation_amicale|Good to see you.
+salutation_amicale|Hey, friend.
+salutation_amicale|Nice to see you.
+salutation_amicale@french|Content de te voir.
+salutation_amicale@french|Salut, l'ami.
+salutation_amicale@french|Ça fait plaisir.
+salutation_amicale@german|Schön, dich zu sehen.
+salutation_amicale@german|Hallo, Freund.
+salutation_amicale@german|Freut mich.
+salutation_amicale@spanish|Me alegro de verte.
+salutation_amicale@spanish|Hola, amigo.
+salutation_amicale@spanish|Da gusto verte.
+salutation_amicale@brazilian|Bom te ver.
+salutation_amicale@brazilian|E aí, amigo.
+salutation_amicale@brazilian|Que bom te ver.
+salutation_amicale@russian|Рад тебя видеть.
+salutation_amicale@russian|Привет, друг.
+salutation_amicale@russian|Приятно видеть.
+salutation_amicale@schinese|很高兴见到你。
+salutation_amicale@schinese|嗨，朋友。
+salutation_amicale@schinese|见到你真好。
+salutation_amicale@koreana|만나서 반가워요.
+salutation_amicale@koreana|안녕, 친구.
+salutation_amicale@koreana|보니 좋네요.
+salutation_hostile|You have no business here.
+salutation_hostile|Get lost.
+salutation_hostile|I'm watching you.
+salutation_hostile@french|T'as rien à faire ici.
+salutation_hostile@french|Dégage.
+salutation_hostile@french|Je te surveille.
+salutation_hostile@german|Du hast hier nichts zu suchen.
+salutation_hostile@german|Verschwinde.
+salutation_hostile@german|Ich beobachte dich.
+salutation_hostile@spanish|Aquí no tienes nada que hacer.
+salutation_hostile@spanish|Lárgate.
+salutation_hostile@spanish|Te estoy vigilando.
+salutation_hostile@brazilian|Você não tem nada a fazer aqui.
+salutation_hostile@brazilian|Cai fora.
+salutation_hostile@brazilian|Estou de olho em você.
+salutation_hostile@russian|Тебе здесь нечего делать.
+salutation_hostile@russian|Убирайся.
+salutation_hostile@russian|Я за тобой слежу.
+salutation_hostile@schinese|这里没你的事。
+salutation_hostile@schinese|滚开。
+salutation_hostile@schinese|我盯着你呢。
+salutation_hostile@koreana|여기서 할 일 없어.
+salutation_hostile@koreana|꺼져.
+salutation_hostile@koreana|지켜보고 있어.
 
 # --- Idee 8 : bavardages entre voisins ---
-bavardage_ouverture|Tu as vu ce qui se passe en ville ?
-bavardage_ouverture|Temps bizarre aujourd'hui, non ?
-bavardage_ouverture|Il parait que ca bouge dans le coin.
-bavardage_reponse|M'en parle pas.
-bavardage_reponse|J'ai rien vu, moi.
-bavardage_reponse|Reste prudent quand meme.
+bavardage_ouverture|Did you see what's going on in town?
+bavardage_ouverture|Strange weather today, huh?
+bavardage_ouverture|I hear things are stirring around here.
+bavardage_ouverture@french|Tu as vu ce qui se passe en ville ?
+bavardage_ouverture@french|Temps bizarre aujourd'hui, non ?
+bavardage_ouverture@french|Il paraît que ça bouge dans le coin.
+bavardage_ouverture@german|Hast du gesehen, was in der Stadt los ist?
+bavardage_ouverture@german|Seltsames Wetter heute, oder?
+bavardage_ouverture@german|Ich höre, hier tut sich was.
+bavardage_ouverture@spanish|¿Viste lo que pasa en la ciudad?
+bavardage_ouverture@spanish|Qué tiempo tan raro hoy, ¿no?
+bavardage_ouverture@spanish|Dicen que algo se mueve por aquí.
+bavardage_ouverture@brazilian|Você viu o que está acontecendo na cidade?
+bavardage_ouverture@brazilian|Tempo estranho hoje, né?
+bavardage_ouverture@brazilian|Ouvi dizer que algo está acontecendo por aqui.
+bavardage_ouverture@russian|Ты видел, что творится в городе?
+bavardage_ouverture@russian|Странная сегодня погода, да?
+bavardage_ouverture@russian|Говорят, тут что-то затевается.
+bavardage_ouverture@schinese|你看到城里发生什么事了吗？
+bavardage_ouverture@schinese|今天天气真怪，对吧？
+bavardage_ouverture@schinese|听说这一带不太平。
+bavardage_ouverture@koreana|도시에서 무슨 일이 일어나는지 봤어요?
+bavardage_ouverture@koreana|오늘 날씨 이상하죠?
+bavardage_ouverture@koreana|이 근처에 뭔가 소문이 있어요.
+bavardage_reponse|Don't remind me.
+bavardage_reponse|I didn't see anything.
+bavardage_reponse|Better stay careful anyway.
+bavardage_reponse@french|M'en parle pas.
+bavardage_reponse@french|J'ai rien vu, moi.
+bavardage_reponse@french|Reste prudent quand même.
+bavardage_reponse@german|Sag mir nichts davon.
+bavardage_reponse@german|Ich habe nichts gesehen.
+bavardage_reponse@german|Sei trotzdem vorsichtig.
+bavardage_reponse@spanish|No me lo recuerdes.
+bavardage_reponse@spanish|Yo no vi nada.
+bavardage_reponse@spanish|Mejor ten cuidado igual.
+bavardage_reponse@brazilian|Nem me fala.
+bavardage_reponse@brazilian|Eu não vi nada.
+bavardage_reponse@brazilian|Melhor tomar cuidado mesmo assim.
+bavardage_reponse@russian|Не напоминай мне.
+bavardage_reponse@russian|Я ничего не видел.
+bavardage_reponse@russian|Всё равно будь осторожнее.
+bavardage_reponse@schinese|别跟我提这个。
+bavardage_reponse@schinese|我什么都没看见。
+bavardage_reponse@schinese|还是小心点好。
+bavardage_reponse@koreana|그 얘기 하지 마요.
+bavardage_reponse@koreana|난 아무것도 못 봤어요.
+bavardage_reponse@koreana|그래도 조심하는 게 좋아요.
 
 # --- Idee 9 : repliques d'ambiance contextuelles ---
-ambiance_calme|Tout est calme ici.
-ambiance_calme|Encore une journee tranquille.
-ambiance_calme|Rien a signaler.
-ambiance_ville|Cette ville devient folle.
-ambiance_ville|Trop de bruit pour moi.
-ambiance_ville|Je devrais peut-etre changer de quartier.
-ambiance_alerte|Quelqu'un arrive !
-ambiance_alerte|Attention, ca sent mauvais.
-ambiance_alerte|Restez sur vos gardes.
+ambiance_calme|It's quiet here.
+ambiance_calme|Another peaceful day.
+ambiance_calme|Nothing to report.
+ambiance_calme@french|Tout est calme ici.
+ambiance_calme@french|Encore une journée tranquille.
+ambiance_calme@french|Rien à signaler.
+ambiance_calme@german|Hier ist es ruhig.
+ambiance_calme@german|Noch ein ruhiger Tag.
+ambiance_calme@german|Nichts zu melden.
+ambiance_calme@spanish|Aquí hay calma.
+ambiance_calme@spanish|Otro día tranquilo.
+ambiance_calme@spanish|Nada que reportar.
+ambiance_calme@brazilian|Está tudo calmo aqui.
+ambiance_calme@brazilian|Mais um dia tranquilo.
+ambiance_calme@brazilian|Nada a relatar.
+ambiance_calme@russian|Здесь тихо.
+ambiance_calme@russian|Ещё один спокойный день.
+ambiance_calme@russian|Ничего необычного.
+ambiance_calme@schinese|这里很安静。
+ambiance_calme@schinese|又平静的一天。
+ambiance_calme@schinese|没什么可报告的。
+ambiance_calme@koreana|여긴 조용하네요.
+ambiance_calme@koreana|또 평온한 하루네요.
+ambiance_calme@koreana|보고할 게 없어요.
+ambiance_ville|This town is going crazy.
+ambiance_ville|Too much noise for me.
+ambiance_ville|Maybe I should move to another neighbourhood.
+ambiance_ville@french|Cette ville devient folle.
+ambiance_ville@french|Trop de bruit pour moi.
+ambiance_ville@french|Je devrais peut-être changer de quartier.
+ambiance_ville@german|Diese Stadt wird verrückt.
+ambiance_ville@german|Zu viel Lärm für mich.
+ambiance_ville@german|Vielleicht sollte ich das Viertel wechseln.
+ambiance_ville@spanish|Esta ciudad se está volviendo loca.
+ambiance_ville@spanish|Demasiado ruido para mí.
+ambiance_ville@spanish|Quizá debería mudarme a otro barrio.
+ambiance_ville@brazilian|Esta cidade está ficando louca.
+ambiance_ville@brazilian|Barulho demais para mim.
+ambiance_ville@brazilian|Talvez eu devesse mudar de bairro.
+ambiance_ville@russian|Этот город сходит с ума.
+ambiance_ville@russian|Слишком много шума для меня.
+ambiance_ville@russian|Может, мне переехать в другой район.
+ambiance_ville@schinese|这座城市要疯了。
+ambiance_ville@schinese|对我来说太吵了。
+ambiance_ville@schinese|也许我该换个街区。
+ambiance_ville@koreana|이 도시 미쳐 가네요.
+ambiance_ville@koreana|나한테는 너무 시끄러워요.
+ambiance_ville@koreana|다른 동네로 옮길까 봐요.
+ambiance_alerte|Someone is coming!
+ambiance_alerte|Careful, something's wrong.
+ambiance_alerte|Stay on your guard.
+ambiance_alerte@french|Quelqu'un arrive !
+ambiance_alerte@french|Attention, ça sent mauvais.
+ambiance_alerte@french|Restez sur vos gardes.
+ambiance_alerte@german|Da kommt jemand!
+ambiance_alerte@german|Vorsicht, da stimmt was nicht.
+ambiance_alerte@german|Bleibt auf der Hut.
+ambiance_alerte@spanish|¡Alguien viene!
+ambiance_alerte@spanish|Cuidado, algo huele mal.
+ambiance_alerte@spanish|Manténganse alerta.
+ambiance_alerte@brazilian|Tem alguém vindo!
+ambiance_alerte@brazilian|Cuidado, tem coisa errada.
+ambiance_alerte@brazilian|Fiquem atentos.
+ambiance_alerte@russian|Кто-то идёт!
+ambiance_alerte@russian|Осторожно, дело нечисто.
+ambiance_alerte@russian|Будьте начеку.
+ambiance_alerte@schinese|有人来了！
+ambiance_alerte@schinese|小心，情况不对。
+ambiance_alerte@schinese|保持警惕。
+ambiance_alerte@koreana|누군가 오고 있어요!
+ambiance_alerte@koreana|조심해요, 느낌이 안 좋아요.
+ambiance_alerte@koreana|경계하세요.
 
 # --- Idee 9 : contexte (lieu, metier, evenement recent) ---
-lieu_interieur|On est bien a l'interieur.
-lieu_interieur|Qu'est-ce qu'on est serres ici.
-lieu_exterieur|Il fait bon dehors aujourd'hui.
-lieu_exterieur|La rue est bien calme.
-evenement_bruit|C'etait quoi ce bruit ?
-evenement_bruit|Quelqu'un a entendu ca ?
-metier_cop|Police, circulez.
-metier_cop|Rien a signaler dans le secteur.
-metier_guard|Je surveille les lieux.
-metier_guard|Pas de degats ici, merci.
-metier_thief|Rien vu, rien entendu.
-metier_thief|Faut pas rester dans le coin.
-metier_drugdealer|T'as ce qu'il faut ?
-metier_drugdealer|Affaire tranquille aujourd'hui.
-metier_slumdweller|C'est chez moi ici.
-metier_slumdweller|On survit comme on peut.
+lieu_interieur|Nice and cozy inside.
+lieu_interieur|It's cramped in here.
+lieu_interieur@french|On est bien à l'intérieur.
+lieu_interieur@french|Qu'est-ce qu'on est serrés ici.
+lieu_interieur@german|Drinnen ist es gemütlich.
+lieu_interieur@german|Hier ist es ganz schön eng.
+lieu_interieur@spanish|Se está bien aquí dentro.
+lieu_interieur@spanish|Qué apretados estamos aquí.
+lieu_interieur@brazilian|A gente fica bem aqui dentro.
+lieu_interieur@brazilian|Como é apertado aqui.
+lieu_interieur@russian|Внутри уютно.
+lieu_interieur@russian|Ну и тесно здесь.
+lieu_interieur@schinese|里面挺舒服的。
+lieu_interieur@schinese|这里挤得很。
+lieu_interieur@koreana|안이 아늑하네요.
+lieu_interieur@koreana|여기 꽤 비좁네요.
+lieu_exterieur|Nice weather outside today.
+lieu_exterieur|The street is quiet today.
+lieu_exterieur@french|Il fait bon dehors aujourd'hui.
+lieu_exterieur@french|La rue est bien calme.
+lieu_exterieur@german|Draußen ist es heute schön.
+lieu_exterieur@german|Die Straße ist heute ruhig.
+lieu_exterieur@spanish|Hoy se está bien afuera.
+lieu_exterieur@spanish|La calle está tranquila.
+lieu_exterieur@brazilian|Hoje está agradável lá fora.
+lieu_exterieur@brazilian|A rua está bem calma.
+lieu_exterieur@russian|Сегодня на улице хорошо.
+lieu_exterieur@russian|На улице сегодня тихо.
+lieu_exterieur@schinese|今天外面天气不错。
+lieu_exterieur@schinese|街上很安静。
+lieu_exterieur@koreana|오늘 밖은 날씨가 좋네요.
+lieu_exterieur@koreana|거리가 꽤 조용하네요.
+evenement_bruit|What was that noise?
+evenement_bruit|Did anyone hear that?
+evenement_bruit@french|C'était quoi ce bruit ?
+evenement_bruit@french|Quelqu'un a entendu ça ?
+evenement_bruit@german|Was war das für ein Geräusch?
+evenement_bruit@german|Hat das jemand gehört?
+evenement_bruit@spanish|¿Qué fue ese ruido?
+evenement_bruit@spanish|¿Alguien oyó eso?
+evenement_bruit@brazilian|Que barulho foi esse?
+evenement_bruit@brazilian|Alguém ouviu isso?
+evenement_bruit@russian|Что это был за шум?
+evenement_bruit@russian|Кто-нибудь это слышал?
+evenement_bruit@schinese|那是什么声音？
+evenement_bruit@schinese|有人听见了吗？
+evenement_bruit@koreana|방금 무슨 소리였지?
+evenement_bruit@koreana|누구 그거 들었어요?
+metier_cop|Police, move along.
+metier_cop|Nothing to report in the area.
+metier_cop@french|Police, circulez.
+metier_cop@french|Rien à signaler dans le secteur.
+metier_cop@german|Polizei, weitergehen.
+metier_cop@german|Nichts zu melden in diesem Bereich.
+metier_cop@spanish|Policía, circule.
+metier_cop@spanish|Nada que reportar en el sector.
+metier_cop@brazilian|Polícia, circule.
+metier_cop@brazilian|Nada a relatar no setor.
+metier_cop@russian|Полиция, расходитесь.
+metier_cop@russian|В районе всё спокойно.
+metier_cop@schinese|警察，请往前走。
+metier_cop@schinese|本区域没有情况。
+metier_cop@koreana|경찰이다, 지나가세요.
+metier_cop@koreana|이 구역에 보고할 건 없다.
+metier_guard|I'm watching the place.
+metier_guard|No damage here, thanks.
+metier_guard@french|Je surveille les lieux.
+metier_guard@french|Pas de dégâts ici, merci.
+metier_guard@german|Ich passe hier auf.
+metier_guard@german|Keine Schäden hier, danke.
+metier_guard@spanish|Estoy vigilando el lugar.
+metier_guard@spanish|Sin daños aquí, gracias.
+metier_guard@brazilian|Estou vigiando o local.
+metier_guard@brazilian|Sem danos aqui, obrigado.
+metier_guard@russian|Я слежу за этим местом.
+metier_guard@russian|Здесь без ущерба, спасибо.
+metier_guard@schinese|我盯着这里。
+metier_guard@schinese|这里没有损坏，谢谢。
+metier_guard@koreana|여길 지키고 있어.
+metier_guard@koreana|여긴 피해 없어, 고마워.
+metier_thief|Saw nothing, heard nothing.
+metier_thief|Better not stay around here.
+metier_thief@french|Rien vu, rien entendu.
+metier_thief@french|Faut pas rester dans le coin.
+metier_thief@german|Nichts gesehen, nichts gehört.
+metier_thief@german|Besser nicht hier bleiben.
+metier_thief@spanish|No vi nada, no oí nada.
+metier_thief@spanish|Mejor no quedarse por aquí.
+metier_thief@brazilian|Não vi nada, não ouvi nada.
+metier_thief@brazilian|Melhor não ficar por aqui.
+metier_thief@russian|Ничего не видел, ничего не слышал.
+metier_thief@russian|Здесь лучше не задерживаться.
+metier_thief@schinese|没看见，没听见。
+metier_thief@schinese|最好别待在这附近。
+metier_thief@koreana|본 것도 들은 것도 없어.
+metier_thief@koreana|이 근처엔 있지 않는 게 좋아.
+metier_drugdealer|Got what you need?
+metier_drugdealer|Quiet business today.
+metier_drugdealer@french|T'as ce qu'il faut ?
+metier_drugdealer@french|Affaire tranquille aujourd'hui.
+metier_drugdealer@german|Hast du, was du brauchst?
+metier_drugdealer@german|Ruhiges Geschäft heute.
+metier_drugdealer@spanish|¿Tienes lo que necesitas?
+metier_drugdealer@spanish|Negocio tranquilo hoy.
+metier_drugdealer@brazilian|Tem o que precisa?
+metier_drugdealer@brazilian|Negócio tranquilo hoje.
+metier_drugdealer@russian|Есть то, что нужно?
+metier_drugdealer@russian|Сегодня спокойно с делами.
+metier_drugdealer@schinese|有你要的东西吗？
+metier_drugdealer@schinese|今天生意平静。
+metier_drugdealer@koreana|필요한 거 있어?
+metier_drugdealer@koreana|오늘 장사는 조용하네.
+metier_slumdweller|This is my home.
+metier_slumdweller|We get by as we can.
+metier_slumdweller@french|C'est chez moi ici.
+metier_slumdweller@french|On survit comme on peut.
+metier_slumdweller@german|Hier bin ich zu Hause.
+metier_slumdweller@german|Wir schlagen uns durch, wie es geht.
+metier_slumdweller@spanish|Aquí es mi casa.
+metier_slumdweller@spanish|Sobrevivimos como podemos.
+metier_slumdweller@brazilian|Aqui é a minha casa.
+metier_slumdweller@brazilian|A gente se vira como pode.
+metier_slumdweller@russian|Это мой дом.
+metier_slumdweller@russian|Выживаем как можем.
+metier_slumdweller@schinese|这里是我家。
+metier_slumdweller@schinese|能撑一天是一天。
+metier_slumdweller@koreana|여기는 내 집이야.
+metier_slumdweller@koreana|우린 그럭저럭 살아가.

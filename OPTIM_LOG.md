@@ -1540,3 +1540,24 @@ Final build (164/164 patches, `[build] status=passed`, `[launch] status=passed`,
 Bartender `ctx=out/n4` t=66.046), danger flag reached (`context-on` DrugDealer `ctx=in/n2/danger` t=54.846) but
 `ambiance_alerte` never emitted (the 12 s noise window won, then the player died). Still open: `ambiance_alerte`,
 `metier_cop`, `metier_slumdweller`, `lieu_interieur`. Proof JSON: `aiAmbianceCategories`.
+
+## STEP 22 - Idea 7-9: F1 menu and repliques.txt in all 8 game languages (30 dec. 2026)
+
+New `scripts/offline_rebuild/OfflineLang.cs`: 48 UI keys x 8 game languages
+(english, french, german, spanish, brazilian, russian, schinese, koreana), `Code()` reads
+`sessionDataBig.gameLanguage` (fallback english), `T(key)` with English fallback, and
+`MenuFont()` (russianFont / munroExpandedFont for accented Latin / dynamic OS CJK font / munroFont).
+`OfflineOptions.cs` now takes every label, hint, tab, button, step suffix and status line from
+`OfflineLang.T`; defaults, `sor.options.*` / `sor.ai.*` prefs and behaviour unchanged.
+`OfflineAI.cs` text loader accepts `categorie|texte` (default/English, fallback) and
+`categorie@langue|texte`; `GetLines` picks the current language; logs
+`[OfflineAI] textes: 40 repliques, 16 categories (...) total=320` and
+`[OfflineAI] langue active=<lang> lignes=40`. `repliques.txt` now has 40 lines per language
+(320 lines, 16 categories, UTF-8). `complete_unity_project.py` stages `OfflineLang.cs` (14/14).
+
+Final build: 164/164 patches, `[build] status=passed`, `[launch] status=passed`, 164,675,333 B,
+`generated_at_utc` 2026-12-30T23:10:51Z, DLL 8,714,752 B `bf53c824...`. Harness
+`reports/offline-rebuild-proof/ai-i18n/i18n_harness.py --wait 35`: 8/8 languages exit 0, all
+checks true (level + 3 F1 pages + bubble screenshots; say text of each language observed; zero
+exceptions; .ssvsave intact, no sor.ai). Proof JSON: `aiLocalization`. Limits: CJK IMGUI labels
+need an OS CJK font; LAN overlay not translated; F1 menu still an overlay.

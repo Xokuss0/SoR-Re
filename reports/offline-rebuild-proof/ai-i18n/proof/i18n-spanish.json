@@ -1,0 +1,163 @@
+{
+  "session": "i18n-spanish",
+  "language": "spanish",
+  "shots": [
+    {
+      "file": "i18n-spanish-00-level.png",
+      "bytes": 199107,
+      "sha256": "961f573f56e6dfde939f7c1a04e22e6bbb900a48c3878fdd817e90d17c605efc"
+    },
+    {
+      "file": "i18n-spanish-01-display.png",
+      "bytes": 133855,
+      "sha256": "008fe24819829e2ced57a99d898941a531052429fcd93775cc44c524ba5edb8b"
+    },
+    {
+      "file": "i18n-spanish-02-ai.png",
+      "bytes": 279013,
+      "sha256": "3505ef76bd0c8210c67194d229e0434a317d164ea9dd676f859c9c6d831ba0cb"
+    },
+    {
+      "file": "i18n-spanish-03-ambiance.png",
+      "bytes": 303679,
+      "sha256": "4cfb29d5bb1921c8657522216846e4a9a718da31e5a830c135e28f261ca0f832"
+    },
+    {
+      "n": 1,
+      "path": "/tmp/i18n/i18n-spanish-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=20.348 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Mejor no quedarse por aquí."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/i18n/i18n-spanish-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=36.148 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=No vi nada, no oí nada."
+    }
+  ],
+  "loadAtStart": [
+    7.67138671875,
+    10.77099609375,
+    9.90283203125
+  ],
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "8ab82554df9f4136f1c56ab7cc08e0c3841578e0487ed2618af7a4c5101b314f",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "3374a7d5216c46efa0bd700b0d285aeffb4eec6b14141a2ae743b8f29720c420",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "42b50f5be27d068770922939ff26fd7d7a02f1d073dcde794c9ab12c54d2c653",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "1f179433a556c4ca7871075cc921e1d42981003e5c07db717b5fb14eb95497b0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "32c892176f8aa6bcdc033adbcc27a93a2100d1bc60df22276490c5c9fe78b2ee",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "5bc0bb2e20614e890948fa2f44e23197a612ffcae5be201bc9fa11ad49e384c4",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "No vi nada, no oí nada.",
+    "t": 36.148,
+    "agent": "Thief#-167280",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 7.2
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=20.348 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=Mejor no quedarse por aquí.",
+    "[OfflineAmbiance] say t=36.148 agent=Thief#-167280 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=No vi nada, no oí nada."
+  ],
+  "says": [
+    {
+      "text": "Mejor no quedarse por aquí.",
+      "t": 20.348,
+      "agent": "Thief#-167280",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "No vi nada, no oí nada.",
+      "t": 36.148,
+      "agent": "Thief#-167280",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    }
+  ],
+  "sayCount": 2,
+  "cats": [
+    "metier_thief"
+  ],
+  "foreignTexts": [],
+  "ownTexts": [
+    "Mejor no quedarse por aquí.",
+    "No vi nada, no oí nada."
+  ],
+  "textesLine": "[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320",
+  "langLine": "[OfflineAI] langue active=spanish lignes=40",
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "8ab82554df9f4136f1c56ab7cc08e0c3841578e0487ed2618af7a4c5101b314f",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "3374a7d5216c46efa0bd700b0d285aeffb4eec6b14141a2ae743b8f29720c420",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "42b50f5be27d068770922939ff26fd7d7a02f1d073dcde794c9ab12c54d2c653",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "1f179433a556c4ca7871075cc921e1d42981003e5c07db717b5fb14eb95497b0",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "32c892176f8aa6bcdc033adbcc27a93a2100d1bc60df22276490c5c9fe78b2ee",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "5bc0bb2e20614e890948fa2f44e23197a612ffcae5be201bc9fa11ad49e384c4",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "textes_line_lang": true,
+    "active_lang_40": true,
+    "say_lines_present": true,
+    "say_texts_in_language": true,
+    "zero_exceptions": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/i18n/i18n-spanish.game.log",
+  "log_sha256": "021230d3840c29c9251c2a2288fcf588d5d507555c4b9aa2df0bdca9e41a3faa"
+}

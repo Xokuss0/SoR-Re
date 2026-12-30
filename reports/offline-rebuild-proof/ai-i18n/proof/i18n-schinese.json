@@ -1,0 +1,162 @@
+{
+  "session": "i18n-schinese",
+  "language": "schinese",
+  "shots": [
+    {
+      "file": "i18n-schinese-00-level.png",
+      "bytes": 209058,
+      "sha256": "352df8d031f28ab56d24af11d5d371e69fa2acdf5d8ac1c5da8fe830c7a96323"
+    },
+    {
+      "file": "i18n-schinese-01-display.png",
+      "bytes": 172770,
+      "sha256": "37bd454e9183f964b5a97afc50c05a40c42ff17f024e630bd0586e41045e4ad6"
+    },
+    {
+      "file": "i18n-schinese-02-ai.png",
+      "bytes": 321921,
+      "sha256": "f5325c31608d52b2820bfee5640e92b098fcb3a52e5b259f9920997d96df144c"
+    },
+    {
+      "file": "i18n-schinese-03-ambiance.png",
+      "bytes": 337926,
+      "sha256": "b783a32fd609e52c294b9187d6d69f1946bc568a4ff826ccda2f1c35e852a0de"
+    },
+    {
+      "n": 1,
+      "path": "/tmp/i18n/i18n-schinese-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=20.218 agent=Thief#-167286 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=没看见，没听见。"
+    },
+    {
+      "n": 2,
+      "path": "/tmp/i18n/i18n-schinese-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=36.016 agent=Thief#-167286 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=没看见，没听见。"
+    }
+  ],
+  "loadAtStart": [
+    8.73974609375,
+    10.10302734375,
+    9.79931640625
+  ],
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "0c09de492b4d4ae7082445546a18b1b27c03fc7c0d447e4b44f910c7c3eb6f52",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "6776900fc23dc269aa61b083073b7c63627732dd48ca68d01d60a56393c1ac72",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "8a09910fd4c45b5ccbfc5e3222f307ea9fd6c953b146f928a84bba2b67b8f4fb",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "f80b16790ab9ce42b7d72c64d74d2229fa143db2c6766ddb6cc541fcac9b5707",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3699,
+      "sha256": "16ea46d19b0d782eb3f5af41e3b23cef2a867fa507ec46a8d60ac65a1c11a952",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "598c39019b8ae69c71e3ad265a6016eee721f4a5580a6ff6fe7e9c67015e8ff6",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "没看见，没听见。",
+    "t": 36.016,
+    "agent": "Thief#-167286",
+    "kind": "ambiance",
+    "cat": "metier_thief",
+    "rel": "Neutral",
+    "d": 7.2
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=20.218 agent=Thief#-167286 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=没看见，没听见。",
+    "[OfflineAmbiance] say t=36.016 agent=Thief#-167286 kind=ambiance cat=metier_thief rel=Neutral d=7.20 ctx=in/n1 text=没看见，没听见。"
+  ],
+  "says": [
+    {
+      "text": "没看见，没听见。",
+      "t": 20.218,
+      "agent": "Thief#-167286",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    },
+    {
+      "text": "没看见，没听见。",
+      "t": 36.016,
+      "agent": "Thief#-167286",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 7.2
+    }
+  ],
+  "sayCount": 2,
+  "cats": [
+    "metier_thief"
+  ],
+  "foreignTexts": [],
+  "ownTexts": [
+    "没看见，没听见。"
+  ],
+  "textesLine": "[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320",
+  "langLine": "[OfflineAI] langue active=schinese lignes=40",
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "0c09de492b4d4ae7082445546a18b1b27c03fc7c0d447e4b44f910c7c3eb6f52",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "6776900fc23dc269aa61b083073b7c63627732dd48ca68d01d60a56393c1ac72",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "8a09910fd4c45b5ccbfc5e3222f307ea9fd6c953b146f928a84bba2b67b8f4fb",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "f80b16790ab9ce42b7d72c64d74d2229fa143db2c6766ddb6cc541fcac9b5707",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3699,
+      "sha256": "16ea46d19b0d782eb3f5af41e3b23cef2a867fa507ec46a8d60ac65a1c11a952",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "598c39019b8ae69c71e3ad265a6016eee721f4a5580a6ff6fe7e9c67015e8ff6",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "checks": {
+    "textes_line_lang": true,
+    "active_lang_40": true,
+    "say_lines_present": true,
+    "say_texts_in_language": true,
+    "zero_exceptions": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true
+  },
+  "log": "/tmp/i18n/i18n-schinese.game.log",
+  "log_sha256": "c9a7164890b390a897ebb91f42adc2cf08bd9a921fbd08e074693450ef95a356"
+}

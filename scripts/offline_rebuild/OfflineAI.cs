@@ -110,10 +110,13 @@ public static partial class OfflineAI
 	private static string ambianceDebugCtx = "-";
 
 	private static bool textsInitialized;
+	private static string textLangLogged = "";
 	private static bool textsAvailable;
 	private static int textLineCount;
+	private static int textLangLineCount;
 	private static int textCategoryCount;
 	private static string textCategorySummary = "";
+	private static List<string> textBaseCategories = new List<string>();
 	private static Dictionary<string, string[]> textLines = new Dictionary<string, string[]>();
 	private static System.Random textRandom = new System.Random(Environment.TickCount);
 	private static float nextAmbientLineTime;
@@ -316,6 +319,35 @@ public static partial class OfflineAI
 		}
 	}
 
+	/// <summary>Lines available for the current game language (its own lines, else the default English ones).</summary>
+	public static int CurrentLanguageLineCount
+	{
+		get
+		{
+			EnsureTextsLoaded();
+			string lang = OfflineLang.Code();
+			if (lang == OfflineLang.DefaultCode)
+			{
+				return textLineCount;
+			}
+			int total = 0;
+			for (int i = 0; i < textBaseCategories.Count; i++)
+			{
+				string cat = textBaseCategories[i];
+				string[] own;
+				if (textLines.TryGetValue(cat + "@" + lang, out own))
+				{
+					total += own.Length;
+				}
+				else if (textLines.TryGetValue(cat, out own))
+				{
+					total += own.Length;
+				}
+			}
+			return total;
+		}
+	}
+
 	public static int TextCategoryCount
 	{
 		get
@@ -358,17 +390,22 @@ public static partial class OfflineAI
 	}
 
 	/// <summary>
-	/// Loads "categorie|texte" lines. A missing or unreadable file is not an
-	/// error: every lookup simply returns no text and the game continues.
+	/// Loads "categorie|texte" (default = English) and "categorie@langue|texte" lines
+	/// (langue in english, french, german, spanish, brazilian, russian, schinese, koreana).
+	/// A missing or unreadable file is not an error: every lookup simply returns no text
+	/// and the game continues.
 	/// </summary>
 	public static void ReloadTexts()
 	{
 		textsInitialized = true;
 		textsAvailable = false;
 		textLineCount = 0;
+		textLangLineCount = 0;
 		textCategoryCount = 0;
 		textCategorySummary = "";
+		textLangLogged = "";
 		textLines.Clear();
+		textBaseCategories.Clear();
 		string path = TextFullPath;
 		if (string.IsNullOrEmpty(path) || !File.Exists(path))
 		{
@@ -396,46 +433,72 @@ public static partial class OfflineAI
 				{
 					continue;
 				}
-				string category = line.Substring(0, sep).Trim();
+				string rawCategory = line.Substring(0, sep).Trim();
 				string text = line.Substring(sep + 1).Trim();
-				if (category.Length == 0 || text.Length == 0)
+				if (rawCategory.Length == 0 || text.Length == 0)
 				{
 					continue;
 				}
+				string category = rawCategory;
+				string lang = null;
+				int at = rawCategory.IndexOf('@');
+				if (at > 0 && at < rawCategory.Length - 1)
+				{
+					category = rawCategory.Substring(0, at).Trim();
+					lang = OfflineLang.Normalize(rawCategory.Substring(at + 1).Trim());
+				}
+				if (category.Length == 0)
+				{
+					continue;
+				}
+				bool isDefault = lang == null || lang == OfflineLang.DefaultCode;
+				string key = isDefault ? category : category + "@" + lang;
 				List<string> list;
-				if (!temp.TryGetValue(category, out list))
+				if (!temp.TryGetValue(key, out list))
 				{
 					list = new List<string>();
-					temp[category] = list;
+					temp[key] = list;
 				}
 				list.Add(text);
-				textLineCount++;
+				textLangLineCount++;
+				if (isDefault)
+				{
+					textLineCount++;
+				}
 			}
 			List<string> names = new List<string>(temp.Keys);
 			names.Sort(StringComparer.Ordinal);
 			StringBuilder summary = new StringBuilder();
+			textBaseCategories.Clear();
 			for (int i = 0; i < names.Count; i++)
 			{
 				string name = names[i];
 				textLines[name] = temp[name].ToArray();
-				if (i > 0)
+				if (name.IndexOf('@') >= 0)
+				{
+					continue;
+				}
+				textBaseCategories.Add(name);
+				if (textBaseCategories.Count > 1)
 				{
 					summary.Append(", ");
 				}
 				summary.Append(name);
 			}
-			textCategoryCount = names.Count;
+			textCategoryCount = textBaseCategories.Count;
 			textCategorySummary = summary.ToString();
-			textsAvailable = textCategoryCount > 0 && textLineCount > 0;
-			Debug.Log("[OfflineAI] textes: " + textLineCount + " repliques, " + textCategoryCount + " categories (" + TextRelativePath + ")" + (textsAvailable ? "" : " - aucune replique valide"));
+			textsAvailable = textCategoryCount > 0 && textLangLineCount > 0;
+			Debug.Log("[OfflineAI] textes: " + textLineCount + " repliques, " + textCategoryCount + " categories (" + TextRelativePath + ")" + (textsAvailable ? "" : " - aucune replique valide") + " total=" + textLangLineCount);
 		}
 		catch (Exception e)
 		{
 			textsAvailable = false;
 			textLineCount = 0;
+			textLangLineCount = 0;
 			textCategoryCount = 0;
 			textCategorySummary = "";
 			textLines.Clear();
+			textBaseCategories.Clear();
 			Debug.LogWarning("[OfflineAI] textes: lecture impossible (" + e.GetType().Name + "): aucun texte");
 		}
 	}
@@ -448,6 +511,16 @@ public static partial class OfflineAI
 			return null;
 		}
 		string[] lines;
+		string lang = OfflineLang.Code();
+		if (lang != textLangLogged)
+		{
+			textLangLogged = lang;
+			Debug.Log("[OfflineAI] langue active=" + lang + " lignes=" + CurrentLanguageLineCount);
+		}
+		if (lang != OfflineLang.DefaultCode && textLines.TryGetValue(category + "@" + lang, out lines))
+		{
+			return lines;
+		}
 		if (textLines.TryGetValue(category, out lines))
 		{
 			return lines;

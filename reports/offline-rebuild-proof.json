@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-24T13:05:00Z",
+  "generatedAtUtc": "2026-12-30T23:21:14Z",
   "build": {
     "exe": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
     "status": "passed",
@@ -11635,6 +11635,93 @@
       "ambiance_alerte never emitted (noise priority + player death)",
       "ambiance_ville seen once (Gangbanger group n4)",
       "metier_cop/slumdweller/lieu_interieur not observed"
+    ]
+  },
+  "aiLocalization": {
+    "date": "2026-12-30",
+    "scope": "Idea 7-9: F1 menu labels (OfflineOptions.cs via OfflineLang.cs, 48 keys x 8 languages) and repliques.txt (40 lines per language, 16 categories, format categorie[@langue]|texte) localized in the 8 game languages (english, french, german, spanish, brazilian, russian, schinese, koreana). Game text is localized by the game itself; font per language (russianFont, munroExpandedFont, dynamic OS CJK font, munroFont).",
+    "files": {
+      "new": "scripts/offline_rebuild/OfflineLang.cs",
+      "changed": [
+        "scripts/offline_rebuild/OfflineOptions.cs",
+        "scripts/offline_rebuild/OfflineAI.cs",
+        "scripts/offline_rebuild/StreamingAssets/OfflineAI/repliques.txt",
+        "scripts/complete_unity_project.py"
+      ]
+    },
+    "table": {
+      "uiKeys": 48,
+      "languages": 8,
+      "repliquesCategories": 16,
+      "repliquesBaseLines": 40,
+      "repliquesTotalLines": 320
+    },
+    "trace": {
+      "load": "[OfflineAI] textes: 40 repliques, 16 categories (...) total=320",
+      "active": "[OfflineAI] langue active=<lang> lignes=40"
+    },
+    "build": {
+      "patches": "164/164",
+      "profile": "final",
+      "status": "passed",
+      "launch": "passed",
+      "size": 164675333,
+      "generatedAtUtc": "2026-12-30T23:10:51Z",
+      "assemblyCSharpBytes": 8714752,
+      "assemblyCSharpSha256": "bf53c82462ae4ad4706d17dc8ec743167e54637154885730c1c0e773a48ea1"
+    },
+    "evidence": {
+      "harness": "reports/offline-rebuild-proof/ai-i18n/i18n_harness.py",
+      "proofDir": "reports/offline-rebuild-proof/ai-i18n/proof",
+      "files": 56,
+      "sessions": 8,
+      "allChecksTrue": true,
+      "exitCode": 0,
+      "observedSayTexts": {
+        "english": [
+          "Saw nothing, heard nothing."
+        ],
+        "french": [
+          "Rien vu, rien entendu.",
+          "Faut pas rester dans le coin."
+        ],
+        "german": [
+          "Nichts gesehen, nichts gehört."
+        ],
+        "spanish": [
+          "No vi nada, no oí nada.",
+          "Mejor no quedarse por aquí."
+        ],
+        "brazilian": [
+          "Não vi nada, não ouvi nada.",
+          "Melhor não ficar por aqui."
+        ],
+        "russian": [
+          "Ничего не видел, ничего не слышал."
+        ],
+        "schinese": [
+          "没看见，没听见。"
+        ],
+        "koreana": [
+          "본 것도 들은 것도 없어.",
+          "이 근처엔 있지 않는 게 좋아."
+        ]
+      },
+      "observedLog": "[OfflineAI] langue active=<lang> lignes=40 for each of the 8 languages",
+      "checksPerLanguage": [
+        "textes_line_lang",
+        "active_lang_40",
+        "say_lines_present",
+        "say_texts_in_language",
+        "zero_exceptions",
+        "ssvsave_intact",
+        "ssvsave_no_sor_ai"
+      ]
+    },
+    "limits": [
+      "Chinese/Korean IMGUI labels use a dynamic OS font (Noto CJK installed on this machine); a system without CJK fonts would show missing glyphs.",
+      "OfflineRuntime LAN overlay strings were not translated (outside the task scope).",
+      "F1 menu is still an F1 overlay; moving it into the Settings screen is still open."
     ]
   }
 }

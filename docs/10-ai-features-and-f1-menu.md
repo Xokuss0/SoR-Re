@@ -51,6 +51,21 @@ All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is draw
   (2026-12-23). The BepInEx harness used for these observations is described in
   [`05-runtime-validation.md`](05-runtime-validation.md).
 
+## Languages (30 Dec. 2026)
+
+The game translates its own text into the 8 `gameLanguage` values (`english`, `french`, `german`,
+`spanish`, `brazilian`, `russian`, `schinese`, `koreana`). The offline additions now follow the
+same language: `OfflineLang.cs` holds the 48 F1 menu strings for all 8 languages and picks the
+menu font (Munro, Munro expanded for accented Latin, Russian font, dynamic OS CJK font);
+`OfflineOptions.cs` takes every label, hint, tab, button and status line from `OfflineLang.T`.
+`repliques.txt` uses `categorie[@langue]|texte`: a plain line is the English default and fallback,
+`suffix @langue` adds a language; the file holds 40 lines per language (320 lines, 16 categories).
+`OfflineAI.GetLines` picks the current language and logs
+`[OfflineAI] langue active=<lang> lignes=40`. Evidence: in-game sessions in the 8 languages
+(menu pages, speech bubble, zero exceptions, .ssvsave intact) in
+`reports/offline-rebuild-proof/ai-i18n/` and proof JSON `aiLocalization`. Limits: Chinese/Korean
+IMGUI labels need an OS CJK font; the offline LAN overlay (`OfflineRuntime.cs`) is not translated.
+
 ## Known gaps
 
 Open observations, tracked as tasks: the "noise in view" curiosity proof still needs a real

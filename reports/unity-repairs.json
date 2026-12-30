@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T20:50:14Z",
+  "generated_at_utc": "2026-12-30T23:07:36Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-30T20:50:14Z",
+    "generated_at_utc": "2026-12-30T23:07:35Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1529,7 +1529,7 @@
     "source_dir": "scripts/offline_rebuild",
     "patches_file": "scripts/offline_rebuild/patches.json",
     "build_profile": "final",
-    "file_count": 13,
+    "file_count": 14,
     "stale_measurement_files_removed": [],
     "stale_profile_files_removed": [],
     "patch_count": 164,
@@ -1539,8 +1539,8 @@
         "template": "scripts/offline_rebuild/StreamingAssets/OfflineAI/repliques.txt",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 2251,
-        "sha256": "ca5dc9368c646e8d31a93c0ed5107736323e4092a8b2012fbb97db4905e769ff",
+        "bytes": 16741,
+        "sha256": "46e84ca1a739d7c5bb327512db7fe81d2d6754d7695e6ec61984fdde87a5df10",
         "guid": "a0e4356e1bf0bedc0703fffb0ece5c3b",
         "folder_guid": "a1e3a9919627269a9002145aedd05080"
       }
@@ -1571,9 +1571,18 @@
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 28867,
-        "sha256": "b945e1eeb909d8d4da54b6588d77fa0d218719312e4bd11cbc541cc745157c39",
+        "bytes": 28832,
+        "sha256": "54e2242ba91e73563515448f30b62056ee291722a03173c87b40e1b3a725167b",
         "guid": "99c94611cd25c8001c6f747480e837cd"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineLang.cs",
+        "template": "scripts/offline_rebuild/OfflineLang.cs",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 19406,
+        "sha256": "359bc9032d6e25d73a689be23045d9801189e4b2ac8a35f667e8fabb2029aeb5",
+        "guid": "31b54b95041e73af39726ef9a5270c43"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineFast.cs",
@@ -1598,8 +1607,8 @@
         "template": "scripts/offline_rebuild/OfflineAI.cs",
         "status": "applied",
         "changed_this_run": true,
-        "bytes": 15890,
-        "sha256": "f05b08b43aacb1f34468055a5b2ef84745841f945dade162cb8a7edc240f3bee",
+        "bytes": 18018,
+        "sha256": "277cecbbd7871167a2db97178f1e6956281943a95e78b1082d918020b431360c",
         "guid": "738b4de85b27477adb1f1d628845e2c5"
       },
       {
@@ -1621,8 +1630,8 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAISalutations.cs",
         "template": "scripts/offline_rebuild/OfflineAISalutations.cs",
-        "status": "applied",
-        "changed_this_run": true,
+        "status": "already_applied",
+        "changed_this_run": false,
         "bytes": 9636,
         "sha256": "949dc7c1988ea8653bfae17c770df21ebabdce6b9a3c9c59ebc356f4e701cdbb"
       },
