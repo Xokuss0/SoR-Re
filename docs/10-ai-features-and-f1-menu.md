@@ -36,8 +36,11 @@ All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is draw
 ## How it is built and proved
 
 - The behaviours are offline source patches (the `offline` patch set in
-  `scripts/offline_rebuild/patches.json`) plus the `OfflineAI.cs` component; the F1 menu lives in
-  `OfflineOptions.cs`. See [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) for
+  `scripts/offline_rebuild/patches.json`) plus the `OfflineAI` component, split into partial-class
+  modules (`OfflineAI.cs` core/settings/texts, `OfflineAITemoignage.cs`, `OfflineAILaisserPasser.cs`,
+  `OfflineAISalutations.cs`, `OfflineAIChatter.cs`); the F1 menu lives in `OfflineOptions.cs`,
+  which shares one feature-row table between the IA and Ambiance pages and one per-NPC state
+  record for all ambiance timers. See [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) for
   the patch system.
 - Each step has a runtime proof in `reports/offline-rebuild-proof.json` with its date, scope and
   decision record — for example `aiCuriositeStep2` (2026-12-20) and `aiTemoignageStep4`
@@ -49,8 +52,8 @@ All bubbles use the vanilla 3-second `Agent.Say` display, so nothing new is draw
 Open observations, tracked as tasks: the "noise in view" curiosity proof still needs a real
 window (the level-10 scene had a solid steel wall), the Friendly/Loyal greeting branches need
 cloned aligned NPCs, some ambiance categories were never observed in game, and the gang-member
-out-of-sight case is not yet proved. The `OfflineAI.cs` file also needs a split into modules and
-its duplicated labels factorized.
+out-of-sight case is not yet proved. The `OfflineAI` split into modules and the duplicated
+menu labels / ambiance dictionaries are done (30 Dec. 2026).
 
 ## References
 

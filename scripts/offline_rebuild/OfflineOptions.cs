@@ -109,6 +109,33 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private static readonly string[] FpsSteps = new string[] { "Illimite (defaut)", "30", "60", "120", "144", "240" };
 	private static readonly int[] FpsValues = new int[] { 0, 30, 60, 120, 144, 240 };
 
+	// Shared feature rows (title, hint, pref key): page IA shows all 7, page Ambiance repeats rows 5-7.
+	private sealed class FeatureRow
+	{
+		public readonly string Title;
+		public readonly string Hint;
+		public readonly string Key;
+
+		public FeatureRow(string title, string hint, string key)
+		{
+			Title = title;
+			Hint = hint;
+			Key = key;
+		}
+	}
+
+	private const int AmbianceFeatureStart = 4;
+	private static readonly FeatureRow[] FeatureRows = new FeatureRow[]
+	{
+		new FeatureRow("1. Curiosite prudente", "S'arrete a distance, regarde le bruit, avance seulement s'il voit.", OfflineAI.PrefCuriosite),
+		new FeatureRow("4. Laisser passer", "Attend ou s'ecarte quand le joueur bloque un passage etroit.", OfflineAI.PrefLaisserPasser),
+		new FeatureRow("5. Petites envies des civils", "Courses rares des civils (boire, DAB, toilettes, provisions).", OfflineAI.PrefErrands),
+		new FeatureRow("6. Alerte de gang sur temoignage", "Seuls les temoins alertent leurs allies proches, pas tout le gang.", OfflineAI.PrefTemoignage),
+		new FeatureRow("7. Salutations selon le lien social", "Salutation adaptee au lien (amical, neutre, hostile).", OfflineAI.PrefSalutations),
+		new FeatureRow("8. Bavardages entre voisins", "Deux civils inactifs echangent quelques mots, sans effet sur le jeu.", OfflineAI.PrefChatter),
+		new FeatureRow("9. Repliques d'ambiance contextuelles", "Repliques contextuelles (metier, lieu, evenement), textes dans repliques.txt.", OfflineAI.PrefAmbiance)
+	};
+
 	public static void Ensure()
 	{
 		if (instance != null)
@@ -665,20 +692,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private void DrawAiPage(float x, float y, float w, float h)
 	{
 		float cy = y + 64f;
-		DrawFeatureRow(x, w, cy, "1. Curiosite prudente", "S'arrete a distance, regarde le bruit, avance seulement s'il voit.", OfflineAI.PrefCuriosite);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "4. Laisser passer", "Attend ou s'ecarte quand le joueur bloque un passage etroit.", OfflineAI.PrefLaisserPasser);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "5. Petites envies des civils", "Courses rares des civils (boire, DAB, toilettes, provisions).", OfflineAI.PrefErrands);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "6. Alerte de gang sur temoignage", "Seuls les temoins alertent leurs allies proches, pas tout le gang.", OfflineAI.PrefTemoignage);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "7. Salutations selon le lien social", "Salutation adaptee au lien (amical, neutre, hostile).", OfflineAI.PrefSalutations);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "8. Bavardages entre voisins", "Deux civils inactifs echangent quelques mots, sans effet sur le jeu.", OfflineAI.PrefChatter);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "9. Repliques d'ambiance contextuelles", "Repliques contextuelles (metier, lieu, evenement), textes dans repliques.txt.", OfflineAI.PrefAmbiance);
-		cy += 40f;
+		for (int i = 0; i < FeatureRows.Length; i++)
+		{
+			DrawFeatureRow(x, w, cy, FeatureRows[i].Title, FeatureRows[i].Hint, FeatureRows[i].Key);
+			cy += 40f;
+		}
 		DrawClassicRow(x, w, cy);
 
 		float by = y + h - 60f;
@@ -696,12 +714,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	private void DrawAmbiancePage(float x, float y, float w, float h)
 	{
 		float cy = y + 64f;
-		DrawFeatureRow(x, w, cy, "7. Salutations selon le lien social", "Salutation adaptee au lien (amical, neutre, hostile).", OfflineAI.PrefSalutations);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "8. Bavardages entre voisins", "Deux civils inactifs echangent quelques mots, sans effet sur le jeu.", OfflineAI.PrefChatter);
-		cy += 40f;
-		DrawFeatureRow(x, w, cy, "9. Repliques d'ambiance contextuelles", "Repliques contextuelles (metier, lieu, evenement), textes dans repliques.txt.", OfflineAI.PrefAmbiance);
-		cy += 44f;
+		for (int i = AmbianceFeatureStart; i < FeatureRows.Length; i++)
+		{
+			DrawFeatureRow(x, w, cy, FeatureRows[i].Title, FeatureRows[i].Hint, FeatureRows[i].Key);
+			cy += 40f;
+		}
+		cy += 4f;
 
 		OfflineAI.EnsureTextsLoaded();
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), "Textes d'ambiance : " + OfflineAI.TextRelativePath, titleStyle);
