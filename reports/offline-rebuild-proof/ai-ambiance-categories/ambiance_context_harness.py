@@ -111,13 +111,77 @@ def session_trespass(mode, wait_s=70.0):
     return res
 
 
+def session_alert(wait_s=75.0):
+    """Quiet danger: enter the south building, walk inside (Trespassing -> residents Annoyed/Hostile =
+    danger for the speaker) and make NO noise (no axe hit): waiting for an ambiance_alerte line."""
+    name = 'context-alert'
+    home = os.path.join(PROOF, 'home-' + name)
+    H.make_home(home, ai={'sor.ai.classic': 0, 'sor.ai.ambiance': 1})
+    ctx = H.launch(H.BUILD_FINAL, home, name, {'SOR_AI_TRACE': '1'})
+    ui = None
+    res = {'session': name, 'mode': 'on', 'shots': [], 'loadAtStart': list(os.getloadavg())}
+    try:
+        ui = S.boot_level7(ctx)
+        res['boot_prefs_line'] = next((l.strip() for l in S.log_lines(ctx) if '[OfflineAI] prefs' in l), None)
+        res['ssvsave_after_load'] = H.ssvsave_snapshot(home)
+        res['entered'] = S.enter_building(ui)
+        t0 = time.time()
+        S.collect(name, ctx, ui, res, t0 + 18.0)
+        ui.move(640, 400); time.sleep(0.2)
+        ui.hold(H.KC_A, 0.55); time.sleep(0.12)
+        ui.hold(H.KC_S, 0.55); time.sleep(0.12)
+        ui.hold(H.KC_A, 0.45); time.sleep(0.25)
+        res['walkInside'] = True
+        S.collect(name, ctx, ui, res, t0 + wait_s)
+        say_lines = S.say_lines(ctx)
+        says = [ctx_fields(l) for l in say_lines]
+        res['sayLines'] = say_lines
+        res['says'] = says
+        res['kinds'] = sorted(set(s.get('kind') for s in says if s.get('kind')))
+        res['cats'] = sorted(set(s.get('cat') for s in says if s.get('cat')))
+        res['sayCount'] = len(says)
+        res['badCats'] = [s for s in says if s.get('cat') not in S.AMB_CATS]
+        res['mutes'] = [l.strip() for l in S.log_lines(ctx) if '[OfflineAmbiance] mute' in l]
+        res['player_dead'] = S.DEATH_MARK in H.read_text(ctx['log'])
+        res['ssvsave_after'] = H.ssvsave_snapshot(home)
+        res['ssvsave_intact'] = res['ssvsave_after'] == res['ssvsave_after_load']
+        res['ssvsave_no_sor_ai'] = not any(v['contains_sor_ai'] for v in res['ssvsave_after'].values())
+        txt = H.read_text(ctx['log'])
+        res['exception_count'] = sum(1 for l in txt.splitlines() if 'Exception' in l)
+        tests = S.gap_checks(says, res)
+        checks = {
+            'boot_ambiance_1': res['boot_prefs_line'] is not None and 'ambiance=1' in res['boot_prefs_line'],
+            'ambiance_logged': any(s.get('kind') == 'ambiance' for s in says),
+            'context_categories_only': len(res['badCats']) == 0,
+            'ssvsave_intact': bool(res['ssvsave_intact']),
+            'ssvsave_no_sor_ai': bool(res['ssvsave_no_sor_ai']),
+            'zero_exceptions': res['exception_count'] == 0,
+        }
+        checks.update(tests)
+        res['checks'] = checks
+    except Exception as e:
+        res['error'] = '%s: %s' % (type(e).__name__, e)
+    if ui:
+        ui.close()
+    H.stop(ctx['proc'], ctx['gsf'])
+    res['log'] = ctx['log']
+    res['log_sha256'] = H.sha_file(ctx['log']) if os.path.isfile(ctx['log']) else None
+    with open(os.path.join(PROOF, name + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(res, f, indent=2, ensure_ascii=False)
+        f.write('\n')
+    return res
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--session', required=True, choices=['trespass'])
+    ap.add_argument('--session', required=True, choices=['trespass', 'alert'])
     ap.add_argument('--mode', choices=['on', 'off'], default='on')
     ap.add_argument('--wait', type=float, default=0.0)
     a = ap.parse_args()
-    r = session_trespass(a.mode, a.wait or 70.0)
+    if a.session == 'alert':
+        r = session_alert(a.wait or 75.0)
+    else:
+        r = session_trespass(a.mode, a.wait or 70.0)
     print('RESULT ' + json.dumps(r, ensure_ascii=False))
     ok = 'error' not in r and all(r.get('checks', {'x': True}).values())
     sys.exit(0 if ok else 2)

@@ -1,0 +1,432 @@
+{
+  "session": "context-alert",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 2,
+      "path": "/tmp/ambcat-alert/context-alert-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=26.401 agent=Bartender#-278916 kind=ambiance cat=ambiance_calme rel=Neutral d=8.72 ctx=out/n1 text=Another peaceful day."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/ambcat-alert/context-alert-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=30.433 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=6.95 ctx=in/n1 text=Saw nothing, heard nothing."
+    },
+    {
+      "n": 4,
+      "path": "/tmp/ambcat-alert/context-alert-04-bubble.png",
+      "line": "[OfflineAmbiance] say t=34.641 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=7.13 ctx=in/n1 text=No damage here, thanks."
+    },
+    {
+      "n": 5,
+      "path": "/tmp/ambcat-alert/context-alert-05-bubble.png",
+      "line": "[OfflineAmbiance] say t=38.822 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 ctx=in/n1 text=Got what you need?"
+    },
+    {
+      "n": 7,
+      "path": "/tmp/ambcat-alert/context-alert-07-bubble.png",
+      "line": "[OfflineAmbiance] say t=51.773 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Got what you need?"
+    },
+    {
+      "n": 8,
+      "path": "/tmp/ambcat-alert/context-alert-08-bubble.png",
+      "line": "[OfflineAmbiance] say t=55.872 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Better not stay around here."
+    },
+    {
+      "n": 9,
+      "path": "/tmp/ambcat-alert/context-alert-09-bubble.png",
+      "line": "[OfflineAmbiance] say t=62.815 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=8.67 ctx=in/n1 text=I'm watching the place."
+    },
+    {
+      "n": 10,
+      "path": "/tmp/ambcat-alert/context-alert-10-bubble.png",
+      "line": "[OfflineAmbiance] say t=67.019 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Quiet business today."
+    },
+    {
+      "n": 11,
+      "path": "/tmp/ambcat-alert/context-alert-11-bubble.png",
+      "line": "[OfflineAmbiance] say t=73.160 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Saw nothing, heard nothing."
+    },
+    {
+      "n": 12,
+      "path": "/tmp/ambcat-alert/context-alert-12-bubble.png",
+      "line": "[OfflineAmbiance] say t=77.337 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=7.84 ctx=in/n1 text=No damage here, thanks."
+    },
+    {
+      "n": 13,
+      "path": "/tmp/ambcat-alert/context-alert-13-bubble.png",
+      "line": "[OfflineAmbiance] say t=81.812 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Better not stay around here."
+    },
+    {
+      "n": 14,
+      "path": "/tmp/ambcat-alert/context-alert-14-bubble.png",
+      "line": "[OfflineAmbiance] say t=85.921 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Quiet business today."
+    },
+    {
+      "n": 15,
+      "path": "/tmp/ambcat-alert/context-alert-15-bubble.png",
+      "line": "[OfflineAmbiance] say t=95.424 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=8.81 ctx=in/n1 text=I'm watching the place."
+    }
+  ],
+  "loadAtStart": [
+    16.74365234375,
+    16.7119140625,
+    14.34912109375
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=0 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "65061c49d0c183eebcbd3385cc09534c5bfe1c195d274ebd3e48901cb786a9ce",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "6cff43dbdf98e3dc70dd6afeda283edc7f32f08a4071f4e98f29365be88c41b4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "1861e99c72261606bc18423cc1b2d969995dd32ddb67ea5c80b88783ec2cc213",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "725e7136d6b73a06cc4b8ecab520d5b438f3effde92ceb7825b768eac7356651",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "ec665b0f6c0a5cdbb7362e6ae93a175cedbf749c7a5950730fe35668013a2b8c",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "48441f8ab9122c4d478cffbecf5747858db318db7bceb081218189b89e44c97e",
+      "contains_sor_ai": false
+    }
+  },
+  "entered": {
+    "unlockSeen": true,
+    "unlockDone": true
+  },
+  "shotFields": {
+    "text": "I'm watching the place.",
+    "t": 95.424,
+    "agent": "Guard#-174526",
+    "kind": "ambiance",
+    "cat": "metier_guard",
+    "rel": "Neutral",
+    "d": 8.81
+  },
+  "walkInside": true,
+  "sayLines": [
+    "[OfflineAmbiance] say t=22.260 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=1.56 ctx=in/n2 text=Quiet business today.",
+    "[OfflineAmbiance] say t=26.401 agent=Bartender#-278916 kind=ambiance cat=ambiance_calme rel=Neutral d=8.72 ctx=out/n1 text=Another peaceful day.",
+    "[OfflineAmbiance] say t=30.433 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=6.95 ctx=in/n1 text=Saw nothing, heard nothing.",
+    "[OfflineAmbiance] say t=34.641 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=7.13 ctx=in/n1 text=No damage here, thanks.",
+    "[OfflineAmbiance] say t=38.822 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=2.34 ctx=in/n1 text=Got what you need?",
+    "[OfflineAmbiance] say t=42.889 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=4.55 ctx=in/n1 text=Better not stay around here.",
+    "[OfflineAmbiance] say t=51.773 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Got what you need?",
+    "[OfflineAmbiance] say t=55.872 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Better not stay around here.",
+    "[OfflineAmbiance] say t=62.815 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=8.67 ctx=in/n1 text=I'm watching the place.",
+    "[OfflineAmbiance] say t=67.019 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Quiet business today.",
+    "[OfflineAmbiance] say t=73.160 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Saw nothing, heard nothing.",
+    "[OfflineAmbiance] say t=77.337 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=7.84 ctx=in/n1 text=No damage here, thanks.",
+    "[OfflineAmbiance] say t=81.812 agent=Thief#-167372 kind=ambiance cat=metier_thief rel=Neutral d=3.67 ctx=in/n1 text=Better not stay around here.",
+    "[OfflineAmbiance] say t=85.921 agent=DrugDealer#-151430 kind=ambiance cat=metier_drugdealer rel=Neutral d=3.73 ctx=in/n2 text=Quiet business today.",
+    "[OfflineAmbiance] say t=95.424 agent=Guard#-174526 kind=ambiance cat=metier_guard rel=Neutral d=8.81 ctx=in/n1 text=I'm watching the place."
+  ],
+  "says": [
+    {
+      "text": "Quiet business today.",
+      "t": 22.26,
+      "agent": "DrugDealer#-151430",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 1.56,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Another peaceful day.",
+      "t": 26.401,
+      "agent": "Bartender#-278916",
+      "kind": "ambiance",
+      "cat": "ambiance_calme",
+      "rel": "Neutral",
+      "d": 8.72,
+      "ctx": "out/n1"
+    },
+    {
+      "text": "Saw nothing, heard nothing.",
+      "t": 30.433,
+      "agent": "Thief#-167372",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 6.95,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "No damage here, thanks.",
+      "t": 34.641,
+      "agent": "Guard#-174526",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 7.13,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Got what you need?",
+      "t": 38.822,
+      "agent": "DrugDealer#-151430",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 2.34,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Better not stay around here.",
+      "t": 42.889,
+      "agent": "Thief#-167372",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 4.55,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Got what you need?",
+      "t": 51.773,
+      "agent": "DrugDealer#-151430",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 3.73,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Better not stay around here.",
+      "t": 55.872,
+      "agent": "Thief#-167372",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 3.67,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "I'm watching the place.",
+      "t": 62.815,
+      "agent": "Guard#-174526",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 8.67,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Quiet business today.",
+      "t": 67.019,
+      "agent": "DrugDealer#-151430",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 3.73,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Saw nothing, heard nothing.",
+      "t": 73.16,
+      "agent": "Thief#-167372",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 3.67,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "No damage here, thanks.",
+      "t": 77.337,
+      "agent": "Guard#-174526",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 7.84,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Better not stay around here.",
+      "t": 81.812,
+      "agent": "Thief#-167372",
+      "kind": "ambiance",
+      "cat": "metier_thief",
+      "rel": "Neutral",
+      "d": 3.67,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "Quiet business today.",
+      "t": 85.921,
+      "agent": "DrugDealer#-151430",
+      "kind": "ambiance",
+      "cat": "metier_drugdealer",
+      "rel": "Neutral",
+      "d": 3.73,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "I'm watching the place.",
+      "t": 95.424,
+      "agent": "Guard#-174526",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 8.81,
+      "ctx": "in/n1"
+    }
+  ],
+  "kinds": [
+    "ambiance"
+  ],
+  "cats": [
+    "ambiance_calme",
+    "metier_drugdealer",
+    "metier_guard",
+    "metier_thief"
+  ],
+  "sayCount": 15,
+  "badCats": [],
+  "mutes": [
+    "[OfflineAmbiance] mute t=7.773 agent=Cannibal#-300636 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=7.773 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=7.773 agent=Cannibal#-303524 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=7.813 agent=Cannibal#-305458 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=14.142 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=16.177 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=18.214 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=20.233 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=22.260 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=24.307 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=26.340 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=28.366 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=30.397 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=32.443 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=34.492 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=36.526 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=38.565 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=40.606 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=42.635 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=44.664 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=46.684 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=48.707 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=50.749 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=52.792 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=54.844 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=56.885 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=58.903 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=60.949 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=62.972 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=64.992 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=67.019 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=69.053 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=71.094 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=73.160 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=75.216 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=77.249 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=79.271 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=81.301 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=83.380 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=85.409 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=87.476 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=89.502 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=91.526 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=93.542 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=95.577 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden",
+    "[OfflineAmbiance] mute t=97.604 agent=Cannibal#-302080 reason=state goal=None inCombat=0 state=hidden"
+  ],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "65061c49d0c183eebcbd3385cc09534c5bfe1c195d274ebd3e48901cb786a9ce",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "6cff43dbdf98e3dc70dd6afeda283edc7f32f08a4071f4e98f29365be88c41b4",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "1861e99c72261606bc18423cc1b2d969995dd32ddb67ea5c80b88783ec2cc213",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "725e7136d6b73a06cc4b8ecab520d5b438f3effde92ceb7825b768eac7356651",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "ec665b0f6c0a5cdbb7362e6ae93a175cedbf749c7a5950730fe35668013a2b8c",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "48441f8ab9122c4d478cffbecf5747858db318db7bceb081218189b89e44c97e",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "ssvsave_no_sor_ai": true,
+  "exception_count": 0,
+  "gapsGlobal": [
+    4.141,
+    4.032,
+    4.208,
+    4.181,
+    4.067,
+    8.884,
+    4.099,
+    6.943,
+    4.204,
+    6.141,
+    4.177,
+    4.475,
+    4.109,
+    9.503
+  ],
+  "minGapGlobal": 4.032,
+  "minGapPerAgent": {
+    "DrugDealer#-151430": 12.951,
+    "Thief#-167372": 8.652,
+    "Guard#-174526": 14.522
+  },
+  "agentsSaid": [
+    "Bartender#-278916",
+    "DrugDealer#-151430",
+    "Guard#-174526",
+    "Thief#-167372"
+  ],
+  "salOutOfRange": [],
+  "ambOutOfRange": [],
+  "sameNpcUnderBubble": [],
+  "checks": {
+    "boot_ambiance_1": true,
+    "ambiance_logged": true,
+    "context_categories_only": true,
+    "ssvsave_intact": true,
+    "ssvsave_no_sor_ai": true,
+    "zero_exceptions": true,
+    "global_gap_ge_4s": true,
+    "same_npc_spacing": true,
+    "salutation_in_range": true,
+    "ambiance_in_range": true
+  },
+  "log": "/tmp/ambcat-alert/context-alert.game.log",
+  "log_sha256": "00c6a0ff46c639b941e2f6d5619f550bb2fe67f3cc477c80f3c4847ce0c8e426"
+}

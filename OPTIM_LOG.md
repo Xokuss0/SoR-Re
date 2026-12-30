@@ -1589,3 +1589,22 @@ to the Settings list (`settings tab closed`), F1 does nothing, Escape closes ove
 (`settings tab closed by game`), 0 exception, no `sor.ai` in .ssvsave. Proof JSON:
 `aiSettingsTab`. Limits: in-game pause Settings screen and SelectUp/SelectDown focus moves not
 run in the harness.
+
+## STEP 24 - Open M07/M08 observation attempts (31 dec. 2026)
+
+M07 `ambiance_alerte` (attempt 2, no code change): new session `alert` in
+`reports/offline-rebuild-proof/ai-ambiance-categories/ambiance_context_harness.py` (enter the south
+building, walk inside, NO axe/noise, wait 75 s; proof `proof/context-alert.json` + 12 png + log).
+Checks all true, player alive, 0 exception, 15 ambiance lines - all `rel=Neutral`, no `/danger`
+ctx: walking in does not turn the residents `Annoyed`; the old `/danger` came from the barrel hits.
+`ambiance_alerte`, `metier_cop`, `metier_slumdweller`, `lieu_interieur` still not observed (task open).
+
+M08 Workshop chunk in game (attempt 1, no code change): found the UI path Title > Start Game >
+Custom Content > Load Chunk Packs > Chunkmania (mouse click + E to select; Exclude standard chunks
+= On) > Start Game > Quick-Start > 1 Player > char select > E > level 1 in game with the bundled
+packs installed (`chunk packs copied=15`). NOT proven: the autosave `SavedGame.ssvsave` has no
+`Chunkmania` in `chunkPackNames` and level 1 logs `UsedChunks Count: 0`; `GC RealAwake` runs twice.
+Next step: trace `charSelectType`, `curChunkPackData.Count`, `loadLevel.chunkPacks.Count` in
+`PressedStartOfflineButton` / `LoadChunkListBasic` (possible list cleared by `CloseChunkPackMenu`
+or lost on the level-1 reload). Evidence in `reports/offline-rebuild-proof/workshop-chunks/`
+(README + 5 png + attempt1.game.log); task stays open.

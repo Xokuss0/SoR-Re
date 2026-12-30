@@ -52,6 +52,14 @@ so the two rules are live in game.
 - **`ambiance_alerte` never emitted**: the danger case was reached (`ctx=.../danger`) but always within
   12 s of a loud noise (`evenement_bruit` has priority) and the player died before the window ended.
   A quiet danger (e.g. a speaker `Annoyed` after a trespass without combat) is still needed to observe it.
+  Attempt 2 (31 Dec. 2026, `ambiance_context_harness.py --session alert --wait 75`, proof
+  `proof/context-alert.json`, 12 bubble screenshots, log `proof/context-alert.game.log`, checks true,
+  player alive, 0 exception): enter the south building, walk inside, make **no** noise. Result: 15
+  ambiance lines, all `rel=Neutral`, no `/danger` in `ctx` — the residents (DrugDealer indoor
+  `ctx=in/n2`, Thief/Guard `ctx=in/n1`, Bartender `ctx=out/n1`) never turn `Annoyed` when the player
+  simply walks in; the earlier `danger` flag came from the barrel hits (combat/explosion), not from
+  trespassing. `ambiance_alerte` therefore still needs a quiet danger source (e.g. an `Annoyed` NPC
+  with no combat, or a non-combat NPC next to an NPC in combat without recent noise).
 - `ambiance_ville` needs 4 other NPCs within 7 u: seen once in the level 7 south room when the
   `Gangbanger` group came near (`n4`); most of the time the room gives `n0`–`n2` (`lieu_exterieur`).
 - `metier_cop`, `metier_slumdweller`, `lieu_interieur` are still not observed (no Cop / SlumDweller in
