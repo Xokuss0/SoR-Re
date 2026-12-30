@@ -680,16 +680,38 @@ def strip_mono_debug_binaries(build_root, data_dir, profile="final"):
                 continue
             before_bytes = os.path.getsize(path)
             before_sha = sha256_file(path)
-            proc = subprocess.run([strip, "--strip-unneeded", path], capture_output=True, text=True)
-            after_bytes = os.path.getsize(path)
-            after_sha = sha256_file(path)
+            # Strip a temporary copy first and only replace the build file when it saves bytes.
+            # libmonobdwgc-2.0.so is already stripped by Unity: strip rewrites it without any size
+            # gain, so the build keeps the factory bytes (verified healthy in reports).
+            tmp_path = path + ".strip-tmp"
+            shutil.copy2(path, tmp_path)
+            try:
+                proc = subprocess.run([strip, "--strip-unneeded", tmp_path], capture_output=True, text=True)
+                tmp_bytes = os.path.getsize(tmp_path)
+                saved = before_bytes - tmp_bytes
+                if proc.returncode == 0 and saved > 0:
+                    os.replace(tmp_path, path)
+                    after_bytes = tmp_bytes
+                    after_sha = sha256_file(path)
+                    changed = True
+                    skip_reason = None
+                else:
+                    after_bytes = before_bytes
+                    after_sha = before_sha
+                    changed = False
+                    skip_reason = "no_size_gain" if proc.returncode == 0 else None
+            finally:
+                if os.path.exists(tmp_path):
+                    os.remove(tmp_path)
             entry = {
                 "path": relp,
                 "before_bytes": before_bytes,
                 "after_bytes": after_bytes,
-                "bytes_saved": before_bytes - after_bytes,
-                "changed": before_bytes != after_bytes or before_sha != after_sha,
+                "bytes_saved": saved if proc.returncode == 0 else 0,
+                "changed": changed,
             }
+            if skip_reason:
+                entry["skip_reason"] = skip_reason
             result["files_checked"].append({
                 "path": relp, "before_bytes": before_bytes, "after_bytes": after_bytes,
                 "before_sha256": before_sha, "after_sha256": after_sha,

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T13:26:34Z",
+  "generated_at_utc": "2026-12-30T19:49:23Z",
   "status": "passed",
   "tool": "/usr/bin/strip",
   "scope": "MonoBleedingEdge shared libraries only; original game Plugins untouched",
@@ -23,7 +23,7 @@
       "before_bytes": 3872688,
       "after_bytes": 3872688,
       "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
-      "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
+      "after_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71"
     }
   ],
   "files_stripped": [
@@ -35,15 +35,6 @@
       "changed": true,
       "before_sha256": "7eaefbab0125d09af57f2f6d6d91aac73c77a1561888fa82c716b57e418e5275",
       "after_sha256": "ceecc89b2b703176b435817ea6b41c93b970fb118398fee627618cb2df58f112"
-    },
-    {
-      "path": "runtime/unity-project/linux-build-measure/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
-      "before_bytes": 3872688,
-      "after_bytes": 3872688,
-      "bytes_saved": 0,
-      "changed": true,
-      "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
-      "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
     }
   ],
   "bytes_saved_this_run": 1523648,

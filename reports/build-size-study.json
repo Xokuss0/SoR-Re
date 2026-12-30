@@ -1,0 +1,194 @@
+{
+ "generated_at_utc": "2026-12-30T19:38:09Z",
+ "build": "runtime/unity-project/linux-build (final profile, 164 patches)",
+ "totalBytes": 163365322,
+ "totalMiB": 155.8,
+ "items": [
+  {
+   "name": "sharedassets0.resource",
+   "bytes": 59053568,
+   "MiB": 56.32,
+   "sharePct": 36.15
+  },
+  {
+   "name": "Managed/ (145 DLLs)",
+   "bytes": 46317568,
+   "MiB": 44.17,
+   "sharePct": 28.35
+  },
+  {
+   "name": "UnityPlayer.so",
+   "bytes": 32920480,
+   "MiB": 31.4,
+   "sharePct": 20.15
+  },
+  {
+   "name": "data.unity3d",
+   "bytes": 10357384,
+   "MiB": 9.88,
+   "sharePct": 6.34
+  },
+  {
+   "name": "MonoBleedingEdge/ (after strip)",
+   "bytes": 5602799,
+   "MiB": 5.34,
+   "sharePct": 3.43
+  },
+  {
+   "name": "StreamingAssets/ (37 IWC)",
+   "bytes": 4065060,
+   "MiB": 3.88,
+   "sharePct": 2.49
+  },
+  {
+   "name": "Plugins/",
+   "bytes": 3039712,
+   "MiB": 2.9,
+   "sharePct": 1.86
+  },
+  {
+   "name": "Resources/",
+   "bytes": 1594742,
+   "MiB": 1.52,
+   "sharePct": 0.98
+  }
+ ],
+ "topFiles": [
+  {
+   "path": "StreetsOfRogueLinux_Data/sharedassets0.resource",
+   "bytes": 59053568,
+   "MiB": 56.32
+  },
+  {
+   "path": "UnityPlayer.so",
+   "bytes": 32920480,
+   "MiB": 31.4
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/data.unity3d",
+   "bytes": 10357384,
+   "MiB": 9.88
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/Assembly-CSharp.dll",
+   "bytes": 8662528,
+   "MiB": 8.26
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/Mirror.BouncyCastle.Cryptography.dll",
+   "bytes": 7238144,
+   "MiB": 6.9
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/mscorlib.dll",
+   "bytes": 4622848,
+   "MiB": 4.41
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
+   "bytes": 3872688,
+   "MiB": 3.69
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/System.Xml.dll",
+   "bytes": 3160064,
+   "MiB": 3.01
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/System.dll",
+   "bytes": 2653696,
+   "MiB": 2.53
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Plugins/libRakNet.so",
+   "bytes": 2648656,
+   "MiB": 2.53
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/System.Data.dll",
+   "bytes": 2104320,
+   "MiB": 2.01
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/Rewired_Core.dll",
+   "bytes": 2048000,
+   "MiB": 1.95
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Resources/unity default resources",
+   "bytes": 1564240,
+   "MiB": 1.49
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/UnityEngine.UIElementsModule.dll",
+   "bytes": 1525760,
+   "MiB": 1.46
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/UnityEngine.CoreModule.dll",
+   "bytes": 1381376,
+   "MiB": 1.32
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/System.Core.dll",
+   "bytes": 1115136,
+   "MiB": 1.06
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/System.Runtime.Serialization.dll",
+   "bytes": 934400,
+   "MiB": 0.89
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmono-native.so",
+   "bytes": 780248,
+   "MiB": 0.74
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 3/Streets of Variety 3.dat.gz",
+   "bytes": 733535,
+   "MiB": 0.7
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/Newtonsoft.Json.dll",
+   "bytes": 710144,
+   "MiB": 0.68
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Kirby's Vanilla Chunks/Kirby's Vanilla Chunks.dat.gz",
+   "bytes": 662564,
+   "MiB": 0.63
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Vendor Variety/Vendor Variety.dat.gz",
+   "bytes": 619082,
+   "MiB": 0.59
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/StreamingAssets/IntegratedWorkshopContent/ChunkPacks/Streets of Variety 2/Streets of Variety 2.dat.gz",
+   "bytes": 611912,
+   "MiB": 0.58
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/AstarPathfindingProject.dll",
+   "bytes": 605696,
+   "MiB": 0.58
+  },
+  {
+   "path": "StreetsOfRogueLinux_Data/Managed/Rewired_Linux.dll",
+   "bytes": 499200,
+   "MiB": 0.48
+  }
+ ],
+ "managedDlls": 145,
+ "analysis": {
+  "sharedassets0.resource": "Largest item (audio + textures baked by Unity). The 70 Vorbis clips and original audio assets live here. Removing more needs per-asset usage proof; not touched.",
+  "UnityPlayer.so": "Unity engine player (31.4 MB), required, cannot be reduced.",
+  "Managed": "Unity runtime + game assemblies. Biggest extras: Mirror.BouncyCastle.Cryptography.dll (6.9 MB, used by Mirror networking crypto, referenced by Mirror.dll), mscorlib/System.* (runtime). Not removed without a link/usage proof.",
+  "data.unity3d": "Built-in resources and scenes, required.",
+  "MonoBleedingEdge": "Already minimal after strip: libmono-native stripped (2.3->0.78 MB), libmonobdwgc and libMonoPosixHelper already stripped by Unity (no size gain; strip now skipped to keep factory bytes).",
+  "StreamingAssets": "15 chunk packs + 22 characters integrated Workshop (3.9 MB compressed), product feature.",
+  "verification": "scripts/verify.py checks plugin hashes and allowed DLL names; any removal must keep verify.py green and launch passed."
+ },
+ "decision": "No further safe removal identified without usage proof; audio/strip work is complete."
+}

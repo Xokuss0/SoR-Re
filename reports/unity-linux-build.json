@@ -1,15 +1,15 @@
 {
   "status": "passed",
-  "generated_at_utc": "2026-12-30T19:24:48Z",
+  "generated_at_utc": "2026-12-30T19:33:02Z",
   "unity_version": "2022.3.60f1",
   "unity_platform": "LinuxEditor",
   "build_target": "StandaloneLinux64",
   "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
   "build_result": "Succeeded",
   "total_errors": 39,
-  "total_warnings": 2852,
+  "total_warnings": 2843,
   "total_size_bytes": 164608271,
-  "total_time_sec": 78.098,
+  "total_time_sec": 167.573,
   "scenes": [
     "Assets/Scenes/MainGame.unity",
     "Assets/Scenes/StartScreen.unity",
@@ -23,39 +23,39 @@
   "product_name": "Streets of Rogue",
   "bundle_version": "1.0",
   "steps": [
-    "depth=0 duration_sec=78,098 Build player",
-    "depth=1 duration_sec=0,096 Preprocess Player",
-    "depth=1 duration_sec=0 Prepare For Build",
-    "depth=1 duration_sec=17,977 ProducePlayerScriptAssemblies",
-    "depth=2 duration_sec=16,441 Prebuild Cleanup and Recompile",
-    "depth=3 duration_sec=16,333 Compile scripts",
-    "depth=3 duration_sec=0,072 Generate and validate platform script types",
-    "depth=1 duration_sec=0,017 Verify Build setup",
+    "depth=0 duration_sec=167,573 Build player",
+    "depth=1 duration_sec=0,228 Preprocess Player",
+    "depth=1 duration_sec=0,001 Prepare For Build",
+    "depth=1 duration_sec=37,151 ProducePlayerScriptAssemblies",
+    "depth=2 duration_sec=33,166 Prebuild Cleanup and Recompile",
+    "depth=3 duration_sec=32,888 Compile scripts",
+    "depth=3 duration_sec=0,178 Generate and validate platform script types",
+    "depth=1 duration_sec=0,033 Verify Build setup",
     "depth=2 duration_sec=0 Check old data build",
-    "depth=1 duration_sec=0,101 Prepare assets for target platform",
-    "depth=1 duration_sec=0,022 Prepare splash screen",
-    "depth=1 duration_sec=19,667 Building scenes",
-    "depth=2 duration_sec=13,846 Building scene Assets/Scenes/MainGame.unity",
-    "depth=2 duration_sec=5,621 Building scene Assets/Scenes/StartScreen.unity",
-    "depth=2 duration_sec=0,154 Building scene Assets/Scenes/BetweenLevels.unity",
-    "depth=2 duration_sec=0,047 Building scene Assets/Scenes/Pools.unity",
-    "depth=1 duration_sec=0,601 Build scripts DLLs",
-    "depth=2 duration_sec=0,591 GetReferencedAssemblies",
-    "depth=1 duration_sec=0,144 Build GlobalGameManagers file",
-    "depth=1 duration_sec=17,694 Writing asset files",
-    "depth=2 duration_sec=1,248 Packaging assets - globalgamemanagers.assets",
-    "depth=2 duration_sec=0,874 Packaging assets - resources.assets",
-    "depth=2 duration_sec=7,754 Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/MainGame.unity",
-    "depth=2 duration_sec=6,268 Packaging assets - sharedassets1.assets = additional assets for scene 1: Assets/Scenes/StartScreen.unity",
-    "depth=2 duration_sec=0,072 Packaging assets - sharedassets2.assets = additional assets for scene 2: Assets/Scenes/BetweenLevels.unity",
-    "depth=2 duration_sec=0,052 Packaging assets - sharedassets3.assets = additional assets for scene 3: Assets/Scenes/Pools.unity",
-    "depth=1 duration_sec=4,726 Building Resources/unity_builtin_extra",
-    "depth=1 duration_sec=7,646 Creating compressed player package",
-    "depth=1 duration_sec=5,453 Write data build dirty tracking information",
-    "depth=1 duration_sec=1,95 Postprocess built player",
-    "depth=2 duration_sec=0,167 Setup incremental player build",
-    "depth=2 duration_sec=1,395 Incremental player build",
-    "depth=2 duration_sec=0,017 Report output files"
+    "depth=1 duration_sec=0,323 Prepare assets for target platform",
+    "depth=1 duration_sec=0,046 Prepare splash screen",
+    "depth=1 duration_sec=53,756 Building scenes",
+    "depth=2 duration_sec=38,55 Building scene Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=14,604 Building scene Assets/Scenes/StartScreen.unity",
+    "depth=2 duration_sec=0,456 Building scene Assets/Scenes/BetweenLevels.unity",
+    "depth=2 duration_sec=0,146 Building scene Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=2,015 Build scripts DLLs",
+    "depth=2 duration_sec=1,983 GetReferencedAssemblies",
+    "depth=1 duration_sec=0,362 Build GlobalGameManagers file",
+    "depth=1 duration_sec=36,086 Writing asset files",
+    "depth=2 duration_sec=2,97 Packaging assets - globalgamemanagers.assets",
+    "depth=2 duration_sec=2 Packaging assets - resources.assets",
+    "depth=2 duration_sec=19,392 Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=9,964 Packaging assets - sharedassets1.assets = additional assets for scene 1: Assets/Scenes/StartScreen.unity",
+    "depth=2 duration_sec=0,084 Packaging assets - sharedassets2.assets = additional assets for scene 2: Assets/Scenes/BetweenLevels.unity",
+    "depth=2 duration_sec=0,085 Packaging assets - sharedassets3.assets = additional assets for scene 3: Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=7,685 Building Resources/unity_builtin_extra",
+    "depth=1 duration_sec=17,28 Creating compressed player package",
+    "depth=1 duration_sec=7,076 Write data build dirty tracking information",
+    "depth=1 duration_sec=1,785 Postprocess built player",
+    "depth=2 duration_sec=0,137 Setup incremental player build",
+    "depth=2 duration_sec=1,198 Incremental player build",
+    "depth=2 duration_sec=0,03 Report output files"
   ],
   "output_executable_exists": true,
   "output_executable_bytes": 14720,
@@ -110,32 +110,32 @@
     "library_existed_before": true,
     "library_removed_before_build": true,
     "exit_code": 0,
-    "elapsed_sec": 245.91,
+    "elapsed_sec": 364.56,
     "timed_out": false,
     "xdg_config_isolated": true,
     "xdg_config_cleanup_ok": true,
     "log": "logs/unity-linux-build.log",
     "log_metrics": {
       "exists": true,
-      "log_bytes": 8435852,
-      "log_sha256": "de13d264a56cc9338a50d3d49faf0aca37d64c8bef63208bd2b023cc0809b8a9",
+      "log_bytes": 8419287,
+      "log_sha256": "984c322be7fd93e3a54124c2717b7ab6cdbbd094e1000a5c5605f8cd22d6e58c",
       "script_errors": 0,
       "import_errors": 0,
-      "warnings": 11379,
+      "warnings": 11300,
       "warning_codes": {
         "CS0067": 8,
         "CS0108": 4,
         "CS0109": 8,
         "CS0162": 64,
         "CS0169": 396,
-        "CS0219": 92,
+        "CS0219": 95,
         "CS0252": 24,
         "CS0253": 8,
         "CS0414": 188,
         "CS0436": 1480,
-        "CS0618": 1259,
+        "CS0618": 1176,
         "CS0628": 32,
-        "CS0649": 2584,
+        "CS0649": 2585,
         "CS0675": 92,
         "CS1066": 16,
         "CS1717": 12,
@@ -197,15 +197,15 @@
     "managed_assemblies": {
       "Assembly-CSharp.dll": {
         "bytes": 8662528,
-        "sha256": "e47c32b995192d4128c89fc7f7a19c5c522f9997d77f7823ed27ff166f5c9bbb"
+        "sha256": "fc47992c89300959d450685bc215fc9ea86e435639610a51bd03f9eeff5dd390"
       },
       "Assembly-CSharp-firstpass.dll": {
         "bytes": 269824,
-        "sha256": "4b5bf91ccbf2d11fc069b7af8f013548916afdb81356073bed4fe514b29ac6ed"
+        "sha256": "cdbda6ccb4e1ec3e68f8e37f759193ed26d7d4cf1e85de470a900ca8bc322620"
       },
       "Mirror.dll": {
         "bytes": 230400,
-        "sha256": "2d5fa7d42c66db575e61fac9862cce9d8a97f3a7654fe07476b4ffe2025b08d7"
+        "sha256": "9e1b2846ab25cf1df3d5d6936125b8dfaf85adc058c8399be755808167e260aa"
       }
     },
     "managed_assemblies_total": 145,
@@ -217,67 +217,67 @@
     "source_compiled_assemblies": {
       "Assembly-CSharp.dll": {
         "bytes": 8662528,
-        "sha256": "e47c32b995192d4128c89fc7f7a19c5c522f9997d77f7823ed27ff166f5c9bbb"
+        "sha256": "fc47992c89300959d450685bc215fc9ea86e435639610a51bd03f9eeff5dd390"
       },
       "Assembly-CSharp-firstpass.dll": {
         "bytes": 269824,
-        "sha256": "4b5bf91ccbf2d11fc069b7af8f013548916afdb81356073bed4fe514b29ac6ed"
+        "sha256": "cdbda6ccb4e1ec3e68f8e37f759193ed26d7d4cf1e85de470a900ca8bc322620"
       },
       "AlienFXManagedWrapper3.5.dll": {
         "bytes": 10752,
-        "sha256": "47d3e96cdbc34ccc14b38a6ff59fa6b977054d5166093842578e36f80cb8c6d2"
+        "sha256": "7277fb04e63c053f91a9a47a1c53597200ce46ced9c8609546e2121bc7f7ee09"
       },
       "AstarPathfindingProject.dll": {
         "bytes": 605696,
-        "sha256": "1d3e85d3ed404c09ca91528fe24b43f71bebfaba23adfd84b43d9c0a0cfb5256"
+        "sha256": "be0c622d95ffeda520eecaae043afaf21965a4f1d5f8705ff7a72058db27a697"
       },
       "GalaxyCSharp.dll": {
         "bytes": 450048,
-        "sha256": "7f67d8a2be7184ca0f700203be57df20844b299ddf0467554b7db08b58bb2388"
+        "sha256": "89d8938455ed269583635a6c40f0a63d9f211f9e80d77cba16326bd6c4e76536"
       },
       "Mirror.dll": {
         "bytes": 230400,
-        "sha256": "2d5fa7d42c66db575e61fac9862cce9d8a97f3a7654fe07476b4ffe2025b08d7"
+        "sha256": "9e1b2846ab25cf1df3d5d6936125b8dfaf85adc058c8399be755808167e260aa"
       },
       "Mirror.Authenticators.dll": {
         "bytes": 31744,
-        "sha256": "89f32615b641e34b83d84cc2542130fbe53b4799cbcb0b6bfcf3d6de39f90bd5"
+        "sha256": "a3e8e0bbff9076c8a5ac81cd9254eb81af1f282c92d40f82632985ebd223097c"
       },
       "Mirror.BouncyCastle.Cryptography.dll": {
         "bytes": 7238144,
-        "sha256": "213dc7181313399579b5edb8740d4feccc3b5611367eae0b0e2ee6b967e5566e"
+        "sha256": "8ddfa27fc2cca74afd92c02bb79d9ca93be190c8b0d723dafe0279f70283d9b8"
       },
       "Mirror.Components.dll": {
         "bytes": 176128,
-        "sha256": "9367b0ba11f12fb76f7c5677578b26a51962c8649734d183d55eb18d6a67fbf3"
+        "sha256": "de9865fb403b00fb4538ed6f915763379cf86fe4883a1ec1ce9350a0c6993cea"
       },
       "Mirror.Examples.dll": {
         "bytes": 265216,
-        "sha256": "76376eeae7d13b403f0763c1d9983bb92222df6bd9ec666c10aeeed1bcc9c748"
+        "sha256": "2d2beee9f1860ada6eb9306968ec64386df77998d64ddbc3404fce112ae20fc9"
       },
       "Mirror.Transports.dll": {
         "bytes": 95232,
-        "sha256": "035e32a7b02271a677c9c47ecaafa8c712be34503b844349d0fae0bd9149d13b"
+        "sha256": "dde9e86d946124346bee883a2de3a090d37fd5d53a80c881100d3c92bab88a7d"
       },
       "Newtonsoft.Json.dll": {
         "bytes": 710144,
-        "sha256": "529a48489b160e9a3f1708099d2494adb012e5e8c945cb78a02423e7d9772d16"
+        "sha256": "df0a53f71a99e9f1cac474be54cca6c0188b63f877a4256d0b0caf3cf8933ace"
       },
       "Pathfinding.ClipperLib.dll": {
         "bytes": 56832,
-        "sha256": "935192525fcbde5321bbee376e9ccd3e466e6c205d9b9d53607e42b77a2cade1"
+        "sha256": "c848508a23f8a613d642c9795bb0497ceb7348a5d02e0540e3227c17f0318297"
       },
       "Pathfinding.Ionic.Zip.Reduced.dll": {
         "bytes": 233472,
-        "sha256": "5c32caa4389118743da2ef8826431d9a7a8aeac7e740f741f2acdac7e3f41014"
+        "sha256": "c8904492c63a413ccda15106ae5970d5832bc8caa2f228a0ad073e71010715c7"
       },
       "Pathfinding.Poly2Tri.dll": {
         "bytes": 39424,
-        "sha256": "808b2243b627042acbe384fd6e0eef75108f2631b65ba29a6c73a8f0e79ca0fc"
+        "sha256": "5069972d229b2c42892045cd2c2ca131fb47590022a85f78ee82bac309d8a8a1"
       },
       "Purchasing.Common.dll": {
         "bytes": 13824,
-        "sha256": "8355c79447650f034df20e73b1e5f5bc215e7c2bb9a128dcd324ba61d3370beb"
+        "sha256": "38faff3f13702f794c8fffba9998ce36ec1a75c0ecf4c8e1464a6e8264b70d88"
       },
       "Rewired_Core.dll": {
         "bytes": 2048000,
@@ -289,35 +289,35 @@
       },
       "SimpleWebTransport.dll": {
         "bytes": 49152,
-        "sha256": "dc81942827b4ac29453db5c1fcb2c1f3439f39f371fdeb28cfe70571a9305a45"
+        "sha256": "97f4d6198f46fa5b4a431eb2b0063c0a86201917dda2c33b706c8b41cd9a2535"
       },
       "SonyPS4SavedGames.dll": {
         "bytes": 12800,
-        "sha256": "6512c0752eefaa99295ce29aa765881f22da4d62999aa400a5e7fe2f37226fbe"
+        "sha256": "7068920268da8dac6982919827a748bacb123db7671bfbf01595cb7e5c08c95f"
       },
       "Telepathy.dll": {
         "bytes": 21504,
-        "sha256": "6be85179e5dc1f52fe5183920466c7c33299de1f6440264b4f5f24a5dc5dc308"
+        "sha256": "5a7fb016a4aac265f2d772995640f9f597b20a456ba59e039fd30b0e7a9d863c"
       },
       "TwitchChatter.dll": {
         "bytes": 33280,
-        "sha256": "72893b804d096382d183dba678be06d289e52dc2e0428efa80da4d4c58561544"
+        "sha256": "3c94d488f4ede7d41b01c6f1cfd8ec549d4279a61b0eaabcdeb77cb6f768a8e7"
       },
       "XInputDotNetPure.dll": {
         "bytes": 11264,
-        "sha256": "fe4c5d1d21fedec39eafaee5144c8a8bc9a0b695343104c562e3c9c5d870ebad"
+        "sha256": "014570bbadfd54097b2c70f1ed5ec6628c5f4014325a8422934509c785186449"
       },
       "cInput.dll": {
         "bytes": 76800,
-        "sha256": "0508836bc6e246855da44e7a12745e8067c3194145e7f72d0445f73c86548441"
+        "sha256": "006e3236aeb70d82bcf1498f6b856ad02e68ce6bc9e1363fa6f3df5cd832dbe6"
       },
       "com.rlabrecque.steamworks.net.dll": {
         "bytes": 429568,
-        "sha256": "f3e61f12f7107aa1c73b64a2d7de1277db149be17dc5f31c5c2457b906cf12de"
+        "sha256": "eb5e968c352a1a72ddda3679aef0ba7b865bce608fa8e522422c1abe7941a1d7"
       },
       "kcp2k.dll": {
         "bytes": 37888,
-        "sha256": "5fa41b10a9688859f550634d17d45b78879d7a3ae454b33573f8ea57d2d8737f"
+        "sha256": "14c65dfbf9749ed3ee82a156c75690005dd54119c78ec45f1c3879f6a2c356dc"
       }
     },
     "source_compiled_assemblies_count": 26,
@@ -1155,7 +1155,7 @@
       "bytes": 163365315
     },
     "binary_strip": {
-      "generated_at_utc": "2026-12-30T19:26:15Z",
+      "generated_at_utc": "2026-12-30T19:35:58Z",
       "status": "passed",
       "tool": "/usr/bin/strip",
       "scope": "MonoBleedingEdge shared libraries only; original game Plugins untouched",
@@ -1179,7 +1179,7 @@
           "before_bytes": 3872688,
           "after_bytes": 3872688,
           "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
-          "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
+          "after_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71"
         }
       ],
       "files_stripped": [
@@ -1191,15 +1191,6 @@
           "changed": true,
           "before_sha256": "7eaefbab0125d09af57f2f6d6d91aac73c77a1561888fa82c716b57e418e5275",
           "after_sha256": "ceecc89b2b703176b435817ea6b41c93b970fb118398fee627618cb2df58f112"
-        },
-        {
-          "path": "runtime/unity-project/linux-build/StreetsOfRogueLinux_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
-          "before_bytes": 3872688,
-          "after_bytes": 3872688,
-          "bytes_saved": 0,
-          "changed": true,
-          "before_sha256": "29207c00160ddb73224c00607f454571a05e935ff9d098cc7c5f2f0adcd8fd71",
-          "after_sha256": "69841101c2d1d559c1f85997fe611020f066a8a2e003106501937cc2bae6f4f0"
         }
       ],
       "bytes_saved_this_run": 1523648,
