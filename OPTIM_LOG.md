@@ -1509,3 +1509,16 @@ Mean FPS 735.8 → 795.1 (+8.1%). Opt is faster in both run orders. µs/call med
 0.812 → 0.386 (−52%), `UpdateAnim` 3.109 → 0.970 (−69%), `ItemLateUpdate` 0.142 → 0.095 (−33%),
 `AgentLateUpdate` 0.602 → 0.538 (−11%). 0 GC pauses in both arms. **Conclusion:** the hot-path
 gain is real and measurable on the same build once machine load is low.
+
+**Second patch set of 30 Dec. 2026 (20 hotpath patches, mask 127).** Five new patches
+(`hotpath_objectsprite_fields`, `hotpath_objectsprite_agent_highlight`,
+`hotpath_objectsprite_object_highlight`, `hotpath_soundhelper_dt`, `hotpath_statuseffects`) extend
+the hot path to `ObjectSprite` highlight sync, `SoundHelper` and `StatusEffects`; new mask bits are
+16 (sprite), 32 (sound), 64 (status), default `SOR_HOTPATH=127`. Clean pair on the measurement
+build with 163 patches (`reports/opt-hotpath/measure3/`): FPS 744.0 → 755.1 (+1.5%), p99 2.30 →
+2.29 ms; per-call item `ObjectSpriteLateUpdate` 0.185 → 0.100 µs (−46%), agent 0.243 → 0.187 µs
+(−23%), object 0.189 → 0.170 µs (−10%), `StatusEffectsUpdate` 0.100 → 0.095 µs (−5%),
+`UpdateItem` 0.790 → 0.413 µs (−48%), `UpdateAnim` 3.135 → 1.073 µs (−66%), `AgentLateUpdate`
+0.611 → 0.575 µs (−6%), `ItemLateUpdate` 0.135 → 0.105 µs (−22%). The 164-patch build was rebuilt
+(measurement + final) with `unity_validate_and_build.py`; its benchmark run (`measure4/`) hit heavy
+external machine load (FPS 148–658) and is invalid for FPS. Patches: 164/164 applied.

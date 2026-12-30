@@ -10,7 +10,7 @@ latest runs (December 29, 2026).
 src/raw/ (ILSpy output, untouched)
   └─ stage_unity_project.py        → runtime/unity-project/ExportedProject (staging)
        └─ namespace conversion (C# 10 → C# 9), MonoScript GUID rewriting
-            └─ complete_unity_project.py   → repairs + patches.json (159 offline patches)
+            └─ complete_unity_project.py   → repairs + patches.json (164 offline patches)
                  └─ unity_validate_and_build.py → validation + Unity CLI build + launch proof
 ```
 
@@ -29,14 +29,14 @@ produced by AssetRipper 2.0.0) into a working copy and normalises it:
 
 `scripts/complete_unity_project.py` repairs the project and applies the offline patch set:
 
-- `scripts/offline_rebuild/patches.json` — **159 offline patches** (as of December 29, 2026),
+- `scripts/offline_rebuild/patches.json` — **164 offline patches** (as of December 30, 2026),
   including the **15 hot-path patches** documented in [`06-hotpath-optimization.md`](06-hotpath-optimization.md).
 - Patches are declarative: file, anchor, `new` body, and optional flags such as `allow_partial_new`
   (used when two patches must coexist on the same `new` expression).
 - Runtime options injected by the pipeline live in `scripts/offline_rebuild/OfflineOptions.cs`
   (F1 menu, mobile profile, `SOR_HOTPATH` mask) and `scripts/offline_rebuild/measurement/OfflinePerf.cs`
   (measurement probe, stripped from final builds).
-- Report: `reports/unity-repairs.json` (status `passed`, 159/159 patches).
+- Report: `reports/unity-repairs.json` (status `passed`, 164/164 patches).
 
 ## 3. Validation
 

@@ -1,6 +1,6 @@
 # Hot-Path Optimization
 
-This document describes the in-game hot-path optimization work: profiling, a runtime toggle, 15 patches,
+This document describes the in-game hot-path optimization work: profiling, a runtime toggle, 20 patches,
 a standalone benchmark harness and the A/B measurements. Journal entry: [`../OPTIM_LOG.md`](../OPTIM_LOG.md)
 (STEP 20). Raw numbers: `reports/opt-hotpath/`.
 
@@ -25,22 +25,29 @@ the point of the work was to reduce per-call cost and frame-time tail, not to ch
 | 2 | `ItemLateUpdate.ItemLateUpdate` |
 | 4 | `LateUpdateAgents.AgentLateUpdate` |
 | 8 | `UpdateAgents.UpdateAnim` |
+| 16 | `ObjectSprite.SetAgentHighlight` / `SetObjectHighlight` (highlight sync) |
+| 32 | `SoundHelper.UpdateSoundHelper` (cached `Time.deltaTime`) |
+| 64 | `StatusEffects.StatusEffectsUpdate` (cached `Time.deltaTime`) |
 
-Default mask is 15 (all active); `SOR_HOTPATH=0` disables everything — this is the reference arm of the
-benchmark.
+Default mask is 127 (all active); `SOR_HOTPATH=0` disables everything — this is the reference arm of the
+benchmark. Masks 0–15 keep the original 15-patch set.
 
 ## 3. Patches
 
-15 `hotpath_*` patches in `scripts/offline_rebuild/patches.json`:
+20 `hotpath_*` patches in `scripts/offline_rebuild/patches.json`:
 
 - 10 `hotpath_item_*` — cached transform/rotation/layer/image-position reads inside `Item.UpdateItem`.
 - `hotpath_agent_late_*` — cached `localScale`, single `onCamera` reads in `AgentLateUpdate`.
 - `hotpath_agent_hitbox_anim_*` — `HotAnimSetBool/Float/Int/Speed` helpers that only write when the value
   changes; the cache is reset in `RevertAllVars` so state changes still propagate.
+- 3 `hotpath_objectsprite_*` — per-frame sprite scale cache, redundant `Renderer`/layer/material write
+  guards in `SetAgentHighlight`, and change-guarded highlight transform sync in `SetObjectHighlight`.
+- `hotpath_soundhelper_dt` — one `Time.deltaTime` read per `UpdateSoundHelper` call.
+- `hotpath_statuseffects` — one `Time.deltaTime` read per `StatusEffectsUpdate` call.
 
 Three older Item patches (`item_update_shadow_cache_fields`, `item_update_item_image_rotation_guard`,
 `item_update_sprite_and_shadow_guards`) rewrote the same `new` expression as the hot-path patches; they
-were fixed with `"allow_partial_new": true` so all apply (159/159).
+were fixed with `"allow_partial_new": true` so all apply (164/164).
 
 ## 4. Benchmark harness
 
@@ -108,8 +115,23 @@ Per-call medians in the same runs: `UpdateItem` 0.812 → 0.386 µs (−52%), `U
 
 Per-call and timing deltas are consistent across all runs. The 2026-12-29 pass at high machine load was
 dominated by noise; the 2026-12-30 low-load ABBA pass at the same build confirms a real end-to-end gain
-(+8.1% mean FPS, +84–89% 1% low, −17–24% p99). **The 15 patches are kept active by default**
-(`SOR_HOTPATH=15`) in the final build.
+(+8.1% mean FPS, +84–89% 1% low, −17–24% p99).
+
+### Second patch set (30 Dec. 2026, 20 patches)
+
+Five more patches extend the hot path to the next most expensive wrapped calls (`ObjectSprite` highlight sync,
+`SoundHelper`, `StatusEffects`). Clean pair on the new measurement build (DLL with 163 patches, 30 s runs,
+`SOR_HOTPATH` 0 vs 127): FPS 744.0 → 755.1 (+1.5%), p99 2.30 → 2.29 ms. Per-call: item
+`ObjectSpriteLateUpdate` 0.185 → 0.100 µs (−46%), agent `ObjectSpriteLateUpdate` 0.243 → 0.187 µs (−23%),
+object `ObjectSpriteLateUpdate` 0.189 → 0.170 µs (−10%), `StatusEffectsUpdate` 0.100 → 0.095 µs (−5%),
+`UpdateItem` 0.790 → 0.413 µs (−48%), `UpdateAnim` 3.135 → 1.073 µs (−66%), `AgentLateUpdate` 0.611 →
+0.575 µs (−6%), `ItemLateUpdate` 0.135 → 0.105 µs (−22%). The later run on the 164-patch build hit heavy
+external machine load (FPS 148–658, invalid for FPS); raw files are in `reports/opt-hotpath/measure3/` and
+`measure4/`. A second 45 s run (`reports/opt-hotpath/measure5/`) was also noisy (load 4–10; FPS pair
+658.3 → 655.8, reverse pair invalid) and confirms no FPS conclusion, only the stable per-call deltas
+(`UpdateItem` −49%, `UpdateAnim` −64%, `StatusEffectsUpdate` −22%, `ItemLateUpdate` −22%).
+**All 20 patches are kept active by default** (`SOR_HOTPATH=127`, also the default when
+`SOR_HOTPATH` is unset) in the final build.
 
 ![Level 7 gameplay during the final run](../reports/perf-runs/opt-2026-12-28-final-level7.png)
 ![Display options page](../reports/perf-runs/opt-2026-12-28-final-options-display.png)

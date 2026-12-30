@@ -17,7 +17,7 @@ modified; every run uses workspace copies and isolated save directories.
   and a full network catalogue (659 RPCs, 176 SyncVars, 176 URLs).
 - **Offline rebuild pipeline**: the decompiled source is staged into a fresh Unity
   project, converted (C# 10 → 9, 4,544 namespace rewrites), repaired, patched with
-  **159 offline patches** (Steam/GOG/EOS disabled, offline saves, F1 in-game menu,
+  **164 offline patches** (Steam/GOG/EOS disabled, offline saves, F1 in-game menu,
   AI features, chunk packs, Workshop characters), compiled, validated
   (4/4 scenes, 902/902 prefabs, 0 errors) and built.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to
@@ -27,7 +27,7 @@ modified; every run uses workspace copies and isolated save directories.
   cautious curiosity, let-others-pass, gang alerts on witness, greetings, ambient
   lines, neighbour chatter, civilian small wants — see
   [docs/10-ai-features-and-f1-menu.md](docs/10-ai-features-and-f1-menu.md).
-- **Hot-path optimization** with a runtime toggle (`SOR_HOTPATH`, 15 patches):
+- **Hot-path optimization** with a runtime toggle (`SOR_HOTPATH`, 20 patches):
   A/B measured on the same build — per-call `UpdateItem` −52 %, `UpdateAnim` −69 %,
   `AgentLateUpdate` −11 %, `ItemLateUpdate` −33 %; low-load ABBA runs: mean FPS
   735.8 → 795.1 (+8.1 %), 1% low +84–89 %, p99 −17–24 % (see

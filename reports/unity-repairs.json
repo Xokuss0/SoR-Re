@@ -1,7 +1,9 @@
 {
-  "generated_at_utc": "2026-12-29T11:24:35Z",
-  "status": "passed",
-  "errors": [],
+  "generated_at_utc": "2026-12-30T13:32:26Z",
+  "status": "failed",
+  "errors": [
+    "OfflineRebuild patch sound_helper_position_cache_fields: expected 1 anchor in Assets/Scripts/Assembly-CSharp/SoundHelper.cs, found 0"
+  ],
   "working_copy": "runtime/unity-project/ExportedProject",
   "build_profile": "final",
   "project_settings": {
@@ -622,7 +624,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-29T11:24:34Z",
+    "generated_at_utc": "2026-12-30T13:32:24Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1538,7 +1540,7 @@
       "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
       "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
     ],
-    "patch_count": 159,
+    "patch_count": 164,
     "streaming_assets": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
@@ -1551,7 +1553,7 @@
         "folder_guid": "a1e3a9919627269a9002145aedd05080"
       }
     ],
-    "status": "applied",
+    "status": "failed",
     "changed_this_run": true,
     "files": [
       {
@@ -1577,8 +1579,8 @@
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 24585,
-        "sha256": "9091c849a0c479ba7b1da9c7770aa1ba63855a2a84013736a8f65e445166278c",
+        "bytes": 25009,
+        "sha256": "d865864472d457f439bc19fe9c45a05918f829ee78035e448fbeb59fdb9654c8",
         "guid": "99c94611cd25c8001c6f747480e837cd"
       },
       {
@@ -2250,8 +2252,9 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
         "patch": "sound_helper_position_cache_fields",
-        "status": "already_applied",
-        "changed_this_run": false
+        "status": "missing_anchor",
+        "changed_this_run": false,
+        "anchor_count": 0
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
@@ -2586,6 +2589,36 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/AgentHitbox.cs",
         "patch": "hotpath_agent_hitbox_anim_reset",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ObjectSprite.cs",
+        "patch": "hotpath_objectsprite_fields",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ObjectSprite.cs",
+        "patch": "hotpath_objectsprite_agent_highlight",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/ObjectSprite.cs",
+        "patch": "hotpath_objectsprite_object_highlight",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/StatusEffects.cs",
+        "patch": "hotpath_statuseffects",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SoundHelper.cs",
+        "patch": "hotpath_soundhelper_dt",
         "status": "already_applied",
         "changed_this_run": false
       }

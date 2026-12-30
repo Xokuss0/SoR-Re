@@ -24,13 +24,19 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	public static bool MobileProfileActive;
 
 	// Hot-path A/B mask (SOR_HOTPATH): 0 = baseline, unset = all optimizations on.
-	// Bits: 1 UpdateItem, 2 ItemLateUpdate, 4 AgentLateUpdate, 8 UpdateAnim.
+	// Bits: 1 UpdateItem, 2 ItemLateUpdate, 4 AgentLateUpdate, 8 UpdateAnim,
+	// 16 ObjectSprite highlight sync, 32 SoundHelper, 64 StatusEffects.
 	// Mutable through SetHotPathMask so the measurement probe can alternate arms in one run.
 	public static int HotPathMask = ReadHotPathMask();
 	public static bool HotPathItems = (HotPathMask & 1) != 0;
 	public static bool HotPathItemLate = (HotPathMask & 2) != 0;
 	public static bool HotPathAgents = (HotPathMask & 4) != 0;
 	public static bool HotPathAnim = (HotPathMask & 8) != 0;
+	public static bool HotPathSprite = (HotPathMask & 16) != 0;
+	public static bool HotPathSound = (HotPathMask & 32) != 0;
+	public static bool HotPathStatus = (HotPathMask & 64) != 0;
+
+	public const int HotPathAllMask = 127;
 
 	public static void SetHotPathMask(int mask)
 	{
@@ -39,6 +45,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		HotPathItemLate = (mask & 2) != 0;
 		HotPathAgents = (mask & 4) != 0;
 		HotPathAnim = (mask & 8) != 0;
+		HotPathSprite = (mask & 16) != 0;
+		HotPathSound = (mask & 32) != 0;
+		HotPathStatus = (mask & 64) != 0;
 	}
 
 	private static int ReadHotPathMask()
@@ -46,12 +55,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		string value = Environment.GetEnvironmentVariable("SOR_HOTPATH");
 		if (string.IsNullOrEmpty(value))
 		{
-			return 15;
+			return HotPathAllMask;
 		}
 		int parsed;
 		if (!int.TryParse(value, out parsed))
 		{
-			return 15;
+			return HotPathAllMask;
 		}
 		return parsed;
 	}

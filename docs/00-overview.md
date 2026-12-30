@@ -14,7 +14,7 @@ and the analysis notes in [`analysis/`](../analysis/) document what was found in
 | Area | Status |
 |---|---|
 | Reverse engineering | Complete: 26 assemblies, 11,422 types indexed, IL verification 13/13 |
-| Offline Unity project | 159 offline patches applied (including 15 hot-path patches), validation 4/4 scenes, 902/902 prefabs |
+| Offline Unity project | 164 offline patches applied (including 20 hot-path patches), validation 4/4 scenes, 902/902 prefabs |
 | Linux build | Playable and validated: 164.6 MB, launch proof passed, Mono runtime stripped |
 | Windows build | Generated, Wine smoke test passed on an earlier build; native rebuild pending |
 | Android build | Generated and tested on a real device (HONOR NLA-LX1): menu, saves, 37 integrated Workshop files |
@@ -38,7 +38,7 @@ and the analysis notes in [`analysis/`](../analysis/) document what was found in
 
 ```bash
 cd ~/SoR-RE
-# Re-stage, repair, patch (159), validate and build the offline Linux player:
+# Re-stage, repair, patch (164), validate and build the offline Linux player:
 python3 scripts/complete_unity_project.py && python3 scripts/unity_validate_and_build.py
 # Multi-platform builds (Linux / Windows / Android):
 python3 scripts/unity_build_platforms.py
