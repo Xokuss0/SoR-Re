@@ -1696,3 +1696,17 @@ isolated HOME, player stays at spawn).
 - Limits: `metier_cop`, `metier_slumdweller`, `ambiance_alerte` not observed. Evidence:
   `reports/offline-rebuild-proof/ai-ambiance-categories/` (README update, 12 new files in proof/),
   JSON `aiAmbianceCategories` (observed / notObserved / sessions / stillOpen).
+
+## STEP 29 - M13: null audio output for headless bench runs (31 dec. 2026)
+
+No build change. `scripts/bench_scene.py`: new `write_null_audio(home)` writes `<bench home>/.asoundrc`
+with `pcm.!default { type null }` and `ctl.!default { type null }` after `seed_home`, before launch;
+`driver.nullAudioRc` is recorded in the result JSON. Why: in the isolated HOME FMOD logged `FMOD
+failed to initialize the output device` (4 lines, e.g. in the `characters.game.log` normal run) and
+fell back to emulated software output.
+Test run `scripts/bench_scene.py --name audio-null-test --seconds 12`: exit 0, `sceneStable=true`,
+0 FMOD / emulated-software line in `reports/perf-runs/audio-null-test.game.log` (before: 4),
+`reports/perf-runs/audio-null-test.json`. Normal game outside bench untouched: only the harness
+writes this file in its own /tmp home; no source or final build change.
+Limit: 12 s run only (machine load 22 at the time, no 60 s rerun done); the null PCM discards audio
+so bench runs cannot check sound playback (normal runs keep the user's audio stack).

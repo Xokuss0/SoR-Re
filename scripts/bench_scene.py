@@ -62,6 +62,26 @@ def seed_home(home):
     os.chmod(xdg, 0o700)
 
 
+NULL_ASOUNDRC = """# Null PCM output for headless benchmark runs (no sound device in the isolated HOME).
+pcm.!default {
+    type null
+}
+ctl.!default {
+    type null
+}
+"""
+
+
+def write_null_audio(home):
+    """Point the isolated HOME's ALSA default PCM/CTL to the null device so FMOD opens an output
+    device instead of logging 'Error initializing output device' (bench only; the normal game
+    keeps the real audio stack of the user)."""
+    path = os.path.join(home, ".asoundrc")
+    with open(path, "w") as f:
+        f.write(NULL_ASOUNDRC)
+    return path
+
+
 def stop(proc, gsf):
     try:
         if proc.poll() is None:
@@ -270,6 +290,7 @@ def main():
             os.remove(p)
     os.makedirs(os.path.dirname(result_path), exist_ok=True)
     seed_home(home)
+    null_audio_rc = write_null_audio(home)
     extra_env = {
         "SOR_BENCH_OUT": result_path,
         "SOR_BENCH_SECONDS": str(args.seconds),
@@ -337,6 +358,7 @@ def main():
             "sched": args.sched or None,
             "cpus": args.cpus or None,
             "env": {k: extra_env[k] for k in ("SOR_BENCH_SECONDS", "SOR_BENCH_SETTLE", "SOR_BENCH_LABEL", "SOR_BENCH_BUILD")},
+            "nullAudioRc": null_audio_rc,
         }
         if args.alloc:
             data["driver"]["env"]["SOR_BENCH_ALLOC"] = "1"

@@ -12043,5 +12043,32 @@
       "Desktop FPS vary with shared-machine load; absolute FPS are not strictly comparable between sessions.",
       "The final build has no probe; the run uses the separate measurement build of the same patches."
     ]
+  },
+  "benchNullAudio": {
+    "date": "2026-12-31",
+    "scope": "M13: bench_scene.py forces a null ALSA default output in the isolated bench HOME so FMOD no longer logs output-device errors during headless benchmark runs.",
+    "change": {
+      "file": "scripts/bench_scene.py",
+      "what": "write_null_audio(home) writes <home>/.asoundrc (pcm.!default type null, ctl.!default type null) after seed_home; driver.nullAudioRc recorded in result JSON"
+    },
+    "test": {
+      "name": "audio-null-test",
+      "command": "python3 scripts/bench_scene.py --name audio-null-test --seconds 12",
+      "exitCode": 0,
+      "seconds": 12,
+      "sceneStable": true,
+      "fmodOrEmulatedLines": 0,
+      "beforeFmodLines": 4,
+      "result": "reports/perf-runs/audio-null-test.json",
+      "log": "reports/perf-runs/audio-null-test.game.log"
+    },
+    "normalGameUntouched": {
+      "buildChanged": false,
+      "note": "normal runs use their own HOME/audio stack; characters.game.log (no .asoundrc) still has the 4 FMOD lines"
+    },
+    "limits": [
+      "12 s run only; no 60 s rerun at the time (machine load 22)",
+      "null PCM discards audio, so bench runs cannot verify sound playback; normal runs keep the real audio stack"
+    ]
   }
 }

@@ -165,12 +165,22 @@ this shared machine still vary between sessions.
 The final build was rebuilt with the idempotence fix of the `chunkpacks_trace_restart` patch
 (log moved after `restartingGame = true;`): 164,679,941 B, DLL SHA-256 `896b1fdd…`.
 
+## Null audio output for headless bench runs (31 Dec. 2026)
+
+In an isolated HOME the headless bench has no sound device, so FMOD logged `FMOD failed to
+initialize the output device` (4 lines) and fell back to emulated software output.
+`scripts/bench_scene.py` now writes `.asoundrc` in the isolated bench HOME (`pcm.!default` and
+`ctl.!default` = `type null`) before launch: the 12 s test run `reports/perf-runs/audio-null-test.json`
+(exit 0, `sceneStable=true`) has **0** FMOD or emulated-output lines, and the result JSON records the
+file in `driver.nullAudioRc`. The normal game is not touched (no build change); a normal isolated
+run without this file still shows the 4 FMOD lines (e.g. `characters.game.log`).
+
 ## References
 
 - [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — how patches are applied.
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the final build the patches ship in.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — how to re-run checks.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits), STEP 27 (desktop 60 s run, 31 Dec. 2026).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits), STEP 27 (desktop 60 s run), STEP 29 (null audio for bench, 31 Dec. 2026).
 - [`../scripts/bench_scene.py`](../scripts/bench_scene.py),
   [`../scripts/offline_rebuild/OfflineOptions.cs`](../scripts/offline_rebuild/OfflineOptions.cs),
   [`../scripts/offline_rebuild/measurement/OfflinePerf.cs`](../scripts/offline_rebuild/measurement/OfflinePerf.cs)
