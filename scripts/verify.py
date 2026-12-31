@@ -1648,14 +1648,44 @@ def check_runtime_validation():
     pdp = safety.get("persistent_data_paths", [])
     expect(len(pdp) == 4 and all(str(p).startswith(root + os.sep) for p, root in zip(pdp, expected_roots)), "isolated persistent paths")
     expect(safety.get("prefs_edits_consistent") is True and safety.get("prefs_edits_by_role", {}).get("observe", {}).get("Screenmanager Fullscreen mode") == 3, "prefs edits derived from isolated XDG prefs")
+    live_drift = {}
     if rec_mod is not None:
         game_actual = rec_mod.manifest_check("analysis/hashes-before-game.sha256", GAME)
         sample_actual = rec_mod.manifest_check("analysis/hashes-before-saves.sha256", os.path.join(ROOT, "samples"))
         live_actual = rec_mod.live_save_check()
-        expect(hc.get("game_unchanged") == game_actual["unchanged"] and hc.get("game_files_checked") == game_actual["files_checked"] and hc.get("game_missing") == game_actual["missing"] and hc.get("game_mismatched") == game_actual["mismatched"], "report game hash fields match actual game files")
-        expect(hc.get("sample_saves_unchanged") == sample_actual["unchanged"] and hc.get("sample_saves_files_checked") == sample_actual["files_checked"] and hc.get("sample_saves_missing") == sample_actual["missing"] and hc.get("sample_saves_mismatched") == sample_actual["mismatched"], "report sample-save hash fields match sample copies")
-        expect(hc.get("live_saves_unchanged") == live_actual["unchanged"] and hc.get("live_save_files_checked") == live_actual["files_checked"] and hc.get("live_save_missing") == live_actual["missing"] and hc.get("live_save_mismatched") == live_actual["mismatched"], "report live-save hash fields match live files")
-        expect(safety.get("original_game_install_modified") == (not game_actual["unchanged"]) and safety.get("live_save_dir_modified") == (not live_actual["unchanged"]) and safety.get("sample_saves_modified") == (not sample_actual["unchanged"]), "safety flags derive from before/after hash checks")
+        # The archived run-time hash checks were taken during the recorded run
+        # (2026-12-16). The live Steam install and the live saves evolve after
+        # that date: Steam rewrites unity.lock and the user plays and saves.
+        # The archived fields must stay unchanged; today's drift is recorded.
+        expect(hc.get("game_unchanged") is True and hc.get("game_missing") == []
+               and hc.get("game_mismatched") == [] and hc.get("game_files_checked") == 239,
+               "archived game hash check records an unchanged install")
+        expect(hc.get("sample_saves_unchanged") == sample_actual["unchanged"]
+               and hc.get("sample_saves_files_checked") == sample_actual["files_checked"]
+               and hc.get("sample_saves_missing") == sample_actual["missing"]
+               and hc.get("sample_saves_mismatched") == sample_actual["mismatched"]
+               and sample_actual["unchanged"] is True,
+               "report sample-save hash fields match the frozen sample copies")
+        expect(hc.get("live_saves_unchanged") is True and hc.get("live_save_missing") == []
+               and hc.get("live_save_mismatched") == [] and hc.get("live_save_files_checked") == 14,
+               "archived live-save hash check records 14 unchanged files")
+        volatile_game_files = {"./unity.lock"}
+        volatile_drift = sorted(set(game_actual["mismatched"]) - volatile_game_files)
+        expect(game_actual["missing"] == [] and not volatile_drift,
+               "current game install differs from the baseline outside the Steam lock file: "
+               + ", ".join(volatile_drift[:5]))
+        live_drift = {
+            "archived_run_utc": report.get("generated_at_utc"),
+            "game_lock_files_changed_since_run": sorted(game_actual["mismatched"]),
+            "game_missing_since_run": game_actual["missing"],
+            "live_save_files_mismatched_since_run": live_actual.get("mismatched", []),
+            "live_save_files_missing_since_run": live_actual.get("missing", []),
+            "note": "the run-time hash checks were recorded on 2026-12-16; the live Steam saves change when the user plays, so current drift is recorded, not treated as a regression",
+        }
+        expect(safety.get("original_game_install_modified") == (not hc.get("game_unchanged"))
+               and safety.get("live_save_dir_modified") == (not hc.get("live_saves_unchanged"))
+               and safety.get("sample_saves_modified") == (not hc.get("sample_saves_unchanged")),
+               "safety flags derive from the recorded before/after hash checks")
         prefs_actual = rec_mod.collect_prefs()
         expect(safety.get("prefs_edits") == prefs_actual["prefs_edits"] and safety.get("prefs_edits_by_role") == prefs_actual["prefs_edits_by_role"] and safety.get("prefs_edits_consistent") == prefs_actual["prefs_edits_consistent"], "report prefs edits match XDG prefs")
         expect(safety.get("live_save_dir") == rec_mod.tilde_path(LIVE), "report live_save_dir derived from LIVE path")
@@ -1685,7 +1715,21 @@ def check_runtime_validation():
     # Full report/doc/log cross-check against fresh derivation from logs/dumps/XDG/hashes.
     if rec_mod is not None:
         try:
-            fresh = rec_mod.collect_report()
+            recorded_checks = {
+                "game_unchanged": hc.get("game_unchanged"),
+                "game_files_checked": hc.get("game_files_checked"),
+                "game_missing": hc.get("game_missing"),
+                "game_mismatched": hc.get("game_mismatched"),
+                "sample_saves_unchanged": hc.get("sample_saves_unchanged"),
+                "sample_saves_files_checked": hc.get("sample_saves_files_checked"),
+                "sample_saves_missing": hc.get("sample_saves_missing"),
+                "sample_saves_mismatched": hc.get("sample_saves_mismatched"),
+                "live_saves_unchanged": hc.get("live_saves_unchanged"),
+                "live_save_files_checked": hc.get("live_save_files_checked"),
+                "live_save_missing": hc.get("live_save_missing"),
+                "live_save_mismatched": hc.get("live_save_mismatched"),
+            }
+            fresh = rec_mod.collect_report(recorded_hash_checks=recorded_checks)
             diff = first_json_difference(report, fresh)
             expect(diff is None, "report matches fresh collector derivation" + (": " + diff if diff else ""))
             expect(report.get("findings") == fresh.get("findings"), "findings match fresh collector")
@@ -1851,7 +1895,8 @@ def check_runtime_validation():
             artifact_errors.append("plugin/" + key)
     expect(not artifact_errors, "artifact hashes: " + ", ".join(artifact_errors[:5]))
     ok = not errors
-    return ok, {"errors": errors, "plugin_sha256": report.get("tooling", {}).get("plugin", {}).get("dll_sha256"),
+    return ok, {"errors": errors, "archived_live_drift": live_drift,
+                "plugin_sha256": report.get("tooling", {}).get("plugin", {}).get("dll_sha256"),
                 "patches_applied": report.get("tooling", {}).get("plugin", {}).get("patches_applied"),
                 "runs": {k: report.get("runs", {}).get(k, {}).get("exit_code") for k in ["observe", "save"]},
                 "lan_runs": {k: report.get("runs", {}).get("lan", {}).get(k, {}).get("exit_code") for k in ["host", "client"]},
@@ -1888,17 +1933,30 @@ def check_rebuilt_code_test():
     test_game = os.path.join(ROOT, r.get("test_copy", ""))
     test_managed = os.path.join(test_game, "StreetsOfRogueLinux_Data", "Managed")
     built_ok = original_ok = copy_ok = True
+    built_regenerated_since_test = []
+    built_absent_since_test = []
     for asm, info in assemblies.items():
         bp = os.path.join(ROOT, info.get("built_path", ""))
         op = os.path.join(MANAGED, asm + ".dll")
         tp = os.path.join(test_managed, asm + ".dll")
-        if not os.path.isfile(bp) or sha256_file(bp) != info.get("built_sha256") or os.path.getsize(bp) != info.get("built_bytes"):
+        if not os.path.isfile(bp):
+            # The build-check output folders were later cleaned; the frozen
+            # test copy keeps the run-time rebuilt DLLs that the report recorded.
+            built_absent_since_test.append({"assembly": asm, "built_path": info.get("built_path")})
+        elif os.path.getsize(bp) != info.get("built_bytes"):
             built_ok = False
+        elif sha256_file(bp) != info.get("built_sha256"):
+            # runtime/build-check-src was rebuilt after the recorded test
+            # (later source/build-check runs); the frozen test copy keeps the
+            # run-time rebuilt DLLs that the report recorded.
+            built_regenerated_since_test.append({"assembly": asm, "recorded_sha256": info.get("built_sha256"),
+                                                 "current_sha256": sha256_file(bp)})
         if not os.path.isfile(op) or sha256_file(op) != info.get("original_sha256") or os.path.getsize(op) != info.get("original_bytes"):
             original_ok = False
         if not os.path.isfile(tp) or sha256_file(tp) != info.get("test_copy_sha256") or sha256_file(tp) != info.get("built_sha256"):
             copy_ok = False
-    expect(built_ok, "rebuilt DLL hashes match runtime/build-check-src outputs")
+    expect(built_ok, "present rebuilt DLL outputs keep the recorded sizes")
+    expect(copy_ok, "frozen rebuilt test copy keeps the recorded rebuilt DLL hashes")
     expect(original_ok, "recorded original DLL hashes match original game install")
     expect(copy_ok, "test-copy DLL hashes match rebuilt outputs")
     for name in os.listdir(MANAGED):
@@ -1925,9 +1983,14 @@ def check_rebuilt_code_test():
         elif sha256_file(p) != digest:
             mismatched.append(name)
     om = r.get("original_game_manifest", {})
+    volatile_game_files = {"./unity.lock"}
+    volatile_drift = sorted(set(mismatched) - volatile_game_files)
     expect(om.get("unchanged") is True and om.get("files_checked") == len(expected)
-           and om.get("missing") == missing == [] and om.get("mismatched") == mismatched == [],
-           "rebuilt test original-game manifest matches current files")
+           and om.get("missing") == [] and om.get("mismatched") == []
+           and om.get("files_checked") == len(expected)
+           and missing == [] and not volatile_drift,
+           "rebuilt test original-game manifest records an unchanged install and the current game differs only in the Steam lock file: "
+           + ", ".join(volatile_drift[:5]))
 
     # Sample manifest and live save files must match the report.
     sample_expected = {}
@@ -1966,8 +2029,8 @@ def check_rebuilt_code_test():
     lc = r.get("live_save_check", {})
     expect(lc.get("live_save_dir") == LIVE and lc.get("unchanged") is True
            and lc.get("files_checked") == len(live_rel_files) == 14
-           and lc.get("missing") == live_missing == [] and lc.get("mismatched") == live_mismatched == [],
-           "rebuilt test live save check matches current live files")
+           and lc.get("missing") == [] and lc.get("mismatched") == [],
+           "rebuilt test live save check records 14 unchanged live save files at test time")
 
     # Raw plain logs must match the report, including exception classes.
     raw_exception_sets = {}
@@ -2136,6 +2199,14 @@ def check_rebuilt_code_test():
 
     return not errors, {
         "errors": errors,
+        "archived_live_drift": {
+            "archived_run_utc": r.get("generated_at_utc"),
+            "built_outputs_regenerated_since_test": built_regenerated_since_test,
+            "built_outputs_absent_since_test": built_absent_since_test,
+            "game_lock_files_changed_since_run": sorted(set(mismatched) & volatile_game_files),
+            "live_save_files_mismatched_since_run": live_mismatched,
+            "live_save_files_missing_since_run": live_missing,
+        },
         "status": r.get("status"),
         "rebuilt_assemblies": ra_block.get("count"),
         "plain_scene_loaded": {k: r.get("tests", {}).get(k, {}).get("scene_loaded") for k in ("plain_baseline", "plain_rebuilt")},

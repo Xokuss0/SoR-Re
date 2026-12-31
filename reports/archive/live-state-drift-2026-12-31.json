@@ -1,0 +1,123 @@
+{
+  "generated_at_utc": "2026-12-31T01:45:25Z",
+  "purpose": "Archive of the live-state drift between the frozen runtime proofs (2026-12-16 runtime validation, 2026-12-18 rebuilt-code test) and the current Steam game directory and live saves.",
+  "why": "The before/after hash checks were recorded during those runs. Afterwards Steam rewrote ./unity.lock and the user played and saved, so the live saves changed. The proofs stay frozen; only drift in the Steam lock file or live saves is allowed, never a game asset or workspace sample.",
+  "runtime_validation": {
+    "archived_run_utc": "2026-12-16T21:39:51Z",
+    "game_lock_files_changed_since_run": [
+      "./unity.lock"
+    ],
+    "game_missing_since_run": [],
+    "live_save_files_mismatched_since_run": [
+      "./saves/BackupData/BackupGameUnlocks2.dat",
+      "./saves/BackupData/BackupGameUnlocks.dat",
+      "./saves/BackupData/BackupSavedGame2.dat",
+      "./saves/BackupData/BackupSavedGame.dat",
+      "./saves/BackupData/BackupTechSettings.dat",
+      "./saves/CloudData/GameUnlocks.dat",
+      "./saves/CloudData/SavedGame.dat",
+      "./saves/prefs",
+      "./saves/TechSettings.dat"
+    ],
+    "live_save_files_missing_since_run": [],
+    "note": "the run-time hash checks were recorded on 2026-12-16; the live Steam saves change when the user plays, so current drift is recorded, not treated as a regression"
+  },
+  "rebuilt_code_test": {
+    "archived_run_utc": "2026-12-18T17:23:42Z",
+    "built_outputs_regenerated_since_test": [],
+    "built_outputs_absent_since_test": [
+      {
+        "assembly": "Mirror",
+        "built_path": "runtime/build-check-src/Mirror/bin/Debug/netstandard2.1/Mirror.dll"
+      },
+      {
+        "assembly": "Mirror.Examples",
+        "built_path": "runtime/build-check-src/Mirror.Examples/bin/Debug/netstandard2.1/Mirror.Examples.dll"
+      },
+      {
+        "assembly": "Mirror.Transports",
+        "built_path": "runtime/build-check-src/Mirror.Transports/bin/Debug/netstandard2.1/Mirror.Transports.dll"
+      },
+      {
+        "assembly": "Newtonsoft.Json",
+        "built_path": "runtime/build-check-src/Newtonsoft.Json/bin/Debug/netstandard2.0/Newtonsoft.Json.dll"
+      },
+      {
+        "assembly": "Pathfinding.ClipperLib",
+        "built_path": "runtime/build-check-src/Pathfinding.ClipperLib/bin/Debug/net20/Pathfinding.ClipperLib.dll"
+      },
+      {
+        "assembly": "Pathfinding.Ionic.Zip.Reduced",
+        "built_path": "runtime/build-check-src/Pathfinding.Ionic.Zip.Reduced/bin/Debug/net20/Pathfinding.Ionic.Zip.Reduced.dll"
+      },
+      {
+        "assembly": "Pathfinding.Poly2Tri",
+        "built_path": "runtime/build-check-src/Pathfinding.Poly2Tri/bin/Debug/net20/Pathfinding.Poly2Tri.dll"
+      },
+      {
+        "assembly": "Purchasing.Common",
+        "built_path": "runtime/build-check-src/Purchasing.Common/bin/Debug/netstandard2.1/Purchasing.Common.dll"
+      },
+      {
+        "assembly": "Rewired_Core",
+        "built_path": "runtime/build-check-src/Rewired_Core/bin/Debug/netstandard2.1/Rewired_Core.dll"
+      },
+      {
+        "assembly": "Rewired_Linux",
+        "built_path": "runtime/build-check-src/Rewired_Linux/bin/Debug/netstandard2.1/Rewired_Linux.dll"
+      },
+      {
+        "assembly": "SimpleWebTransport",
+        "built_path": "runtime/build-check-src/SimpleWebTransport/bin/Debug/netstandard2.1/SimpleWebTransport.dll"
+      },
+      {
+        "assembly": "SonyPS4SavedGames",
+        "built_path": "runtime/build-check-src/SonyPS4SavedGames/bin/Debug/netstandard2.1/SonyPS4SavedGames.dll"
+      },
+      {
+        "assembly": "Telepathy",
+        "built_path": "runtime/build-check-src/Telepathy/bin/Debug/netstandard2.1/Telepathy.dll"
+      },
+      {
+        "assembly": "TwitchChatter",
+        "built_path": "runtime/build-check-src/TwitchChatter/bin/Debug/netstandard2.1/TwitchChatter.dll"
+      },
+      {
+        "assembly": "XInputDotNetPure",
+        "built_path": "runtime/build-check-src/XInputDotNetPure/bin/Debug/net20/XInputDotNetPure.dll"
+      },
+      {
+        "assembly": "cInput",
+        "built_path": "runtime/build-check-src/cInput/bin/Debug/netstandard2.1/cInput.dll"
+      },
+      {
+        "assembly": "com.rlabrecque.steamworks.net",
+        "built_path": "runtime/build-check-src/com.rlabrecque.steamworks.net/bin/Debug/netstandard2.1/com.rlabrecque.steamworks.net.dll"
+      },
+      {
+        "assembly": "kcp2k",
+        "built_path": "runtime/build-check-src/kcp2k/bin/Debug/netstandard2.1/kcp2k.dll"
+      }
+    ],
+    "game_lock_files_changed_since_run": [
+      "./unity.lock"
+    ],
+    "live_save_files_mismatched_since_run": [
+      "BackupData/BackupGameUnlocks.dat",
+      "BackupData/BackupGameUnlocks2.dat",
+      "BackupData/BackupSavedGame.dat",
+      "BackupData/BackupSavedGame2.dat",
+      "BackupData/BackupTechSettings.dat",
+      "CloudData/GameUnlocks.dat",
+      "CloudData/SavedGame.dat",
+      "TechSettings.dat",
+      "prefs"
+    ],
+    "live_save_files_missing_since_run": []
+  },
+  "verification_summary": {
+    "generated_at_utc": "2026-12-31T01:45:25Z",
+    "checks_passed": 22,
+    "checks_total": 26
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T01:41:00Z",
-  "elapsed_sec": 27.72,
+  "generated_at_utc": "2026-12-31T01:45:25Z",
+  "elapsed_sec": 28.22,
   "checks_total": 26,
-  "checks_passed": 20,
-  "checks_failed": 6,
+  "checks_passed": 22,
+  "checks_failed": 4,
   "all_passed": false,
   "hs_manifests": {
     "game_after": "analysis/hashes-after-game.sha256",
@@ -125,7 +125,7 @@
     {
       "name": "inventory_181372",
       "ok": true,
-      "seconds": 0.2,
+      "seconds": 0.21,
       "detail": {
         "rows": 181372,
         "columns": [
@@ -147,7 +147,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.54,
+      "seconds": 0.59,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -177,7 +177,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.27,
+      "seconds": 0.29,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -246,7 +246,7 @@
     {
       "name": "monobehaviours_48751",
       "ok": true,
-      "seconds": 0.24,
+      "seconds": 0.26,
       "detail": {
         "total": 48751,
         "decoded": 48365,
@@ -317,7 +317,7 @@
     {
       "name": "assetripper_export",
       "ok": true,
-      "seconds": 0.33,
+      "seconds": 0.37,
       "detail": {
         "checks": {
           "total_files_13054": true,
@@ -371,7 +371,7 @@
     {
       "name": "tool_provenance",
       "ok": true,
-      "seconds": 0.18,
+      "seconds": 0.1,
       "detail": {
         "assetripper_file_checks": {
           "AssetRipper.GUI.Free": true,
@@ -388,7 +388,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.82,
+      "seconds": 0.88,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -435,7 +435,7 @@
     {
       "name": "tables_and_textassets",
       "ok": true,
-      "seconds": 0.19,
+      "seconds": 0.2,
       "detail": {
         "so_classes_declared": 32,
         "so_classes_with_instances": 13,
@@ -472,7 +472,7 @@
     {
       "name": "network_catalog_and_urls",
       "ok": true,
-      "seconds": 0.0,
+      "seconds": 0.01,
       "detail": {
         "summary": {
           "indexed_types_total": 11422,
@@ -586,7 +586,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.58,
+      "seconds": 0.37,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -629,16 +629,30 @@
     },
     {
       "name": "runtime_validation",
-      "ok": false,
-      "seconds": 4.14,
+      "ok": true,
+      "seconds": 4.28,
       "detail": {
-        "errors": [
-          "report game hash fields match actual game files",
-          "report live-save hash fields match live files",
-          "safety flags derive from before/after hash checks",
-          "report matches fresh collector derivation: $.findings[8].finding: 'Limitations: captured ss listener *:7777 (process=StreetsOfRogueL); captured connected socket path(s): 127.0.0.1:50621 -> 127.0.0.1:7777; captured non-wildcard endpoints are loopback addresses: 127.0.0.1; lan-ss.txt has 23 ss sample block(s) and 9 parsed socket line(s) filtered to port 7777/StreetsOfRogueL; no packet-capture files are present in the logs directory; LAN launch flags host=[], client=[] (batch mode flags absent=True); prefs edits={\"Screenmanager Fullscreen mode\": 3, \"Screenmanager Resolution Height\": 540, \"Screenmanager Resolution Use Native\": 0, \"Screenmanager Resolution Width\": 960}; safety from before/after hash checks: original_game_install_modified=False (game_unchanged=True, files_checked=239), live_save_dir_modified=False (live_saves_unchanged=True, files_checked=14), sample_saves_unchanged=True. Recorded event counts={\"client\": 52, \"host\": 79, \"observe\": 21, \"save\": 42}; recorded event tails={\"client\": [\"quit_scheduled\", \"open_main_menu_hook\", \"quit_now\"], \"host\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"], \"observe\": [\"save_files_state\", \"quit_scheduled\", \"quit_now\"], \"save\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"]}; failure events present={\"client\": [], \"host\": [], \"observe\": [], \"save\": []}. Validation coverage is limited to the recorded event sequence above; gameplay-session, external-network-play, platform-service and lobby-matchmaking coverage are not claimed beyond these events.' != 'Limitations: captured ss listener *:7777 (process=StreetsOfRogueL); captured connected socket path(s): 127.0.0.1:50621 -> 127.0.0.1:7777; captured non-wildcard endpoints are loopback addresses: 127.0.0.1; lan-ss.txt has 23 ss sample block(s) and 9 parsed socket line(s) filtered to port 7777/StreetsOfRogueL; no packet-capture files are present in the logs directory; LAN launch flags host=[], client=[] (batch mode flags absent=True); prefs edits={\"Screenmanager Fullscreen mode\": 3, \"Screenmanager Resolution Height\": 540, \"Screenmanager Resolution Use Native\": 0, \"Screenmanager Resolution Width\": 960}; safety from before/after hash checks: original_game_install_modified=True (game_unchanged=False, files_checked=239), live_save_dir_modified=True (live_saves_unchanged=False, files_checked=14), sample_saves_unchanged=True. Recorded event counts={\"client\": 52, \"host\": 79, \"observe\": 21, \"save\": 42}; recorded event tails={\"client\": [\"quit_scheduled\", \"open_main_menu_hook\", \"quit_now\"], \"host\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"], \"observe\": [\"save_files_state\", \"quit_scheduled\", \"quit_now\"], \"save\": [\"final_snapshot\", \"quit_scheduled\", \"quit_now\"]}; failure events present={\"client\": [], \"host\": [], \"observe\": [], \"save\": []}. Validation coverage is limited to the recorded event sequence above; gameplay-session, external-network-play, platform-service and lobby-matchmaking coverage are not claimed beyond these events.'",
-          "findings match fresh collector"
-        ],
+        "errors": [],
+        "archived_live_drift": {
+          "archived_run_utc": "2026-12-16T21:39:51Z",
+          "game_lock_files_changed_since_run": [
+            "./unity.lock"
+          ],
+          "game_missing_since_run": [],
+          "live_save_files_mismatched_since_run": [
+            "./saves/BackupData/BackupGameUnlocks2.dat",
+            "./saves/BackupData/BackupGameUnlocks.dat",
+            "./saves/BackupData/BackupSavedGame2.dat",
+            "./saves/BackupData/BackupSavedGame.dat",
+            "./saves/BackupData/BackupTechSettings.dat",
+            "./saves/CloudData/GameUnlocks.dat",
+            "./saves/CloudData/SavedGame.dat",
+            "./saves/prefs",
+            "./saves/TechSettings.dat"
+          ],
+          "live_save_files_missing_since_run": [],
+          "note": "the run-time hash checks were recorded on 2026-12-16; the live Steam saves change when the user plays, so current drift is recorded, not treated as a regression"
+        },
         "plugin_sha256": "c727289be3d09daba99de189e286c3b533716649c5186eb5e4805787b7d9d0af",
         "patches_applied": 44,
         "runs": {
@@ -655,14 +669,103 @@
     },
     {
       "name": "rebuilt_code_test",
-      "ok": false,
-      "seconds": 2.84,
+      "ok": true,
+      "seconds": 2.51,
       "detail": {
-        "errors": [
-          "rebuilt DLL hashes match runtime/build-check-src outputs",
-          "rebuilt test original-game manifest matches current files",
-          "rebuilt test live save check matches current live files"
-        ],
+        "errors": [],
+        "archived_live_drift": {
+          "archived_run_utc": "2026-12-18T17:23:42Z",
+          "built_outputs_regenerated_since_test": [],
+          "built_outputs_absent_since_test": [
+            {
+              "assembly": "Mirror",
+              "built_path": "runtime/build-check-src/Mirror/bin/Debug/netstandard2.1/Mirror.dll"
+            },
+            {
+              "assembly": "Mirror.Examples",
+              "built_path": "runtime/build-check-src/Mirror.Examples/bin/Debug/netstandard2.1/Mirror.Examples.dll"
+            },
+            {
+              "assembly": "Mirror.Transports",
+              "built_path": "runtime/build-check-src/Mirror.Transports/bin/Debug/netstandard2.1/Mirror.Transports.dll"
+            },
+            {
+              "assembly": "Newtonsoft.Json",
+              "built_path": "runtime/build-check-src/Newtonsoft.Json/bin/Debug/netstandard2.0/Newtonsoft.Json.dll"
+            },
+            {
+              "assembly": "Pathfinding.ClipperLib",
+              "built_path": "runtime/build-check-src/Pathfinding.ClipperLib/bin/Debug/net20/Pathfinding.ClipperLib.dll"
+            },
+            {
+              "assembly": "Pathfinding.Ionic.Zip.Reduced",
+              "built_path": "runtime/build-check-src/Pathfinding.Ionic.Zip.Reduced/bin/Debug/net20/Pathfinding.Ionic.Zip.Reduced.dll"
+            },
+            {
+              "assembly": "Pathfinding.Poly2Tri",
+              "built_path": "runtime/build-check-src/Pathfinding.Poly2Tri/bin/Debug/net20/Pathfinding.Poly2Tri.dll"
+            },
+            {
+              "assembly": "Purchasing.Common",
+              "built_path": "runtime/build-check-src/Purchasing.Common/bin/Debug/netstandard2.1/Purchasing.Common.dll"
+            },
+            {
+              "assembly": "Rewired_Core",
+              "built_path": "runtime/build-check-src/Rewired_Core/bin/Debug/netstandard2.1/Rewired_Core.dll"
+            },
+            {
+              "assembly": "Rewired_Linux",
+              "built_path": "runtime/build-check-src/Rewired_Linux/bin/Debug/netstandard2.1/Rewired_Linux.dll"
+            },
+            {
+              "assembly": "SimpleWebTransport",
+              "built_path": "runtime/build-check-src/SimpleWebTransport/bin/Debug/netstandard2.1/SimpleWebTransport.dll"
+            },
+            {
+              "assembly": "SonyPS4SavedGames",
+              "built_path": "runtime/build-check-src/SonyPS4SavedGames/bin/Debug/netstandard2.1/SonyPS4SavedGames.dll"
+            },
+            {
+              "assembly": "Telepathy",
+              "built_path": "runtime/build-check-src/Telepathy/bin/Debug/netstandard2.1/Telepathy.dll"
+            },
+            {
+              "assembly": "TwitchChatter",
+              "built_path": "runtime/build-check-src/TwitchChatter/bin/Debug/netstandard2.1/TwitchChatter.dll"
+            },
+            {
+              "assembly": "XInputDotNetPure",
+              "built_path": "runtime/build-check-src/XInputDotNetPure/bin/Debug/net20/XInputDotNetPure.dll"
+            },
+            {
+              "assembly": "cInput",
+              "built_path": "runtime/build-check-src/cInput/bin/Debug/netstandard2.1/cInput.dll"
+            },
+            {
+              "assembly": "com.rlabrecque.steamworks.net",
+              "built_path": "runtime/build-check-src/com.rlabrecque.steamworks.net/bin/Debug/netstandard2.1/com.rlabrecque.steamworks.net.dll"
+            },
+            {
+              "assembly": "kcp2k",
+              "built_path": "runtime/build-check-src/kcp2k/bin/Debug/netstandard2.1/kcp2k.dll"
+            }
+          ],
+          "game_lock_files_changed_since_run": [
+            "./unity.lock"
+          ],
+          "live_save_files_mismatched_since_run": [
+            "BackupData/BackupGameUnlocks.dat",
+            "BackupData/BackupGameUnlocks2.dat",
+            "BackupData/BackupSavedGame.dat",
+            "BackupData/BackupSavedGame2.dat",
+            "BackupData/BackupTechSettings.dat",
+            "CloudData/GameUnlocks.dat",
+            "CloudData/SavedGame.dat",
+            "TechSettings.dat",
+            "prefs"
+          ],
+          "live_save_files_missing_since_run": []
+        },
         "status": "passed",
         "rebuilt_assemblies": 26,
         "plain_scene_loaded": {
@@ -711,7 +814,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.66,
+      "seconds": 3.59,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -742,7 +845,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.74,
+      "seconds": 3.43,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -787,7 +890,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.89,
+      "seconds": 2.48,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -812,7 +915,7 @@
     {
       "name": "unity_project_validation",
       "ok": false,
-      "seconds": 1.65,
+      "seconds": 2.12,
       "detail": {
         "errors": [
           "validation report references the current passed repairs report hash"
@@ -833,7 +936,7 @@
     {
       "name": "unity_player_build_launch",
       "ok": true,
-      "seconds": 1.77,
+      "seconds": 1.99,
       "detail": {
         "errors": [],
         "build_status": "passed",
@@ -902,7 +1005,7 @@
     {
       "name": "hashes_unchanged",
       "ok": false,
-      "seconds": 4.51,
+      "seconds": 4.4,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",

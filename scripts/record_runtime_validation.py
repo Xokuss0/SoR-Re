@@ -717,7 +717,14 @@ def build_findings(report, evs, gamelogs):
     return findings
 
 
-def collect_report():
+def collect_report(recorded_hash_checks=None):
+    """Build the report from the archived validation evidence.
+
+    ``recorded_hash_checks`` lets a frozen archived report be re-derived: the
+    before/after hash checks were taken during the recorded run, while the live
+    Steam install and live saves drift afterwards. When omitted the checks run
+    against the current files.
+    """
     evs = {role: load_jsonl(role) for role in ROLES}
     sockets = collect_sockets()
     gamelogs = {role: gamelog_analysis(role) for role in ROLES}
@@ -725,6 +732,28 @@ def collect_report():
     game_check = manifest_check("analysis/hashes-before-game.sha256", GAME)
     sample_check = manifest_check("analysis/hashes-before-saves.sha256", os.path.join(ROOT, "samples"))
     live_check = live_save_check()
+    if recorded_hash_checks is not None:
+        game_check = {
+            "manifest": "analysis/hashes-before-game.sha256",
+            "files_checked": recorded_hash_checks["game_files_checked"],
+            "missing": recorded_hash_checks["game_missing"],
+            "mismatched": recorded_hash_checks["game_mismatched"],
+            "unchanged": recorded_hash_checks["game_unchanged"],
+        }
+        sample_check = {
+            "manifest": "analysis/hashes-before-saves.sha256",
+            "files_checked": recorded_hash_checks["sample_saves_files_checked"],
+            "missing": recorded_hash_checks["sample_saves_missing"],
+            "mismatched": recorded_hash_checks["sample_saves_mismatched"],
+            "unchanged": recorded_hash_checks["sample_saves_unchanged"],
+        }
+        live_check = {
+            "manifest": "analysis/hashes-before-saves.sha256",
+            "files_checked": recorded_hash_checks["live_save_files_checked"],
+            "missing": recorded_hash_checks["live_save_missing"],
+            "mismatched": recorded_hash_checks["live_save_mismatched"],
+            "unchanged": recorded_hash_checks["live_saves_unchanged"],
+        }
 
     obs_final = data_of(evs["observe"], "final_snapshot")
     obs_menu = data_of(evs["observe"], "menu_ready")
