@@ -39,6 +39,10 @@ rebuild handles them. Full details: `analysis/04-formats-save-settings.md` and
 - Chunk packs and characters load through the same content pipeline as user Workshop items; the
   character-select proof on Android (32 icons = 26 base + 6 DLC) and the 37 installed `.dat` files
   are recorded in `reports/multiplatform/`.
+- Workshop characters (31 Dec. 2026): the character-select grid keeps 32 base/DLC portraits and 16
+  custom slots; the 22 bundled characters are listed in Character Creation -> Load Character and
+  can be loaded, saved in a custom slot and played (The Manager proof). See
+  [`../reports/offline-rebuild-proof/workshop-characters/README.md`](../reports/offline-rebuild-proof/workshop-characters/README.md).
 - In-game chunk pack proof (31 Dec. 2026): Chunkmania selected with "Exclude standard chunks = On"
   makes `LoadLevel.LoadChunkListBasic` build 46 pack-only chunks instead of 255 standard chunks,
   and level 1 is generated from that list. Traces `[ChunkPacks] …` (4 patches in

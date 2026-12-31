@@ -1631,3 +1631,22 @@ Level 1 generated from the 46 pack-only chunks (`CreateInitialMap` uses `chunkLi
 is `gc.sessionData.usedChunks`. Proof JSON: `workshopChunks`. Limits: one pack, no chunk-by-chunk
 `.dat` comparison, no real `SaveGame.Save`. Evidence: `reports/offline-rebuild-proof/workshop-chunks/
 proof/` (13 files).
+
+## STEP 26 - M09: 22 Workshop characters verified in the character selector (31 dec. 2026)
+
+No code change (final build 171/171 patches, DLL `9fa72e45...`). In-game design confirmed: the
+character-select grid has 32 base/DLC portraits + 16 dark custom slots (slots 32..47); the 22
+bundled Workshop characters are not extra grid icons (that explains the Android 32-icon result).
+They are listed in Character Creation -> Load Character (reads `CloudData/Characters/`).
+Harness `reports/offline-rebuild-proof/workshop-characters/character_harness.py` (headless
+gamescope 1280x800, isolated HOME): exit 0, all 6 checks true, 0 exception, player alive. Flow:
+START GAME > Quick-Start > 1 Player > char select > click empty slot 32 (450,551) > Character
+Creation > Load Character (233,76) > LOAD CHARACTER list: 15 names visible, wheel down shows the
+last 7 = 22 bundled names (Dr. Robotnik (Eggman) ... The X-COM Operative) > click The Manager
+(440,523) > loaded into Character Creation (20/20 points, Enslave, 5 traits, Taser, Guard Duty) >
+Add Character (1062,76) > Yes (540,464) > char select shows The Manager in slot 32 > E > level 1
+as The Manager (health 80/80, stats 1/4). Log: `characters copied=22`, `Player 1 Chose Character:
+Custom`, `LEVEL NUM: 1 - 1`, `Player Info: Playerr (Agent) - Custom`; decoded unlock save contains
+`The Manager`. Proof JSON: `workshopCharacters`. Limits: one character loaded/played, other 21
+seen in the list screenshots; names read on screenshots (no text dump). Evidence:
+`reports/offline-rebuild-proof/workshop-characters/` (README, harness, proof/ 10 files).

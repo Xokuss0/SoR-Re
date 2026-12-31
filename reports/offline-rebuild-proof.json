@@ -11816,5 +11816,65 @@
       "No chunk-by-chunk comparison against the Chunkmania .dat; proof rests on chunkListBasic count (46 vs 255) and CreateInitialMap reading chunkListBasic.",
       "No real SaveGame.Save triggered, so chunkPackNames in a real save is not shown."
     ]
+  },
+  "workshopCharacters": {
+    "date": "2026-12-31",
+    "scope": "M09: the 22 bundled Workshop characters are listed in the in-game LOAD CHARACTER selector (Character Creation); The Manager was loaded, saved in custom slot 32 and played in level 1.",
+    "files": {
+      "new": [
+        "reports/offline-rebuild-proof/workshop-characters/character_harness.py"
+      ],
+      "changed": []
+    },
+    "design": {
+      "grid": "32 base/DLC portraits + 16 custom slots (32..47); Workshop characters are not grid icons",
+      "selector": "Character Creation -> Load Character reads CloudData/Characters/ (22 bundled folders)"
+    },
+    "characters": [
+      "Dr. Robotnik (Eggman)",
+      "The Board of Investors",
+      "The Co-Stars",
+      "The Death Knight",
+      "The Diplomat",
+      "The Fellowship of the Rogue",
+      "The Ghost",
+      "The Gourmet",
+      "The Heretic",
+      "The LoyaIty Shopper",
+      "The Manager",
+      "The Monster Hunter",
+      "The Necrons",
+      "The Overlord",
+      "The Pokéman™ Trainer",
+      "The Pokéman™ Trainer REMIXED",
+      "The Retributionist",
+      "The Riot Guard",
+      "The Super Collider",
+      "The Trapper",
+      "The Void Lord",
+      "The X-COM Operative"
+    ],
+    "build": {
+      "patches": "171/171",
+      "profile": "final",
+      "assemblyCSharpSha256": "9fa72e4540cea5ea12466ee29cb2368d330d88696e6082f3186a392bd3f6f256"
+    },
+    "trace": {
+      "iwc": "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22",
+      "chosen": "Player 1 Chose Character: Custom",
+      "level": "LEVEL NUM: 1 - 1 (Endless)",
+      "player_info": "Player Info: Playerr (Agent) - Custom - 0 - True -  - 1302"
+    },
+    "evidence": {
+      "harness": "reports/offline-rebuild-proof/workshop-characters/character_harness.py",
+      "proofDir": "reports/offline-rebuild-proof/workshop-characters/proof",
+      "exitCode": 0,
+      "checksAllTrue": true,
+      "zeroExceptions": true
+    },
+    "limits": [
+      "Only The Manager was loaded/saved/played; the other 21 were verified visible in the LOAD CHARACTER list screenshots.",
+      "Names read on screenshots (no text dump in log)."
+    ]
   }
 }

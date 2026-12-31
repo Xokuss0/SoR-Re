@@ -1,0 +1,81 @@
+{
+  "session": "characters",
+  "shots": [
+    "characters-01-title.png",
+    "characters-02-start-menu.png",
+    "characters-03-quickstart-modal.png",
+    "characters-04-char-select.png",
+    "characters-05-character-creation.png",
+    "characters-06-load-list-top.png",
+    "characters-07-load-list-bottom.png",
+    "characters-08-manager-loaded.png",
+    "characters-09-save-prompt.png",
+    "characters-10-char-select-manager.png",
+    "characters-11-after-accept.png",
+    "characters-12-level1.png"
+  ],
+  "bundled_names": [
+    "Dr. Robotnik (Eggman)",
+    "The Board of Investors",
+    "The Co-Stars",
+    "The Death Knight",
+    "The Diplomat",
+    "The Fellowship of the Rogue",
+    "The Ghost",
+    "The Gourmet",
+    "The Heretic",
+    "The LoyaIty Shopper",
+    "The Manager",
+    "The Monster Hunter",
+    "The Necrons",
+    "The Overlord",
+    "The Pokéman™ Trainer",
+    "The Pokéman™ Trainer REMIXED",
+    "The Retributionist",
+    "The Riot Guard",
+    "The Super Collider",
+    "The Trapper",
+    "The Void Lord",
+    "The X-COM Operative"
+  ],
+  "loadAtStart": [
+    2.38037109375,
+    4.07275390625,
+    4.35107421875
+  ],
+  "trace": {
+    "iwc_line": "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22",
+    "chosen_lines": [
+      "Player 1 Chose Character: Custom"
+    ],
+    "player_info_lines": [
+      "Player Info: Playerr (Agent) - Playerr - 0 - True -  - 1044",
+      "Player Info: Playerr (Agent) - Hobo - 0 - True -  - 1044",
+      "Player Info: Playerr (Agent) - Playerr - 0 - True -  - 1302",
+      "Player Info: Playerr (Agent) - Custom - 0 - True -  - 1302"
+    ],
+    "level_lines": [
+      "LEVEL NUM: 0 - 0 (Endless)",
+      "LEVEL NUM: 1 - 1 (Endless)"
+    ]
+  },
+  "exception_count": 0,
+  "exception_lines": [],
+  "manager_in_decoded_saves": {
+    "unlocks/GameUnlocks.ssvsave": true,
+    "tech/TechSettings.ssvsave": false,
+    "settings/GameSettings.ssvsave": false,
+    "game/SavedGame.ssvsave": false
+  },
+  "manager_saved_in_unlocks": true,
+  "checks": {
+    "bundled_22_characters": true,
+    "iwc_22_copied": true,
+    "manager_saved_in_unlocks": true,
+    "chosen_custom_character": true,
+    "level1_as_custom": true,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/sor-char2/characters.game.log",
+  "log_sha256": "ca8999df051273e25e4bac2abb67fa51dd0d1abc683329dc702f29a581b7d251"
+}
