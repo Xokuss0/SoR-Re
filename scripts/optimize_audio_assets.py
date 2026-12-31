@@ -237,10 +237,18 @@ def optimize_audio_assets(work_root=None, write_report=True):
         "original_vorbis_wav_bytes": wav_bytes,
     }
     if write_report:
-        os.makedirs(os.path.dirname(REPORT), exist_ok=True)
-        with open(REPORT, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(payload, f, indent=2, ensure_ascii=False)
-            f.write("\n")
+        keep_old = False
+        try:
+            prev = json.load(open(REPORT, encoding="utf-8"))
+            strip = lambda d: {k: v for k, v in d.items() if k != "generated_at_utc"}
+            keep_old = strip(prev) == strip(payload)
+        except Exception:
+            keep_old = False
+        if not keep_old:
+            os.makedirs(os.path.dirname(REPORT), exist_ok=True)
+            with open(REPORT, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(payload, f, indent=2, ensure_ascii=False)
+                f.write("\n")
     return payload
 
 

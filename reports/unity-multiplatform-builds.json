@@ -1,12 +1,11 @@
 {
-  "generated_at_utc": "2026-12-29T01:06:58Z",
+  "generated_at_utc": "2026-12-31T11:21:29Z",
   "host_os": "Linux (CachyOS)",
   "editor": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
   "editor_version": "2022.3.60f1",
   "linux_pipeline": "scripts/unity_validate_and_build.py (validation + build + launch Linux)",
   "requested_platforms": [
-    "windows",
-    "android"
+    "windows"
   ],
   "platforms": {
     "windows": {
@@ -22,43 +21,10 @@
       "output_bytes_kind": "exe_file_bytes",
       "runtime_tested": true,
       "runtime_evidence": "reports/multiplatform/windows-wine-smoke.json",
-      "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception ; pas de Windows natif ni de partie complete.",
+      "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception, LightFX absent (attendu sous Wine) ; build reconstruit apres optimisation audio ; pas de Windows natif ni de partie complete.",
       "modules": {
         "WindowsStandaloneSupport": {
           "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport",
-          "exists": true
-        }
-      }
-    },
-    "android": {
-      "status": "passed",
-      "label": "Android APK (IL2CPP arm64-v8a)",
-      "build_report": "reports/unity-android-build.json",
-      "verification_report": "reports/unity-android-verification.json",
-      "build_log": "logs/unity-android-build.log",
-      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/android-build/StreetsOfRogue.apk",
-      "output_bytes": 177367329,
-      "checks_passed": 20,
-      "check_count": 20,
-      "output_bytes_kind": "apk_file_bytes",
-      "runtime_tested": true,
-      "runtime_evidence": "reports/multiplatform/android-device-smoke.json",
-      "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
-      "modules": {
-        "AndroidPlayer": {
-          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer",
-          "exists": true
-        },
-        "AndroidPlayer/SDK": {
-          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
-          "exists": true
-        },
-        "AndroidPlayer/NDK": {
-          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK",
-          "exists": true
-        },
-        "AndroidPlayer/OpenJDK": {
-          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK",
           "exists": true
         }
       }
@@ -72,15 +38,15 @@
     "build_log": "logs/unity-linux-build.log",
     "launch_log": "logs/unity-linux-launch.log",
     "output_path": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
-    "output_bytes": 176461992,
+    "output_bytes": 163436985,
     "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
-    "managed_assembly_sha256": "c3c079f195d1eced60c6700765cf0b2771038b762a5a4153ec2b300b3fbc005e",
+    "managed_assembly_sha256": "896b1fdd2e6b8b6d758eb027bd30464db5e8e8ffd26faf09a84112fffb2f9e13",
     "output_bytes_kind": "build_tree_bytes",
     "runtime_tested": true,
     "runtime_evidence": "reports/unity-linux-launch.json",
     "runtime_scope": "Validation et lancement headless Linux : menu principal, 37/37 IWC, profil desktop, 0 exception ; gameplay et FPS non re-mesures.",
     "launch_stop_reason": "boot_markers_seen_and_settled",
-    "launch_markers_seen_at_sec": 2.75,
+    "launch_markers_seen_at_sec": 3.76,
     "iwc_verified_entries": 37
   },
   "status": "passed",
@@ -91,26 +57,9 @@
     "android": "device: cold start, main menu, Options>Graphics 1600x720, 37 .dat, 32 characters (6 DLC); gameplay/touch/FPS untested"
   },
   "limits": [
-    "La validation du script pour Windows/Android est statique (structure, binaires, signature APK, 37 contenus d\u00e9compress\u00e9s v\u00e9rifi\u00e9s par SHA256) ; les preuves d'ex\u00e9cution Windows (Wine) et Android (appareil) viennent de rapports de smoke s\u00e9par\u00e9s lus par le script.",
-    "Les biblioth\u00e8ques natives Rewired Windows/Android ne sont pas fournies par l'export Linux d'origine ; Rewired retombe sur l'entr\u00e9e Unity (clavier/souris limit\u00e9, pas de tactile d\u00e9di\u00e9).",
-    "Aucun plugin natif RakNet/Steam n'est embarqu\u00e9 sur ces cibles : le mode hors ligne fonctionne sans, le multijoueur en ligne/LAN n'est pas garanti.",
-    "Les cibles macOS et iOS sont retir\u00e9es ; anciens rapports et sorties archiv\u00e9s sous reports/archive/macos-ios (manifest.json)."
-  ],
-  "archived_macos_ios": {
-    "reason": "macOS and iOS targets are retired; the project targets Linux, Windows and Android only.",
-    "archive_dir": "reports/archive/macos-ios",
-    "manifest": "reports/archive/macos-ios/manifest.json",
-    "old_reports": [
-      "reports/archive/macos-ios/unity-macos-build.json",
-      "reports/archive/macos-ios/unity-macos-verification.json",
-      "reports/archive/macos-ios/unity-ios-build.json",
-      "reports/archive/macos-ios/unity-ios-verification.json"
-    ],
-    "old_local_outputs": "runtime/archive/macos-ios (macos-build, ios-build)",
-    "platforms_removed_from_summary": [
-      "ios",
-      "macos"
-    ]
-  },
-  "updated_at_utc": "2026-12-31T01:56:17Z"
+    "La validation du script pour Windows/Android est statique (structure, binaires, signature APK, 37 contenus décompressés vérifiés par SHA256) ; les preuves d'exécution Windows (Wine) et Android (appareil) viennent de rapports de smoke séparés lus par le script.",
+    "Les cibles macOS et iOS sont retirées ; leurs anciens rapports et sorties sont archivés sous reports/archive/macos-ios (manifest.json).",
+    "Les bibliothèques natives Rewired Windows/Android ne sont pas fournies par l'export Linux d'origine ; Rewired retombe sur l'entrée Unity (clavier/souris limité, pas de tactile dédié).",
+    "Aucun plugin natif RakNet/Steam n'est embarqué sur ces cibles : le mode hors ligne fonctionne sans, le multijoueur en ligne/LAN n'est pas garanti."
+  ]
 }

@@ -13,15 +13,18 @@ Direct3D:
     VRAM:     4096 MB
     Driver:   35.0.15.6094
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.135 seconds
+- Loaded All Assemblies, in  0.142 seconds
 - Finished resetting the current domain, in  0.001 seconds
 OnLevelWasLoaded was found on LeanTween
 This message has been deprecated and will be removed in a later version of Unity.
 Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
 Dedicated video D3D11 device creation failed (error: 0x887a0004). This device is used specifically for video decoding, we will use software video decoding instead.
-<RI> Initializing input.
-<RI> Input initialized.
-<RI> Initialized touch support.
+<RI> Initializing input.
+
+<RI> Input initialized.
+
+<RI> Initialized touch support.
+
 Serialization depth limit 10 exceeded at 'Goal.gc'. There may be an object composition cycle in one or more of your serialized classes.
 
 Serialization hierarchy:
@@ -53,12 +56,12 @@ Serialization hierarchy:
 1: Goal.SubGoals
 0: Goal.SubGoals
 [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
-UnloadTime: 0.773300 ms
+UnloadTime: 0.809800 ms
 [OfflineSave] New save root: C:\users\dadounipattate\AppData\Local\StreetsOfRogue-Rebuild
 [OfflineSave] Steam save folder (read-only, never written): C:/users/dadounipattate/AppData/LocalLow/Streets of Rogue/Streets of Rogue
-[OfflineSave] Local player identity: 23227c7e-e5a2-4958-a917-4f8c791cae22 (no SteamID)
+[OfflineSave] Local player identity: 882e9afa-08a8-4d10-bb7a-c70f1f794c1a (no SteamID)
 [OfflineAI] prefs classic=1 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=0 curiosite=0 temoignage=0 salutations=0 ambiance=0
-[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt)
+[OfflineAI] textes: 40 repliques, 16 categories (StreamingAssets/OfflineAI/repliques.txt) total=320
 [OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0
 [P2P] LAN discovery ready on UDP broadcast port 27016
 ThreadLog initialized.
@@ -70,9 +73,19 @@ Instantiate ChunkLoad
 Instantiate AudioHandler
 [Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required.
 Offline mode: Steam not initialized and GOG Galaxy SDK disabled
+LOADTECHSETTINGS2: False
+[OfflineSave] Autosave tech/TechSettings.ssvsave (1297 bytes) -> C:\users\dadounipattate\AppData\Local\StreetsOfRogue-Rebuild\saves\tech\TechSettings.ssvsave
 LOADTECHSETTINGS2: True
+LOADSETTINGS2: False
+CREATE SETTINGS FILE
+CreateSettings -5
+CreateSettings -3
+CreateSettings -1
+[OfflineSave] Autosave settings/GameSettings.ssvsave (3689 bytes) -> C:\users\dadounipattate\AppData\Local\StreetsOfRogue-Rebuild\saves\settings\GameSettings.ssvsave
+CreateSettings 3
+CreateSettings 4
 LOADSETTINGS2: True
-[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=0, characters copied=0
+[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22
 Window Gain Focus
 Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/MonoBleedingEdge/LightFX.dll
 Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/MonoBleedingEdge/LightFX.dll
@@ -98,14 +111,15 @@ Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/un
 Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/MonoBleedingEdge/libLightFX.dll
 Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/MonoBleedingEdge/libLightFX.dll
 Fallback handler could not load library Z:/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue_Data/MonoBleedingEdge/libLightFX.dll
+Checking folder for DLC: Z:\home\dadounipattate\Character Pack/: False
 Checking folder for DLC: Z:\home\dadounipattate\SoR-RE\runtime\unity-project\windows-build\Character Pack/: True
 Loaded Character Pack DLC (Folder)
+Failed to Load GameUnlocks (File Not Found), Trying Backup
+[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (279714 bytes) -> C:\users\dadounipattate\AppData\Local\StreetsOfRogue-Rebuild\saves\unlocks\GameUnlocks.ssvsave
+RESET CONTROLS
 GC Network Manager Setup
-screen-fullscreen 0
-ResNum: 0
-320 - 200
 WaitForRealStart
-[OfflineSave] Autosave tech/TechSettings.ssvsave (3494 bytes) -> C:\users\dadounipattate\AppData\Local\StreetsOfRogue-Rebuild\saves\tech\TechSettings.ssvsave
+[OfflineOptions] settings tab added (OfflineButton)
 Rewired: [WARNING] The Action "ChatJ" does not exist. You can create Actions in the editor.
 WaitForRealStart 2
 WaitForRealStart 3 False

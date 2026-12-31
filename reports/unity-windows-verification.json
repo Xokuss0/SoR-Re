@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T01:06:57Z",
+  "generated_at_utc": "2026-12-31T11:21:29Z",
   "platform": "windows",
   "label": "Windows x86_64 (Mono)",
   "status": "passed",
@@ -47,7 +47,7 @@
     {
       "name": "managed_assembly_matches_build_report",
       "ok": true,
-      "detail": "020601689f2c66a7db68fee05108aa2fa517fc3ca1baa8d51cc7f50b3d62173e"
+      "detail": "6f32a59cafa43877fbea3fc7461ebd908364c72bafc705f9ca853a1ccb70232d"
     },
     {
       "name": "mono_runtime_present",
@@ -77,7 +77,7 @@
     {
       "name": "editor_log_batchmode_clean_exit",
       "ok": true,
-      "detail": "log=logs/unity-windows-build.log bytes=4220821"
+      "detail": "log=logs/unity-windows-build.log bytes=8480522"
     },
     {
       "name": "editor_log_no_script_errors",
@@ -95,12 +95,12 @@
       "missing": [],
       "mismatched": []
     },
-    "editor_log_sha256": "1c20d7a10375a87599f8c4463da0c897a30ed16303bf5d8a894663576fafba57"
+    "editor_log_sha256": "283107567d94bf4c88cb4b9f6a1ffa4b4eb4893f1564f9745523bbf3141b3b9d"
   },
   "build_report": "reports/unity-windows-build.json",
   "build_log": "logs/unity-windows-build.log",
   "runtime_tested": true,
   "runtime_evidence": "reports/multiplatform/windows-wine-smoke.json",
-  "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception ; pas de Windows natif ni de partie complete.",
+  "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception, LightFX absent (attendu sous Wine) ; build reconstruit apres optimisation audio ; pas de Windows natif ni de partie complete.",
   "runtime_note": "Exécutable PE x86_64 vérifié statiquement ; smoke de démarrage sous Wine 11.23 (pas de Windows natif)."
 }

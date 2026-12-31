@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T11:08:56Z",
-  "elapsed_sec": 25.06,
+  "generated_at_utc": "2026-12-31T11:23:03Z",
+  "elapsed_sec": 24.73,
   "checks_total": 26,
   "checks_passed": 26,
   "checks_failed": 0,
@@ -91,7 +91,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.47,
+      "seconds": 0.49,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +121,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.25,
+      "seconds": 0.24,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -332,7 +332,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.74,
+      "seconds": 0.73,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -530,7 +530,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.27,
+      "seconds": 0.23,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -614,7 +614,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": true,
-      "seconds": 2.53,
+      "seconds": 2.52,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -758,7 +758,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.45,
+      "seconds": 3.32,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -789,7 +789,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.44,
+      "seconds": 3.38,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -834,7 +834,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.75,
+      "seconds": 1.7,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -953,7 +953,7 @@
     {
       "name": "hashes_unchanged",
       "ok": true,
-      "seconds": 3.6,
+      "seconds": 3.56,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
