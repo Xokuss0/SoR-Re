@@ -1330,5 +1330,37 @@
     "old": "\t\tcase \"DoneButtonSettings\":\n\t\t\tPressedCloseSettings();\n\t\t\tbreak;\n\t\tcase \"DoneButtonGraphics\":",
     "new": "\t\tcase \"DoneButtonSettings\":\n\t\t\tPressedCloseSettings();\n\t\t\tbreak;\n\t\tcase \"OfflineButton\":\n\t\t\tOfflineOptions.PressedSettingsTab();\n\t\t\tbreak;\n\t\tcase \"DoneButtonGraphics\":",
     "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+    "name": "chunkpacks_trace_menu",
+    "marker": "[ChunkPacks] StartOffline",
+    "old": "\t\tif (charSelectType != \"\" && charSelectType != null && charSelectType.Contains(\"CustomChunks\"))\n\t\t{\n\t\t\tgc.sessionDataBig.useCustomLevelChunks = true;\n\t\t\tif (chunkPackMode)\n\t\t\t{\n\t\t\t\tgc.sessionDataBig.useOnlyChunkPackChunks = true;\n\t\t\t}\n\t\t\tfor (int j = 0; j < curChunkPackData.Count; j++)\n\t\t\t{\n\t\t\t\tgc.loadLevel.chunkPacks.Add(curChunkPackData[j]);\n\t\t\t}\n\t\t\tgc.loadLevel.LoadChunkListBasic();\n\t\t}\n",
+    "new": "\t\tif (charSelectType != \"\" && charSelectType != null && charSelectType.Contains(\"CustomChunks\"))\n\t\t{\n\t\t\tgc.sessionDataBig.useCustomLevelChunks = true;\n\t\t\tif (chunkPackMode)\n\t\t\t{\n\t\t\t\tgc.sessionDataBig.useOnlyChunkPackChunks = true;\n\t\t\t}\n\t\t\tfor (int j = 0; j < curChunkPackData.Count; j++)\n\t\t\t{\n\t\t\t\tgc.loadLevel.chunkPacks.Add(curChunkPackData[j]);\n\t\t\t}\n\t\t\tgc.loadLevel.LoadChunkListBasic();\n\t\t}\n\t\tDebug.Log(\"[ChunkPacks] StartOffline charSelectType=\" + charSelectType + \" cur=\" + ((curChunkPackData == null) ? (-1) : curChunkPackData.Count) + \" chunkPackMode=\" + chunkPackMode + \" chunkPacks=\" + gc.loadLevel.chunkPacks.Count + \" chunkListBasic=\" + gc.loadLevel.GetChunkListStreaming().Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" useOnly=\" + gc.sessionDataBig.useOnlyChunkPackChunks);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "chunkpacks_trace_loadchunklist",
+    "marker": "[ChunkPacks] LoadChunkListBasic",
+    "old": "\t\t\t\tif (flag)\n\t\t\t\t{\n\t\t\t\t\tchunkListBasic.Add(chunk);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n",
+    "new": "\t\t\t\tif (flag)\n\t\t\t\t{\n\t\t\t\t\tchunkListBasic.Add(chunk);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\t\tDebug.Log(\"[ChunkPacks] LoadChunkListBasic chunkPacks=\" + chunkPacks.Count + \" chunkListBasic=\" + chunkListBasic.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" useOnly=\" + gc.sessionDataBig.useOnlyChunkPackChunks);\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "chunkpacks_trace_restart",
+    "marker": "[ChunkPacks] RestartGame",
+    "old": "\tpublic void RestartGame(int myLevel)\n\t{\n",
+    "new": "\tpublic void RestartGame(int myLevel)\n\t{\n\t\tDebug.Log(\"[ChunkPacks] RestartGame level=\" + myLevel + \" chunkPacks=\" + chunkPacks.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" useOnly=\" + gc.sessionDataBig.useOnlyChunkPackChunks);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+    "name": "chunkpacks_trace_save",
+    "marker": "[ChunkPacks] Save",
+    "old": "\t\t\tsaveGameData.chunkPackNames = new List<string>();\n\t\t\tif (gc.sessionDataBig.useCustomLevelChunks)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tfor (int num9 = 0; num9 < gc.loadLevel.chunkPacks.Count; num9++)\n\t\t\t\t\t{\n\t\t\t\t\t\tsaveGameData.chunkPackNames.Add(gc.loadLevel.chunkPacks[num9].chunkPackName);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tsaveGameData.chunkPackNames.Clear();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n",
+    "new": "\t\t\tsaveGameData.chunkPackNames = new List<string>();\n\t\t\tif (gc.sessionDataBig.useCustomLevelChunks)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tfor (int num9 = 0; num9 < gc.loadLevel.chunkPacks.Count; num9++)\n\t\t\t\t\t{\n\t\t\t\t\t\tsaveGameData.chunkPackNames.Add(gc.loadLevel.chunkPacks[num9].chunkPackName);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tsaveGameData.chunkPackNames.Clear();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\tDebug.Log(\"[ChunkPacks] Save names=\" + saveGameData.chunkPackNames.Count + \" chunkPacks=\" + gc.loadLevel.chunkPacks.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" curLevel=\" + gc.sessionDataBig.curLevel);\n",
+    "all": false
   }
 ]

@@ -1,0 +1,129 @@
+{
+  "session": "pack",
+  "steps": [
+    {
+      "step": "title",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "start-menu",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "custom-content",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "chunk-packs",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "chunkmania-click",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "chunkmania-select",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "exclude-on",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "gametype-modal",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "quickstart-click",
+      "trace": [],
+      "log_bytes": 16908
+    },
+    {
+      "step": "one-player-click",
+      "trace": [
+        "[ChunkPacks] LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+        "[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True"
+      ],
+      "log_bytes": 18454
+    },
+    {
+      "step": "charselect-ready",
+      "trace": [
+        "[ChunkPacks] LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+        "[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True"
+      ]
+    }
+  ],
+  "shots": [
+    "pack-01-title.png",
+    "pack-02-start-menu.png",
+    "pack-03-custom-content.png",
+    "pack-04-chunk-packs.png",
+    "pack-05-chunkmania-click.png",
+    "pack-06-chunkmania-select.png",
+    "pack-07-exclude-on.png",
+    "pack-08-gametype-modal.png",
+    "pack-09-quickstart-click.png",
+    "pack-10-one-player-click.png",
+    "pack-11-after-starting.png",
+    "pack-12-charselect.png",
+    "pack-13-after-accept.png",
+    "pack-14-level1.png"
+  ],
+  "loadAtStart": [
+    3.88916015625,
+    6.48974609375,
+    4.8408203125
+  ],
+  "trace": [
+    "[ChunkPacks] LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+    "[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+    "[ChunkPacks] RestartGame level=1 chunkPacks=1 useCustom=True useOnly=True"
+  ],
+  "log_has_start": true,
+  "log_level1": true,
+  "used_chunks_lines": [
+    "CREATING INITIAL MAP WITH SEED NUM: -4078439 - UsedChunks Count: 0"
+  ],
+  "exception_count": 0,
+  "exception_lines": [],
+  "saved_game": {
+    "file": "SavedGame.ssvsave",
+    "bytes": 9223,
+    "has_chunkmania": false,
+    "has_chunkpacks_marker": false,
+    "summary": {
+      "character": "",
+      "curLevel": 0,
+      "curLevelEndless": 0,
+      "continues": 0,
+      "multiplayer": false,
+      "invalidate": true,
+      "usedChunks": 0
+    },
+    "data_bytes": 6510,
+    "has_useCustom": true,
+    "found": true
+  },
+  "saved_game_is_invalidate": true,
+  "checks": {
+    "trace_has_startoffline": true,
+    "trace_has_loadchunklist": true,
+    "trace_has_restart": true,
+    "log_level1": true,
+    "zero_exceptions": true,
+    "pack_added_1": true,
+    "exclude_standard_only_pack_chunks": true,
+    "restart_level1_keeps_pack": true
+  },
+  "log": "/tmp/sor-chunk2/pack.game.log",
+  "log_sha256": "36315f5da2039c536013d5ae84572b12a525319a338253e75daccbaf1ac60631"
+}

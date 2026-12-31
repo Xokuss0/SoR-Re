@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T23:34:51Z",
+  "generated_at_utc": "2026-12-31T00:18:38Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-30T23:34:49Z",
+    "generated_at_utc": "2026-12-31T00:18:34Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1532,7 +1532,7 @@
     "file_count": 14,
     "stale_measurement_files_removed": [],
     "stale_profile_files_removed": [],
-    "patch_count": 167,
+    "patch_count": 171,
     "streaming_assets": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
@@ -1569,8 +1569,8 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOptions.cs",
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
-        "status": "applied",
-        "changed_this_run": true,
+        "status": "already_applied",
+        "changed_this_run": false,
         "bytes": 34798,
         "sha256": "4949bc93bec906b48924f58256499852c481658fa93a0dc3c309cc56caa5a642",
         "guid": "99c94611cd25c8001c6f747480e837cd"
@@ -2671,6 +2671,30 @@
         "patch": "offline_settings_tab_select",
         "status": "already_applied",
         "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
+        "patch": "chunkpacks_trace_menu",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "chunkpacks_trace_loadchunklist",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "chunkpacks_trace_restart",
+        "status": "applied",
+        "changed_this_run": true
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
+        "patch": "chunkpacks_trace_save",
+        "status": "applied",
+        "changed_this_run": true
       }
     ],
     "persistent_data_path_redirect": {

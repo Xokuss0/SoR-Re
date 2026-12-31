@@ -1,53 +1,82 @@
-# M08 — Workshop chunk pack in game (attempt 1, 31 Dec. 2026)
+# M08 — Workshop chunk pack in game (proof, 31 Dec. 2026)
 
-Status: **in-game path found and run once, chunk usage NOT yet proven. Task stays open.**
+Status: **proven**. A level 1 was created with a bundled Workshop chunk pack only
+(Chunkmania, Exclude standard chunks = On).
 
-## What was done (game built with 167/167 patches, DLL sha256 `b93cbed2…`)
+## What changed
 
-Headless gamescope 1280×800, isolated HOME (the 15 bundled chunk packs are copied to
-`~/.local/share/StreetsOfRogue-Rebuild/ChunkPackDownloads` at boot by
-`IntegratedWorkshopContent`, log line `[IntegratedWorkshopContent] Bundled Workshop content
-ready: chunk packs copied=15, characters copied=22`).
+Four small `Debug.Log("[ChunkPacks] …")` traces added to `scripts/offline_rebuild/patches.json`
+(171/171 patches, build profile final):
 
-UI path, all steps captured (`01` … `05`):
+- `MenuGUI.PressedStartOfflineButton` (after the `CustomChunks` block): logs `charSelectType`,
+  `curChunkPackData.Count`, `chunkPackMode`, `loadLevel.chunkPacks.Count`,
+  `chunkListBasic.Count`, `useCustomLevelChunks`, `useOnlyChunkPackChunks`.
+- `LoadLevel.LoadChunkListBasic` (end of method): logs `chunkPacks`, `chunkListBasic`, flags.
+- `LoadLevel.RestartGame` (entry): logs level, `chunkPacks`, flags.
+- `SaveGame.Save` (after `chunkPackNames` is filled): logs the name count, flags, current level.
 
-1. Title → **START GAME** (640,458) → **Custom Content** (640,480) → **Load Chunk Packs** (640,376).
-   The CHUNK PACKS menu lists the bundled packs (Chunkmania, Elevator Centers of Variety,
-   Elevators of Variety 2, Flavor Pack Beautification, Flavor Pack Forgotten Corners, …).
-2. Click **Chunkmania** (640,222) then press **E** (`SelectButton` → `MenuButtonHelper.PressedLoadChunkPack`
-   → `MenuGUI.PressedLoadChunkPackReal`): the row becomes the "selected" blue (`01` → `02`,
-   pixel (800,222): (66,62,187) → (75,71,212)). A mouse click alone does not select the pack.
-3. Toggle **Exclude standard chunks** to **On** (915,481) → `chunkPackMode = true`.
-4. **Start Game** (390,450) → **Quick-Start** (640,357) → **1 Player** (640,314) → loading →
-   character select ("Who do you want to be today?", `04`) → **E** → level 1 in game (`05`).
-5. Log: `STARTING GAME`, `InitialCharacterSelect3 HomeBase`, `Character Accepted: 0`,
-   `Player 1 Chose Character: Hobo`, `LEVEL NUM: 1 - 1 (Endless)`, `LEVEL SIZE: 20`, 0 exception.
+No gameplay code was changed: the Workshop chunk-pack path already worked in the game code. The
+traces make it observable and are kept for future regressions.
 
-## Why it is not proven
+## Harness
 
-- The autosaved `SavedGame.ssvsave` (9223 B, data base64 → BinaryFormatter `SaveGameData`)
-  has fields `useCustomLevelChunks`, `useOnlyChunkPackChunks`, `chunkPackNames` but the
-  decoded data has **no** `Chunkmania` string, so `chunkPackNames` was empty when the
-  autosave ran (`summary.curLevel = 0`). `SaveGame.cs` fills it from
-  `gc.loadLevel.chunkPacks` only when `useCustomLevelChunks` is true.
-- The log shows `GC RealAwake` twice (title, then level 1) and no second `LOADED SCENE` line,
-  and level 1 logs `CREATING INITIAL MAP WITH SEED NUM: 736914008 - UsedChunks Count: 0`.
-  The offline start path is `MenuGUI.PressedStartGame` → `if (gc.noSceneChangeMainMenu)
-  StartCoroutine(PressedStartOfflineButton(numPlayers))` (`noSceneChangeMainMenu: 1` in the
-  saved scene). The `CustomChunks` chunk-pack block in `PressedStartOfflineButton`
-  (`charSelectType.Contains("CustomChunks")` → `gc.loadLevel.chunkPacks.Add(curChunkPackData[j])`,
-  `LoadChunkListBasic()`) did not leave a trace in the save.
+`reports/offline-rebuild-proof/workshop-chunks/chunk_pack_harness.py` (headless gamescope
+1280x800, isolated HOME, XTest clicks, bundled packs copied at boot:
+`[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22`).
 
-## Next step (not done)
+Two sessions, same UI path:
 
-Add a temporary trace (or a permanent `Debug.Log("[ChunkPacks] …")`) in
-`PressedStartOfflineButton` after the `CustomChunks` block and in `LoadLevel.LoadChunkListBasic`
-to print `charSelectType`, `curChunkPackData.Count`, `loadLevel.chunkPacks.Count` and
-`chunkListBasic.Count`; check whether `curChunkPackData` is the list that
-`CloseChunkPackMenu()` clears (`selectedChunkPacksReal.Clear()`, same reference), or whether
-the level-1 scene reload drops `loadLevel.chunkPacks`. Then prove with a level generated
-with `Exclude standard chunks = On` on a single pack and keep the screenshots, the log lines
-and the saved `chunkPackNames`.
+| step | pack run | control run (`--control`, no pack selected) |
+|---|---|---|
+| Title → START GAME (640,458) → Custom Content (640,480) → Load Chunk Packs (640,376) | yes | yes |
+| Chunkmania (640,222) + `E` (row turns blue), Exclude standard chunks On (915,481) | yes | skipped |
+| Start Game (390,450) → Quick-Start (640,357) → 1 Player (640,314) | yes | yes |
+| HomeBase level 0 shows char select → `E` (accept Hobo) → level 1 | yes | yes |
 
-Files: `01-chunkmania-hover.png`, `02-chunkmania-selected.png`, `03-quickstart-modal.png`,
-`04-char-select.png`, `05-level1.png`, `attempt1.game.log`.
+## Result
+
+Trace lines (`pack.game.log` / `control.game.log`):
+
+```
+pack:
+[ChunkPacks] LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True
+[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True
+[ChunkPacks] RestartGame level=1 chunkPacks=1 useCustom=True useOnly=True
+
+control:
+[ChunkPacks] LoadChunkListBasic chunkPacks=0 chunkListBasic=255 useCustom=True useOnly=False
+[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=0 chunkPackMode=False chunkPacks=0 chunkListBasic=255 useCustom=True useOnly=False
+[ChunkPacks] RestartGame level=1 chunkPacks=0 useCustom=True useOnly=False
+```
+
+- `chunkPacks=1` (Chunkmania) added to `gc.loadLevel.chunkPacks`, `useOnlyChunkPackChunks=True`.
+- `LoadChunkListBasic` then builds **46 chunks** = only the pack chunks, instead of **255** standard
+  chunks in the control run. `CreateInitialMap` picks its chunks from `chunkListBasic`
+  (`LoadLevel.cs` ~10649), so level 1 was generated from Chunkmania chunks only.
+- `RestartGame level=1` keeps `chunkPacks=1 useCustom=True useOnly=True`; level 1 is created
+  (`LEVEL NUM: 1 - 1`, "SLUMS 1 GO!", player alive, 0 exception).
+- Both sessions: harness exit 0, all checks true, 0 exception, player alive.
+
+Note on the earlier attempt 1: the 9223-byte `SavedGame.ssvsave` written at that point is the
+game's **invalidate** save (`Invalidate2` → `SaveGameData.invalidate=true`, `curLevel 0`), not the
+real game save. Its empty `chunkPackNames` was therefore not evidence; the harness now records
+`saved_game.summary.invalidate=true` for that file. `UsedChunks Count: 0` is
+`gc.sessionData.usedChunks` (per-run history of already used chunks), also not evidence.
+
+## Limits
+
+- The map was not compared chunk-by-chunk against the Chunkmania `.dat`; the proof is the
+  `chunkListBasic` content (46 pack-only chunks vs 255 standard) plus the map generator code path.
+- Only one pack (Chunkmania) was tested, with Exclude standard chunks = On.
+- No real game save (`SaveGame.Save` → `chunkPackNames`) was triggered in this session; the trace
+  patch is in place if a later test needs it.
+
+## Files
+
+- `chunk_pack_harness.py` — harness (sessions `pack` and `control`).
+- `proof/pack.json`, `proof/control.json` — harness results (all checks true).
+- `proof/pack.game.log`, `proof/control.game.log` — full game logs (trace lines, 0 exception).
+- `proof/pack-*.png`, `proof/control-*.png` — screenshots of the steps (pack selection, Exclude
+  On, player count, char select, level 1).
+- `attempt1.game.log` and `01-chunkmania-hover.png` … `05-level1.png` (top level) — attempt 1
+  (kept, superseded; its save check was wrong, see note above).

@@ -11757,5 +11757,64 @@
       "SelectUp/SelectDown keyboard transitions not pressed in harness"
     ],
     "proof": "reports/offline-rebuild-proof/ai-settings-tab/README.md"
+  },
+  "workshopChunks": {
+    "date": "2026-12-31",
+    "scope": "M08: in-game proof that a bundled Workshop chunk pack (Chunkmania) is loaded and used to generate level 1 with Exclude standard chunks = On.",
+    "files": {
+      "changed": [
+        "scripts/offline_rebuild/patches.json"
+      ],
+      "new": [
+        "reports/offline-rebuild-proof/workshop-chunks/chunk_pack_harness.py"
+      ]
+    },
+    "tracePatches": [
+      "chunkpacks_trace_menu",
+      "chunkpacks_trace_loadchunklist",
+      "chunkpacks_trace_restart",
+      "chunkpacks_trace_save"
+    ],
+    "build": {
+      "patches": "171/171",
+      "profile": "final",
+      "status": "passed",
+      "launch": "passed",
+      "size": 164679941,
+      "generatedAtUtc": "2026-12-31T00:20:51Z",
+      "assemblyCSharpBytes": 8719360,
+      "assemblyCSharpSha256": "9fa72e4540cea5ea12466ee29cb2368d330d88696e6082f3186a392bd3f6f256"
+    },
+    "trace": {
+      "pack": [
+        "[ChunkPacks] LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+        "[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True",
+        "[ChunkPacks] RestartGame level=1 chunkPacks=1 useCustom=True useOnly=True"
+      ],
+      "control": [
+        "[ChunkPacks] LoadChunkListBasic chunkPacks=0 chunkListBasic=255 useCustom=True useOnly=False",
+        "[ChunkPacks] StartOffline charSelectType=QuickStartCustomChunks cur=0 chunkPackMode=False chunkPacks=0 chunkListBasic=255 useCustom=True useOnly=False",
+        "[ChunkPacks] RestartGame level=1 chunkPacks=0 useCustom=True useOnly=False"
+      ]
+    },
+    "evidence": {
+      "harness": "reports/offline-rebuild-proof/workshop-chunks/chunk_pack_harness.py",
+      "proofDir": "reports/offline-rebuild-proof/workshop-chunks/proof",
+      "sessions": {
+        "pack": "exit 0, all checks true",
+        "control": "exit 0, all checks true"
+      },
+      "zeroExceptions": true,
+      "level1Playable": true
+    },
+    "notes": [
+      "The 9223-byte SavedGame.ssvsave written during the run is the Invalidate2 save (invalidate=true, curLevel 0); its empty chunkPackNames is expected and is not evidence.",
+      "UsedChunks Count: 0 is gc.sessionData.usedChunks (per-run history), not chunkListBasic."
+    ],
+    "limits": [
+      "Only Chunkmania tested, with Exclude standard chunks = On.",
+      "No chunk-by-chunk comparison against the Chunkmania .dat; proof rests on chunkListBasic count (46 vs 255) and CreateInitialMap reading chunkListBasic.",
+      "No real SaveGame.Save triggered, so chunkPackNames in a real save is not shown."
+    ]
   }
 }

@@ -1608,3 +1608,26 @@ Next step: trace `charSelectType`, `curChunkPackData.Count`, `loadLevel.chunkPac
 `PressedStartOfflineButton` / `LoadChunkListBasic` (possible list cleared by `CloseChunkPackMenu`
 or lost on the level-1 reload). Evidence in `reports/offline-rebuild-proof/workshop-chunks/`
 (README + 5 png + attempt1.game.log); task stays open.
+
+## STEP 25 - M08: Workshop chunk pack in game proven (31 dec. 2026)
+
+No gameplay change. 4 `[ChunkPacks]` trace logs added to `patches.json` (171/171): end of
+`MenuGUI.PressedStartOfflineButton` CustomChunks block, end of `LoadLevel.LoadChunkListBasic`,
+entry of `LoadLevel.RestartGame`, after `chunkPackNames` fill in `SaveGame.Save`.
+Final build: `[build] status=passed`, `[launch] status=passed`, 164,679,941 B,
+`generated_at_utc` 2026-12-31T00:20:51Z, DLL 8,719,360 B `9fa72e45...`.
+
+Harness `reports/offline-rebuild-proof/workshop-chunks/chunk_pack_harness.py` (two sessions:
+`pack` + `control --control`, same UI path title > Start Game > Custom Content > Load Chunk Packs >
+Chunkmania + E > Exclude standard chunks On > Start Game > Quick-Start > 1 Player > char select E):
+both exit 0, all checks true, 0 exception, player alive. Trace:
+- pack: `LoadChunkListBasic chunkPacks=1 chunkListBasic=46 useCustom=True useOnly=True`,
+  `StartOffline charSelectType=QuickStartCustomChunks cur=1 chunkPackMode=True chunkPacks=1
+  chunkListBasic=46`, `RestartGame level=1 chunkPacks=1 useCustom=True useOnly=True`.
+- control (no pack): `chunkPacks=0 chunkListBasic=255 useCustom=True useOnly=False`.
+Level 1 generated from the 46 pack-only chunks (`CreateInitialMap` uses `chunkListBasic`), playable
+("SLUMS 1 GO!"). Attempt 1 note: the 9223-byte `SavedGame.ssvsave` is the `Invalidate2` save
+(`invalidate=true, curLevel 0`), so its empty `chunkPackNames` proved nothing; `UsedChunks Count: 0`
+is `gc.sessionData.usedChunks`. Proof JSON: `workshopChunks`. Limits: one pack, no chunk-by-chunk
+`.dat` comparison, no real `SaveGame.Save`. Evidence: `reports/offline-rebuild-proof/workshop-chunks/
+proof/` (13 files).
