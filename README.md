@@ -90,8 +90,10 @@ Requires the game at the default Steam path, `ilspycmd` 9.1, .NET 9, Mono 6.12,
 cd ~/SoR-RE
 # Rebuild the offline Unity project from scratch, validate, build, launch:
 python3 scripts/complete_unity_project.py && python3 scripts/unity_validate_and_build.py
-# Full verification suite (26 checks):
+# Full verification suite (26 checks; reports are only rewritten when their content changes):
 python3 scripts/verify.py && cat reports/verification.json
+# Re-hash the retired macOS/iOS archive and compare it with its manifest:
+python3 scripts/check_macos_ios_archive.py
 # Multi-platform builds (Windows / Android; macOS/iOS retired):
 python3 scripts/unity_build_platforms.py
 # Headless A/B benchmark of the hot-path toggle:
