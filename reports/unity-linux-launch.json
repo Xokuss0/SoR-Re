@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "generated_at_utc": "2026-12-31T15:11:34Z",
+  "generated_at_utc": "2026-12-31T18:06:34Z",
   "build_profile": "final",
   "executable": "runtime/unity-project/linux-build/StreetsOfRogueLinux.x86_64",
   "executable_sha256": "0bfe51325720c950b4ad75ce7c3b65595fd7e939908520ec33600919919327a8",
@@ -181,6 +181,10 @@
       },
       {
         "path": ".local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+        "bytes": 280102
+      },
+      {
+        "path": ".local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave.bak",
         "bytes": 279714
       },
       {
@@ -200,10 +204,10 @@
         "bytes": 472
       }
     ],
-    "temp_home_file_count": 43
+    "temp_home_file_count": 44
   },
   "run": {
-    "elapsed_sec": 6.87,
+    "elapsed_sec": 6.82,
     "exit_code": 0,
     "terminated_by_runner": true,
     "stop_reason": "boot_markers_seen_and_settled",
@@ -214,9 +218,9 @@
   },
   "log": "logs/unity-linux-launch.log",
   "log_exists": true,
-  "log_bytes": 21386,
-  "log_sha256": "6e38148b346a0d7501e21ced8e0fa936a43908f866cfe667c0a632e97d71ff30",
-  "log_line_count": 467,
+  "log_bytes": 21675,
+  "log_sha256": "589d7f5b44d6463a48d9b9bbae723e0dc455579b2ddaea93406d07a715e85a1b",
+  "log_line_count": 470,
   "boot_markers": {
     "thread_log_initialized": true,
     "scene_loaded_marker": true,
@@ -240,15 +244,16 @@
       "[Offline] Steam backend disabled (optional via SOR_ENABLE_STEAM=1); no Steam client required."
     ],
     "offline_save_lines": [
-      "[OfflineSave] New save root: /tmp/sor-unity-player-zayknd_f/.local/share/StreetsOfRogue-Rebuild",
-      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-zayknd_f/.config/unity3d/Streets of Rogue/Streets of Rogue",
-      "[OfflineSave] Local player identity: b905e7b3-1ba7-4be5-8182-2480f472e1d8 (no SteamID)",
-      "[OfflineSave] Autosave tech/TechSettings.ssvsave (1297 bytes) -> /tmp/sor-unity-player-zayknd_f/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
-      "[OfflineSave] Autosave settings/GameSettings.ssvsave (3689 bytes) -> /tmp/sor-unity-player-zayknd_f/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
-      "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (279714 bytes) -> /tmp/sor-unity-player-zayknd_f/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave"
+      "[OfflineSave] New save root: /tmp/sor-unity-player-m6gckccg/.local/share/StreetsOfRogue-Rebuild",
+      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-m6gckccg/.config/unity3d/Streets of Rogue/Streets of Rogue",
+      "[OfflineSave] Local player identity: 3a6d9f6c-dc6f-4828-9a38-d7ae56629a40 (no SteamID)",
+      "[OfflineSave] Autosave tech/TechSettings.ssvsave (1297 bytes) -> /tmp/sor-unity-player-m6gckccg/.local/share/StreetsOfRogue-Rebuild/saves/tech/TechSettings.ssvsave",
+      "[OfflineSave] Autosave settings/GameSettings.ssvsave (3689 bytes) -> /tmp/sor-unity-player-m6gckccg/.local/share/StreetsOfRogue-Rebuild/saves/settings/GameSettings.ssvsave",
+      "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (279714 bytes) -> /tmp/sor-unity-player-m6gckccg/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave",
+      "[OfflineSave] Autosave unlocks/GameUnlocks.ssvsave (280102 bytes) -> /tmp/sor-unity-player-m6gckccg/.local/share/StreetsOfRogue-Rebuild/saves/unlocks/GameUnlocks.ssvsave"
     ],
     "offline_legacy_source_line": [
-      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-zayknd_f/.config/unity3d/Streets of Rogue/Streets of Rogue"
+      "[OfflineSave] Steam save folder (read-only, never written): /tmp/sor-unity-player-m6gckccg/.config/unity3d/Streets of Rogue/Streets of Rogue"
     ],
     "offline_p2p_lines": [
       "[P2P] LAN discovery ready on UDP broadcast port 27016"
@@ -257,7 +262,8 @@
       "Loaded Character Pack DLC (Folder)"
     ],
     "integrated_workshop_content_lines": [
-      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22"
+      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22",
+      "[IntegratedWorkshopContent] Custom character slots filled from bundled characters: 16"
     ],
     "native_plugins_preloaded": [
       "libRakNet.so",
@@ -268,7 +274,8 @@
   },
   "integrated_workshop_content": {
     "log_lines": [
-      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22"
+      "[IntegratedWorkshopContent] Bundled Workshop content ready: chunk packs copied=15, characters copied=22",
+      "[IntegratedWorkshopContent] Custom character slots filled from bundled characters: 16"
     ],
     "log_ready_counts": {
       "chunk_packs_copied": 15,
@@ -591,41 +598,41 @@
       "Failed to Load GameUnlocks (File Not Found), Trying Backup",
       "ERROR: Shader UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261"
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299"
     ],
     "benign_error_lines": [
       "ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
@@ -650,23 +657,23 @@
       "Failed to Load GameUnlocks (File Not Found), Trying Backup",
       "ERROR: Shader UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299",
       "Failed Allocations. Bucket layout:",
-      "16B: 2 Subsections = 2048 buckets. Failed count: 150034",
-      "32B: 31 Subsections = 15872 buckets. Failed count: 44210",
-      "48B: 32 Subsections = 10922 buckets. Failed count: 60329",
-      "64B: 137 Subsections = 35072 buckets. Failed count: 255273",
-      "80B: 47 Subsections = 9625 buckets. Failed count: 22256",
-      "96B: 3 Subsections = 512 buckets. Failed count: 375439",
+      "16B: 2 Subsections = 2048 buckets. Failed count: 149955",
+      "32B: 31 Subsections = 15872 buckets. Failed count: 44229",
+      "48B: 32 Subsections = 10922 buckets. Failed count: 62237",
+      "64B: 137 Subsections = 35072 buckets. Failed count: 255274",
+      "80B: 47 Subsections = 9625 buckets. Failed count: 22262",
+      "96B: 3 Subsections = 512 buckets. Failed count: 402665",
       "112B: 2 Subsections = 292 buckets. Failed count: 5382",
-      "128B: 2 Subsections = 256 buckets. Failed count: 69261",
+      "128B: 2 Subsections = 256 buckets. Failed count: 69299",
       "Failed Allocations. Bucket layout:"
     ],
     "benign_error_line_count": 57,

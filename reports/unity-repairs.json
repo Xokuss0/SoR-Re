@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T16:53:30Z",
+  "generated_at_utc": "2026-12-31T17:45:16Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-31T16:53:30Z",
+    "generated_at_utc": "2026-12-31T17:45:15Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1537,16 +1537,16 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
         "template": "scripts/offline_rebuild/StreamingAssets/OfflineAI/repliques.txt",
-        "status": "already_applied",
-        "changed_this_run": false,
-        "bytes": 165875,
-        "sha256": "a0b0a48f6e7f38623c86b687ceebb8ed84c5651799e3648d28c8f524219d1e41",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 1222226,
+        "sha256": "a1daa3b0212b8e5358af594d3e725259e97b11fb6135976be52e586bd9692b4f",
         "guid": "a0e4356e1bf0bedc0703fffb0ece5c3b",
         "folder_guid": "a1e3a9919627269a9002145aedd05080"
       }
     ],
-    "status": "already_applied",
-    "changed_this_run": false,
+    "status": "applied",
+    "changed_this_run": true,
     "files": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineSaveStore.cs",

@@ -61,9 +61,11 @@ Evidence: `reports/multiplatform/android-device-smoke.json` (fresh rebuild smoke
 `android-touch-session.json` (touch tests, FPS probe, battery/thermal),
 `android-fps-probe.json`, `android-touch-video-sheet-{1,2}.jpg`.
 
-APK rebuilt on 31 Dec. 2026 (18:00 UTC): 166,071,550 bytes, SHA-256 `7d082892…`, 204 offline
+APK rebuilt on 31 Dec. 2026 (18:53 UTC): 167,127,899 bytes, SHA-256 `96e2cef3…`, 204 offline
 patches, 20/20 controls, 4 scenes, IL2CPP arm64-v8a (`reports/unity-android-build.json`,
-`reports/unity-android-verification.json`). Earlier audio-only rebuild: 165,864,479 bytes.
+`reports/unity-android-verification.json`). This rebuild embeds the fully localized
+`repliques.txt` (76 categories in 8 languages, 2,234 lines per language). Earlier audio-only
+rebuild: 165,864,479 bytes.
 
 Touch code: `scripts/offline_rebuild/OfflineTouch.cs` (inactive off mobile): one pixelated left
 stick, A/B/X/Y buttons, MENU plate, no aim stick. Patches (10): `touch_playercontrol_apply`,
