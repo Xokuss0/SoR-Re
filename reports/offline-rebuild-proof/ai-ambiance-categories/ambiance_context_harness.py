@@ -172,14 +172,113 @@ def session_alert(wait_s=75.0):
     return res
 
 
+def _idle_session(name, home, ctx, ui, wait_s, res, t0):
+    """Collect ambiance lines while the player stays near the spawn point (no input)."""
+    res['boot_prefs_line'] = next((l.strip() for l in S.log_lines(ctx) if '[OfflineAI] prefs' in l), None)
+    res['ssvsave_after_load'] = H.ssvsave_snapshot(home)
+    S.collect(name, ctx, ui, res, t0 + wait_s)
+    say_lines = S.say_lines(ctx)
+    says = [ctx_fields(l) for l in say_lines]
+    res['sayLines'] = say_lines
+    res['says'] = says
+    res['kinds'] = sorted(set(s.get('kind') for s in says if s.get('kind')))
+    res['cats'] = sorted(set(s.get('cat') for s in says if s.get('cat')))
+    res['relCounts'] = {}
+    for s in says:
+        res['relCounts'][s.get('rel')] = res['relCounts'].get(s.get('rel'), 0) + 1
+    res['sayCount'] = len(says)
+    res['badCats'] = [s for s in says if s.get('cat') not in S.AMB_CATS]
+    res['player_dead'] = S.DEATH_MARK in H.read_text(ctx['log'])
+    res['ssvsave_after'] = H.ssvsave_snapshot(home)
+    res['ssvsave_intact'] = res['ssvsave_after'] == res['ssvsave_after_load']
+    txt = H.read_text(ctx['log'])
+    res['exception_count'] = sum(1 for l in txt.splitlines() if 'Exception' in l)
+    res['checks'] = {
+        'boot_ambiance_1': res['boot_prefs_line'] is not None and 'ambiance=1' in res['boot_prefs_line'],
+        'ambiance_logged': any(s.get('kind') == 'ambiance' for s in says),
+        'context_categories_only': len(res['badCats']) == 0,
+        'ssvsave_intact': bool(res['ssvsave_intact']),
+        'zero_exceptions': res['exception_count'] == 0,
+    }
+
+
+def session_level10(wait_s=90.0, level=9):
+    """Level 10 (sample save patched curLevel 6 -> 9, theme 3 Mafia, like the gang test): Cops and
+    Mafia around the spawn. Ambiance on; wait for metier_cop / lieu_interieur lines."""
+    sys.path.insert(0, os.path.join(ROOT, 'reports/offline-rebuild-proof/ai-temoignage-step4'))
+    import step4_harness as S4  # noqa: E402
+    name = 'context-level%d' % (level + 1)
+    home = os.path.join(PROOF, 'home-' + name)
+    H.make_home(home, ai={'sor.ai.classic': 0, 'sor.ai.ambiance': 1})
+    res = {'session': name, 'mode': 'on', 'shots': [], 'loadAtStart': list(os.getloadavg())}
+    res['saveLevelPatch'] = level
+    res['savePatchOffset'] = S4.patch_save_level(home, level)
+    ctx = H.launch(H.BUILD_FINAL, home, name, {'SOR_AI_TRACE': '1'})
+    ui = None
+    try:
+        ui = S.boot_level7(ctx)
+        H.wait_log(ctx['log'], 'LEVEL NUM: %d' % (level + 1), 40)
+        time.sleep(3.0)
+        res['shots'].append({'n': 0, 'path': ui.shot(os.path.join(PROOF, name + '-spawn.png'))})
+        _idle_session(name, home, ctx, ui, wait_s, res, time.time())
+    except Exception as e:
+        res['error'] = '%s: %s' % (type(e).__name__, e)
+    if ui:
+        ui.close()
+    H.stop(ctx['proc'], ctx['gsf'])
+    res['log'] = ctx['log']
+    res['log_sha256'] = H.sha_file(ctx['log']) if os.path.isfile(ctx['log']) else None
+    with open(os.path.join(PROOF, name + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(res, f, indent=2, ensure_ascii=False)
+        f.write('\n')
+    return res
+
+
+def session_quickstart(wait_s=80.0):
+    """Fresh game, Quick-Start, 1 Player (level 1, slums): SlumDwellers around the spawn."""
+    name = 'context-quickstart'
+    home = os.path.join(PROOF, 'home-' + name)
+    H.make_home(home, ai={'sor.ai.classic': 0, 'sor.ai.ambiance': 1})
+    ctx = H.launch(H.BUILD_FINAL, home, name, {'SOR_AI_TRACE': '1'})
+    ui = None
+    res = {'session': name, 'mode': 'on', 'shots': [], 'loadAtStart': list(os.getloadavg())}
+    try:
+        H.boot(ctx)
+        ui = H.Ui(ctx['xdisp'])
+        time.sleep(1.0)
+        ui.click(640, 458, pause=0.8)  # START GAME
+        ui.click(640, 267, pause=0.8)  # Quick-Start
+        ui.click(640, 314, pause=0.8)  # 1 Player
+        H.wait_log(ctx['log'], 'LEVEL NUM: 1 - 1', 45)
+        time.sleep(3.0)
+        res['shots'].append({'n': 0, 'path': ui.shot(os.path.join(PROOF, name + '-spawn.png'))})
+        _idle_session(name, home, ctx, ui, wait_s, res, time.time())
+    except Exception as e:
+        res['error'] = '%s: %s' % (type(e).__name__, e)
+    if ui:
+        ui.close()
+    H.stop(ctx['proc'], ctx['gsf'])
+    res['log'] = ctx['log']
+    res['log_sha256'] = H.sha_file(ctx['log']) if os.path.isfile(ctx['log']) else None
+    with open(os.path.join(PROOF, name + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(res, f, indent=2, ensure_ascii=False)
+        f.write('\n')
+    return res
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--session', required=True, choices=['trespass', 'alert'])
+    ap.add_argument('--session', required=True, choices=['trespass', 'alert', 'level10', 'quickstart'])
     ap.add_argument('--mode', choices=['on', 'off'], default='on')
     ap.add_argument('--wait', type=float, default=0.0)
+    ap.add_argument('--level', type=int, default=10, help='level10 session: target level (7..12)')
     a = ap.parse_args()
     if a.session == 'alert':
         r = session_alert(a.wait or 75.0)
+    elif a.session == 'level10':
+        r = session_level10(a.wait or 90.0, a.level - 1)
+    elif a.session == 'quickstart':
+        r = session_quickstart(a.wait or 80.0)
     else:
         r = session_trespass(a.mode, a.wait or 70.0)
     print('RESULT ' + json.dumps(r, ensure_ascii=False))

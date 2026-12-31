@@ -11606,27 +11606,76 @@
       "generatedAtUtc": "2026-12-30T20:52:09Z",
       "assemblyCSharpSha256": "814bb61ba2e293ec00d5cea6967bb005e20d109b2fda50e2a595c1bdf3ee0f53"
     },
-    "observed": {
-      "ambiance_calme": [
-        "friendly-on t=23.458 Hacker#-335402 ctx=out/n1 \"Encore une journee tranquille.\"",
-        "ambiance-on t=28.900 and t=41.706 Bartender#-278320 ctx=out/n1"
-      ],
-      "ambiance_ville": [
-        "ambiance-on t=57.934 Gangbanger#-328988 ctx=out/n4 \"Cette ville devient folle.\"",
-        "ambiance-on t=66.046 Bartender#-278320 ctx=out/n4 \"Trop de bruit pour moi.\""
-      ],
-      "dangerFlagReached": "context-on t=54.846 DrugDealer#-151128 evenement_bruit ctx=in/n2/danger (noise window won, then player died)"
-    },
+    "observed": [
+      "ambiance_calme",
+      "ambiance_ville",
+      "dangerFlagReached",
+      "lieu_interieur"
+    ],
     "notObserved": [
       "ambiance_alerte (danger reached but only inside the 12 s noise window; player died)",
       "metier_cop",
-      "metier_slumdweller",
-      "lieu_interieur"
+      "metier_slumdweller"
     ],
     "sessions": {
       "friendly-on": "all checks true",
       "ambiance-on": "all checks true",
-      "context-on": "ambiance checks true; no_player_death false"
+      "context-on": "ambiance checks true; no_player_death false",
+      "context-quickstart-2026-12-31": {
+        "date": "2026-12-31",
+        "command": "ambiance_context_harness.py --session quickstart --wait 80",
+        "exitCode": 0,
+        "checksAllTrue": true,
+        "lines": 29,
+        "cats": [
+          "ambiance_ville",
+          "lieu_interieur",
+          "lieu_exterieur"
+        ],
+        "playerDead": false,
+        "exceptions": 0,
+        "lieuInterieurExample": "[OfflineAmbiance] say t=26.617 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=Nice and cozy inside.",
+        "proof": [
+          "proof/context-quickstart.json",
+          "proof/context-quickstart.game.log",
+          "proof/context-quickstart-spawn.png",
+          "proof/context-quickstart-10-bubble.png",
+          "proof/context-quickstart-11-bubble.png"
+        ]
+      },
+      "context-level10-2026-12-31": {
+        "date": "2026-12-31",
+        "command": "ambiance_context_harness.py --session level10 --wait 90",
+        "exitCode": 2,
+        "lines": 3,
+        "cats": [
+          "evenement_bruit",
+          "lieu_exterieur"
+        ],
+        "playerDead": true,
+        "exceptions": 0,
+        "note": "sample save patched curLevel 6->9 (offset 6527); log Loading Cops then Loading Mafia; player killed by BulletNormal at spawn before any Cop line; Guard2 (indoor, ctx=in/n1) said evenement_bruit",
+        "proof": [
+          "proof/context-level10.json",
+          "proof/context-level10.game.log",
+          "proof/context-level10-spawn.png"
+        ]
+      },
+      "context-level8-2026-12-31": {
+        "date": "2026-12-31",
+        "command": "ambiance_context_harness.py --session level10 --level 8 --wait 70",
+        "exitCode": 2,
+        "lines": 0,
+        "cats": [],
+        "playerDead": false,
+        "exceptions": 0,
+        "note": "no NPC within 9 u of the spawn point during 70 s",
+        "proof": [
+          "proof/context-level8.json",
+          "proof/context-level8.game.log",
+          "proof/context-level8-spawn.png"
+        ]
+      }
     },
     "harness": "reports/offline-rebuild-proof/ai-ambiance-categories/ambiance_context_harness.py (reuses step6_harness.py)",
     "evidenceDir": "reports/offline-rebuild-proof/ai-ambiance-categories/proof",
@@ -11635,7 +11684,20 @@
       "ambiance_alerte never emitted (noise priority + player death)",
       "ambiance_ville seen once (Gangbanger group n4)",
       "metier_cop/slumdweller/lieu_interieur not observed"
-    ]
+    ],
+    "lieuInterieurUpdate": {
+      "date": "2026-12-31",
+      "observed": true,
+      "exampleAgent": "Bartender",
+      "ctx": "in/n1",
+      "lines": 15,
+      "note": "observed in a fresh level 1 Quick-Start session; indoor non-metier speakers with no recent noise"
+    },
+    "stillOpen": {
+      "metier_cop": "needs an idle Cop within 9 u of the player; level 10 loads Cops but the player died from a bullet at spawn; level 8 spawns with no NPC nearby",
+      "metier_slumdweller": "needs a SlumDweller within 9 u; level 1 Quick-Start spawn has Bartender/Vampire/Alien near the player",
+      "ambiance_alerte": "needs a quiet danger source (no loud noise in the last 12 s)"
+    }
   },
   "aiLocalization": {
     "date": "2026-12-30",

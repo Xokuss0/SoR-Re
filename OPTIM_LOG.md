@@ -1676,3 +1676,23 @@ seen in the list screenshots; names read on screenshots (no text dump). Evidence
   164 679 941 o, `reports/unity-linux-build.json` 2026-12-31T00:56:38Z, DLL 8 719 360 o sha256
   `896b1fdd2e6b8b6d758eb027bd30464db5e8e8ffd26faf09a84112fffb2f9e13` (seul changement : position
   du log `[ChunkPacks] RestartGame`, meme taille). Limites : pas de mesure Android de la charge.
+
+## STEP 28 - M07: `lieu_interieur` observed in game; `metier_cop`, `metier_slumdweller`, `ambiance_alerte` still open (31 dec. 2026)
+
+No code change (final build 171 patches, DLL `896b1fdd...`). Two idle sessions added to
+`reports/offline-rebuild-proof/ai-ambiance-categories/ambiance_context_harness.py`
+(`--session quickstart`, `--session level10 [--level N]`; ambiance on, classic off, `SOR_AI_TRACE=1`,
+isolated HOME, player stays at spawn).
+- `quickstart` (level 1, fresh game, --wait 80): exit 0, 5/5 checks true, 29 lines, player alive,
+  0 exception. **`lieu_interieur` observed 15 times** (e.g. Bartender#-246620 `ctx=in/n1` « Nice and
+  cozy inside. » t=26.617, Vampire#-251052 `ctx=in/n7` t=30.725, Alien#-258288 `ctx=in/n4` t=63.447),
+  plus `ambiance_ville` and `lieu_exterieur`. No `metier_slumdweller` (speakers near spawn are
+  Bartender / Vampire / Alien; a `metier_*` line needs a matching name in `repliques.txt`).
+- `level10` (sample save patched curLevel 6->9, theme 3, --wait 90): exit 2, log `Loading Cops` then
+  `Loading Mafia`; 3 lines (Mafia `lieu_exterieur`, Mafia `evenement_bruit`, Guard2 indoor
+  `evenement_bruit` `ctx=in/n1`); the player was killed by a `BulletNormal` at spawn before any Cop
+  spoke (`SetupDeath: Playerr`).
+- `level8` (curLevel 7, --wait 70): exit 2, 0 line, player alive: no NPC within 9 u of spawn.
+- Limits: `metier_cop`, `metier_slumdweller`, `ambiance_alerte` not observed. Evidence:
+  `reports/offline-rebuild-proof/ai-ambiance-categories/` (README update, 12 new files in proof/),
+  JSON `aiAmbianceCategories` (observed / notObserved / sessions / stillOpen).

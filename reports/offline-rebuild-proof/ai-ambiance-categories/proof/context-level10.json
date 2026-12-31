@@ -1,0 +1,170 @@
+{
+  "session": "context-level10",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 0,
+      "path": {
+        "file": "context-level10-spawn.png",
+        "bytes": 401121,
+        "sha256": "8d7de5bb167239038822a8867f286af672b6bf0e90b3cbce09a8b8fe43dd4e3f"
+      }
+    },
+    {
+      "n": 1,
+      "path": "/tmp/ambcat-context2/context-level10-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=30.292 agent=Mafia#-426974 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.65 ctx=out/n2 text=Nice weather outside today."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/ambcat-context2/context-level10-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=34.326 agent=Mafia#-428418 kind=ambiance cat=evenement_bruit rel=Neutral d=2.99 ctx=out/n2 text=What was that noise?"
+    },
+    {
+      "n": 3,
+      "path": "/tmp/ambcat-context2/context-level10-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=44.432 agent=Guard2#-187302 kind=ambiance cat=evenement_bruit rel=Neutral d=8.79 ctx=in/n1 text=Did anyone hear that?"
+    }
+  ],
+  "loadAtStart": [
+    22.88720703125,
+    20.7421875,
+    14.927734375
+  ],
+  "savePatchOffset": 6527,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=0 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "2b520c603e36272341d56f63b0b3038e44798b9867d417dad998db37e4389ad8",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "98e0bfffcd7a7b89b60ab133a8c51714f7387d5e90744e6376f3053fccf754dc",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "533c4d47fe4711b950bcc836110532838152d75a234f980e1f15909b2f27f0da",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "83021815cc00e2e5ca059273b2945d65f16647d24d1204085949a11575c22c5c",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "493df7d8deb62a544367fa4912a00def0614f729d1c6061ff8110dadfe59f671",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "6689472de2733b3e5d556619938e0b9316e9f9a2d554fd898eb8c4c7b4825aa6",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "Did anyone hear that?",
+    "t": 44.432,
+    "agent": "Guard2#-187302",
+    "kind": "ambiance",
+    "cat": "evenement_bruit",
+    "rel": "Neutral",
+    "d": 8.79
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=30.292 agent=Mafia#-426974 kind=ambiance cat=lieu_exterieur rel=Neutral d=8.65 ctx=out/n2 text=Nice weather outside today.",
+    "[OfflineAmbiance] say t=34.326 agent=Mafia#-428418 kind=ambiance cat=evenement_bruit rel=Neutral d=2.99 ctx=out/n2 text=What was that noise?",
+    "[OfflineAmbiance] say t=44.432 agent=Guard2#-187302 kind=ambiance cat=evenement_bruit rel=Neutral d=8.79 ctx=in/n1 text=Did anyone hear that?"
+  ],
+  "says": [
+    {
+      "text": "Nice weather outside today.",
+      "t": 30.292,
+      "agent": "Mafia#-426974",
+      "kind": "ambiance",
+      "cat": "lieu_exterieur",
+      "rel": "Neutral",
+      "d": 8.65,
+      "ctx": "out/n2"
+    },
+    {
+      "text": "What was that noise?",
+      "t": 34.326,
+      "agent": "Mafia#-428418",
+      "kind": "ambiance",
+      "cat": "evenement_bruit",
+      "rel": "Neutral",
+      "d": 2.99,
+      "ctx": "out/n2"
+    },
+    {
+      "text": "Did anyone hear that?",
+      "t": 44.432,
+      "agent": "Guard2#-187302",
+      "kind": "ambiance",
+      "cat": "evenement_bruit",
+      "rel": "Neutral",
+      "d": 8.79,
+      "ctx": "in/n1"
+    }
+  ],
+  "kinds": [
+    "ambiance"
+  ],
+  "cats": [
+    "evenement_bruit",
+    "lieu_exterieur"
+  ],
+  "relCounts": {
+    "Neutral": 3
+  },
+  "sayCount": 3,
+  "badCats": [],
+  "player_dead": true,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "2b520c603e36272341d56f63b0b3038e44798b9867d417dad998db37e4389ad8",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "98e0bfffcd7a7b89b60ab133a8c51714f7387d5e90744e6376f3053fccf754dc",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 286975,
+      "sha256": "dc32c680a56eee39bca1e04424cb79a1a64828c768cbd7fa0b7db081c97d24b7",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "83021815cc00e2e5ca059273b2945d65f16647d24d1204085949a11575c22c5c",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "493df7d8deb62a544367fa4912a00def0614f729d1c6061ff8110dadfe59f671",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "e74e8d3bde7617f09312442c619155c56d6a1ef9bab349c993a7007f8f38a601",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": false,
+  "exception_count": 0,
+  "checks": {
+    "boot_ambiance_1": true,
+    "ambiance_logged": true,
+    "context_categories_only": true,
+    "ssvsave_intact": false,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/sor-temoignage-proof/context-level10.game.log",
+  "log_sha256": "4ae9c9727e01959a191c2938caad51f55eda728ac9082b5f6aa5fb7efbed410d"
+}

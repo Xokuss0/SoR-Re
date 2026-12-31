@@ -1,0 +1,541 @@
+{
+  "session": "context-quickstart",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 0,
+      "path": {
+        "file": "context-quickstart-spawn.png",
+        "bytes": 112360,
+        "sha256": "f598953900f545846f5e9439aa2d085ce5764d69c0313b3618500b5dde6c1a45"
+      }
+    },
+    {
+      "n": 10,
+      "path": "/tmp/ambcat-context2/context-quickstart-10-bubble.png",
+      "line": "[OfflineAmbiance] say t=55.287 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside."
+    },
+    {
+      "n": 11,
+      "path": "/tmp/ambcat-context2/context-quickstart-11-bubble.png",
+      "line": "[OfflineAmbiance] say t=59.373 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n4 text=Too much noise for me."
+    },
+    {
+      "n": 12,
+      "path": "/tmp/ambcat-context2/context-quickstart-12-bubble.png",
+      "line": "[OfflineAmbiance] say t=63.447 agent=Alien#-258288 kind=ambiance cat=lieu_interieur rel=Neutral d=5.60 ctx=in/n4 text=It's cramped in here."
+    },
+    {
+      "n": 13,
+      "path": "/tmp/ambcat-context2/context-quickstart-13-bubble.png",
+      "line": "[OfflineAmbiance] say t=67.516 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=It's cramped in here."
+    },
+    {
+      "n": 14,
+      "path": "/tmp/ambcat-context2/context-quickstart-14-bubble.png",
+      "line": "[OfflineAmbiance] say t=71.614 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n5 text=Too much noise for me."
+    },
+    {
+      "n": 15,
+      "path": "/tmp/ambcat-context2/context-quickstart-15-bubble.png",
+      "line": "[OfflineAmbiance] say t=75.688 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=It's cramped in here."
+    },
+    {
+      "n": 16,
+      "path": "/tmp/ambcat-context2/context-quickstart-16-bubble.png",
+      "line": "[OfflineAmbiance] say t=79.783 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n5 text=This town is going crazy."
+    },
+    {
+      "n": 17,
+      "path": "/tmp/ambcat-context2/context-quickstart-17-bubble.png",
+      "line": "[OfflineAmbiance] say t=83.858 agent=Alien#-258288 kind=ambiance cat=lieu_interieur rel=Neutral d=5.60 ctx=in/n6 text=Nice and cozy inside."
+    },
+    {
+      "n": 18,
+      "path": "/tmp/ambcat-context2/context-quickstart-18-bubble.png",
+      "line": "[OfflineAmbiance] say t=87.930 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n9 text=Nice and cozy inside."
+    },
+    {
+      "n": 19,
+      "path": "/tmp/ambcat-context2/context-quickstart-19-bubble.png",
+      "line": "[OfflineAmbiance] say t=92.012 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside."
+    },
+    {
+      "n": 20,
+      "path": "/tmp/ambcat-context2/context-quickstart-20-bubble.png",
+      "line": "[OfflineAmbiance] say t=96.076 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n6 text=This town is going crazy."
+    },
+    {
+      "n": 21,
+      "path": "/tmp/ambcat-context2/context-quickstart-21-bubble.png",
+      "line": "[OfflineAmbiance] say t=100.163 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n6 text=Too much noise for me."
+    },
+    {
+      "n": 22,
+      "path": "/tmp/ambcat-context2/context-quickstart-22-bubble.png",
+      "line": "[OfflineAmbiance] say t=104.245 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=Nice and cozy inside."
+    },
+    {
+      "n": 23,
+      "path": "/tmp/ambcat-context2/context-quickstart-23-bubble.png",
+      "line": "[OfflineAmbiance] say t=108.325 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=It's cramped in here."
+    },
+    {
+      "n": 24,
+      "path": "/tmp/ambcat-context2/context-quickstart-24-bubble.png",
+      "line": "[OfflineAmbiance] say t=112.408 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n4 text=Maybe I should move to another neighbourhood."
+    },
+    {
+      "n": 25,
+      "path": "/tmp/ambcat-context2/context-quickstart-25-bubble.png",
+      "line": "[OfflineAmbiance] say t=116.474 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside."
+    },
+    {
+      "n": 26,
+      "path": "/tmp/ambcat-context2/context-quickstart-26-bubble.png",
+      "line": "[OfflineAmbiance] say t=120.555 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n8 text=Nice and cozy inside."
+    },
+    {
+      "n": 27,
+      "path": "/tmp/ambcat-context2/context-quickstart-27-bubble.png",
+      "line": "[OfflineAmbiance] say t=124.628 agent=Musician#-255384 kind=ambiance cat=lieu_exterieur rel=Neutral d=3.26 ctx=out/n3 text=The street is quiet today."
+    },
+    {
+      "n": 28,
+      "path": "/tmp/ambcat-context2/context-quickstart-28-bubble.png",
+      "line": "[OfflineAmbiance] say t=128.708 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n4 text=Maybe I should move to another neighbourhood."
+    },
+    {
+      "n": 29,
+      "path": "/tmp/ambcat-context2/context-quickstart-29-bubble.png",
+      "line": "[OfflineAmbiance] say t=132.791 agent=ResistanceLeader#-149974 kind=ambiance cat=ambiance_ville rel=Neutral d=3.51 ctx=out/n5 text=Too much noise for me."
+    }
+  ],
+  "loadAtStart": [
+    16.90185546875,
+    17.15234375,
+    12.85546875
+  ],
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=0 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "1efc0035156cbadf58ae5797a55fdac4f3b52e84549bdfb17da8469aa983ea50",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "30c4d038760cbd187209703c26b5b31598f0a5b09f1e750db880cd9ba90e0a3e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c82bc66e7ae2bf8e7d0457fa90f0fd53b6be12367bd94517fc552d3505a65e00",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "db1065444cca52a5c2a87467fcd5817226931ddb335b2a88277d0bad82f53085",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "c039d09db5c8bcab715c6bef40cea0cc197902082a3a39c1755cac7a25324109",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "1a061590b85516427afa38839fe038b98c92ca69dc73875ed60a91e0b59682eb",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "Too much noise for me.",
+    "t": 132.791,
+    "agent": "ResistanceLeader#-149974",
+    "kind": "ambiance",
+    "cat": "ambiance_ville",
+    "rel": "Neutral",
+    "d": 3.51
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=18.384 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n5 text=Maybe I should move to another neighbourhood.",
+    "[OfflineAmbiance] say t=22.501 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n5 text=Maybe I should move to another neighbourhood.",
+    "[OfflineAmbiance] say t=26.617 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=30.725 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=34.824 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n5 text=Maybe I should move to another neighbourhood.",
+    "[OfflineAmbiance] say t=38.926 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n4 text=Too much noise for me.",
+    "[OfflineAmbiance] say t=43.018 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=47.101 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=51.210 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n6 text=This town is going crazy.",
+    "[OfflineAmbiance] say t=55.287 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=59.373 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n4 text=Too much noise for me.",
+    "[OfflineAmbiance] say t=63.447 agent=Alien#-258288 kind=ambiance cat=lieu_interieur rel=Neutral d=5.60 ctx=in/n4 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=67.516 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=71.614 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n5 text=Too much noise for me.",
+    "[OfflineAmbiance] say t=75.688 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=79.783 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n5 text=This town is going crazy.",
+    "[OfflineAmbiance] say t=83.858 agent=Alien#-258288 kind=ambiance cat=lieu_interieur rel=Neutral d=5.60 ctx=in/n6 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=87.930 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n9 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=92.012 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=96.076 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n6 text=This town is going crazy.",
+    "[OfflineAmbiance] say t=100.163 agent=Musician#-255384 kind=ambiance cat=ambiance_ville rel=Neutral d=3.26 ctx=out/n6 text=Too much noise for me.",
+    "[OfflineAmbiance] say t=104.245 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n1 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=108.325 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n7 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=112.408 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n4 text=Maybe I should move to another neighbourhood.",
+    "[OfflineAmbiance] say t=116.474 agent=Bartender#-246620 kind=ambiance cat=lieu_interieur rel=Neutral d=8.97 ctx=in/n2 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=120.555 agent=Vampire#-251052 kind=ambiance cat=lieu_interieur rel=Neutral d=8.45 ctx=in/n8 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=124.628 agent=Musician#-255384 kind=ambiance cat=lieu_exterieur rel=Neutral d=3.26 ctx=out/n3 text=The street is quiet today.",
+    "[OfflineAmbiance] say t=128.708 agent=Bouncer#-253940 kind=ambiance cat=ambiance_ville rel=Neutral d=2.69 ctx=out/n4 text=Maybe I should move to another neighbourhood.",
+    "[OfflineAmbiance] say t=132.791 agent=ResistanceLeader#-149974 kind=ambiance cat=ambiance_ville rel=Neutral d=3.51 ctx=out/n5 text=Too much noise for me."
+  ],
+  "says": [
+    {
+      "text": "Maybe I should move to another neighbourhood.",
+      "t": 18.384,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n5"
+    },
+    {
+      "text": "Maybe I should move to another neighbourhood.",
+      "t": 22.501,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n5"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 26.617,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 30.725,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n7"
+    },
+    {
+      "text": "Maybe I should move to another neighbourhood.",
+      "t": 34.824,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n5"
+    },
+    {
+      "text": "Too much noise for me.",
+      "t": 38.926,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n4"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 43.018,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 47.101,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n7"
+    },
+    {
+      "text": "This town is going crazy.",
+      "t": 51.21,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n6"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 55.287,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Too much noise for me.",
+      "t": 59.373,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n4"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 63.447,
+      "agent": "Alien#-258288",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 5.6,
+      "ctx": "in/n4"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 67.516,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n7"
+    },
+    {
+      "text": "Too much noise for me.",
+      "t": 71.614,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n5"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 75.688,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "This town is going crazy.",
+      "t": 79.783,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n5"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 83.858,
+      "agent": "Alien#-258288",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 5.6,
+      "ctx": "in/n6"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 87.93,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n9"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 92.012,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "This town is going crazy.",
+      "t": 96.076,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n6"
+    },
+    {
+      "text": "Too much noise for me.",
+      "t": 100.163,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n6"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 104.245,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 108.325,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n7"
+    },
+    {
+      "text": "Maybe I should move to another neighbourhood.",
+      "t": 112.408,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n4"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 116.474,
+      "agent": "Bartender#-246620",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.97,
+      "ctx": "in/n2"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 120.555,
+      "agent": "Vampire#-251052",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.45,
+      "ctx": "in/n8"
+    },
+    {
+      "text": "The street is quiet today.",
+      "t": 124.628,
+      "agent": "Musician#-255384",
+      "kind": "ambiance",
+      "cat": "lieu_exterieur",
+      "rel": "Neutral",
+      "d": 3.26,
+      "ctx": "out/n3"
+    },
+    {
+      "text": "Maybe I should move to another neighbourhood.",
+      "t": 128.708,
+      "agent": "Bouncer#-253940",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 2.69,
+      "ctx": "out/n4"
+    },
+    {
+      "text": "Too much noise for me.",
+      "t": 132.791,
+      "agent": "ResistanceLeader#-149974",
+      "kind": "ambiance",
+      "cat": "ambiance_ville",
+      "rel": "Neutral",
+      "d": 3.51,
+      "ctx": "out/n5"
+    }
+  ],
+  "kinds": [
+    "ambiance"
+  ],
+  "cats": [
+    "ambiance_ville",
+    "lieu_exterieur",
+    "lieu_interieur"
+  ],
+  "relCounts": {
+    "Neutral": 29
+  },
+  "sayCount": 29,
+  "badCats": [],
+  "player_dead": false,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "1efc0035156cbadf58ae5797a55fdac4f3b52e84549bdfb17da8469aa983ea50",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "30c4d038760cbd187209703c26b5b31598f0a5b09f1e750db880cd9ba90e0a3e",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "c82bc66e7ae2bf8e7d0457fa90f0fd53b6be12367bd94517fc552d3505a65e00",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "db1065444cca52a5c2a87467fcd5817226931ddb335b2a88277d0bad82f53085",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "c039d09db5c8bcab715c6bef40cea0cc197902082a3a39c1755cac7a25324109",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "1a061590b85516427afa38839fe038b98c92ca69dc73875ed60a91e0b59682eb",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": true,
+  "exception_count": 0,
+  "checks": {
+    "boot_ambiance_1": true,
+    "ambiance_logged": true,
+    "context_categories_only": true,
+    "ssvsave_intact": true,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/ambcat-context2/context-quickstart.game.log",
+  "log_sha256": "5ea4bb195a57213bed0f7d9d1fbc822c9f933e1394818a50921201504e15565a"
+}
