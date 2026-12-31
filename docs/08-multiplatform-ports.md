@@ -61,7 +61,7 @@ Evidence: `reports/multiplatform/android-device-smoke.json` (fresh rebuild smoke
 `android-touch-session.json` (touch tests, FPS probe, battery/thermal),
 `android-fps-probe.json`, `android-touch-video-sheet-{1,2}.jpg`.
 
-APK rebuilt on 31 Dec. 2026 (14:5x UTC): 165,893,466 bytes, SHA-256 `1e91892f…`, 177 offline
+APK rebuilt on 31 Dec. 2026 (14:5x UTC): 165,893,466 bytes, SHA-256 `1e91892f…`, 206 offline
 patches, 20/20 controls, 4 scenes, IL2CPP arm64-v8a (`reports/unity-android-build.json`,
 `reports/unity-android-verification.json`). Earlier audio-only rebuild: 165,864,479 bytes.
 
@@ -74,7 +74,7 @@ when `fpsprobe.on` exists in `StreetsOfRogue-Rebuild`).
 Verified commands:
 ```bash
 cd ~/SoR-RE
-python3 scripts/complete_unity_project.py                              # 177 patches, 16 files
+python3 scripts/complete_unity_project.py                              # 206 patches, 17 files
 python3 scripts/unity_build_platforms.py --platforms android --skip-complete  # ~530 s
 adb install -r runtime/unity-project/android-build/StreetsOfRogue.apk
 adb shell pm clear com.streetsofrogue.offline

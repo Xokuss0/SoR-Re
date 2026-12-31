@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T01:56:43Z",
+  "generated_at_utc": "2026-12-31T16:25:35Z",
   "live_save_dir": "/home/dadounipattate/.config/unity3d/Streets of Rogue/Streets of Rogue",
   "session_start_epoch": 1797362616,
   "session_start_utc": "2026-12-15T19:23:36Z",
-  "rebased_at_utc": "2026-12-31T01:56:43Z",
+  "rebased_at_utc": "2026-12-31T16:25:35Z",
   "files_total": 122,
   "files_in_pre_session_manifest": 14,
   "files_not_in_pre_session_manifest": 108,
@@ -126,12 +126,12 @@
       "matches": false
     },
     "prefs": {
-      "bytes": 49542,
-      "mtime_epoch": 1798309322,
-      "mtime_utc": "2026-12-26T18:22:02Z",
+      "bytes": 50473,
+      "mtime_epoch": 1798729995,
+      "mtime_utc": "2026-12-31T15:13:15Z",
       "in_pre_session_manifest": true,
       "expected_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
-      "sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+      "sha256": "f1cd454e0042c7e6af8d6c60f2f87c3b1e8b65602ce403946463e9343b028ab0",
       "matches": false
     }
   },
@@ -393,19 +393,19 @@
       "predates_session_start": false
     },
     "Player-prev.log": {
-      "bytes": 308828325,
-      "mtime_epoch": 1798201893,
-      "mtime_utc": "2026-12-25T12:31:33Z",
-      "in_pre_session_manifest": false,
-      "sha256": "7e76b0661960dab12c51e08b39f2cc0b20c2e4ce519d17c101c39400aa32a7a9",
-      "predates_session_start": false
-    },
-    "Player.log": {
       "bytes": 1769993564,
       "mtime_epoch": 1798227040,
       "mtime_utc": "2026-12-25T19:30:40Z",
       "in_pre_session_manifest": false,
       "sha256": "f0ce15fcfdc1bf7d1e087d99ad65406c0d76fbc2600f37fdcbb5f999d69fcc1f",
+      "predates_session_start": false
+    },
+    "Player.log": {
+      "bytes": 41051,
+      "mtime_epoch": 1798729995,
+      "mtime_utc": "2026-12-31T15:13:15Z",
+      "in_pre_session_manifest": false,
+      "sha256": "e83244c8b5a9b5fdd8424651d268750a7822b9c1f2738608b39ab98af9b15d15",
       "predates_session_start": false
     },
     "Unity/89a92a3f-eb07-4c8a-9b36-6e7a72fbb826/Analytics/ArchivedEvents/179815299700000.9432de45/c": {
@@ -1076,11 +1076,11 @@
     {
       "path": "./saves/prefs",
       "baseline_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
-      "current_sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+      "current_sha256": "f1cd454e0042c7e6af8d6c60f2f87c3b1e8b65602ce403946463e9343b028ab0",
       "baseline_manifest_utc": "2026-12-15T19:23:36Z",
-      "mtime_utc": "2026-12-26T18:22:02Z",
+      "mtime_utc": "2026-12-31T15:13:15Z",
       "modified_after_baseline": true
     }
   ],
-  "scope_note": "Re-baselined on 2026-12-31T01:56:43Z. The original before/after SHA-256 manifests cover the game install (239 files) and the workspace sample copies (15 files, still unchanged). The 14 live save-side files were written after the 2026-12-15 baseline by normal Steam play (mtime after the baseline manifest): their baseline and current hashes are both recorded here. The workspace tools never write to the live save directory. The unlisted live files are Player logs, Unity Analytics data and Workshop chunk pack downloads created by the Steam game; they were not hashed before the session, so their current SHA-256, size and mtime are recorded. The game install differs from the baseline only in ./unity.lock, a file Steam rewrites."
+  "scope_note": "Re-baselined on 2026-12-31T16:25:35Z. The original before/after SHA-256 manifests cover the game install (239 files) and the workspace sample copies (15 files, still unchanged). The 14 live save-side files were written after the 2026-12-15 baseline by normal Steam play (mtime after the baseline manifest): their baseline and current hashes are both recorded here. The workspace tools never write to the live save directory. The unlisted live files are Player logs, Unity Analytics data and Workshop chunk pack downloads created by the Steam game; they were not hashed before the session, so their current SHA-256, size and mtime are recorded. The game install differs from the baseline only in ./unity.lock, a file Steam rewrites."
 }

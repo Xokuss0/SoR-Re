@@ -1410,5 +1410,243 @@
     "old": "\t\t\tif (agent.stomping || agent.stomping2)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tif (agent.controllerType != \"Keyboard\")\n\t\t\t{\n\t\t\t\tif (!agent.mainGUI.openedInventory",
     "new": "\t\t\tif (agent.stomping || agent.stomping2)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tif (agent.controllerType != \"Keyboard\" || (agent.isPlayer == 1 && OfflineTouch.Enabled))\n\t\t\t{\n\t\t\t\tif (!agent.mainGUI.openedInventory",
     "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Movement.cs",
+    "name": "touch_movement_aim",
+    "marker": "num8 = OfflineTouch.AimAngleDeg;",
+    "old": "\t\t\t\t\tfloat num8 = Mathf.Atan2(vector4.y, vector4.x) * 57.29578f;\n\t\t\t\t\tQuaternion.Euler(0f, 0f, num8);\n",
+    "new": "\t\t\t\t\tfloat num8 = Mathf.Atan2(vector4.y, vector4.x) * 57.29578f;\n\t\t\t\t\tif (OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive)\n\t\t\t\t\t{\n\t\t\t\t\t\tnum8 = OfflineTouch.AimAngleDeg;\n\t\t\t\t\t}\n\t\t\t\t\tQuaternion.Euler(0f, 0f, num8);\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Gun.cs",
+    "name": "touch_gun_aimangle",
+    "marker": "OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive",
+    "old": "\tpublic float FindWeaponAngleGamepad()\n\t{\n\t\tfloat num = 0.19f;\n",
+    "new": "\tpublic float FindWeaponAngleGamepad()\n\t{\n\t\tif (OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive)\n\t\t{\n\t\t\treturn OfflineTouch.AimAngleDeg;\n\t\t}\n\t\tfloat num = 0.19f;\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+    "name": "loadtiming_cs_realstart",
+    "marker": "OfflineLoadTiming.Mark(\"cs RealStart\");",
+    "old": "\tpublic void RealStart()\n\t{\n\t\tInvoke(\"SetupCharacters\", 0.1f);",
+    "new": "\tpublic void RealStart()\n\t{\n\t\tOfflineLoadTiming.Mark(\"cs RealStart\");\n\t\tInvoke(\"SetupCharacters\", 0.1f);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+    "name": "loadtiming_cs_loop",
+    "marker": "OfflineLoadTiming.Mark(\"cs setup2 loop start\");",
+    "old": "\t\tfor (int l = 0; l < 48; l++)\n\t\t{\n\t\t\tif (l < slotAgentTypes.Count)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tSetupSlotAgent(l, slotAgentTypes[l], agent);",
+    "new": "\t\tOfflineLoadTiming.Mark(\"cs setup2 loop start\");\n\t\tfor (int l = 0; l < 48; l++)\n\t\t{\n\t\t\tif (l < slotAgentTypes.Count)\n\t\t\t{\n\t\t\t\tOfflineLoadTiming.Mark(\"cs slot \" + l + \" \" + slotAgentTypes[l]);\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tSetupSlotAgent(l, slotAgentTypes[l], agent);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+    "name": "loadtiming_cs_done",
+    "marker": "OfflineLoadTiming.Mark(\"cs setup2 done\");",
+    "old": "\t\tdidSetupCharacters2 = true;",
+    "new": "\t\tOfflineLoadTiming.Mark(\"cs setup2 done\");\n\t\tdidSetupCharacters2 = true;",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+    "name": "loadtiming_cs_stats",
+    "marker": "OfflineLoadTiming.Mark(\"cs stats begin \" + n);",
+    "old": "\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tdummyAgent.agentName = mySlotAgentType;\n\t\t\t}\n\t\t\tdummyAgent.SetupAgentStats(\"\");\n\t\t\tslotAgent[n].gameObject.SetActive(value: true);",
+    "new": "\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\tdummyAgent.agentName = mySlotAgentType;\n\t\t\t}\n\t\t\tOfflineLoadTiming.Mark(\"cs stats begin \" + n);\n\t\t\tdummyAgent.SetupAgentStats(\"\");\n\t\t\tOfflineLoadTiming.Mark(\"cs stats end \" + n);\n\t\t\tslotAgent[n].gameObject.SetActive(value: true);",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore_start",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore start\");",
+    "old": "\t\tDebug.Log(\"50% - RANDOM NUMBER 8: \" + UnityEngine.Random.Range(0, 1000));",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore start\");\n\t\tDebug.Log(\"50% - RANDOM NUMBER 8: \" + UnityEngine.Random.Range(0, 1000));",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_doorwindow_loop",
+    "marker": "OfflineLoadTiming.Mark(\"doorwindow loop begin objects=\"",
+    "old": "\t\tList<ObjectReal> objectRealList = gc.objectRealList;\n\t\tif (!gc.streamingWorld)\n\t\t{\n\t\t\tfor (int i = 0; i < objectRealList.Count; i++)",
+    "new": "\t\tList<ObjectReal> objectRealList = gc.objectRealList;\n\t\tOfflineLoadTiming.Mark(\"doorwindow loop begin objects=\" + objectRealList.Count);\n\t\tif (!gc.streamingWorld)\n\t\t{\n\t\t\tfor (int i = 0; i < objectRealList.Count; i++)",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_doorwindow_end",
+    "marker": "OfflineLoadTiming.Mark(\"doorwindow loop end\");",
+    "old": "\t\tif (gc.serverPlayer)\n\t\t{\n\t\t\tsetupInitialWalls = true;\n\t\t}",
+    "new": "\t\tOfflineLoadTiming.Mark(\"doorwindow loop end\");\n\t\tif (gc.serverPlayer)\n\t\t{\n\t\t\tsetupInitialWalls = true;\n\t\t}",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore_afterloops",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore before hang test\");",
+    "old": "\t\tDebug.Log(\"Hang Test \" + Time.timeScale + \" - \" + gc.serverPlayer);",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore before hang test\");\n\t\tDebug.Log(\"Hang Test \" + Time.timeScale + \" - \" + gc.serverPlayer);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore2",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore2\");",
+    "old": "\t\tDebug.Log(\"62% - SETUPMORE2\");",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore2\");\n\t\tDebug.Log(\"62% - SETUPMORE2\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore2_2",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore2_2 start\");",
+    "old": "\tprivate IEnumerator SetupMore2_2()\n\t{\n\t\tfloat maxChunkTime = 0.02f;",
+    "new": "\tprivate IEnumerator SetupMore2_2()\n\t{\n\t\tOfflineLoadTiming.Mark(\"SetupMore2_2 start\");\n\t\tfloat maxChunkTime = 0.02f;",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore3",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore3\");",
+    "old": "\t\tDebug.Log(\"75% - SETUPMORE3\");",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore3\");\n\t\tDebug.Log(\"75% - SETUPMORE3\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore3_3",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore3_3 start\");",
+    "old": "\tprivate IEnumerator SetupMore3_3()\n\t{\n\t\tUnityEngine.Random.InitState(randomSeedNum);",
+    "new": "\tprivate IEnumerator SetupMore3_3()\n\t{\n\t\tOfflineLoadTiming.Mark(\"SetupMore3_3 start\");\n\t\tUnityEngine.Random.InitState(randomSeedNum);",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore3_2",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore3_2\");",
+    "old": "\t\tDebug.Log(\"87% - SETUPMORE3_2\");",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore3_2\");\n\t\tDebug.Log(\"87% - SETUPMORE3_2\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_setupmore4",
+    "marker": "OfflineLoadTiming.Mark(\"SetupMore4\");",
+    "old": "\t\tDebug.Log(\"100% - SETUPMORE4\");",
+    "new": "\t\tOfflineLoadTiming.Mark(\"SetupMore4\");\n\t\tDebug.Log(\"100% - SETUPMORE4\");",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_doorwindow_begin",
+    "marker": "OfflineLoadTiming.Mark(\"CDWW begin \"",
+    "old": "\tpublic void ClearDoorWindowWalls(string objectType, float xPosition, float yPosition)\n\t{\n\t\tTileInfo tileInfo = gc.tileInfo;",
+    "new": "\tpublic void ClearDoorWindowWalls(string objectType, float xPosition, float yPosition)\n\t{\n\t\tOfflineLoadTiming.Mark(\"CDWW begin \" + objectType + \" \" + xPosition.ToString(\"0.0\") + \",\" + yPosition.ToString(\"0.0\"));\n\t\tTileInfo tileInfo = gc.tileInfo;",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_doorwindow_endmark",
+    "marker": "OfflineLoadTiming.Mark(\"CDWW end\");",
+    "old": "\t\tgc.tileInfo.curStreamingTileArray = null;\n\t}\n\n\tpublic void SetupMore2()",
+    "new": "\t\tOfflineLoadTiming.Mark(\"CDWW end\");\n\t\tgc.tileInfo.curStreamingTileArray = null;\n\t}\n\n\tpublic void SetupMore2()",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_loadcomplete",
+    "marker": "OfflineLoadTiming.Mark(\"loadComplete true\");",
+    "old": "\t\tgc.loadComplete = true;\n\t\tgc.saveGame.loadingSavedGame = false;",
+    "new": "\t\tOfflineLoadTiming.Mark(\"loadComplete true\");\n\t\tgc.loadComplete = true;\n\t\tgc.saveGame.loadingSavedGame = false;",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+    "name": "loadtiming_loadcompletereally",
+    "marker": "OfflineLoadTiming.Mark(\"loadCompleteReally true\");",
+    "old": "\t\tgc.loadCompleteReally = true;\n\t}\n\n\tprivate IEnumerator RecentlyStartedLevel()",
+    "new": "\t\tOfflineLoadTiming.Mark(\"loadCompleteReally true\");\n\t\tgc.loadCompleteReally = true;\n\t}\n\n\tprivate IEnumerator RecentlyStartedLevel()",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/LevelTransition.cs",
+    "name": "loadtiming_leveltransition",
+    "marker": "OfflineLoadTiming.Mark(\"LevelTransition start\");",
+    "old": "\t\t\tgc.proTip.loadAmount = 1f;\n\t\t\tgc.proTip.IncreaseLoadAmount();\n\t\t\tgc.CreateMainPlayerAgent();",
+    "new": "\t\t\tOfflineLoadTiming.Mark(\"LevelTransition start\");\n\t\t\tgc.proTip.loadAmount = 1f;\n\t\t\tgc.proTip.IncreaseLoadAmount();\n\t\t\tgc.CreateMainPlayerAgent();",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/RandomSelection.cs",
+    "name": "fast_random_list_build",
+    "marker": "rList.elementList.Add(randomElement);\n\t\t}\n\t\tif (!dontAddToStatic)",
+    "old": "\t\tfor (int i = 0; i < rChance; i++)\n\t\t{\n\t\t\trList.elementList.Insert(Random.Range(0, rList.elementList.Count + 1), randomElement);\n\t\t}\n",
+    "new": "\t\t// Append O(1) per copy; ShuffleRandomLists() randomizes the pool once per table\n\t\t// instead of O(n) List.Insert shifts on every copy (about 26 s saved per load on phone).\n\t\tfor (int i = 0; i < rChance; i++)\n\t\t{\n\t\t\trList.elementList.Add(randomElement);\n\t\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/RandomSelection.cs",
+    "name": "fast_random_list_shuffle",
+    "marker": "ShuffleRandomLists();",
+    "old": "\t\t\trandomOther.fillOther();\n\t\t\tsetupRandomness = true;\n\t\t}\n\t}\n",
+    "new": "\t\t\trandomOther.fillOther();\n\t\t\tsetupRandomness = true;\n\t\t\tShuffleRandomLists();\n\t\t}\n\t}\n\n\t/// <summary>Fisher-Yates shuffle of every built elementList (one O(n) pass) so the\n\t/// weight-ordered append in CreateRandomElement still gives a random draw order.</summary>\n\tpublic void ShuffleRandomLists()\n\t{\n\t\tShuffleTable(randomListTable);\n\t\tShuffleTable(randomListTableStatic);\n\t}\n\n\tprivate static void ShuffleTable(Dictionary<string, RandomList> table)\n\t{\n\t\tif (table == null)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tforeach (KeyValuePair<string, RandomList> item in table)\n\t\t{\n\t\t\tRandomList list = item.Value;\n\t\t\tif (list == null || list.elementList == null)\n\t\t\t{\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tList<RandomElement> el = list.elementList;\n\t\t\tfor (int i = el.Count - 1; i > 0; i--)\n\t\t\t{\n\t\t\t\tint j = Random.Range(0, i + 1);\n\t\t\t\tRandomElement tmp = el[i];\n\t\t\t\tel[i] = el[j];\n\t\t\t\tel[j] = tmp;\n\t\t\t}\n\t\t}\n\t}\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "workshop_fill_custom_slots",
+    "marker": "IntegratedWorkshopContent.FillCustomCharacterSlots(this);",
+    "old": "\t\tmainGUI.characterSelectScript.RealAwake();\n\t\tmainGUI.characterSelectScript.LoadCharacters();\n",
+    "new": "\t\tmainGUI.characterSelectScript.RealAwake();\n\t\tIntegratedWorkshopContent.FillCustomCharacterSlots(this);\n\t\tmainGUI.characterSelectScript.LoadCharacters();\n",
+    "all": false,
+    "allow_partial_new": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_gamepad_attack_down",
+    "marker": "OfflineTouch.PressedButton(\"AttackJ\")",
+    "old": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(attackStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedAttack[i] = true;\n\t\t\t\t\t}",
+    "new": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(attackStr[i]) || (OfflineTouch.Enabled && i == 0 && OfflineTouch.PressedButton(\"AttackJ\")))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedAttack[i] = true;\n\t\t\t\t\t}",
+    "all": false,
+    "allow_partial_new": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_gamepad_attack_held",
+    "marker": "OfflineTouch.HeldButton(\"AttackJ\")",
+    "old": "\t\t\t\t\tif (rewiredPlayer[i].GetButton(attackStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\theldAttack[i] = true;\n\t\t\t\t\t}",
+    "new": "\t\t\t\t\tif (rewiredPlayer[i].GetButton(attackStr[i]) || (OfflineTouch.Enabled && i == 0 && OfflineTouch.HeldButton(\"AttackJ\")))\n\t\t\t\t\t{\n\t\t\t\t\t\theldAttack[i] = true;\n\t\t\t\t\t}",
+    "all": false,
+    "allow_partial_new": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_gamepad_ability_down",
+    "marker": "OfflineTouch.PressedButton(\"SpecialAbilityJ\")",
+    "old": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(specialAbilityStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedSpecialAbility[i] = true;\n\t\t\t\t\t}",
+    "new": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(specialAbilityStr[i]) || (OfflineTouch.Enabled && i == 0 && OfflineTouch.PressedButton(\"SpecialAbilityJ\")))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedSpecialAbility[i] = true;\n\t\t\t\t\t}",
+    "all": false,
+    "allow_partial_new": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_gamepad_ability_held",
+    "marker": "OfflineTouch.HeldButton(\"SpecialAbilityJ\")",
+    "old": "\t\t\t\t\tif (rewiredPlayer[i].GetButton(specialAbilityStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\theldSpecialAbility[i] = true;\n\t\t\t\t\t}",
+    "new": "\t\t\t\t\tif (rewiredPlayer[i].GetButton(specialAbilityStr[i]) || (OfflineTouch.Enabled && i == 0 && OfflineTouch.HeldButton(\"SpecialAbilityJ\")))\n\t\t\t\t\t{\n\t\t\t\t\t\theldSpecialAbility[i] = true;\n\t\t\t\t\t}",
+    "all": false,
+    "allow_partial_new": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/InvSlot.cs",
+    "name": "touch_inventory_tap_use",
+    "marker": "item = curItemList[slotNumber];\n\t\t\tUseSlot();\n\t\t\treturn;",
+    "old": "\t\tif (slotType == \"Player\" || slotType == \"Toolbar\")\n\t\t{\n\t\t\tif (invItem.CantDrop(agent) && ((agent.controllerType == \"Keyboard\" && mainGUI.targetItem == null) || (agent.controllerType != \"Keyboard\" && invInterface.draggedInvItem == null)))",
+    "new": "\t\tif (OfflineTouch.Enabled && agent.isPlayer == 1 && !rightClicked && mainGUI.openedInventory && invInterface.draggedInvItem == null && (slotType == \"Player\" || slotType == \"Toolbar\") && curItemList != null && slotNumber >= 0 && slotNumber < curItemList.Count && curItemList[slotNumber] != null && curItemList[slotNumber].invItemName != null)\n\t\t{\n\t\t\titem = curItemList[slotNumber];\n\t\t\tUseSlot();\n\t\t\treturn;\n\t\t}\n\t\tif (slotType == \"Player\" || slotType == \"Toolbar\")\n\t\t{\n\t\t\tif (invItem.CantDrop(agent) && ((agent.controllerType == \"Keyboard\" && mainGUI.targetItem == null) || (agent.controllerType != \"Keyboard\" && invInterface.draggedInvItem == null)))",
+    "all": false,
+    "allow_partial_new": false
   }
 ]

@@ -1,337 +1,1070 @@
 # Repliques pour les options IA / Ambiance du build hors ligne Streets of Rogue.
 # Fichier externe : modifiable sans reconstruire le jeu.
 # Recharger a chaud : F1 > Ambiance > Recharger les textes.
-# Format : categorie[@langue]|texte   (une replique par ligne ; les lignes # sont ignorees)
-#   categorie|texte        = texte par defaut (anglais, aussi repli si la langue manque)
-#   categorie@langue|texte = texte pour une langue du jeu
-# Langues : english, french, german, spanish, brazilian, russian, schinese, koreana
-# Si ce fichier est absent ou vide : aucun texte n'est affiche, le jeu continue.
-# UTF-8 : accents, cyrillique, chinois et coreen sont permis (police adaptee a la langue).
+# Format : categorie[@langue]|texte   (une replique par ligne ; les lignes # sont ignorees).
+# Les textes par defaut sont en anglais (langue du jeu sur mobile).
+# salutation_neutre = une seule fois par PNJ (probabilite), les autres = selon le lien social.
 
-# --- Idee 7 : salutations selon le lien social ---
-salutation_neutre|Hello.
 salutation_neutre|Hi.
-salutation_neutre|Have a good day.
-salutation_neutre@french|Bonjour.
-salutation_neutre@french|Salut.
-salutation_neutre@french|Bonne journée.
-salutation_neutre@german|Hallo.
-salutation_neutre@german|Hi.
-salutation_neutre@german|Einen schönen Tag.
-salutation_neutre@spanish|Hola.
-salutation_neutre@spanish|Buenas.
-salutation_neutre@spanish|Que tengas buen día.
-salutation_neutre@brazilian|Olá.
-salutation_neutre@brazilian|Oi.
-salutation_neutre@brazilian|Tenha um bom dia.
-salutation_neutre@russian|Привет.
-salutation_neutre@russian|Здравствуйте.
-salutation_neutre@russian|Хорошего дня.
-salutation_neutre@schinese|你好。
-salutation_neutre@schinese|嗨。
-salutation_neutre@schinese|祝你有美好的一天。
-salutation_neutre@koreana|안녕하세요.
-salutation_neutre@koreana|안녕.
-salutation_neutre@koreana|좋은 하루 보내세요.
-salutation_amicale|Good to see you.
-salutation_amicale|Hey, friend.
-salutation_amicale|Nice to see you.
-salutation_amicale@french|Content de te voir.
-salutation_amicale@french|Salut, l'ami.
-salutation_amicale@french|Ça fait plaisir.
-salutation_amicale@german|Schön, dich zu sehen.
-salutation_amicale@german|Hallo, Freund.
-salutation_amicale@german|Freut mich.
-salutation_amicale@spanish|Me alegro de verte.
-salutation_amicale@spanish|Hola, amigo.
-salutation_amicale@spanish|Da gusto verte.
-salutation_amicale@brazilian|Bom te ver.
-salutation_amicale@brazilian|E aí, amigo.
-salutation_amicale@brazilian|Que bom te ver.
-salutation_amicale@russian|Рад тебя видеть.
-salutation_amicale@russian|Привет, друг.
-salutation_amicale@russian|Приятно видеть.
-salutation_amicale@schinese|很高兴见到你。
-salutation_amicale@schinese|嗨，朋友。
-salutation_amicale@schinese|见到你真好。
-salutation_amicale@koreana|만나서 반가워요.
-salutation_amicale@koreana|안녕, 친구.
-salutation_amicale@koreana|보니 좋네요.
-salutation_hostile|You have no business here.
+salutation_neutre|Hello.
+salutation_neutre|Hey.
+salutation_neutre|Morning.
+salutation_neutre|Evening.
+salutation_neutre|Yo.
+salutation_neutre|Hm. Hi.
+salutation_neutre|Morning.
+salutation_amicale|Good to see you again!
+salutation_amicale|Hey, there you are.
+salutation_amicale|Back already? Good.
+salutation_amicale|Ah, my favorite face in town.
+salutation_amicale|Look who it is! Good to see you.
+salutation_amicale|Always a pleasure.
+salutation_amicale|Hey, friend. All good?
+salutation_amicale|Good to see you in one piece.
+salutation_amicale|You're still breathing. That's a win.
+salutation_amicale|There's my favorite troublemaker.
+salutation_amicale|Hey, glad you made it.
+salutation_amicale|Good timing. I was getting bored.
+salutation_amicale|Hey! Keep your head down out there.
+salutation_amicale|Nice to see you around here.
+salutation_amicale|Still kicking? Good.
+salutation_amicale|Glad you stopped by.
+salutation_amicale|You look like you could use a break.
+salutation_amicale|Hey, partner.
+salutation_amicale|Good to see a friendly face.
+salutation_amicale|We should stick together down here.
+salutation_amicale|Hey, you're doing fine. Don't let them get to you.
+salutation_amicale|Good to see you. Watch your back.
+salutation_amicale|You made it through another day. Nice.
+salutation_amicale|Hey, I owe you one.
+salutation_amicale|Good to see you. Stay sharp.
+salutation_amicale|Hey, stay close, it's rough out here.
+salutation_amicale|Glad you're still on your feet.
+salutation_amicale|Look at you, still standing.
+salutation_amicale|Good to see you, really.
+salutation_hostile|You again. Great.
+salutation_hostile|Stay out of my way.
+salutation_hostile|What do you want?
+salutation_hostile|Don't look at me like that.
+salutation_hostile|You're asking for trouble.
+salutation_hostile|I've got my eye on you.
+salutation_hostile|Walk away while you still can.
+salutation_hostile|Nobody wants you here.
+salutation_hostile|Keep moving, pal.
+salutation_hostile|One more step and we'll have a problem.
+salutation_hostile|You've got nerve showing up here.
+salutation_hostile|Think twice before you speak to me.
+salutation_hostile|I don't like your face.
+salutation_hostile|You're not welcome around here.
+salutation_hostile|Go cause trouble somewhere else.
+salutation_hostile|I'm warning you once.
+salutation_hostile|Don't test me.
+salutation_hostile|You'd better have a good reason to be here.
+salutation_hostile|Back off.
+salutation_hostile|You're pushing it.
 salutation_hostile|Get lost.
-salutation_hostile|I'm watching you.
-salutation_hostile@french|T'as rien à faire ici.
-salutation_hostile@french|Dégage.
-salutation_hostile@french|Je te surveille.
-salutation_hostile@german|Du hast hier nichts zu suchen.
-salutation_hostile@german|Verschwinde.
-salutation_hostile@german|Ich beobachte dich.
-salutation_hostile@spanish|Aquí no tienes nada que hacer.
-salutation_hostile@spanish|Lárgate.
-salutation_hostile@spanish|Te estoy vigilando.
-salutation_hostile@brazilian|Você não tem nada a fazer aqui.
-salutation_hostile@brazilian|Cai fora.
-salutation_hostile@brazilian|Estou de olho em você.
-salutation_hostile@russian|Тебе здесь нечего делать.
-salutation_hostile@russian|Убирайся.
-salutation_hostile@russian|Я за тобой слежу.
-salutation_hostile@schinese|这里没你的事。
-salutation_hostile@schinese|滚开。
-salutation_hostile@schinese|我盯着你呢。
-salutation_hostile@koreana|여기서 할 일 없어.
-salutation_hostile@koreana|꺼져.
-salutation_hostile@koreana|지켜보고 있어.
-
-# --- Idee 8 : bavardages entre voisins ---
-bavardage_ouverture|Did you see what's going on in town?
-bavardage_ouverture|Strange weather today, huh?
-bavardage_ouverture|I hear things are stirring around here.
-bavardage_ouverture@french|Tu as vu ce qui se passe en ville ?
-bavardage_ouverture@french|Temps bizarre aujourd'hui, non ?
-bavardage_ouverture@french|Il paraît que ça bouge dans le coin.
-bavardage_ouverture@german|Hast du gesehen, was in der Stadt los ist?
-bavardage_ouverture@german|Seltsames Wetter heute, oder?
-bavardage_ouverture@german|Ich höre, hier tut sich was.
-bavardage_ouverture@spanish|¿Viste lo que pasa en la ciudad?
-bavardage_ouverture@spanish|Qué tiempo tan raro hoy, ¿no?
-bavardage_ouverture@spanish|Dicen que algo se mueve por aquí.
-bavardage_ouverture@brazilian|Você viu o que está acontecendo na cidade?
-bavardage_ouverture@brazilian|Tempo estranho hoje, né?
-bavardage_ouverture@brazilian|Ouvi dizer que algo está acontecendo por aqui.
-bavardage_ouverture@russian|Ты видел, что творится в городе?
-bavardage_ouverture@russian|Странная сегодня погода, да?
-bavardage_ouverture@russian|Говорят, тут что-то затевается.
-bavardage_ouverture@schinese|你看到城里发生什么事了吗？
-bavardage_ouverture@schinese|今天天气真怪，对吧？
-bavardage_ouverture@schinese|听说这一带不太平。
-bavardage_ouverture@koreana|도시에서 무슨 일이 일어나는지 봤어요?
-bavardage_ouverture@koreana|오늘 날씨 이상하죠?
-bavardage_ouverture@koreana|이 근처에 뭔가 소문이 있어요.
-bavardage_reponse|Don't remind me.
-bavardage_reponse|I didn't see anything.
-bavardage_reponse|Better stay careful anyway.
-bavardage_reponse@french|M'en parle pas.
-bavardage_reponse@french|J'ai rien vu, moi.
-bavardage_reponse@french|Reste prudent quand même.
-bavardage_reponse@german|Sag mir nichts davon.
-bavardage_reponse@german|Ich habe nichts gesehen.
-bavardage_reponse@german|Sei trotzdem vorsichtig.
-bavardage_reponse@spanish|No me lo recuerdes.
-bavardage_reponse@spanish|Yo no vi nada.
-bavardage_reponse@spanish|Mejor ten cuidado igual.
-bavardage_reponse@brazilian|Nem me fala.
-bavardage_reponse@brazilian|Eu não vi nada.
-bavardage_reponse@brazilian|Melhor tomar cuidado mesmo assim.
-bavardage_reponse@russian|Не напоминай мне.
-bavardage_reponse@russian|Я ничего не видел.
-bavardage_reponse@russian|Всё равно будь осторожнее.
-bavardage_reponse@schinese|别跟我提这个。
-bavardage_reponse@schinese|我什么都没看见。
-bavardage_reponse@schinese|还是小心点好。
-bavardage_reponse@koreana|그 얘기 하지 마요.
-bavardage_reponse@koreana|난 아무것도 못 봤어요.
-bavardage_reponse@koreana|그래도 조심하는 게 좋아요.
-
-# --- Idee 9 : repliques d'ambiance contextuelles ---
-ambiance_calme|It's quiet here.
-ambiance_calme|Another peaceful day.
-ambiance_calme|Nothing to report.
-ambiance_calme@french|Tout est calme ici.
-ambiance_calme@french|Encore une journée tranquille.
-ambiance_calme@french|Rien à signaler.
-ambiance_calme@german|Hier ist es ruhig.
-ambiance_calme@german|Noch ein ruhiger Tag.
-ambiance_calme@german|Nichts zu melden.
-ambiance_calme@spanish|Aquí hay calma.
-ambiance_calme@spanish|Otro día tranquilo.
-ambiance_calme@spanish|Nada que reportar.
-ambiance_calme@brazilian|Está tudo calmo aqui.
-ambiance_calme@brazilian|Mais um dia tranquilo.
-ambiance_calme@brazilian|Nada a relatar.
-ambiance_calme@russian|Здесь тихо.
-ambiance_calme@russian|Ещё один спокойный день.
-ambiance_calme@russian|Ничего необычного.
-ambiance_calme@schinese|这里很安静。
-ambiance_calme@schinese|又平静的一天。
-ambiance_calme@schinese|没什么可报告的。
-ambiance_calme@koreana|여긴 조용하네요.
-ambiance_calme@koreana|또 평온한 하루네요.
-ambiance_calme@koreana|보고할 게 없어요.
-ambiance_ville|This town is going crazy.
-ambiance_ville|Too much noise for me.
-ambiance_ville|Maybe I should move to another neighbourhood.
-ambiance_ville@french|Cette ville devient folle.
-ambiance_ville@french|Trop de bruit pour moi.
-ambiance_ville@french|Je devrais peut-être changer de quartier.
-ambiance_ville@german|Diese Stadt wird verrückt.
-ambiance_ville@german|Zu viel Lärm für mich.
-ambiance_ville@german|Vielleicht sollte ich das Viertel wechseln.
-ambiance_ville@spanish|Esta ciudad se está volviendo loca.
-ambiance_ville@spanish|Demasiado ruido para mí.
-ambiance_ville@spanish|Quizá debería mudarme a otro barrio.
-ambiance_ville@brazilian|Esta cidade está ficando louca.
-ambiance_ville@brazilian|Barulho demais para mim.
-ambiance_ville@brazilian|Talvez eu devesse mudar de bairro.
-ambiance_ville@russian|Этот город сходит с ума.
-ambiance_ville@russian|Слишком много шума для меня.
-ambiance_ville@russian|Может, мне переехать в другой район.
-ambiance_ville@schinese|这座城市要疯了。
-ambiance_ville@schinese|对我来说太吵了。
-ambiance_ville@schinese|也许我该换个街区。
-ambiance_ville@koreana|이 도시 미쳐 가네요.
-ambiance_ville@koreana|나한테는 너무 시끄러워요.
-ambiance_ville@koreana|다른 동네로 옮길까 봐요.
-ambiance_alerte|Someone is coming!
-ambiance_alerte|Careful, something's wrong.
-ambiance_alerte|Stay on your guard.
-ambiance_alerte@french|Quelqu'un arrive !
-ambiance_alerte@french|Attention, ça sent mauvais.
-ambiance_alerte@french|Restez sur vos gardes.
-ambiance_alerte@german|Da kommt jemand!
-ambiance_alerte@german|Vorsicht, da stimmt was nicht.
-ambiance_alerte@german|Bleibt auf der Hut.
-ambiance_alerte@spanish|¡Alguien viene!
-ambiance_alerte@spanish|Cuidado, algo huele mal.
-ambiance_alerte@spanish|Manténganse alerta.
-ambiance_alerte@brazilian|Tem alguém vindo!
-ambiance_alerte@brazilian|Cuidado, tem coisa errada.
-ambiance_alerte@brazilian|Fiquem atentos.
-ambiance_alerte@russian|Кто-то идёт!
-ambiance_alerte@russian|Осторожно, дело нечисто.
-ambiance_alerte@russian|Будьте начеку.
-ambiance_alerte@schinese|有人来了！
-ambiance_alerte@schinese|小心，情况不对。
-ambiance_alerte@schinese|保持警惕。
-ambiance_alerte@koreana|누군가 오고 있어요!
-ambiance_alerte@koreana|조심해요, 느낌이 안 좋아요.
-ambiance_alerte@koreana|경계하세요.
-
-# --- Idee 9 : contexte (lieu, metier, evenement recent) ---
-lieu_interieur|Nice and cozy inside.
-lieu_interieur|It's cramped in here.
-lieu_interieur@french|On est bien à l'intérieur.
-lieu_interieur@french|Qu'est-ce qu'on est serrés ici.
-lieu_interieur@german|Drinnen ist es gemütlich.
-lieu_interieur@german|Hier ist es ganz schön eng.
-lieu_interieur@spanish|Se está bien aquí dentro.
-lieu_interieur@spanish|Qué apretados estamos aquí.
-lieu_interieur@brazilian|A gente fica bem aqui dentro.
-lieu_interieur@brazilian|Como é apertado aqui.
-lieu_interieur@russian|Внутри уютно.
-lieu_interieur@russian|Ну и тесно здесь.
-lieu_interieur@schinese|里面挺舒服的。
-lieu_interieur@schinese|这里挤得很。
-lieu_interieur@koreana|안이 아늑하네요.
-lieu_interieur@koreana|여기 꽤 비좁네요.
-lieu_exterieur|Nice weather outside today.
-lieu_exterieur|The street is quiet today.
-lieu_exterieur@french|Il fait bon dehors aujourd'hui.
-lieu_exterieur@french|La rue est bien calme.
-lieu_exterieur@german|Draußen ist es heute schön.
-lieu_exterieur@german|Die Straße ist heute ruhig.
-lieu_exterieur@spanish|Hoy se está bien afuera.
-lieu_exterieur@spanish|La calle está tranquila.
-lieu_exterieur@brazilian|Hoje está agradável lá fora.
-lieu_exterieur@brazilian|A rua está bem calma.
-lieu_exterieur@russian|Сегодня на улице хорошо.
-lieu_exterieur@russian|На улице сегодня тихо.
-lieu_exterieur@schinese|今天外面天气不错。
-lieu_exterieur@schinese|街上很安静。
-lieu_exterieur@koreana|오늘 밖은 날씨가 좋네요.
-lieu_exterieur@koreana|거리가 꽤 조용하네요.
+salutation_hostile|I remember what you did.
+salutation_hostile|You're a walking disaster.
+salutation_hostile|Try something. See what happens.
+salutation_hostile|I'm not in the mood for you.
+salutation_hostile|Get out of my sight.
+salutation_hostile|We're done talking.
+salutation_hostile|Walk on, before I lose my patience.
+salutation_snob_vers_pauvre|Wrong floor, tramp.
+salutation_snob_vers_pauvre|What are you doing up here?
+salutation_snob_vers_pauvre|This is not your neighborhood.
+salutation_snob_vers_pauvre|Shouldn't you be back in the slums?
+salutation_snob_vers_pauvre|Go back down where you belong.
+salutation_snob_vers_pauvre|Do I need to call security? Get out.
+salutation_snob_vers_pauvre|The smell of the street is bad enough without you here.
+salutation_snob_vers_pauvre|Rich people only on this floor. Move along.
+salutation_snob_vers_pauvre|You look lost. Take the elevator down.
+salutation_snob_vers_pauvre|Who let the street trash in here?
+salutation_snob_vers_pauvre|Don't touch anything. Just leave.
+salutation_snob_vers_pauvre|A hobo up here? Seriously?
+salutation_snob_vers_pauvre|You're ruining the view.
+salutation_snob_vers_pauvre|Go beg somewhere else.
+salutation_snob_vers_pauvre|This floor is for people with money.
+salutation_snob_vers_pauvre|Did someone leave the sewer open?
+salutation_snob_vers_pauvre|Keep walking, don't stop here.
+salutation_snob_vers_pauvre|You can't afford the air on this floor.
+salutation_snob_vers_pauvre|Go back to your gutter.
+salutation_snob_vers_pauvre|Why are you here? You have no business on this floor.
+salutation_snob_vers_pauvre|Look at this mess standing in front of me.
+salutation_snob_vers_pauvre|You should be ashamed of showing up here.
+salutation_snob_vers_pauvre|I don't give handouts. Go away.
+salutation_snob_vers_pauvre|Do I look like a charity? Go away.
+salutation_snob_vers_pauvre|Security! There's a bum up here.
+salutation_snob_vers_pauvre|You don't belong among decent people.
+salutation_snob_vers_pauvre|Go wash up and then stay down below.
+salutation_snob_vers_pauvre|The poor are getting bolder every day.
+salutation_snob_vers_pauvre|This used to be a nice neighborhood.
+salutation_snob_vers_pauvre|Take one good look and then leave.
+salutation_snob_vers_pauvre|You're making the property value drop.
+salutation_snob_vers_pauvre|Back downstairs before someone gets angry.
+salutation_snob_vers_pauvre|How did you even get past the door?
+salutation_snob_vers_pauvre|Out of my way, you filthy beggar.
+salutation_snob_vers_pauvre|Not your table, not your floor, not your place.
+salutation_snob_vers_pauvre|Go on, off with you.
+salutation_snob_vers_pauvre|This is what happens when you let them wander.
+salutation_snob_vers_pauvre|A dirty rat in a clean suit. That's what you are.
+salutation_snob_vers_pauvre|We don't mix with your kind up here.
+salutation_snob_vers_pauvre|Turn around, take the stairs, and don't come back.
+salutation_flic_vers_pauvre|Keep moving, citizen.
+salutation_flic_vers_pauvre|No loitering on this floor.
+salutation_flic_vers_pauvre|Wrong district, pal. Move along.
+salutation_flic_vers_pauvre|I've got my eye on you.
+salutation_flic_vers_pauvre|Don't make me repeat myself.
+salutation_flic_vers_pauvre|You're out of your zone.
+salutation_flic_vers_pauvre|Hands where I can see them.
+salutation_flic_vers_pauvre|Begging and wandering are not allowed up here.
+salutation_flic_vers_pauvre|You look suspicious. Explain yourself.
+salutation_flic_vers_pauvre|Go back to the slums before I run you in.
+salutation_flic_vers_pauvre|One wrong move and you're done.
+salutation_flic_vers_pauvre|No trouble on my watch. Move.
+salutation_flic_vers_pauvre|Do you have a permit to be on this floor?
+salutation_flic_vers_pauvre|Street trash up here. Keep walking.
+salutation_flic_vers_pauvre|Move it. You don't belong here.
+salutation_flic_vers_pauvre|I'll be watching you and your pockets.
+salutation_flic_vers_pauvre|Don't even think about stealing up here.
+salutation_flic_vers_pauvre|This area is off-limits to your kind.
+salutation_flic_vers_pauvre|Turn around. Now.
+salutation_flic_vers_pauvre|Keep your head down and keep going.
+salutation_flic_vers_pauvre|One shout from a resident and you're in a cell.
+salutation_flic_vers_pauvre|Show me some ID. Or just leave.
+salutation_flic_vers_pauvre|Not a single word. Just go.
+salutation_flic_vers_pauvre|Try anything and it's a long night for you.
+salutation_flic_vers_pauvre|You're a walking arrest report.
+salutation_flic_vers_pauvre|Off the floor. Now.
+salutation_flic_vers_pauvre|Last warning: beat it.
+salutation_flic_vers_pauvre|You have no reason to be here. So go.
+salutation_slavemaster|Back to your cage, slave.
+salutation_slavemaster|Did I give you permission to look at me?
+salutation_slavemaster|You belong in chains.
+salutation_slavemaster|Kneel or walk. Choose.
+salutation_slavemaster|A runaway? You won't get far.
+salutation_slavemaster|Speak only when I command it.
+salutation_slavemaster|You're not a person. You're property.
+salutation_slavemaster|Get back to work before I get the whip.
+salutation_slavemaster|I don't bargain with my stock.
+salutation_slavemaster|Run along, little slave. I'll find you.
+salutation_slavemaster|The collar suits you better than plain clothes.
+salutation_slavemaster|You're out of bounds, slave.
+salutation_slavemaster|Don't make me chain you myself.
+salutation_slavemaster|You forget your place very fast.
+salutation_slavemaster|I own what you are, one way or another.
+salutation_slavemaster|Back in line with the others.
+salutation_slavemaster|Crawl back where you crawled from.
+salutation_slavemaster|You cost me money if you rot on the street.
+salutation_slavemaster|Nobody is coming to save you. Get moving.
+salutation_slavemaster|That free attitude will cost you.
+salutation_slavemaster|I said move, and I meant it.
+salutation_slavemaster|A slave in a suit. Still a slave.
+salutation_slavemaster|You'll be on the block tomorrow.
+salutation_slavemaster|Walk on, or I'll put you in the pen.
+salutation_pauvre_vers_riche|Boss! Spare a coin?
+salutation_pauvre_vers_riche|Nice suit. Got anything for the poor?
+salutation_pauvre_vers_riche|What are you doing down here, rich man?
+salutation_pauvre_vers_riche|Watch your wallet, sir. Heh.
+salutation_pauvre_vers_riche|You're a long way from up top.
+salutation_pauvre_vers_riche|Lost, rich boy?
+salutation_pauvre_vers_riche|This isn't your side of town, moneybags.
+salutation_pauvre_vers_riche|Get a look at the rich guy down here!
+salutation_pauvre_vers_riche|You looking for fun or trouble, boss?
+salutation_pauvre_vers_riche|Buy a guy a drink, rich man?
+salutation_pauvre_vers_riche|Them shoes cost more than my house.
+salutation_pauvre_vers_riche|You don't scare me, moneybags.
+salutation_pauvre_vers_riche|Down here we work for a living.
+salutation_pauvre_vers_riche|Careful, rich man. The slums bite.
+salutation_pauvre_vers_riche|You should pay us for the tour.
+salutation_pauvre_vers_riche|Rich man in the slums. Must be lost.
+salutation_pauvre_vers_riche|Spare some change for the locals.
+salutation_pauvre_vers_riche|Don't flash that money around here.
+salutation_pauvre_vers_riche|Money can't buy common sense, huh?
+salutation_pauvre_vers_riche|You're slumming it? Welcome to reality.
 evenement_bruit|What was that noise?
-evenement_bruit|Did anyone hear that?
-evenement_bruit@french|C'était quoi ce bruit ?
-evenement_bruit@french|Quelqu'un a entendu ça ?
-evenement_bruit@german|Was war das für ein Geräusch?
-evenement_bruit@german|Hat das jemand gehört?
-evenement_bruit@spanish|¿Qué fue ese ruido?
-evenement_bruit@spanish|¿Alguien oyó eso?
-evenement_bruit@brazilian|Que barulho foi esse?
-evenement_bruit@brazilian|Alguém ouviu isso?
-evenement_bruit@russian|Что это был за шум?
-evenement_bruit@russian|Кто-нибудь это слышал?
-evenement_bruit@schinese|那是什么声音？
-evenement_bruit@schinese|有人听见了吗？
-evenement_bruit@koreana|방금 무슨 소리였지?
-evenement_bruit@koreana|누구 그거 들었어요?
-metier_cop|Police, move along.
-metier_cop|Nothing to report in the area.
-metier_cop@french|Police, circulez.
-metier_cop@french|Rien à signaler dans le secteur.
-metier_cop@german|Polizei, weitergehen.
-metier_cop@german|Nichts zu melden in diesem Bereich.
-metier_cop@spanish|Policía, circule.
-metier_cop@spanish|Nada que reportar en el sector.
-metier_cop@brazilian|Polícia, circule.
-metier_cop@brazilian|Nada a relatar no setor.
-metier_cop@russian|Полиция, расходитесь.
-metier_cop@russian|В районе всё спокойно.
-metier_cop@schinese|警察，请往前走。
-metier_cop@schinese|本区域没有情况。
-metier_cop@koreana|경찰이다, 지나가세요.
-metier_cop@koreana|이 구역에 보고할 건 없다.
-metier_guard|I'm watching the place.
-metier_guard|No damage here, thanks.
-metier_guard@french|Je surveille les lieux.
-metier_guard@french|Pas de dégâts ici, merci.
-metier_guard@german|Ich passe hier auf.
-metier_guard@german|Keine Schäden hier, danke.
-metier_guard@spanish|Estoy vigilando el lugar.
-metier_guard@spanish|Sin daños aquí, gracias.
-metier_guard@brazilian|Estou vigiando o local.
-metier_guard@brazilian|Sem danos aqui, obrigado.
-metier_guard@russian|Я слежу за этим местом.
-metier_guard@russian|Здесь без ущерба, спасибо.
-metier_guard@schinese|我盯着这里。
-metier_guard@schinese|这里没有损坏，谢谢。
-metier_guard@koreana|여길 지키고 있어.
-metier_guard@koreana|여긴 피해 없어, 고마워.
-metier_thief|Saw nothing, heard nothing.
-metier_thief|Better not stay around here.
-metier_thief@french|Rien vu, rien entendu.
-metier_thief@french|Faut pas rester dans le coin.
-metier_thief@german|Nichts gesehen, nichts gehört.
-metier_thief@german|Besser nicht hier bleiben.
-metier_thief@spanish|No vi nada, no oí nada.
-metier_thief@spanish|Mejor no quedarse por aquí.
-metier_thief@brazilian|Não vi nada, não ouvi nada.
-metier_thief@brazilian|Melhor não ficar por aqui.
-metier_thief@russian|Ничего не видел, ничего не слышал.
-metier_thief@russian|Здесь лучше не задерживаться.
-metier_thief@schinese|没看见，没听见。
-metier_thief@schinese|最好别待在这附近。
-metier_thief@koreana|본 것도 들은 것도 없어.
-metier_thief@koreana|이 근처엔 있지 않는 게 좋아.
-metier_drugdealer|Got what you need?
-metier_drugdealer|Quiet business today.
-metier_drugdealer@french|T'as ce qu'il faut ?
-metier_drugdealer@french|Affaire tranquille aujourd'hui.
-metier_drugdealer@german|Hast du, was du brauchst?
-metier_drugdealer@german|Ruhiges Geschäft heute.
-metier_drugdealer@spanish|¿Tienes lo que necesitas?
-metier_drugdealer@spanish|Negocio tranquilo hoy.
-metier_drugdealer@brazilian|Tem o que precisa?
-metier_drugdealer@brazilian|Negócio tranquilo hoje.
-metier_drugdealer@russian|Есть то, что нужно?
-metier_drugdealer@russian|Сегодня спокойно с делами.
-metier_drugdealer@schinese|有你要的东西吗？
-metier_drugdealer@schinese|今天生意平静。
-metier_drugdealer@koreana|필요한 거 있어?
-metier_drugdealer@koreana|오늘 장사는 조용하네.
-metier_slumdweller|This is my home.
-metier_slumdweller|We get by as we can.
-metier_slumdweller@french|C'est chez moi ici.
-metier_slumdweller@french|On survit comme on peut.
-metier_slumdweller@german|Hier bin ich zu Hause.
-metier_slumdweller@german|Wir schlagen uns durch, wie es geht.
-metier_slumdweller@spanish|Aquí es mi casa.
-metier_slumdweller@spanish|Sobrevivimos como podemos.
-metier_slumdweller@brazilian|Aqui é a minha casa.
-metier_slumdweller@brazilian|A gente se vira como pode.
-metier_slumdweller@russian|Это мой дом.
-metier_slumdweller@russian|Выживаем как можем.
-metier_slumdweller@schinese|这里是我家。
-metier_slumdweller@schinese|能撑一天是一天。
-metier_slumdweller@koreana|여기는 내 집이야.
-metier_slumdweller@koreana|우린 그럭저럭 살아가.
+evenement_bruit|Did you hear that?
+evenement_bruit|That didn't sound good.
+evenement_bruit|Somebody's having a rough day.
+evenement_bruit|Whoa! What is going on over there?
+evenement_bruit|That came from over there.
+evenement_bruit|I should stay away from that.
+evenement_bruit|Gunshots again? Yeah, I heard it.
+evenement_bruit|What's all the racket?
+evenement_bruit|Sounds like trouble.
+evenement_bruit|Was that a gun or a door?
+evenement_bruit|I'm not going anywhere near that.
+evenement_bruit|Did something blow up?
+evenement_bruit|That scared the life out of me.
+evenement_bruit|Whoa, settle down over there.
+evenement_bruit|Great. Another fight.
+evenement_bruit|Everyone heard that. Nobody saw anything.
+evenement_bruit|I heard it too. Keep moving.
+evenement_bruit|Not my problem. Still, yikes.
+evenement_bruit|That sounded expensive.
+evenement_bruit|Somebody just broke something loud.
+evenement_bruit|Hm. That was loud.
+evenement_bruit|Whatever it was, I'm not investigating.
+evenement_bruit|I'm out. Too close for me.
+ambiance_alerte|Someone's about to get hurt.
+ambiance_alerte|Trouble is in the air.
+ambiance_alerte|Keep your guard up.
+ambiance_alerte|I don't like this at all.
+ambiance_alerte|Things are about to get ugly.
+ambiance_alerte|Watch your back.
+ambiance_alerte|Somebody is looking for a fight.
+ambiance_alerte|This street is tense today.
+ambiance_alerte|We should all back away.
+ambiance_alerte|Fights everywhere and no place to hide.
+ambiance_alerte|I smell danger.
+ambiance_alerte|Everyone's ready to snap.
+ambiance_alerte|Weapons out, eyes open.
+ambiance_alerte|This is going to get messy.
+ambiance_alerte|The mood shifted fast.
+ambiance_alerte|Something's wrong around here.
+ambiance_alerte|Don't make any sudden moves.
+ambiance_alerte|It's a bad night to be outside.
+ambiance_alerte|Bad things are going to happen here.
+ambiance_alerte|Listen. It's too quiet, then too loud.
+ambiance_alerte|Everybody keep calm. Or run.
+ambiance_alerte|Something is going down. Don't get caught in it.
+ambiance_alerte|I'd run if I were you.
+ambiance_alerte|This is trouble. Big trouble.
+lieu_interieur|Nice place, as long as you don't touch anything.
+lieu_interieur|It always smells like floor cleaner in here.
+lieu_interieur|I think the walls are listening.
+lieu_interieur|Quite a place. Very... indoors.
+lieu_interieur|Feels like everyone here is hiding something.
+lieu_interieur|I could use some fresh air.
+lieu_interieur|The lights are too bright in here.
+lieu_interieur|No windows. Of course.
+lieu_interieur|The back office is off-limits, I hear.
+lieu_interieur|Something creaky behind me. I'm ignoring it.
+lieu_interieur|All these rooms look the same.
+lieu_interieur|A lot of secrets behind these doors.
+lieu_interieur|I'd rather not stay in here too long.
+lieu_interieur|Someone should dust the corners once a year.
+lieu_interieur|This building has too many hallways.
+lieu_interieur|I bet there's money hidden in these walls.
+lieu_interieur|Sound travels too well in here.
+lieu_interieur|You can hear every footstep.
+lieu_interieur|Looks fancy. Probably expensive.
+lieu_interieur|I wonder who owns this building.
+lieu_interieur|Every room has a smell and none are good.
+lieu_interieur|I don't trust quiet rooms.
+lieu_interieur|They don't clean the vents. I've checked.
+lieu_interieur|Let's pretend we belong here.
+lieu_interieur|Keep your voice down inside.
+lieu_interieur|I always get lost in these corridors.
+lieu_exterieur|Fresh air. Well, fresh-ish.
+lieu_exterieur|I needed to get outside.
+lieu_exterieur|The street is always busy.
+lieu_exterieur|Nothing beats the outdoors. Or beats you up outdoors.
+lieu_exterieur|Keep an eye on the alley.
+lieu_exterieur|Somebody is sleeping behind that dumpster.
+lieu_exterieur|The pavement is wet and sticky. Great.
+lieu_exterieur|I don't miss the jail cell smell.
+lieu_exterieur|There's always someone watching.
+lieu_exterieur|Stand tall. Look like you know where you're going.
+lieu_exterieur|Watch the corners.
+lieu_exterieur|City air. Cough, cough.
+lieu_exterieur|Something is always happening out here.
+lieu_exterieur|The sidewalk is all kinds of crowded.
+lieu_exterieur|Out here, you mind your business.
+lieu_exterieur|Another day, another street.
+lieu_exterieur|Lot of noise and not much sense.
+lieu_exterieur|This alley always has people lurking.
+lieu_exterieur|I prefer the sidewalks.
+lieu_exterieur|Someone's watching from that window.
+lieu_exterieur|Good day to keep moving.
+lieu_exterieur|Bit too open out here for my taste.
+lieu_exterieur|Every corner has eyes.
+lieu_exterieur|I wonder what's around the next block.
+lieu_exterieur|Look alive, people.
+lieu_exterieur|Nice to be out of the house.
+lieu_exterieur|Weather says stay tired.
+ambiance_ville|Busy street today. Too many people.
+ambiance_ville|Look at this crowd.
+ambiance_ville|The whole block is packed.
+ambiance_ville|Everyone's out and about tonight.
+ambiance_ville|Can't walk two steps without bumping someone.
+ambiance_ville|Crowded place. Easy to lose your wallet.
+ambiance_ville|So many people, so many problems.
+ambiance_ville|The whole city is out here.
+ambiance_ville|I prefer fewer people. Just me, really.
+ambiance_ville|Look at them all, shuffling along.
+ambiance_ville|Big crowd. Bad place to start trouble.
+ambiance_ville|Could the entire district be out here?
+ambiance_ville|It's like a parade, except boring.
+ambiance_ville|All these people and nobody says anything nice.
+ambiance_ville|Watch your pockets in a crowd like this.
+ambiance_ville|Too crowded. I'm going in.
+ambiance_ville|The street is alive today. For now.
+ambiance_ville|Every face is a stranger.
+ambiance_ville|A crowd is just trouble waiting to happen.
+ambiance_ville|Smells like a crowd.
+ambiance_ville|Lots of noise. No idea what anybody wants.
+ambiance_ville|I can barely hear myself think.
+ambiance_ville|So much for a quiet walk.
+ambiance_ville|The block is practically bursting.
+ambiance_ville|Nobody stays home tonight.
+ambiance_calme|Quiet. I like quiet.
+ambiance_calme|Nice and peaceful.
+ambiance_calme|Nothing happening here. Now.
+ambiance_calme|I can actually hear my own thoughts.
+ambiance_calme|Too quiet. Suspiciously quiet.
+ambiance_calme|I could stay here a while.
+ambiance_calme|Peace and quiet, for once.
+ambiance_calme|A calm corner of the neighborhood.
+ambiance_calme|It's calm. Don't ruin it.
+ambiance_calme|Almost peaceful around here.
+ambiance_calme|I wonder how long the quiet will last.
+ambiance_calme|Not a single problem in sight. For now.
+ambiance_calme|This is the good part of the day.
+ambiance_calme|No chaos. That's rare.
+ambiance_calme|A moment of calm. Enjoy it.
+ambiance_calme|The streets are resting.
+ambiance_calme|Quiet streets make me nervous.
+ambiance_calme|Nice place to think.
+ambiance_calme|I'll take calm anytime.
+ambiance_calme|There's a strange peace in the air.
+ambiance_calme|Finally, some room to breathe.
+ambiance_calme|Stillness. I'll take it.
+ambiance_calme|Nothing moves. Nice.
+ambiance_calme|It feels like the eye of a storm.
+ambiance_calme|A little calm goes a long way.
+ambiance_calme|Hopefully it stays quiet.
+ambiance_calme|I might just relax.
+ambiance_calme|Calm before the boring.
+ambiance_calme|No trouble here. At the moment.
+ambiance_calme|Quiet is underrated.
+ambiance_slums|Back in the slums. Same dirt, same trouble.
+ambiance_slums|This place is a symptom of something wrong with this city.
+ambiance_slums|You can taste the pollution in the air.
+ambiance_slums|The slums: where everyone gets left behind.
+ambiance_slums|Look at this mess. Nobody cares down here.
+ambiance_slums|Trash everywhere and nobody coming to clean it.
+ambiance_slums|Home sweet slum.
+ambiance_slums|Smoke, rust and forgotten people.
+ambiance_slums|Every wall here is stained with something.
+ambiance_slums|The slums never get better, only worse.
+ambiance_slums|Don't breathe too deep down here.
+ambiance_slums|Another broken street in the gutter.
+ambiance_slums|The rich pretend this place doesn't exist.
+ambiance_slums|They built this place to keep us out of sight.
+ambiance_slums|Fighting over scraps as usual.
+ambiance_slums|There should be more ways out of here.
+ambiance_slums|A palace above and a dump below.
+ambiance_slums|The air tastes like smoke and rust.
+ambiance_slums|Dirty water, dirty streets, dirty deals.
+ambiance_slums|If you're born here, they call it no way out.
+ambiance_slums|Nothing grows down here except trouble.
+ambiance_slums|The slums have nothing to offer but more slums.
+ambiance_slums|It's ugly, but it's home.
+ambiance_slums|Same old broken streets, same old broken dreams.
+ambiance_slums|Watch where you step. It's not mud.
+ambiance_slums|The slums don't get nicer, they get meaner.
+ambiance_slums|One more day in the gutter.
+ambiance_slums|Nobody moves here unless they have no choice.
+ambiance_slums|This neighborhood was thrown away.
+ambiance_slums|A whole district left behind and nobody cares.
+ambiance_slums|The ceiling leaks and the floor is anger.
+ambiance_slums|The poor keep the poor poor down here.
+ambiance_slums|Welcome to the bottom. Enjoy the view.
+ambiance_slums|You can hear the rats planning.
+ambiance_slums|Slums. Where the trash and the people go.
+ambiance_slums|Every inch of this place looks tired.
+ambiance_slums|Don't expect help down here.
+ambiance_slums|A bad place for good people and a good place for bad ones.
+ambiance_slums|Pollution, trash and bad intentions.
+ambiance_slums|At least the dirt doesn't judge you.
+ambiance_slums|The only thing cheap down here is life.
+ambiance_slums|The slums make tough people and tired people.
+ambiance_slums|Home of the forgotten.
+ambiance_slums|Same dump, different day.
+ambiance_slums|You learn to hold your nose and your tongue.
+ambiance_slums|The sky is brown during the day and black at night.
+ambiance_slums|Keep your head down, this place eats the careless.
+ambiance_slums|The streets here are a dead end.
+ambiance_slums|No sun gets through the smog down here.
+ambiance_slums|Every corner smells like a warning.
+ambiance_slums|This is where the city hides its people.
+ambiance_slums|They forgot us down here, if they ever knew us.
+ambiance_slums|The slums don't sleep. They just get darker.
+ambiance_slums|A hole you can't climb out of.
+ambiance_slums|Every alley is a story you don't want to hear.
+ambiance_slums|Hard streets make hard people.
+ambiance_slums|Mud, smoke, rust. That's the slums.
+ambiance_slums|This place is a trap with a postcode.
+ambiance_slums|Nobody chooses to live here twice.
+ambiance_slums|If you have a way out, take it.
+ambiance_slums|Another day in the forgotten corner.
+ambiance_industrial|Industrial district. Smoke and steel.
+ambiance_industrial|Smells like oil and bad decisions.
+ambiance_industrial|The machines never stop humming.
+ambiance_industrial|Watch out for the crates and the forklifts.
+ambiance_industrial|Factories run day and night around here.
+ambiance_industrial|Hot metal, cold hearts.
+ambiance_industrial|You can taste the grease in the air.
+ambiance_industrial|The turbines are loud today.
+ambiance_industrial|Another shift, another pile of scrap.
+ambiance_industrial|This place runs on sweat and noise.
+ambiance_industrial|Steel, smoke, and schedules.
+ambiance_industrial|Keep your distance from the machinery.
+ambiance_industrial|Not a place for fancy shoes.
+ambiance_industrial|The gears grind and the workers grind harder.
+ambiance_industrial|Everything here is loud and dirty.
+ambiance_industrial|Factories make money and make a mess.
+ambiance_industrial|Industrial work never ends.
+ambiance_industrial|Sparks flying, nobody bothered.
+ambiance_industrial|Smoke stacks reaching for the sky.
+ambiance_industrial|Rust and dust everywhere you look.
+ambiance_industrial|This district builds the city's future and forgets its workers.
+ambiance_industrial|Careful around the conveyor belts.
+ambiance_industrial|Steam everywhere, and not the nice kind.
+ambiance_industrial|Big machines, little patience.
+ambiance_industrial|Hard hats and hard faces.
+ambiance_industrial|The noise gets under your skin.
+ambiance_industrial|Every corner smells like diesel.
+ambiance_industrial|Work hard, breathe harder.
+ambiance_industrial|Another whistle, another shift.
+ambiance_industrial|If it sparks, don't touch it.
+ambiance_park|Nice to see some green around here.
+ambiance_park|The park is the only place that feels alive.
+ambiance_park|Fresh grass and less traffic. I needed this.
+ambiance_park|A nice day for a walk in the park.
+ambiance_park|Look at the trees. Shame about the city around them.
+ambiance_park|The park is calm today. So far.
+ambiance_park|Good place to clear your head.
+ambiance_park|Parks are the city's lungs.
+ambiance_park|I come here when I need to breathe.
+ambiance_park|Birds, trees, and maybe a couple of trouble makers.
+ambiance_park|Grass, benches and quiet. Perfect.
+ambiance_park|The park always feels like a break.
+ambiance_park|Look at the fountain. Wonder if it works.
+ambiance_park|A little nature in the concrete.
+ambiance_park|Somebody left trash by the bench again.
+ambiance_park|The trees are the best part of this neighborhood.
+ambiance_park|I could sit here all day.
+ambiance_park|Careful, the park gets dark at night.
+ambiance_park|A nice spot, if you ignore the noise around it.
+ambiance_park|The greyer the city, the greener the park looks.
+ambiance_park|At least here the sky is the right color.
+ambiance_park|Resting on a bench is underrated.
+ambiance_park|I love the smell of grass after the rain.
+ambiance_park|The park keeps the city from going fully insane.
+ambiance_park|Fresh air in the park. Worth the walk.
+ambiance_park|Kids playing, people resting, trouble waiting.
+ambiance_park|Nothing like a bit of nature.
+ambiance_park|The park is where the neighborhood breathes.
+ambiance_park|Sit, breathe, and keep an eye out.
+ambiance_park|The grass is a little less gray than the pavement.
+ambiance_downtown|Downtown never sleeps.
+ambiance_downtown|Busy streets and expensive everything.
+ambiance_downtown|Downtown: shiny buildings, empty smiles.
+ambiance_downtown|Watch the traffic. Everyone drives like they're late.
+ambiance_downtown|All these signs and lights. Real classy.
+ambiance_downtown|Big streets, big deals, big mouths.
+ambiance_downtown|The middle of the city. Right at the heart of it.
+ambiance_downtown|Downtown looks better in pictures.
+ambiance_downtown|Everything costs more downtown.
+ambiance_downtown|Loud, crowded, and always in a hurry.
+ambiance_downtown|Taxi drivers think they own the road.
+ambiance_downtown|Shop windows full of things you can't afford.
+ambiance_downtown|Downtown is where money changes hands.
+ambiance_downtown|Busy place. Good for business, bad for quiet.
+ambiance_downtown|Look at all these offices and all these worries.
+ambiance_downtown|The city shows off downtown.
+ambiance_downtown|Traffic everywhere. Bring patience.
+ambiance_downtown|Lights and noise around the clock.
+ambiance_downtown|Downtown runs on coffee and lies.
+ambiance_downtown|A nice place to pass through, not to stop.
+ambiance_downtown|Too many shops, too many people, too much noise.
+ambiance_downtown|The center of town and the center of trouble.
+ambiance_downtown|This is the wrong place to look lost.
+ambiance_downtown|Big buildings, cold people.
+ambiance_downtown|Downtown: where everyone is somebody's problem.
+ambiance_downtown|Neon signs and nervous glances.
+ambiance_downtown|I'd rather be anywhere but the traffic.
+ambiance_downtown|The streets here are all business.
+ambiance_downtown|A little class, a little trash, mostly concrete.
+ambiance_downtown|Keep moving or the crowd will carry you.
+ambiance_uptown|Uptown. Clean streets, cold people.
+ambiance_uptown|The air is cleaner up here and the people are colder.
+ambiance_uptown|Everyone here owns something expensive.
+ambiance_uptown|Uptown is all fine suits and fake smiles.
+ambiance_uptown|Watch out, the rich folks here don't like surprises.
+ambiance_uptown|Look at these buildings. Somebody's got money.
+ambiance_uptown|Uptown: where problems are swept under nice carpets.
+ambiance_uptown|The rich live well and worry about the wrong things.
+ambiance_uptown|Fancy houses, fancy cars, same old corruption.
+ambiance_uptown|The grass is greener up here, by design.
+ambiance_uptown|Very pretty neighborhood. Very unfriendly.
+ambiance_uptown|Money lives here. So does trouble.
+ambiance_uptown|Up here, everyone pretends to be important.
+ambiance_uptown|The upper district doesn't like the lower one.
+ambiance_uptown|All these clean streets and dirty secrets.
+ambiance_uptown|Uptown breathes money and looks at you like dirt.
+ambiance_uptown|Nice views, if you're allowed to look.
+ambiance_uptown|The rich hide behind their fences and their security.
+ambiance_uptown|Why are there so many cameras up here?
+ambiance_uptown|A little rich district with a lot to hide.
+ambiance_uptown|Up here, a bad reputation costs more than rent.
+ambiance_uptown|The homes are big and the hearts are small.
+ambiance_uptown|Uptown is quiet. The quiet money kind of quiet.
+ambiance_uptown|You can smell the perfume and the lies.
+ambiance_uptown|Nobody walks up here unless they have somewhere to be.
+ambiance_uptown|Money buys gates, not neighbors.
+ambiance_uptown|The rich stay comfortable and the rest stay out.
+ambiance_uptown|Pretty on the outside, ugly on the inside.
+ambiance_uptown|One wrong word and security is on you.
+ambiance_uptown|The rich don't want to know how the rest live.
+ambiance_mayor|The mayor lives up here. Big walls, big secrets.
+ambiance_mayor|This place is supposed to be the model neighborhood.
+ambiance_mayor|Nice and clean. Too clean.
+ambiance_mayor|A perfect little village. Almost suspicious.
+ambiance_mayor|Everything here looks expensive and afraid.
+ambiance_mayor|The mayor's district, where problems disappear.
+ambiance_mayor|All this order makes me nervous.
+ambiance_mayor|They keep the streets spotless and the mouths shut.
+ambiance_mayor|Pretending everything is fine is a full-time job here.
+ambiance_mayor|This is the showroom of the city.
+ambiance_mayor|Pretty streets, careful people, lots of guards.
+ambiance_mayor|The mayor wants everyone to think this is paradise.
+ambiance_mayor|Paradise has a budget and a security force.
+ambiance_mayor|Look how perfect everything looks. That's the point.
+ambiance_mayor|Rich homes, polished doors and nosy neighbors.
+ambiance_mayor|The mayor's area. Mind your manners.
+ambiance_mayor|Nobody causes trouble up here. Or else.
+ambiance_mayor|The prettiest place to be arrested.
+ambiance_mayor|I wonder what they're hiding behind those nice houses.
+ambiance_mayor|A village built on appearances.
+ambiance_mayor|Clean streets and quiet threats.
+ambiance_mayor|Everything is under control here. Supposedly.
+ambiance_mayor|Smiling neighbors, sharp eyes.
+ambiance_mayor|This place feels like a painting of a city.
+ambiance_mayor|The mayor's model neighborhood. No rough edges allowed.
+ambiance_mayor|They sweep all their mess into the next district.
+ambiance_mayor|Very fancy. Very artificial.
+ambiance_mayor|If you don't belong here, everyone knows it.
+ambiance_mayor|Peaceful, polished and watched.
+ambiance_mayor|The showpiece district, polished for visitors.
+ambiance_mayor|Big gates, bigger secrets.
+ambiance_mayor|Nothing out of place, except us.
+ambiance_theme_fallback|Another street in another mess.
+ambiance_theme_fallback|Same city, different problems.
+niveau_1|Floor 1: the slums. Rough start.
+niveau_1|First floor and it's already bad.
+niveau_1|Slum floor. Keep your eyes open.
+niveau_1|Floor one: smoke, dirt, and stray dogs.
+niveau_1|Bottom floor. Nobody moves down here unless they're stuck.
+niveau_1|Watch the alleys on floor 1.
+niveau_1|Floor 1 smells like pollution.
+niveau_1|First stop: the slums.
+niveau_1|You're at the bottom floor. Watch your step.
+niveau_1|Floor 1 is home to the forgotten.
+niveau_2|Floor 2: a bit higher, a bit cleaner.
+niveau_2|Second floor, still not fancy.
+niveau_2|Floor 2, more people, more noise.
+niveau_2|Another slum-ish floor, just taller.
+niveau_2|Floor 2: the middle of the slums.
+niveau_2|Things get a little nicer on floor 2. A little.
+niveau_2|Second floor. Still broke, still rough.
+niveau_2|Floor 2, where the alleys get wider.
+niveau_2|You're higher up now. Barely.
+niveau_2|Floor 2, the streets are a bit less broken.
+niveau_3|Floor 3: industrial, steamy and noisy.
+niveau_3|Factories on floor 3. Watch your head.
+niveau_3|Floor 3, smoke and machines.
+niveau_3|Industrial floor. Loud as usual.
+niveau_3|Floor 3: the city's workshop.
+niveau_3|Steel and dust on the third floor.
+niveau_3|Third floor, where the factories live.
+niveau_3|Floor 3: hard work and short tempers.
+niveau_3|The third floor runs on grease and sweat.
+niveau_3|Factories hum on floor 3.
+niveau_4|Floor 4: still industrial, still tired.
+niveau_4|Fourth floor. More pipes and smoke.
+niveau_4|Floor 4, the machines keep going.
+niveau_4|Industrial floor 4. Don't slip.
+niveau_4|Fourth floor: oil, steam, and tired workers.
+niveau_4|Floor 4, a bit quieter than the third. A bit.
+niveau_4|Higher up in the factory district.
+niveau_4|Floor 4: getting away from the worst of it.
+niveau_4|The pipes hiss on floor 4.
+niveau_4|Floor 4: people work and complain here.
+niveau_5|Floor 5: the park. Finally some grass.
+niveau_5|Floor 5, green and calm. Sort of.
+niveau_5|A park floor. Nice change.
+niveau_5|Floor 5: trees and benches.
+niveau_5|This floor has a park. Enjoy it while you can.
+niveau_5|Floor 5: the air is cleaner here.
+niveau_5|Benches, grass and a few troublemakers on floor 5.
+niveau_5|Floor 5 is the city's break room.
+niveau_5|Park floor 5. Watch the corners anyway.
+niveau_5|You can breathe a little easier on floor 5.
+niveau_6|Floor 6: park side, still quiet-ish.
+niveau_6|Floor 6, more trees and paths.
+niveau_6|Sixth floor: a green place in a gray city.
+niveau_6|Floor 6: nice enough, don't get comfy.
+niveau_6|Park floor 6, paths and people.
+niveau_6|Floor 6: grass, benches and secrets.
+niveau_6|A little greenery on floor 6.
+niveau_6|Floor 6 feels almost friendly.
+niveau_6|The trees on floor 6 are the best part.
+niveau_6|Floor 6: fresh air, for the city.
+niveau_7|Floor 7: downtown. Shops and traffic.
+niveau_7|Floor 7 is all business.
+niveau_7|Downtown on floor 7. Watch your wallet.
+niveau_7|Floor 7, busy and bright.
+niveau_7|Seventh floor: lots of stores, lots of noise.
+niveau_7|Downtown floor 7: everyone in a hurry.
+niveau_7|Floor 7: a busy city center.
+niveau_7|The shops are open on floor 7.
+niveau_7|Floor 7, where the city acts important.
+niveau_7|Traffic and neon on floor 7.
+niveau_8|Floor 8: downtown, busier than ever.
+niveau_8|Floor 8, more shops and more suits.
+niveau_8|Eighth floor: money and hurry.
+niveau_8|Floor 8, the city keeps moving.
+niveau_8|Busy streets on floor 8.
+niveau_8|Floor 8: offices and coffee.
+niveau_8|The downtown feel continues on floor 8.
+niveau_8|Floor 8, watch the crowd.
+niveau_8|Floor 8: bright signs, dark alleys.
+niveau_8|Another busy floor in the center.
+niveau_9|Floor 9: downtown's high end.
+niveau_9|Floor 9, where the money starts showing.
+niveau_9|Ninth floor: nice windows, nice cars.
+niveau_9|Floor 9 is getting fancy.
+niveau_9|Floor 9: suits and briefcases.
+niveau_9|The city gets a little richer on floor 9.
+niveau_9|Floor 9, don't look lost here.
+niveau_9|Floor 9: expensive things behind glass.
+niveau_9|Floor 9, the center's upper edge.
+niveau_9|Getting close to the rich district on floor 9.
+niveau_10|Floor 10: uptown. Watch your manners.
+niveau_10|Floor 10, the rich folks' floor.
+niveau_10|Tenth floor: fancy and unfriendly.
+niveau_10|Floor 10: money, gates and guards.
+niveau_10|Uptown starts here on floor 10.
+niveau_10|Floor 10, clean streets and cold stares.
+niveau_10|The rich live well on floor 10.
+niveau_10|Floor 10: don't touch anything.
+niveau_10|Floor 10 is all polished doors and suspicion.
+niveau_10|Uptown floor 10. Look sharp.
+niveau_11|Floor 11: more uptown, more money.
+niveau_11|Floor 11, the rich get richer.
+niveau_11|Eleventh floor: big houses, small hearts.
+niveau_11|Floor 11: expensive and very quiet.
+niveau_11|Uptown keeps going on floor 11.
+niveau_11|Floor 11, the security is watching.
+niveau_11|Floor 11: clean streets and secret problems.
+niveau_11|Fancy homes on floor 11.
+niveau_11|Floor 11: don't breathe on the furniture.
+niveau_11|The upper district's finest on floor 11.
+niveau_12|Floor 12: almost at the mayor's place.
+niveau_12|Floor 12, uptown's edge.
+niveau_12|Twelfth floor: rich, quiet, suspicious.
+niveau_12|Floor 12: the mayor's district is close.
+niveau_12|Floor 12, more gates than doors.
+niveau_12|Floor 12: fancy streets and watching eyes.
+niveau_12|Getting close to the top on floor 12.
+niveau_12|Floor 12, mind your place.
+niveau_12|The rich don't like visitors on floor 12.
+niveau_12|Floor 12: polished, pretty and paranoid.
+niveau_13|Floor 13: the mayor's village.
+niveau_13|Floor 13, everything looks perfect. Too perfect.
+niveau_13|Thirteenth floor: model neighborhood.
+niveau_13|The mayor's area begins around here.
+niveau_13|Floor 13: clean streets, careful people.
+niveau_13|Floor 13, the showpiece of the city.
+niveau_13|Floor 13: nice houses and nosy neighbors.
+niveau_13|The mayor's people like everything tidy.
+niveau_13|Floor 13, where the city hides its mess.
+niveau_13|Top of the city on floor 13.
+niveau_14|Floor 14: the mayor's inner circle.
+niveau_14|Floor 14, very fancy, very guarded.
+niveau_14|Fourteenth floor: the rich and powerful.
+niveau_14|Floor 14: the mayor's best-kept streets.
+niveau_14|Close to the top now on floor 14.
+niveau_14|Floor 14, everything is watched.
+niveau_14|Floor 14: big gates, bigger secrets.
+niveau_14|Almost at the top. Keep your head down.
+niveau_14|Floor 14, the mayor doesn't like surprises.
+niveau_14|The city's showroom, floor 14.
+niveau_15|Floor 15: the top of the city.
+niveau_15|Floor 15, the mayor's tower.
+niveau_15|The final floor. The mayor's world.
+niveau_15|Top floor: the mayor and all his power.
+niveau_15|Floor 15, where the city's decisions are made.
+niveau_15|The highest floor. Nowhere left to go but through.
+niveau_15|Floor 15: polished floors and dirty deals.
+niveau_15|At the top of the city now.
+niveau_15|Floor 15, the mayor's last line of defense.
+niveau_15|The top. Everything in this city ends here.
+metier_slumdweller|Slum life. You get used to it.
+metier_slumdweller|Born in the slums, still here.
+metier_slumdweller|The slums teach you fast.
+metier_slumdweller|Another day in the gutter.
+metier_slumdweller|We make do with what we've got.
+metier_slumdweller|They forgot us down here.
+metier_slumdweller|Slum dwellers stick together.
+metier_slumdweller|The dirt gets in your shoes and your soul.
+metier_hobo|A bench, a can, and freedom.
+metier_hobo|Spare some change?
+metier_hobo|At least the streets don't judge.
+metier_hobo|I've slept in worse places than this.
+metier_hobo|No job, no rent, no stress. Right?
+metier_hobo|Can you spare anything?
+metier_hobo|The city is my bedroom.
+metier_hobo|Not all who wander are lost. Some just have no money.
+metier_slave|One day I'll break these chains.
+metier_slave|Do what they say. For now.
+metier_slave|A slave's life is cheap around here.
+metier_slave|Keep your head down and survive.
+metier_slave|I dream about the door.
+metier_slave|They can't own my thoughts.
+metier_slave|One day, I'm running.
+metier_slave|Work, eat, sleep, repeat.
+metier_slavemaster|These slaves don't learn fast enough.
+metier_slavemaster|You can't trust slaves to do anything right.
+metier_slavemaster|Back to your posts, all of you.
+metier_slavemaster|Every one of them has a price.
+metier_slavemaster|The blocks and chains are ready.
+metier_slavemaster|A firm hand keeps them in line.
+metier_slavemaster|I could sell you by sundown.
+metier_slavemaster|Slaves are a business, not a charity.
+metier_slavemaster|You don't reason with slaves. You command them.
+metier_slavemaster|A cage is only as good as its lock.
+metier_cop|Law and order. Mostly.
+metier_cop|I've seen too much today.
+metier_cop|Keep your nose clean.
+metier_cop|Don't make me fill out paperwork.
+metier_cop|This city needs more cops. Or fewer crooks.
+metier_cop|Another shift, another mess.
+metier_cop|I'm watching the whole street.
+metier_cop|Justice is expensive around here.
+metier_guard|Nothing gets past my post.
+metier_guard|Keep moving, nothing to see.
+metier_guard|I get paid to watch.
+metier_guard|Try something. I dare you.
+metier_guard|This post is boring and I like it that way.
+metier_guard|Eyes forward, hands where I can see them.
+metier_guard|I've reported better people than you.
+metier_guard|Quiet shift. Hoping it stays that way.
+metier_soldier|Stay alert, soldier.
+metier_soldier|This place needs order.
+metier_soldier|I've seen worse combat zones.
+metier_soldier|Orders are orders.
+metier_soldier|Move along, civilian.
+metier_soldier|Keep your head down and follow the rules.
+metier_soldier|We hold this line.
+metier_soldier|War never leaves you.
+metier_bouncer|No trouble on my door.
+metier_bouncer|Step back from the entrance.
+metier_bouncer|You look like a problem.
+metier_bouncer|This place is full.
+metier_bouncer|I've tossed bigger people than you.
+metier_bouncer|Watch yourself inside.
+metier_bouncer|No weapons, no fights, no excuses.
+metier_bouncer|Don't make me move you.
+metier_bouncer|I'm paid to say no.
+metier_gangbanger|This is our turf.
+metier_gangbanger|You lost, stranger?
+metier_gangbanger|Keep walking if you know what's good.
+metier_gangbanger|The gang takes care of its own.
+metier_gangbanger|Respect the colors.
+metier_gangbanger|This block belongs to us.
+metier_gangbanger|Don't start what you can't finish.
+metier_gangbanger|We run these streets.
+metier_mugger|Empty your pockets. Just kidding. Maybe.
+metier_mugger|Nice things you got there.
+metier_mugger|The street provides. For me.
+metier_mugger|Give me one reason not to.
+metier_mugger|You're in the wrong alley.
+metier_mugger|I'm not above a little robbery.
+metier_mugger|Walk fast and don't look back.
+metier_mugger|Everyone's got something worth taking.
+metier_thief|Shiny things just find me.
+metier_thief|I wasn't looking at your pockets.
+metier_thief|Lock it or lose it.
+metier_thief|A good thief is never seen.
+metier_thief|Everything is for the taking.
+metier_thief|I used to have a real job. It was boring.
+metier_thief|Close your purse, sweetheart.
+metier_thief|You'd be surprised what people leave lying around.
+metier_drugdealer|First one's free. Lie.
+metier_drugdealer|I've got what you need.
+metier_drugdealer|Business is good.
+metier_drugdealer|You look like a customer.
+metier_drugdealer|Keep your voice down.
+metier_drugdealer|No refunds, no guarantees.
+metier_drugdealer|Every corner is a market.
+metier_drugdealer|Quality stuff. Mostly.
+metier_assassin|I'm not here for you. Today.
+metier_assassin|Stay out of my line of sight.
+metier_assassin|I have a job to do.
+metier_assassin|You didn't see me.
+metier_assassin|Quiet is my business.
+metier_assassin|I'd tell you my target, but then I'd have to...
+metier_assassin|Move along. Now.
+metier_assassin|Some people just have to go.
+metier_mafia|We take care of our friends.
+metier_mafia|This neighborhood is under our protection.
+metier_mafia|Family comes first.
+metier_mafia|Business is good when nobody asks questions.
+metier_mafia|You want something, you ask the right people.
+metier_mafia|Keep your problems to yourself.
+metier_mafia|Respect is everything.
+metier_mafia|A favor is never free.
+metier_mobster|This block is our business.
+metier_mobster|You talking to me?
+metier_mobster|Mind your own business, pal.
+metier_mobster|Respect the family.
+metier_mobster|I know people. Dangerous people.
+metier_mobster|Some debts are paid in blood.
+metier_mobster|You've got a lot of nerve.
+metier_mobster|Trouble finds people who look for it.
+metier_cannibal|You smell... tasty.
+metier_cannibal|Fresh meat.
+metier_cannibal|Have you got a moment? I'm hungry.
+metier_cannibal|Don't run. It makes it worse.
+metier_cannibal|Dinner is served.
+metier_cannibal|You look like you'd pair well with sauce.
+metier_cannibal|I'm not picky. Much.
+metier_cannibal|Stay a while. Forever.
+metier_vampire|You look like a snack.
+metier_vampire|The night suits me.
+metier_vampire|I don't eat. I drink.
+metier_vampire|You're standing in my light.
+metier_vampire|Stick around. I'm thirsty.
+metier_vampire|Your neck looks interesting.
+metier_vampire|I've lived long enough to know your type.
+metier_vampire|Evening. Come closer.
+metier_werewolf|I smell something... fresh.
+metier_werewolf|Full moon tonight. Bad timing.
+metier_werewolf|You should run. Really.
+metier_werewolf|I can hear your heartbeat.
+metier_werewolf|Stay downwind of me.
+metier_werewolf|Some instincts you can't fight.
+metier_werewolf|Don't make me angry.
+metier_werewolf|I'm not myself on nights like this.
+metier_zombie|Grraaagh...
+metier_zombie|Buuuh...
+metier_zombie|Braaaains...
+metier_zombie|Unnnh...
+metier_zombie|Hrrrgg...
+metier_zombie|Haaa...
+metier_zombie|Raaah...
+metier_zombie|Mmmhh...
+metier_robot|BEEP. OBSERVATION LOGGED.
+metier_robot|UNIT ONLINE.
+metier_robot|HUMAN DETECTED. STATUS: SUSPICIOUS.
+metier_robot|CALCULATING... MOVE ALONG.
+metier_robot|THREAT ASSESSMENT: LOW.
+metier_robot|COMMAND NOT RECOGNIZED.
+metier_robot|SYSTEMS NOMINAL.
+metier_robot|PLEASE STAND CLEAR OF MY SENSORS.
+metier_alien|Your species is... interesting.
+metier_alien|Take me to your leader.
+metier_alien|You look edible. Wrong planet.
+metier_alien|Earth is warm this time of year.
+metier_alien|Your planet has many problems.
+metier_alien|Observing. Always observing.
+metier_alien|Your technology is adorable.
+metier_alien|We come in peace. Mostly.
+metier_mayor|This city runs because of me.
+metier_mayor|Keep the streets clean and the votes coming.
+metier_mayor|I am the mayor. Remember it.
+metier_mayor|Look at my beautiful district.
+metier_mayor|Law, order, and my face on every wall.
+metier_mayor|I don't answer to people like you.
+metier_mayor|Welcome to my city. Don't cause trouble.
+metier_mayor|I built this city with my own two hands. Ask anyone.
+metier_mayor|Everything is fine. I am in charge.
+metier_mayor|Reelect me and keep your mouth shut.
+metier_banker|Money never sleeps. Neither do I.
+metier_banker|Your account is looking... light.
+metier_banker|Time is money, and you're wasting both.
+metier_banker|Invest wisely. Or don't invest at all.
+metier_banker|I count coins. I don't count feelings.
+metier_banker|You can't afford my time.
+metier_banker|Everything has a price, and I set it.
+metier_banker|Rich is a mindset. Mostly it's money.
+metier_investmentbanker|The market is nervous today.
+metier_investmentbanker|I own the place, practically.
+metier_investmentbanker|Money makes money. Simple.
+metier_investmentbanker|You're looking at the real power here.
+metier_investmentbanker|Let's talk numbers. Or not.
+metier_investmentbanker|I don't do small change.
+metier_investmentbanker|The economy is my playground.
+metier_investmentbanker|Everyone wants a piece of the pie.
+metier_manager|Management keeps things running.
+metier_manager|I take a cut of everything.
+metier_manager|You don't like it? File a complaint. To me.
+metier_manager|Orders come from above. Me.
+metier_manager|I make sure the numbers go up.
+metier_manager|The little people are the real problem.
+metier_manager|Work smarter, not harder. Or just work.
+metier_manager|I'm the manager. That's all you need to know.
+metier_doctor|Don't bleed on the floor.
+metier_doctor|Need some patching up?
+metier_doctor|I've seen worse. Barely.
+metier_doctor|Health care isn't cheap.
+metier_doctor|Take two of these and come back if you're not dead.
+metier_doctor|I'm a doctor, not a miracle worker.
+metier_doctor|Your symptoms are concerning.
+metier_doctor|Wash your hands. Please.
+metier_scientist|Fascinating specimen.
+metier_scientist|Do you mind if I run a test?
+metier_scientist|The data is not lying.
+metier_scientist|Science never sleeps.
+metier_scientist|This could go horribly wrong. Probably will.
+metier_scientist|Hold still. For science.
+metier_scientist|I have a theory about you.
+metier_scientist|Results are inconclusive. Mostly.
+metier_bartender|What'll it be?
+metier_bartender|Rough day? Have a drink.
+metier_bartender|I hear everything in this bar.
+metier_bartender|No tab. Cash only.
+metier_bartender|You look like you need something strong.
+metier_bartender|Don't start a fight in my bar.
+metier_bartender|It's always the quiet ones.
+metier_bartender|Another one? I know the feeling.
+metier_shopkeeper|Look around, plenty in stock.
+metier_shopkeeper|No refunds.
+metier_shopkeeper|I've got what you need.
+metier_shopkeeper|Hands off the merchandise.
+metier_shopkeeper|Time is money. Buy something.
+metier_shopkeeper|Special offer: everything costs.
+metier_shopkeeper|You break it, you buy it.
+metier_shopkeeper|Keep browsing.
+metier_clerk|Take a number. Or don't.
+metier_clerk|I just work here.
+metier_clerk|Paperwork, paperwork, paperwork.
+metier_clerk|Please fill out this form.
+metier_clerk|Next in line.
+metier_clerk|I've been doing this for way too long.
+metier_clerk|That's not my department.
+metier_clerk|Come back tomorrow.
+metier_officeworker|Coffee. Need coffee.
+metier_officeworker|Another day at the desk.
+metier_officeworker|I've got deadlines.
+metier_officeworker|Did you get that memo?
+metier_officeworker|Working late again.
+metier_officeworker|The boss is out today. Relax.
+metier_officeworker|This building is a maze.
+metier_officeworker|Just another shift.
+metier_janitor|Someone has to clean up this mess.
+metier_janitor|I've seen things in these halls.
+metier_janitor|Watch the wet floor.
+metier_janitor|People are pigs. I work hard for these floors.
+metier_janitor|Tough day, huh?
+metier_janitor|Mind the puddle.
+metier_janitor|I know all the secrets in this place. I clean them up.
+metier_janitor|Quiet work, quiet life.
+metier_cook|Order up!
+metier_cook|Careful, it's hot.
+metier_cook|I've got a stew going.
+metier_cook|Don't touch the food.
+metier_cook|You look hungry.
+metier_cook|The kitchen is my kingdom.
+metier_cook|No complaints from me. Only from customers.
+metier_cook|Watch your fingers.
+metier_waiter|Right this way. Or not.
+metier_waiter|What can I get you?
+metier_waiter|The chef is... busy.
+metier_waiter|Tip first, service later.
+metier_waiter|I've been on my feet all day.
+metier_waiter|Please don't make a scene.
+metier_waiter|Your table is not ready. It may never be.
+metier_waiter|It's been a long shift.
+metier_jock|Step off the field.
+metier_jock|You call that a workout?
+metier_jock|Looking for a race?
+metier_jock|Strong body, strong opinions.
+metier_jock|I own this gym.
+metier_jock|Don't skip leg day.
+metier_jock|Try and keep up.
+metier_jock|You're either with the team or you're a problem.
+metier_nerd|Actually, technically...
+metier_nerd|Do you have a moment to talk?
+metier_nerd|This place has terrible logic.
+metier_nerd|I've read about places like this.
+metier_nerd|Where's the nearest computer?
+metier_nerd|Nobody appreciates the details.
+metier_nerd|I could tell you something interesting, but you wouldn't get it.
+metier_nerd|Check your data.
+metier_comedian|Tough crowd.
+metier_comedian|Is this thing on?
+metier_comedian|I've had better shows. In the hospital.
+metier_comedian|Don't mention my mother.
+metier_comedian|That's a joke. Laugh.
+metier_comedian|I'm funny. You're just not paying attention.
+metier_comedian|Anybody got a job for a comedian?
+metier_comedian|I'll be here all night.
+metier_wrestler|I eat punks like you for breakfast.
+metier_wrestler|You want a piece?
+metier_wrestler|The ring is my home.
+metier_wrestler|Hit me. See what happens.
+metier_wrestler|Big muscles, bigger temper.
+metier_wrestler|I never lose.
+metier_wrestler|You're in the wrong weight class.
+metier_wrestler|Let's rumble.
+metier_firefighter|Hot in here. Really.
+metier_firefighter|Fire safety first.
+metier_firefighter|I've seen this place burn before.
+metier_firefighter|Watch the smoke.
+metier_firefighter|Stay low and get out.
+metier_firefighter|Where's the fire? No, seriously.
+metier_firefighter|I've pulled worse things out of buildings.
+metier_firefighter|All clear for now.
+metier_courier|Special delivery.
+metier_courier|On the clock. Move.
+metier_courier|I know every shortcut in this city.
+metier_courier|Package not for you. Keep moving.
+metier_courier|No time to chat.
+metier_courier|Legs of steel.
+metier_courier|You look lost. I can't help.
+metier_courier|Running late as usual.
+bavardage_paire|Nice weather, huh?||Yeah, if you like smog.
+bavardage_paire|You hear about the mayor?||I heard he's hiding something.
+bavardage_paire|Busy day today.||Same as every day down here.
+bavardage_paire|I could really use a drink.||I could use ten.
+bavardage_paire|You see those rich folks?||They wouldn't look at us twice.
+bavardage_paire|What's that smell?||Probably just the neighborhood.
+bavardage_paire|The cops are out in force.||They always show up when it's too late.
+bavardage_paire|I don't trust this street.||Smart. I don't either.
+bavardage_paire|Did you hear a shot?||Nope. And I'm not going to look.
+bavardage_paire|Rent's due again.||Don't remind me.
+bavardage_paire|Nice suit on that guy.||Probably stolen.
+bavardage_paire|Things have to get better, right?||Sure. Any century now.
+bavardage_paire|I'm starving.||I know a guy selling questionable food.
+bavardage_paire|You working today?||I'm working hard at avoiding work.
+bavardage_paire|Watch out for the gangs.||I'm already watching for everyone.
+bavardage_paire|What do you think of the mayor?||He's a crook in a nice suit.
+bavardage_paire|Did you see the fight?||No. And neither did you.
+bavardage_paire|These streets are getting worse.||They were always bad. You just notice now.
+bavardage_paire|I need a vacation.||Try the park. It's cheap.
+bavardage_paire|You carrying any cash?||Even if I were, it's not for you.
+bavardage_paire|Did you hear that alarm?||Somebody's night just got worse.
+bavardage_paire|Why are you out so late?||Because the rent isn't going to pay itself.
+bavardage_paire|I heard there's money downtown.||There's money everywhere. None of it's ours.
+bavardage_paire|You like living here?||Living is a strong word.
+bavardage_paire|The mayor's building is huge.||Built on our backs, that's what it is.
+bavardage_paire|I saw a weird guy in the alley.||Define weird around here.
+bavardage_paire|Who's in charge here?||Nobody. That's the problem.
+bavardage_paire|You want to grab a drink?||I'd rather keep my money and my health.
+bavardage_paire|I'm thinking about leaving town.||Where are you going to go? Every town is the same.
+bavardage_paire|Nice night, isn't it?||If you ignore the sirens.
+bavardage_paire|That alley looks dangerous.||They all do. That's the charm.
+bavardage_paire|Have you seen a doctor lately?||Can't afford one.
+bavardage_paire|The rich are in their tower again.||Let them stay there.
+bavardage_paire|I'm so tired of this job.||Join the club. We meet every day.
+bavardage_paire|You're new around here, right?||Is it that obvious?
+bavardage_paire|Keep your head down.||Always do.
+bavardage_paire|What's the plan for today?||Survive. Same as yesterday.
+bavardage_paire|You trust that guy?||I don't trust anyone who smiles that much.
+bavardage_paire|Why are they all staring?||They don't get many new faces.
+bavardage_paire|It's too quiet.||That's when it gets dangerous.

@@ -251,8 +251,23 @@ public static partial class OfflineAI
 				{
 					continue;
 				}
-				string opening = PickLine("bavardage_ouverture");
-				string reply = PickLine("bavardage_reponse");
+				string opening = null;
+				string reply = null;
+				string pair = PickLine("bavardage_paire");
+				if (pair != null)
+				{
+					int sep = pair.IndexOf("||", StringComparison.Ordinal);
+					if (sep > 0 && sep + 2 < pair.Length)
+					{
+						opening = pair.Substring(0, sep).Trim();
+						reply = pair.Substring(sep + 2).Trim();
+					}
+				}
+				if (string.IsNullOrEmpty(opening) || string.IsNullOrEmpty(reply))
+				{
+					opening = PickLine("bavardage_ouverture");
+					reply = PickLine("bavardage_reponse");
+				}
 				if (opening == null || reply == null)
 				{
 					return;

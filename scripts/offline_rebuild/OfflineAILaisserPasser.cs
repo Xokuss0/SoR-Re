@@ -306,5 +306,8 @@ public static partial class OfflineAI
 		public bool GreetReady = true;
 		public float GreetNext;
 		public float MuteTrace;
+		public bool GreetOnceSeeded;
+		public bool WillGreetOnce;
+		public bool GreetNeutralBlocked;
 	}
 }

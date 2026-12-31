@@ -17,7 +17,7 @@ modified; every run uses workspace copies and isolated save directories.
   and a full network catalogue (659 RPCs, 176 SyncVars, 176 URLs).
 - **Offline rebuild pipeline**: the decompiled source is staged into a fresh Unity
   project, converted (C# 10 → 9, 4,544 namespace rewrites), repaired, patched with
-  **177 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
+  **206 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
   AI features, chunk packs, Workshop characters), compiled, validated
   (4/4 scenes, 902/902 prefabs, 0 errors) and built.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to

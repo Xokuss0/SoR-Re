@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T14:02:21Z",
-  "elapsed_sec": 29.0,
+  "generated_at_utc": "2026-12-31T16:25:35Z",
+  "elapsed_sec": 29.01,
   "checks_total": 26,
   "checks_passed": 26,
   "checks_failed": 0,
@@ -91,7 +91,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.51,
+      "seconds": 0.5,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +121,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.25,
+      "seconds": 0.24,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -159,7 +159,7 @@
     {
       "name": "monoscripts_2997",
       "ok": true,
-      "seconds": 0.02,
+      "seconds": 0.06,
       "detail": {
         "total": 2997,
         "mapped": 2247,
@@ -190,7 +190,7 @@
     {
       "name": "monobehaviours_48751",
       "ok": true,
-      "seconds": 0.22,
+      "seconds": 0.21,
       "detail": {
         "total": 48751,
         "decoded": 48365,
@@ -261,7 +261,7 @@
     {
       "name": "assetripper_export",
       "ok": true,
-      "seconds": 0.31,
+      "seconds": 0.28,
       "detail": {
         "checks": {
           "total_files_13054": true,
@@ -315,7 +315,7 @@
     {
       "name": "tool_provenance",
       "ok": true,
-      "seconds": 0.2,
+      "seconds": 0.17,
       "detail": {
         "assetripper_file_checks": {
           "AssetRipper.GUI.Free": true,
@@ -332,7 +332,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.75,
+      "seconds": 0.76,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -530,7 +530,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.3,
+      "seconds": 0.59,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -574,7 +574,7 @@
     {
       "name": "runtime_validation",
       "ok": true,
-      "seconds": 6.68,
+      "seconds": 8.13,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -614,7 +614,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": true,
-      "seconds": 2.65,
+      "seconds": 2.5,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -758,7 +758,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.87,
+      "seconds": 3.61,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -789,7 +789,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.93,
+      "seconds": 3.19,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -834,7 +834,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.79,
+      "seconds": 1.63,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -859,7 +859,7 @@
     {
       "name": "unity_project_validation",
       "ok": true,
-      "seconds": 1.55,
+      "seconds": 1.45,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -878,7 +878,7 @@
     {
       "name": "unity_player_build_launch",
       "ok": true,
-      "seconds": 1.67,
+      "seconds": 1.62,
       "detail": {
         "errors": [],
         "build_status": "passed",
@@ -923,7 +923,7 @@
     {
       "name": "unity_interactive_open",
       "ok": true,
-      "seconds": 0.01,
+      "seconds": 0.03,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -944,7 +944,7 @@
           "archived_run_utc": "2026-12-17T19:55:18Z",
           "archived_live_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
           "frozen_sample_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
-          "current_live_prefs_sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+          "current_live_prefs_sha256": "f1cd454e0042c7e6af8d6c60f2f87c3b1e8b65602ce403946463e9343b028ab0",
           "current_live_prefs_differs": true,
           "note": "the recorded 2026-12-17 GUI run kept the live prefs equal to the sample; the live prefs change when the user plays the Steam game, so current drift is recorded, not treated as a regression"
         }
@@ -953,7 +953,7 @@
     {
       "name": "hashes_unchanged",
       "ok": true,
-      "seconds": 3.79,
+      "seconds": 3.55,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
@@ -1025,7 +1025,7 @@
           {
             "path": "./saves/prefs",
             "expected": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
-            "live": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8"
+            "live": "f1cd454e0042c7e6af8d6c60f2f87c3b1e8b65602ce403946463e9343b028ab0"
           }
         ],
         "live_save_missing": [],
@@ -1034,8 +1034,8 @@
         "live_saves_modified_since_baseline": 9,
         "live_saves_moved_after_baseline": 9,
         "rebased": true,
-        "snapshot_rewritten": false,
-        "snapshot_rebased_at_utc": "2026-12-31T01:56:43Z",
+        "snapshot_rewritten": true,
+        "snapshot_rebased_at_utc": "2026-12-31T16:25:35Z",
         "live_unlisted_non_save_files": 108,
         "live_files_total": 122,
         "live_unlisted_not_predating_session": 107,

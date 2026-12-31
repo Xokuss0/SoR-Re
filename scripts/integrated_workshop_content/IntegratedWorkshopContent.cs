@@ -1,6 +1,8 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
+using System.Runtime.Serialization.Formatters.Binary;
 using UnityEngine;
 
 public static class IntegratedWorkshopContent
@@ -71,6 +73,126 @@ public static class IntegratedWorkshopContent
 		catch (Exception e3)
 		{
 			Debug.LogError("[IntegratedWorkshopContent] Install failed: " + e3);
+		}
+	}
+
+
+	/// <summary>
+	/// Fills the 16 custom-character slots of the character-select grid with the bundled
+	/// Workshop characters (sorted by name) when the slots are empty, and saves the unlock
+	/// data. Any custom character already present is kept. Characters beyond 16 stay
+	/// available through Character Creation > Load Character (all are in CloudData/Characters).
+	/// </summary>
+	public static void FillCustomCharacterSlots(GameController gc)
+	{
+		try
+		{
+			if (gc == null || gc.sessionDataBig == null || gc.sessionDataBig.customCharacterSlots == null)
+			{
+				return;
+			}
+			if (gc.sessionDataBig.customCharacterSlotsDetails == null)
+			{
+				gc.sessionDataBig.customCharacterSlotsDetails = new List<SaveCharacterData>();
+			}
+			List<string> slots = gc.sessionDataBig.customCharacterSlots;
+			List<SaveCharacterData> details = gc.sessionDataBig.customCharacterSlotsDetails;
+			while (details.Count < 16)
+			{
+				details.Add(new SaveCharacterData());
+			}
+			string charactersRoot = Path.Combine(Path.Combine(OfflineSaveStore.DataRoot, "CloudData"), "Characters");
+			if (!Directory.Exists(charactersRoot))
+			{
+				return;
+			}
+			string[] dirs = Directory.GetDirectories(charactersRoot);
+			Array.Sort(dirs, StringComparer.Ordinal);
+			bool changed = false;
+			int filled = 0;
+			for (int d = 0; d < dirs.Length; d++)
+			{
+				string name = Path.GetFileName(dirs[d]);
+				if (string.IsNullOrEmpty(name))
+				{
+					continue;
+				}
+				string dat = Path.Combine(dirs[d], name + ".dat");
+				if (!File.Exists(dat))
+				{
+					continue;
+				}
+				bool already = false;
+				for (int i = 0; i < slots.Count; i++)
+				{
+					if (slots[i] == name)
+					{
+						already = true;
+						break;
+					}
+				}
+				if (already)
+				{
+					continue;
+				}
+				int free = -1;
+				for (int i = 0; i < 16 && i < slots.Count; i++)
+				{
+					if (string.IsNullOrEmpty(slots[i]))
+					{
+						free = i;
+						break;
+					}
+				}
+				if (free < 0)
+				{
+					break;
+				}
+				SaveCharacterData data = null;
+				try
+				{
+					using (FileStream fs = File.OpenRead(dat))
+					{
+						BinaryFormatter formatter = new BinaryFormatter();
+						data = (SaveCharacterData)formatter.Deserialize(fs);
+					}
+				}
+				catch (Exception)
+				{
+					continue;
+				}
+				if (data == null)
+				{
+					continue;
+				}
+				while (slots.Count <= free)
+				{
+					slots.Add("");
+				}
+				while (details.Count <= free)
+				{
+					details.Add(new SaveCharacterData());
+				}
+				slots[free] = name;
+				details[free] = data;
+				changed = true;
+				filled++;
+			}
+			if (changed)
+			{
+				Debug.Log("[IntegratedWorkshopContent] Custom character slots filled from bundled characters: " + filled);
+				try
+				{
+					gc.unlocks.SaveUnlockData(consoleCheck: false);
+				}
+				catch (Exception)
+				{
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			Debug.LogError("[IntegratedWorkshopContent] FillCustomCharacterSlots failed: " + e);
 		}
 	}
 

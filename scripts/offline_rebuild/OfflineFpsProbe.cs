@@ -29,6 +29,22 @@ public class OfflineFpsProbe : MonoBehaviour
 	private string resultPath;
 	private List<float> frames = new List<float>(8192);
 	private string lastError = "";
+	// Load timing probe (armed separately by loadprobe.on): writes the timeline of a
+	// level load (scene changes, loadAmount steps, loadComplete flags, gameplay start).
+	private string loadFlagPath;
+	private string loadResultPath;
+	private bool loadArmed;
+	private float loadStart;
+	private float loadPoll;
+	private float loadFinishAt;
+	private float lastLoadAmount = -999f;
+	private string lastScene = "";
+	private bool lastLoadComplete;
+	private bool lastLoadCompleteReally;
+	private bool lastTitleScreen;
+	private bool lastOnMenu;
+	private bool lastPlayerPresent;
+	private List<string> loadEvents = new List<string>(64);
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
 	private static void Boot()
@@ -65,6 +81,8 @@ public class OfflineFpsProbe : MonoBehaviour
 		flagPath = Path.Combine(root, "fpsprobe.on");
 		secondsPath = Path.Combine(root, "fpsprobe.seconds");
 		resultPath = Path.Combine(root, "fpsprobe-result.json");
+		loadFlagPath = Path.Combine(root, "loadprobe.on");
+		loadResultPath = Path.Combine(root, "loadprobe-result.json");
 	}
 
 	private static string Env(string name, string fallback)
@@ -100,6 +118,7 @@ public class OfflineFpsProbe : MonoBehaviour
 		try
 		{
 			EnsurePaths();
+			UpdateLoadProbe();
 			if (!armed && !measuring)
 			{
 				checkTimer -= Time.unscaledDeltaTime;
@@ -243,6 +262,11 @@ public class OfflineFpsProbe : MonoBehaviour
 			sb.Append("  \"width\": ").Append(Screen.width).Append(",\n");
 			sb.Append("  \"height\": ").Append(Screen.height).Append(",\n");
 			sb.Append("  \"quality\": \"").Append(JsonEscape(GetQualityName())).Append("\",\n");
+			sb.Append("  \"lighting\": \"").Append(JsonEscape((gc != null && gc.lightingType != null) ? gc.lightingType : "")).Append("\",\n");
+			sb.Append("  \"offline_lighting\": \"").Append(JsonEscape(OfflineOptions.LightingMode ?? "")).Append("\",\n");
+			sb.Append("  \"particles\": ").Append(OfflineOptions.ParticleLimit.ToString("0.00", CultureInfo.InvariantCulture)).Append(",\n");
+			sb.Append("  \"ai_tick_divisor\": ").Append(OfflineOptions.AiTickDivisor).Append(",\n");
+			sb.Append("  \"camera_distance\": ").Append(OfflineOptions.CameraDistance.ToString("0.00", CultureInfo.InvariantCulture)).Append(",\n");
 			sb.Append("  \"target_frame_rate\": ").Append(Application.targetFrameRate).Append(",\n");
 			sb.Append("  \"vsync\": ").Append(QualitySettings.vSyncCount).Append(",\n");
 			sb.Append("  \"level\": ").Append(level).Append(",\n");
@@ -268,6 +292,186 @@ public class OfflineFpsProbe : MonoBehaviour
 		{
 			UnityEngine.Debug.LogWarning("[FpsProbe] write failed: " + e.Message);
 		}
+	}
+
+	private void AddLoadEvent(string text)
+	{
+		if (loadEvents.Count >= 800)
+		{
+			return;
+		}
+		float t = Time.realtimeSinceStartup - loadStart;
+		loadEvents.Add(t.ToString("0.00", CultureInfo.InvariantCulture) + "s " + text);
+	}
+
+	private void UpdateLoadProbe()
+	{
+		if (!loadArmed)
+		{
+			loadPoll -= Time.unscaledDeltaTime;
+			if (loadPoll > 0f)
+			{
+				return;
+			}
+			loadPoll = 0.25f;
+			if (!File.Exists(loadFlagPath))
+			{
+				return;
+			}
+			loadArmed = true;
+			loadStart = Time.realtimeSinceStartup;
+			loadFinishAt = 0f;
+			loadEvents.Clear();
+			lastLoadAmount = -999f;
+			lastScene = "\u0001";
+			lastLoadComplete = false;
+			lastLoadCompleteReally = false;
+			lastTitleScreen = false;
+			lastOnMenu = false;
+			lastPlayerPresent = false;
+			AddLoadEvent("loadprobe armed");
+			return;
+		}
+		float now = Time.realtimeSinceStartup;
+		float t = now - loadStart;
+		GameController gc = GameController.gameController;
+		try
+		{
+			string scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+			if (scene == null)
+			{
+				scene = "";
+			}
+			if (scene != lastScene)
+			{
+				lastScene = scene;
+				AddLoadEvent("scene=" + scene);
+			}
+		}
+		catch
+		{
+		}
+		if (gc != null)
+		{
+			if (gc.mainGUI != null && gc.mainGUI.menuGUI != null)
+			{
+				if (gc.mainGUI.menuGUI.titleScreen != lastTitleScreen)
+				{
+					lastTitleScreen = gc.mainGUI.menuGUI.titleScreen;
+					AddLoadEvent("titleScreen=" + (lastTitleScreen ? "1" : "0"));
+				}
+				if (gc.mainGUI.menuGUI.onMenu != lastOnMenu)
+				{
+					lastOnMenu = gc.mainGUI.menuGUI.onMenu;
+					AddLoadEvent("onMenu=" + (lastOnMenu ? "1" : "0"));
+				}
+			}
+			float la = -1f;
+			try
+			{
+				if (gc.proTip != null)
+				{
+					la = gc.proTip.loadAmount;
+				}
+			}
+			catch
+			{
+			}
+			if (Mathf.Abs(la - lastLoadAmount) > 0.005f)
+			{
+				lastLoadAmount = la;
+				AddLoadEvent("loadAmount=" + la.ToString("0.00", CultureInfo.InvariantCulture));
+			}
+			if (gc.loadComplete != lastLoadComplete)
+			{
+				lastLoadComplete = gc.loadComplete;
+				AddLoadEvent("loadComplete=" + (lastLoadComplete ? "1" : "0"));
+			}
+			if (gc.loadCompleteReally != lastLoadCompleteReally)
+			{
+				lastLoadCompleteReally = gc.loadCompleteReally;
+				AddLoadEvent("loadCompleteReally=" + (lastLoadCompleteReally ? "1" : "0"));
+			}
+			bool present = false;
+			try
+			{
+				present = gc.playerControl != null && gc.playerControl.player != null && gc.playerControl.player.Length > 0 && gc.playerControl.player[0] != null;
+			}
+			catch
+			{
+			}
+			if (present != lastPlayerPresent)
+			{
+				lastPlayerPresent = present;
+				AddLoadEvent("player=" + (present ? "1" : "0"));
+			}
+		}
+		bool gameplay = false;
+		try
+		{
+			gameplay = IsGameplay(gc);
+		}
+		catch
+		{
+			gameplay = false;
+		}
+		if (gameplay && loadFinishAt <= 0f)
+		{
+			loadFinishAt = now + 1.5f;
+			AddLoadEvent("gameplay reached");
+		}
+		if (loadFinishAt > 0f && now >= loadFinishAt)
+		{
+			WriteLoadResult(gc, t, "ok");
+		}
+		else if (t > 240f)
+		{
+			WriteLoadResult(gc, t, "timeout");
+		}
+	}
+
+	private void WriteLoadResult(GameController gc, float seconds, string status)
+	{
+		try
+		{
+			StringBuilder sb = new StringBuilder();
+			sb.Append("{\n");
+			sb.Append("  \"status\": \"").Append(status).Append("\",\n");
+			sb.Append("  \"seconds\": ").Append(seconds.ToString("0.00", CultureInfo.InvariantCulture)).Append(",\n");
+			sb.Append("  \"scene\": \"").Append(JsonEscape(lastScene ?? "")).Append("\",\n");
+			sb.Append("  \"lighting\": \"").Append(JsonEscape((gc != null && gc.lightingType != null) ? gc.lightingType : "")).Append("\",\n");
+			sb.Append("  \"offline_lighting\": \"").Append(JsonEscape(OfflineOptions.LightingMode ?? "")).Append("\",\n");
+			sb.Append("  \"quality\": \"").Append(JsonEscape(GetQualityName())).Append("\",\n");
+			sb.Append("  \"particles\": ").Append(OfflineOptions.ParticleLimit.ToString("0.00", CultureInfo.InvariantCulture)).Append(",\n");
+			sb.Append("  \"ai_tick_divisor\": ").Append(OfflineOptions.AiTickDivisor).Append(",\n");
+			sb.Append("  \"camera_distance\": ").Append(OfflineOptions.CameraDistance.ToString("0.00", CultureInfo.InvariantCulture)).Append(",\n");
+			sb.Append("  \"target_frame_rate\": ").Append(Application.targetFrameRate).Append(",\n");
+			sb.Append("  \"vsync\": ").Append(QualitySettings.vSyncCount).Append(",\n");
+			sb.Append("  \"width\": ").Append(Screen.width).Append(",\n");
+			sb.Append("  \"height\": ").Append(Screen.height).Append(",\n");
+			sb.Append("  \"device_model\": \"").Append(JsonEscape(SystemInfo.deviceModel)).Append("\",\n");
+			sb.Append("  \"events\": [\n");
+			for (int i = 0; i < loadEvents.Count; i++)
+			{
+				sb.Append("    \"").Append(JsonEscape(loadEvents[i])).Append("\"");
+				sb.Append(i + 1 < loadEvents.Count ? ",\n" : "\n");
+			}
+			sb.Append("  ]\n");
+			sb.Append("}\n");
+			File.WriteAllText(loadResultPath, sb.ToString());
+			if (File.Exists(loadFlagPath))
+			{
+				File.Delete(loadFlagPath);
+			}
+			UnityEngine.Debug.Log("[LoadProbe] wrote " + loadResultPath + " seconds=" + seconds.ToString("0.00", CultureInfo.InvariantCulture));
+		}
+		catch (Exception e)
+		{
+			UnityEngine.Debug.LogWarning("[LoadProbe] write failed: " + e.Message);
+		}
+		loadArmed = false;
+		loadFinishAt = 0f;
+		loadPoll = 0.5f;
 	}
 
 	private static string GetQualityName()
