@@ -7,11 +7,12 @@ using UnityEngine.UI;
 /// - one pixelated analog movement stick on the left (moves and aims: attack follows the walk direction),
 /// - four pixel face buttons A/B/X/Y on the right: A = Attack, B = Interact, X = Items, Y = Ability,
 /// - a small MENU button top-right.
-/// The player is forced to the gamepad controller path (controllerType "Gamepad", Xbox scheme), so the
-/// game behaves like a gamepad player: walking sets the facing, guns use the movement direction
-/// (Gun.FindWeaponAngleGamepad reads the stick axes from PlayerControl), and the UI shows gamepad labels.
+/// The player is put on the gamepad controller path once per player agent (controllerType "Gamepad",
+/// Xbox scheme), so the game behaves like a gamepad player: walking sets the facing, guns use the
+/// movement direction (Gun.FindWeaponAngleGamepad reads the stick axes from PlayerControl), and the UI
+/// shows gamepad labels. There is no aim stick and no aim override: facing follows movement.
 /// Inputs are injected through the OfflineTouch patches: PlayerControl.keyCheck/keyCheckHeld and the
-/// gamut pad branch of PlayerControl.Update use PressedButton/HeldButton, PlayerControl.Update calls
+/// gamepad branch of PlayerControl.Update use PressedButton/HeldButton, PlayerControl.Update calls
 /// Apply for the axes and interact/inventory/menu edges. In the inventory only the X (Items) button
 /// stays visible to close it; a single tap on an item slot uses/equips it (InvSlot patch).
 /// </summary>
@@ -19,9 +20,6 @@ public class OfflineTouch : MonoBehaviour
 {
 	public static OfflineTouch instance;
 	public static bool Enabled;
-	// Kept for the old aim patches: AimActive is always false, facing follows movement.
-	public static bool AimActive;
-	public static float AimAngleDeg = 90f;
 
 	private static float axisX;
 	private static float axisY;
@@ -42,6 +40,7 @@ public class OfflineTouch : MonoBehaviour
 
 	private bool inventoryMode;
 	private bool gameplayNow;
+	private int forcedAgentId = -1;
 	private int joyFinger = -1;
 	private int attackFinger = -1;
 	private int interactFinger = -1;
@@ -107,7 +106,6 @@ public class OfflineTouch : MonoBehaviour
 				return;
 			}
 			Enabled = true;
-			AimActive = false;
 			GameObject go = new GameObject("OfflineTouch");
 			UnityEngine.Object.DontDestroyOnLoad(go);
 			instance = go.AddComponent<OfflineTouch>();
@@ -265,44 +263,50 @@ public class OfflineTouch : MonoBehaviour
 		return true;
 	}
 
-	private static void ForceGamepad(GameController gc)
+	// Forces the gamepad controller path once per player agent (again when a new agent spawns,
+	// e.g. after a level load). Cheap when already applied: one instance-id compare per frame.
+	private void ForceGamepad(GameController gc)
 	{
+		if (gc == null || gc.mainGUI == null || gc.mainGUI.menuGUI == null)
+		{
+			return;
+		}
+		if (!gc.loadCompleteReally || gc.mainGUI.menuGUI.titleScreen || gc.mainGUI.menuGUI.onMenu || gc.mainGUI.openedCharacterSelect || gc.mainGUI.openedCharacterCreation)
+		{
+			return;
+		}
+		Agent p = gc.playerAgent;
+		if (p == null && gc.playerControl != null && gc.playerControl.player != null && gc.playerControl.player.Length > 0)
+		{
+			p = gc.playerControl.player[0];
+		}
+		if (p == null)
+		{
+			forcedAgentId = -1;
+			return;
+		}
+		int id = p.GetInstanceID();
+		if (id == forcedAgentId)
+		{
+			return;
+		}
+		forcedAgentId = id;
 		try
 		{
-			if (gc == null || gc.mainGUI == null || gc.mainGUI.menuGUI == null)
-			{
-				return;
-			}
-			if (!gc.loadCompleteReally || gc.mainGUI.menuGUI.titleScreen || gc.mainGUI.menuGUI.onMenu || gc.mainGUI.openedCharacterSelect || gc.mainGUI.openedCharacterCreation)
-			{
-				return;
-			}
 			if (gc.sessionDataBig != null && gc.sessionDataBig.player1Controller != "Gamepad")
 			{
 				gc.sessionDataBig.player1Controller = "Gamepad";
 			}
-			Agent p = gc.playerAgent;
-			if (p == null && gc.playerControl != null && gc.playerControl.player != null && gc.playerControl.player.Length > 0)
+			if (p.controllerType != "Gamepad")
 			{
-				p = gc.playerControl.player[0];
+				p.controllerType = "Gamepad";
 			}
-			if (p != null)
+			if (p.controllerTypeSpecific != "Xbox")
 			{
-				if (p.controllerType != "Gamepad")
-				{
-					p.controllerType = "Gamepad";
-				}
-				if (p.controllerTypeSpecific != "Xbox")
-				{
-					p.controllerTypeSpecific = "Xbox";
-				}
+				p.controllerTypeSpecific = "Xbox";
 			}
 			if (gc.playerControl != null)
 			{
-				if (gc.playerControl.player != null && gc.playerControl.player.Length > 0 && gc.playerControl.player[0] != null && gc.playerControl.player[0].controllerType != "Gamepad")
-				{
-					gc.playerControl.player[0].controllerType = "Gamepad";
-				}
 				if (gc.playerControl.controller1 != "Xbox")
 				{
 					gc.playerControl.controller1 = "Xbox";

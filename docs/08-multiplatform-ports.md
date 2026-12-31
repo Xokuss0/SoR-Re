@@ -61,20 +61,23 @@ Evidence: `reports/multiplatform/android-device-smoke.json` (fresh rebuild smoke
 `android-touch-session.json` (touch tests, FPS probe, battery/thermal),
 `android-fps-probe.json`, `android-touch-video-sheet-{1,2}.jpg`.
 
-APK rebuilt on 31 Dec. 2026 (14:5x UTC): 165,893,466 bytes, SHA-256 `1e91892f…`, 206 offline
+APK rebuilt on 31 Dec. 2026 (18:00 UTC): 166,071,550 bytes, SHA-256 `7d082892…`, 204 offline
 patches, 20/20 controls, 4 scenes, IL2CPP arm64-v8a (`reports/unity-android-build.json`,
 `reports/unity-android-verification.json`). Earlier audio-only rebuild: 165,864,479 bytes.
 
-Touch code: `scripts/offline_rebuild/OfflineTouch.cs` (inactive off mobile), 5 patches
-(`touch_playercontrol_apply`, `touch_playercontrol_keycheck_buttondown{,2}`,
-`touch_playercontrol_keycheckheld`, `touch_movement_analog_joystick`), trackpad mode forced on
-Android so attacks aim along the facing direction. FPS probe: `OfflineFpsProbe.cs` (active only
-when `fpsprobe.on` exists in `StreetsOfRogue-Rebuild`).
+Touch code: `scripts/offline_rebuild/OfflineTouch.cs` (inactive off mobile): one pixelated left
+stick, A/B/X/Y buttons, MENU plate, no aim stick. Patches (10): `touch_playercontrol_apply`,
+`touch_playercontrol_keycheck_buttondown{,2}`, `touch_playercontrol_keycheckheld`,
+`touch_movement_analog_joystick`, `touch_gamepad_attack_down`, `touch_gamepad_attack_held`,
+`touch_gamepad_ability_down`, `touch_gamepad_ability_held`, `touch_inventory_tap_use`. The gamepad
+controller path (controllerType "Gamepad", Xbox labels) is forced once per player agent, and
+trackpad mode is on, so attacks follow the walking direction. FPS probe: `OfflineFpsProbe.cs`
+(active only when `fpsprobe.on` exists in `StreetsOfRogue-Rebuild`).
 
 Verified commands:
 ```bash
 cd ~/SoR-RE
-python3 scripts/complete_unity_project.py                              # 206 patches, 17 files
+python3 scripts/complete_unity_project.py                              # 204 patches, 17 files
 python3 scripts/unity_build_platforms.py --platforms android --skip-complete  # ~530 s
 adb install -r runtime/unity-project/android-build/StreetsOfRogue.apk
 adb shell pm clear com.streetsofrogue.offline

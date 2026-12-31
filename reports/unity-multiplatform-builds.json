@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T16:22:49Z",
+  "generated_at_utc": "2026-12-31T17:00:54Z",
   "host_os": "Linux (CachyOS)",
   "editor": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
   "editor_version": "2022.3.60f1",
@@ -15,7 +15,7 @@
       "verification_report": "reports/unity-android-verification.json",
       "build_log": "logs/unity-android-build.log",
       "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/android-build/StreetsOfRogue.apk",
-      "output_bytes": 165955660,
+      "output_bytes": 166071550,
       "checks_passed": 20,
       "check_count": 20,
       "output_bytes_kind": "apk_file_bytes",

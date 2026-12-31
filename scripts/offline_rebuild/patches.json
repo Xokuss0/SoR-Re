@@ -1412,22 +1412,6 @@
     "all": false
   },
   {
-    "file": "Assets/Scripts/Assembly-CSharp/Movement.cs",
-    "name": "touch_movement_aim",
-    "marker": "num8 = OfflineTouch.AimAngleDeg;",
-    "old": "\t\t\t\t\tfloat num8 = Mathf.Atan2(vector4.y, vector4.x) * 57.29578f;\n\t\t\t\t\tQuaternion.Euler(0f, 0f, num8);\n",
-    "new": "\t\t\t\t\tfloat num8 = Mathf.Atan2(vector4.y, vector4.x) * 57.29578f;\n\t\t\t\t\tif (OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive)\n\t\t\t\t\t{\n\t\t\t\t\t\tnum8 = OfflineTouch.AimAngleDeg;\n\t\t\t\t\t}\n\t\t\t\t\tQuaternion.Euler(0f, 0f, num8);\n",
-    "all": false
-  },
-  {
-    "file": "Assets/Scripts/Assembly-CSharp/Gun.cs",
-    "name": "touch_gun_aimangle",
-    "marker": "OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive",
-    "old": "\tpublic float FindWeaponAngleGamepad()\n\t{\n\t\tfloat num = 0.19f;\n",
-    "new": "\tpublic float FindWeaponAngleGamepad()\n\t{\n\t\tif (OfflineTouch.TouchPlayer(agent) && OfflineTouch.AimActive)\n\t\t{\n\t\t\treturn OfflineTouch.AimAngleDeg;\n\t\t}\n\t\tfloat num = 0.19f;\n",
-    "all": false
-  },
-  {
     "file": "Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
     "name": "loadtiming_cs_realstart",
     "marker": "OfflineLoadTiming.Mark(\"cs RealStart\");",

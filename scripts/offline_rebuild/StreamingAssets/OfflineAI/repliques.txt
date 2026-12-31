@@ -2,7 +2,11 @@
 # Fichier externe : modifiable sans reconstruire le jeu.
 # Recharger a chaud : F1 > Ambiance > Recharger les textes.
 # Format : categorie[@langue]|texte   (une replique par ligne ; les lignes # sont ignorees).
-# Les textes par defaut sont en anglais (langue du jeu sur mobile).
+# Les lignes sans @ sont l'anglais par defaut et servent de repli pour toute langue.
+# Langues : english, french, german, spanish, brazilian, russian, schinese, koreana.
+# Les categories d'insultes (salutation_hostile, salutation_snob_vers_pauvre,
+# salutation_flic_vers_pauvre, salutation_pauvre_vers_riche, salutation_slavemaster,
+# ambiance_alerte) existent dans les 8 langues. Contenu PEGI 18 (grossieretes).
 # salutation_neutre = une seule fois par PNJ (probabilite), les autres = selon le lien social.
 
 salutation_neutre|Hi.
@@ -1068,3 +1072,1792 @@ bavardage_paire|What's the plan for today?||Survive. Same as yesterday.
 bavardage_paire|You trust that guy?||I don't trust anyone who smiles that much.
 bavardage_paire|Why are they all staring?||They don't get many new faces.
 bavardage_paire|It's too quiet.||That's when it gets dangerous.
+salutation_neutre|Oh. Hi.
+salutation_neutre|Yeah?
+salutation_neutre|What?
+salutation_neutre|Can I help you?
+salutation_neutre|Hey, watch it.
+salutation_neutre|You need something?
+salutation_neutre|Sup.
+salutation_neutre|Afternoon.
+salutation_neutre|Alright.
+salutation_neutre|Mm. Hi.
+salutation_amicale|Hey, good to see you!
+salutation_amicale|Look who's back.
+salutation_amicale|There he is!
+salutation_amicale|Hey, buddy.
+salutation_amicale|Good to see you up and about.
+salutation_amicale|Still in one piece? Good.
+salutation_amicale|Hey, you made it.
+salutation_amicale|Good, you're here.
+salutation_amicale|Nice to see you again.
+salutation_amicale|You look better than last time.
+salutation_amicale|Hey, stay a while.
+salutation_amicale|Glad you're around.
+salutation_amicale|Was hoping you'd show up.
+salutation_amicale|Back for more? Good.
+salutation_amicale|Hey, friend, take care.
+salutation_amicale|Good to see a familiar face around here.
+salutation_amicale|Ah, there you are. I was wondering.
+salutation_amicale|Well look at that. My favorite person.
+salutation_amicale|Hey, you. Stay safe out there.
+salutation_amicale|Good to see you. How's the day treating you?
+salutation_amicale|Nice. You're still on your feet.
+salutation_amicale|Hey, don't be a stranger.
+salutation_amicale|Good to see you, pal. Need anything?
+salutation_amicale|Ay, there you are. I knew you'd make it.
+salutation_amicale|Seeing you puts a smile on my face.
+salutation_amicale|Hey, look who survived the night.
+salutation_amicale|Good. One less worry for me.
+salutation_amicale|You came back. I like that.
+salutation_amicale|Hey, partner. Keep it up.
+salutation_amicale|Good to see you. Don't let this city eat you.
+salutation_hostile|Get lost, asshole.
+salutation_hostile|Piss off, nobody asked you.
+salutation_hostile|Fuck off, you piece of shit.
+salutation_hostile|You again? Fuck me.
+salutation_hostile|Suck my dick and walk away.
+salutation_hostile|Eat shit, loser.
+salutation_hostile|Nobody wants to hear from you, dickhead.
+salutation_hostile|Shut your mouth, prick.
+salutation_hostile|Go fuck yourself, you pathetic little shit.
+salutation_hostile|Who let this bastard in?
+salutation_hostile|You're a walking piece of trash.
+salutation_hostile|Crawl back into the gutter, you dirty shit.
+salutation_hostile|I'll break your fucking teeth.
+salutation_hostile|Get the fuck out of my face.
+salutation_hostile|Dick in your mouth, hobo.
+salutation_hostile|You're a real cunt, you know that?
+salutation_hostile|Fucking idiot. That's what you are.
+salutation_hostile|Don't make me put my boot up your ass.
+salutation_hostile|Piss off before I lose my temper, wanker.
+salutation_hostile|You smell like shit and look like it too.
+salutation_hostile|Go stick your head in the toilet, freak.
+salutation_hostile|I'd call you a clown, but clowns are funny.
+salutation_hostile|Fuck you and everyone like you.
+salutation_hostile|You're about as useful as a piece of shit.
+salutation_hostile|One more word and I'll knock your fucking head off.
+salutation_hostile|Move your ass out of here.
+salutation_hostile|I'm going to shove my fist up your ass.
+salutation_hostile|Kiss my ass, bastard.
+salutation_hostile|You talk like a twat.
+salutation_hostile|Go die in a ditch, you miserable cunt.
+salutation_hostile|Fucking scum. That's all you are.
+salutation_hostile|Your face makes me want to puke.
+salutation_hostile|Get lost or get hurt, dickhead.
+salutation_hostile|Nobody gives a shit about you.
+salutation_hostile|You're a sorry excuse for a person.
+salutation_hostile|Shut up before I slap your ugly face.
+salutation_hostile|I'm going to wipe the floor with your ass.
+salutation_hostile|Get your dirty hands off me, creep.
+salutation_hostile|You're the worst thing in this city.
+salutation_hostile|Fuck off back to whatever hole you crawled out of.
+salutation_hostile|You've got a lot of nerve for a piece of garbage.
+salutation_hostile|Bastard. I won't say it twice.
+salutation_hostile|You're a damn parasite, you know that?
+salutation_hostile|Every time you show up, the place stinks.
+salutation_hostile|Go suck a dick, prick.
+salutation_hostile|I'm not scared of a wanker like you.
+salutation_hostile|Your mother must be proud of a shithead like you.
+salutation_hostile|Do us a favor and disappear, asshole.
+salutation_hostile|You're not worth my piss.
+salutation_hostile|Shut your fucking mouth.
+salutation_hostile|You want a beating, dick?
+salutation_hostile|Fucking cockroach. One day I'll squash you.
+salutation_hostile|Look at this sad son of a bitch.
+salutation_hostile|Get out of here before I call the cops on your ass.
+salutation_hostile|You're a waste of air.
+salutation_hostile|Piss off, cock-sucker.
+salutation_hostile|Get your fucking hands out of your pockets and apologize.
+salutation_hostile|You're a stupid little turd.
+salutation_hostile|Cunt. That's the only word for you.
+salutation_hostile|I hope you choke on your own shit.
+salutation_hostile|Keep talking and I'll shove your teeth down your throat.
+salutation_hostile|You're one ugly fucker.
+salutation_hostile|Take a bath, you filthy bastard.
+salutation_hostile|Nobody asked for your shitty opinion.
+salutation_hostile|Go play in traffic, asshole.
+salutation_hostile|You disgust me, you fat fuck.
+salutation_hostile|Fuck off, and take your ugly mug with you.
+salutation_hostile|Eat my shit and die, you worthless fuck.
+salutation_hostile|You cocksucker. Get out of my sight.
+salutation_hostile|Stick that opinion up your ass, cunt.
+salutation_hostile|I'd rather talk to a pile of dog shit than to you.
+salutation_snob_vers_pauvre|Get off this floor, you filthy tramp.
+salutation_snob_vers_pauvre|Ugh, it reeks of piss and failure up here now.
+salutation_snob_vers_pauvre|Who let this garbage in the lobby?
+salutation_snob_vers_pauvre|I don't give coins to junkies. Fuck off.
+salutation_snob_vers_pauvre|Look at you. A walking pile of rags and shit.
+salutation_snob_vers_pauvre|Take your diseases and your stink downstairs.
+salutation_snob_vers_pauvre|Shouldn't you be sucking dick for crack money in the slums?
+salutation_snob_vers_pauvre|Get back to the gutter where you belong, you dirty shit.
+salutation_snob_vers_pauvre|This is a private floor for people with money. Scram.
+salutation_snob_vers_pauvre|Ew. Do not touch the marble with your dirty hands, asshole.
+salutation_snob_vers_pauvre|I'd throw you a coin, but I'd rather throw you out.
+salutation_snob_vers_pauvre|The poor really do breed like rats. Get lost.
+salutation_snob_vers_pauvre|You stink up the whole building, you filthy bastard.
+salutation_snob_vers_pauvre|Calling security on this piece of trash.
+salutation_snob_vers_pauvre|You're the reason rich people carry pepper spray.
+salutation_snob_vers_pauvre|Go beg somewhere the sun doesn't shine, loser.
+salutation_snob_vers_pauvre|Nobody here is going to give a shit about your story.
+salutation_snob_vers_pauvre|Get lost before I have you thrown in a dumpster.
+salutation_snob_vers_pauvre|You smell like the bottom of a toilet. Move.
+salutation_snob_vers_pauvre|Trash like you should be hosed off the sidewalk.
+salutation_snob_vers_pauvre|I don't help bums, especially ugly ones.
+salutation_snob_vers_pauvre|You're too poor to talk to me. Go away.
+salutation_snob_vers_pauvre|Don't breathe near me, you filthy peasant.
+salutation_snob_vers_pauvre|Fuck off back to your cardboard box.
+salutation_snob_vers_pauvre|A hobo? Here? What a fucking joke.
+salutation_snob_vers_pauvre|Get a job, you lazy shit.
+salutation_snob_vers_pauvre|You're ruining the view, you miserable wretch.
+salutation_snob_vers_pauvre|Security! Somebody get this stinking asshole out.
+salutation_snob_vers_pauvre|I wouldn't spit on you if you were on fire, you tramp.
+salutation_snob_vers_pauvre|Go jump in the sewer where you belong.
+salutation_snob_vers_pauvre|You dirty parasites make me sick.
+salutation_snob_vers_pauvre|Get out of here with your begging and your filth.
+salutation_snob_vers_pauvre|I hope you get run over by a limousine, beggar.
+salutation_snob_vers_pauvre|Scum like you should be swept into a gutter.
+salutation_snob_vers_pauvre|Back to the dump you crawled out of, you piece of trash.
+salutation_snob_vers_pauvre|No freebies, no sympathy, no conversation. Fuck off.
+salutation_snob_vers_pauvre|You're a disgusting little rat, you know that?
+salutation_snob_vers_pauvre|Take your sorry ass back to the slums.
+salutation_snob_vers_pauvre|The air up here costs more than your whole life, hobo.
+salutation_snob_vers_pauvre|Move, you ugly piece of street trash.
+salutation_snob_vers_pauvre|Wipe your fucking feet before you stink up my floor.
+salutation_snob_vers_pauvre|Even the dogs up here eat better than you, shit.
+salutation_snob_vers_pauvre|Get your filthy ass back in the elevator and press down.
+salutation_snob_vers_pauvre|Money doesn't talk to beggars. Fuck off, scum.
+salutation_flic_vers_pauvre|Move it, trash.
+salutation_flic_vers_pauvre|Hands off your pockets, asshole, or I'll break them.
+salutation_flic_vers_pauvre|You look like you're up to no good, you little shit.
+salutation_flic_vers_pauvre|I know your type. Thief and a liar.
+salutation_flic_vers_pauvre|On the ground, now, or you eat pavement.
+salutation_flic_vers_pauvre|You're breathing my air, bum. Get lost.
+salutation_flic_vers_pauvre|One wrong move and I'll bust your skull.
+salutation_flic_vers_pauvre|Keep walking, loser, before I run you in.
+salutation_flic_vers_pauvre|You're a walking crime report, you know that?
+salutation_flic_vers_pauvre|Fuck off, you've got no business here.
+salutation_flic_vers_pauvre|Don't make me tase your sorry ass.
+salutation_flic_vers_pauvre|Open your bag, shithead.
+salutation_flic_vers_pauvre|You smell like a crime scene.
+salutation_flic_vers_pauvre|I don't care about your problems. Move.
+salutation_flic_vers_pauvre|You're the reason we need to carry guns.
+salutation_flic_vers_pauvre|Get lost or get arrested, your choice, prick.
+salutation_flic_vers_pauvre|I'm going to enjoy cracking your ribs.
+salutation_flic_vers_pauvre|Scumbag. Keep your mouth shut around me.
+salutation_flic_vers_pauvre|You're a stain on this district, asshole.
+salutation_flic_vers_pauvre|Run your mouth again and I'll knock your teeth out.
+salutation_flic_vers_pauvre|Newsflash: nobody gives a shit if you're hungry.
+salutation_flic_vers_pauvre|Take your begging elsewhere, garbage.
+salutation_flic_vers_pauvre|Fuck you, pay the fine or rot in a cell.
+salutation_flic_vers_pauvre|You're a rat, and I love stepping on rats.
+salutation_flic_vers_pauvre|Walk away, or I'll shoot you for resisting.
+salutation_flic_vers_pauvre|I'll drag your ass to jail myself.
+salutation_flic_vers_pauvre|Move along, filth, before I lose my patience.
+salutation_flic_vers_pauvre|Look at you, shaking. Pathetic little shit.
+salutation_flic_vers_pauvre|Don't touch me, you dirty bastard.
+salutation_flic_vers_pauvre|I'd lock you up for the smell alone.
+salutation_flic_vers_pauvre|You beggars are all the same: useless.
+salutation_flic_vers_pauvre|Get out of my sight, or I'll make you regret it.
+salutation_flic_vers_pauvre|Smile, scumbag. This is going in your record.
+salutation_flic_vers_pauvre|Fuck off, you're blocking my patrol.
+salutation_flic_vers_pauvre|I don't have to be nice to a piece of shit like you.
+salutation_flic_vers_pauvre|The next word out of your mouth gets you a baton to the face.
+salutation_flic_vers_pauvre|Go back to the dirt you came from, asshole.
+salutation_flic_vers_pauvre|Spread your legs and lean on the wall, shithead.
+salutation_flic_vers_pauvre|One more step and I'll put a bullet in your leg, trash.
+salutation_flic_vers_pauvre|Nobody's coming to save you, loser.
+salutation_pauvre_vers_riche|Nah nah nah, the rich boy came to slum it. Fuck off.
+salutation_pauvre_vers_riche|Strut your fancy suit around here again and you'll get it dirty, asshole.
+salutation_pauvre_vers_riche|Give us your money, rich boy, or I'll take it.
+salutation_pauvre_vers_riche|Look at this fucking clown in his shiny shoes.
+salutation_pauvre_vers_riche|Suck a dick, moneybags.
+salutation_pauvre_vers_riche|Rich fucks like you ruined this city.
+salutation_pauvre_vers_riche|You're a walking wallet, and I've got sticky fingers.
+salutation_pauvre_vers_riche|Grease my palm or get robbed, your choice.
+salutation_pauvre_vers_riche|Nice suit. Shame about the blood stains you'll get.
+salutation_pauvre_vers_riche|Who let this rich prick down here?
+salutation_pauvre_vers_riche|Your kind should be eaten, not greeted.
+salutation_pauvre_vers_riche|I'll take your watch, your wallet, and your pride.
+salutation_pauvre_vers_riche|Get lost, white-collar shit.
+salutation_pauvre_vers_riche|You look like you've never worked a day in your life. Must be nice, asshole.
+salutation_pauvre_vers_riche|Speak again, rich boy, and see what happens to that pretty face.
+salutation_pauvre_vers_riche|Wouldn't mind smashing that smug face of yours.
+salutation_pauvre_vers_riche|Hey, charity case! Oops, wrong way around, asshole.
+salutation_pauvre_vers_riche|You're one lucky fucker I haven't stabbed you yet.
+salutation_pauvre_vers_riche|Money can't buy a better face, huh?
+salutation_pauvre_vers_riche|Cry for your mommy, rich boy.
+salutation_pauvre_vers_riche|Down here we take what we want. Surprise, you're the target.
+salutation_pauvre_vers_riche|Your shoes alone could feed me for a month. Hand them over.
+salutation_pauvre_vers_riche|Rich people are the real parasites, you dirty fuck.
+salutation_pauvre_vers_riche|Get that perfume off you, it's making the slums look bad.
+salutation_pauvre_vers_riche|Fuck your money and fuck your smile.
+salutation_pauvre_vers_riche|Look at this soft-handed bastard. Bet you scream loud.
+salutation_pauvre_vers_riche|Hand over the wallet before I cut your pretty throat.
+salutation_pauvre_vers_riche|Rich boy down here? Must be lost, or stupid. Probably both, shit.
+salutation_slavemaster|Shut up, slave. Know your place.
+salutation_slavemaster|On your knees, worm.
+salutation_slavemaster|Open your mouth, slave, and I'll pour shit in it.
+salutation_slavemaster|Take your beating or I'll take twenty more.
+salutation_slavemaster|Crawl, you worthless maggot.
+salutation_slavemaster|I'll cut your fucking tongue out if you talk again.
+salutation_slavemaster|Kneel and kiss my boots, bastard.
+salutation_slavemaster|You're a piece of meat, nothing else.
+salutation_slavemaster|Dogs eat better than you, slave.
+salutation_slavemaster|Strip. You won't need clothes where you're going.
+salutation_slavemaster|I'll break every finger you've got.
+salutation_slavemaster|Scream. Nobody is coming, shit.
+salutation_slavemaster|Whip time, slave. Bend over.
+salutation_slavemaster|Your ass belongs to me.
+salutation_slavemaster|Lick the floor, pig.
+salutation_slavemaster|You're not a man. You're my property.
+salutation_slavemaster|Take the collar and shut your mouth.
+salutation_slavemaster|Say a word and I'll carve it into your back.
+salutation_slavemaster|You're going to work until your body breaks.
+salutation_slavemaster|I paid for you. That means I own your dick, your hands and your life.
+salutation_slavemaster|Kneel, or I'll drag you down by the hair.
+salutation_slavemaster|Another word and I'll gag you with your own rags.
+salutation_slavemaster|Cry all you want, I love the noise.
+salutation_slavemaster|I'll hang you by the wrists and leave you there.
+salutation_slavemaster|You are dirt on my boots, slave.
+salutation_slavemaster|Beg me for food, whore.
+salutation_slavemaster|Beg properly, or you get nothing.
+salutation_slavemaster|Open your mouth and I'll make you count the strokes.
+salutation_slavemaster|I'll teach you obedience the hard way.
+salutation_slavemaster|Run, slave, and I'll break your legs.
+salutation_slavemaster|Your crying is music to me, you little shit.
+salutation_slavemaster|Get back in the pen before I lose my patience.
+salutation_slavemaster|Down on all fours where you belong.
+salutation_slavemaster|Kiss my ring or I'll break your jaw.
+salutation_slavemaster|You're going to clean the latrines with your tongue.
+salutation_slavemaster|I'll sell you to someone who will beat you worse.
+salutation_slavemaster|Look at me when I talk to you, filth.
+salutation_slavemaster|Fuck you, slave. You belong to me.
+salutation_slavemaster|You have no rights here, only chores.
+salutation_slavemaster|I'll take an eye for every lie you tell.
+salutation_slavemaster|Nobody cares if you die in the pit.
+salutation_slavemaster|Work, eat, sleep. That is your whole life.
+salutation_slavemaster|Hand me the whip. I want to see you try to stand.
+salutation_slavemaster|You're less than a dog, and I love to kick my dogs.
+salutation_slavemaster|Open your mouth, pig, and say thank you.
+salutation_slavemaster|One more look like that and I'll blind you.
+salutation_slavemaster|Say 'master' or I'll cut your fucking throat.
+salutation_slavemaster|Get up and walk, or I'll drag you through the shit.
+ambiance_alerte|Someone's getting their ass kicked.
+ambiance_alerte|Fuck, it's going down.
+ambiance_alerte|I smell blood.
+ambiance_alerte|Shit, hide!
+ambiance_alerte|Look out, things are turning to shit.
+ambiance_alerte|Some asshole is starting trouble.
+ambiance_alerte|Fuck this, I'm not getting stabbed.
+ambiance_alerte|There's going to be a fucking fight.
+ambiance_alerte|Run while you still can, moron.
+ambiance_alerte|Who's the asshole who brought a gun?
+ambiance_alerte|Somebody's about to get fucked up.
+ambiance_alerte|Oh fuck, cover me.
+ambiance_alerte|This place is about to blow.
+ambiance_alerte|I should not have come here, shit.
+ambiance_alerte|Watch it, some bastard is looking for trouble.
+ambiance_alerte|Weapons out, idiots.
+ambiance_alerte|Don't just stand there like a dumb ass, move!
+ambiance_alerte|Get behind me, asshole.
+ambiance_alerte|Someone's about to get their teeth kicked in.
+ambiance_alerte|This is a fucking mess.
+ambiance_alerte|Keep your eyes open and your mouth shut.
+ambiance_alerte|Get lost, all of you, before it gets worse.
+ambiance_alerte|There's blood all over the pavement.
+ambiance_alerte|Shit, one of them is dead.
+ambiance_alerte|I'm getting out of this shithole.
+ambiance_alerte|Somebody call for help, I'm not going to.
+ambiance_alerte|Hide or die, your choice, dickhead.
+ambiance_alerte|Who the hell did that?
+ambiance_alerte|This is about to turn into a fucking massacre.
+ambiance_alerte|I'm not dying for this crap.
+ambiance_alerte|Get ready, they're coming, assholes.
+evenement_bruit|What the hell was that?
+evenement_bruit|Sounded like a fucking explosion.
+evenement_bruit|Shit, what was that noise?
+evenement_bruit|Was that a gunshot?
+evenement_bruit|Someone's breaking stuff again, asshole.
+evenement_bruit|Fuck, that was loud.
+evenement_bruit|Did you hear that? Sounded bad.
+evenement_bruit|Who's making all that fucking noise?
+evenement_bruit|That was a body hitting the floor.
+evenement_bruit|Another window gone. Great.
+evenement_bruit|Someone is screaming their head off.
+evenement_bruit|Boom. That's not good.
+evenement_bruit|Was that a door or a skull?
+evenement_bruit|Some idiot is smashing things again.
+evenement_bruit|Fuck me, what a racket.
+evenement_bruit|Did something just blow up?
+evenement_bruit|I heard glass. Someone's getting robbed.
+evenement_bruit|Bang, bang. Lovely neighborhood.
+evenement_bruit|That was definitely not a cat.
+evenement_bruit|I think somebody just got hurt.
+evenement_bruit|Sounded like metal. Bad sign.
+evenement_bruit|Who the fuck is making that racket?
+lieu_interieur|Nice place. Shame about the smell of shit.
+lieu_interieur|Four walls and a roof. Luxury.
+lieu_interieur|Get me out of this room.
+lieu_interieur|It's too damn cramped in here.
+lieu_interieur|I hate indoor jobs.
+lieu_interieur|Smells like mold and old socks in here.
+lieu_interieur|Who designed this place? A rat?
+lieu_interieur|Another room, another pile of junk.
+lieu_interieur|Indoors. No sun, no sky, no escape.
+lieu_interieur|I could use some air.
+lieu_interieur|Watch your step in here, it's filthy.
+lieu_interieur|This room is a shithole.
+lieu_interieur|I hear rats in the walls.
+lieu_interieur|Every corner looks the same.
+lieu_interieur|Feels like a cage in here.
+lieu_interieur|Nothing good ever happens in this room.
+lieu_interieur|Somebody forgot to clean in here. Again.
+lieu_interieur|Close the door, the smell is getting out.
+lieu_interieur|This ceiling is too damn low.
+lieu_interieur|At least there's no rain in here.
+lieu_exterieur|Nice day for a walk. Shame about the city.
+lieu_exterieur|Open air, finally.
+lieu_exterieur|Fresh air, if you can call it that.
+lieu_exterieur|The sky's still green and gray.
+lieu_exterieur|Streets, trash, and people. Home.
+lieu_exterieur|Outside again. Watch the corners.
+lieu_exterieur|Nothing like a stroll through this shithole.
+lieu_exterieur|Lots of open space to get shot in.
+lieu_exterieur|The sun's up. Or something like it.
+lieu_exterieur|Another street, another mess.
+lieu_exterieur|Feels good to be outside. Sort of.
+lieu_exterieur|Rain again. Great.
+lieu_exterieur|At least out here you can run.
+lieu_exterieur|Look at this view. Yeah, terrible.
+lieu_exterieur|The whole city is falling apart.
+lieu_exterieur|Outside is where the trouble lives.
+lieu_exterieur|Watch the alleys out here.
+lieu_exterieur|Same old streets, same old crap.
+ambiance_ville|So many people. All of them annoying.
+ambiance_ville|Too many assholes in one place.
+ambiance_ville|Busy today. Watch your pockets.
+ambiance_ville|Look at this crowd of idiots.
+ambiance_ville|A whole crowd and not one useful person.
+ambiance_ville|So many faces, so few worth a damn.
+ambiance_ville|Big city. Big stink.
+ambiance_ville|Everyone's in a hurry to go nowhere.
+ambiance_ville|Somebody's blocking the whole street again.
+ambiance_ville|This many people means trouble.
+ambiance_ville|That's a lot of noise for a bunch of nobodies.
+ambiance_ville|City's full of trash and people like you.
+ambiance_ville|Crowded. I hate crowds.
+ambiance_ville|Push through, say nothing, look mean.
+ambiance_ville|All these people, and nobody's got a clue.
+ambiance_ville|Watch your back in a crowd like this.
+ambiance_ville|It's like herding cattle, except uglier.
+ambiance_ville|Too many witnesses for a good crime.
+ambiance_ville|Listen to that noise. Assholes everywhere.
+ambiance_ville|Typical city day. Chaos and garbage.
+ambiance_ville|Can't even walk without bumping into someone.
+ambiance_ville|Great, more people to ignore.
+ambiance_calme|Quiet. Too quiet, if you ask me.
+ambiance_calme|Nothing happening. I should be bored.
+ambiance_calme|Nice and peaceful. Won't last.
+ambiance_calme|I like it when it's quiet.
+ambiance_calme|Calm streets. Rare around here.
+ambiance_calme|Not a sound. Makes me nervous.
+ambiance_calme|Peaceful. Somebody's about to ruin it.
+ambiance_calme|Just the wind and the rats.
+ambiance_calme|Quiet day. Fine by me.
+ambiance_calme|Good time for a smoke.
+ambiance_calme|I could take a nap right now.
+ambiance_calme|Nothing to do. Nothing to see.
+ambiance_calme|Quiet neighborhoods are the best.
+ambiance_calme|Not a soul making trouble. Give it time.
+ambiance_calme|Slow day. Enjoy it while it lasts.
+ambiance_calme|Silence. I could get used to this.
+ambiance_calme|Streets are empty. Weird.
+ambiance_calme|Nice weather for doing nothing.
+ambiance_calme|Finally some peace and quiet.
+ambiance_calme|Keep it calm, keep it quiet.
+ambiance_calme|Just another quiet day in this dump.
+ambiance_calme|Let's hope it stays like this.
+ambiance_slums|The slums smell like shit and hopelessness.
+ambiance_slums|Welcome to the sewers, grab a spot.
+ambiance_slums|Trash everywhere, and rats bigger than dogs.
+ambiance_slums|Dirty water, broken roofs, no hope.
+ambiance_slums|Nobody gives a shit about this neighborhood.
+ambiance_slums|Look at this dump. Still better than the street.
+ambiance_slums|Hobos, junkies and piles of garbage.
+ambiance_slums|The ceiling leaks shit and nobody fixes it.
+ambiance_slums|Another day in paradise. Ha.
+ambiance_slums|Somebody stole the door again.
+ambiance_slums|My boots are sticking to the floor.
+ambiance_slums|The walls are crying mold.
+ambiance_slums|Everybody here is poor and angry.
+ambiance_slums|Watch your step. It's all shit and broken glass.
+ambiance_slums|This place makes me want to stab someone.
+ambiance_slums|Rats, filth and cheap booze. Home.
+ambiance_slums|The city forgot us down here.
+ambiance_slums|At least the rent is nothing.
+ambiance_slums|Poor people, poor streets, poor life.
+ambiance_slums|Nothing works down here. Nothing ever did.
+ambiance_slums|Still stinks of dead rats in here.
+ambiance_slums|The slums: where everyone's welcome and nobody cares.
+ambiance_slums|This is where hope comes to die.
+ambiance_slums|Trash piles are taller than the buildings.
+ambiance_industrial|Smells like oil and regret.
+ambiance_industrial|Machines breaking down again.
+ambiance_industrial|Old factories, older headaches.
+ambiance_industrial|Nobody wants to work here. Obviously.
+ambiance_industrial|The air tastes like rust.
+ambiance_industrial|Gears grinding all day. Lovely.
+ambiance_industrial|This place is a death trap with a roof.
+ambiance_industrial|Industrial hell. At least it's quiet.
+ambiance_industrial|Someone lost a hand here last week.
+ambiance_industrial|Everything's broken and nobody fixes it.
+ambiance_industrial|The smoke is making my eyes water.
+ambiance_industrial|Watch the steel, it's sharp.
+ambiance_industrial|Dust, grease and rusty junk.
+ambiance_industrial|This factory stinks like a dead body.
+ambiance_industrial|Nothing but metal and misery here.
+ambiance_industrial|The machines never stop, and neither does the smell.
+ambiance_industrial|The floor's covered in oil. Walk carefully.
+ambiance_industrial|Old machines, new garbage.
+ambiance_park|Nice grass. Shame about the trash.
+ambiance_park|Parks are full of weirdos.
+ambiance_park|Green, quiet, and full of dog shit.
+ambiance_park|Sit on the grass and get bitten by something.
+ambiance_park|Sunshine through dirty trees.
+ambiance_park|The park is where the smug people go.
+ambiance_park|Look, a tree. Haven't seen one in a while.
+ambiance_park|Fresh air and lots of birds. Annoying birds.
+ambiance_park|Somebody's sleeping under that bench.
+ambiance_park|The roses look dead.
+ambiance_park|A park bench and a lot of bad company.
+ambiance_park|Nice day for a picnic. Bring a knife.
+ambiance_park|Grass and graffiti. Classic.
+ambiance_park|The fountain's full of garbage.
+ambiance_park|Watch out for the puddles.
+ambiance_park|Nothing like a park to relax... if you ignore the bodies.
+ambiance_park|Kids playing, junkies watching. Great.
+ambiance_park|The trees are the only thing not rotten here.
+ambiance_downtown|Downtown. All the money and none of the class.
+ambiance_downtown|Suit and tie, lying through their teeth.
+ambiance_downtown|Look at these rich assholes.
+ambiance_downtown|Big buildings, small people.
+ambiance_downtown|Everybody here is pretending to be important.
+ambiance_downtown|Downtown: glass towers and dirty secrets.
+ambiance_downtown|Shiny cars and dirty deals.
+ambiance_downtown|The rich walk past you like you're garbage.
+ambiance_downtown|Everything's expensive and everyone's fake.
+ambiance_downtown|This is where the money lives.
+ambiance_downtown|Offices, banks, and bastards in suits.
+ambiance_downtown|Nice district. Watch out for the mayor's dogs.
+ambiance_downtown|Big streets, big egos, big bills.
+ambiance_downtown|Everybody's smiling and everybody's a crook.
+ambiance_downtown|Nothing cheap here except the lies.
+ambiance_downtown|You can smell the perfume and the corruption.
+ambiance_downtown|Downtown never sleeps, it just cheats.
+ambiance_downtown|All these fancy buildings and it's still a dump.
+ambiance_uptown|Uptown. Fancy street, rotten hearts.
+ambiance_uptown|Look at these mansions and their asshole owners.
+ambiance_uptown|Money up here, morals down in the gutter.
+ambiance_uptown|Everything's white and clean until you look closely.
+ambiance_uptown|Rich folks pretending the slums don't exist.
+ambiance_uptown|Uptown: where the rich hide their dirty money.
+ambiance_uptown|The air is expensive up here.
+ambiance_uptown|Big houses, small minds.
+ambiance_uptown|They pay people to clean up the mess.
+ambiance_uptown|Look at this place. All of it stolen.
+ambiance_uptown|Fancy gardens with shit underneath.
+ambiance_uptown|Nobody here has worked a day in their life.
+ambiance_uptown|The rich up here are worse than the rats below.
+ambiance_uptown|Gated community, closed minds.
+ambiance_uptown|Nice street to get stabbed on.
+ambiance_uptown|A few rich fucks and a lot of servants.
+ambiance_uptown|These mansions were built on poor people's backs.
+ambiance_uptown|Everything looks pretty and smells rotten.
+ambiance_mayor|The mayor's floor. Big shots everywhere.
+ambiance_mayor|Politicians, cops and their rich friends.
+ambiance_mayor|Look at these corrupt bastards in suits.
+ambiance_mayor|Everybody here's lying for a living.
+ambiance_mayor|This is where the city's being robbed.
+ambiance_mayor|The mayor's place. Grand and totally rotten.
+ambiance_mayor|Lots of power in one room. Terrible idea.
+ambiance_mayor|Smile for the cameras and stab each other later.
+ambiance_mayor|The mayor eats while the slums starve.
+ambiance_mayor|State officials and their fat wallets.
+ambiance_mayor|High society. Low morals.
+ambiance_mayor|You can hear the money changing hands.
+ambiance_mayor|Look at those assholes running the city.
+ambiance_mayor|The mayor should be hanged from his own balcony.
+ambiance_mayor|This floor is a thief's paradise with a flag.
+ambiance_mayor|Politics, money and bullshit. Same thing.
+ambiance_theme_fallback|Nothing special around here.
+ambiance_theme_fallback|Just another street in this dump.
+bavardage_paire|Did you hear about the hobo on floor 3?||What, the one with the hat? He's still alive?
+bavardage_paire|Prices are going up again.||Everything's going up except my pay.
+bavardage_paire|This city is a shithole.||Always has been. You just noticed?
+bavardage_paire|I saw a guy get stabbed over a sandwich.||Hell of a sandwich.
+bavardage_paire|Have you eaten today?||Does a moldy bread crust count?
+bavardage_paire|Who's the asshole in the suit?||A rich one. Ignore him.
+bavardage_paire|The cops are on the take again.||Again? Never stopped.
+bavardage_paire|I'm so tired I could die.||Don't. The paperwork's a nightmare.
+bavardage_paire|Got any booze?||Only if you've got money.
+bavardage_paire|Did you see what happened on floor 5?||No, what? A rich guy fell down the stairs?
+bavardage_paire|Shit, I lost my keys.||You don't even have a door.
+bavardage_paire|My back's killing me.||Sleep on the floor like the rest of us.
+bavardage_paire|The mayor's giving a speech today.||I'd rather listen to a dog bark.
+bavardage_paire|Somebody stole my shoes.||Those were trash anyway.
+bavardage_paire|Any work today?||Plenty. Nobody pays for it.
+bavardage_paire|Let's mug the next rich asshole we see.||Now you're talking.
+bavardage_paire|This neighborhood's getting worse.||It was always worse.
+bavardage_paire|Got a cigarette?||You owe me three already.
+bavardage_paire|Did you hear that explosion?||That was probably just pure garbage.
+bavardage_paire|I'm going to get drunk tonight.||You get drunk every night.
+bavardage_paire|What a bitch of a day.||Tomorrow's going to be worse.
+bavardage_paire|Watch out for that cop.||Which one? They're all bastards.
+bavardage_paire|Do you think it'll rain?||It always rains when I have nowhere to sleep.
+bavardage_paire|Did you see the new guy?||No. Is he an asshole too?
+bavardage_paire|Fuck this place.||Fuck this place.
+bavardage_paire|I've got a plan to get rich.||Is it stealing?
+bavardage_paire|Shit, I'm hungry.||Only thing we've got is garbage.
+bavardage_paire|Who's screaming?||Someone having a worse day than me.
+bavardage_paire|Rich people are the worst.||Rich people are the worst and they're winning.
+bavardage_paire|That the new boss?||Yeah. Looks like a real prick.
+bavardage_paire|Let's go to the park.||Sure. Let's get robbed together.
+bavardage_paire|Did you sleep last night?||Does lying drunk in a dumpster count?
+bavardage_paire|Some asshole stole my spot.||Beat him up.
+bavardage_paire|I'm getting too old for this.||You're getting too old for everything.
+bavardage_paire|Who's got cigarettes?||Nobody, you cheap bastard.
+bavardage_paire|Can you believe the cops?||No. That's why I never call them.
+bavardage_paire|How's life?||Shitty. How about yours?
+bavardage_paire|Any news from the top floors?||Same as always. Money and assholes.
+bavardage_paire|Got a spare coin?||No. But I'll help you rob someone.
+bavardage_paire|Someone's going to die tonight.||Can I watch?
+bavardage_paire|That's a big rat.||Get used to it, they're eating better than us.
+bavardage_paire|Life's a bitch.||And I'm its worst customer.
+metier_alien|Your brain looks delicious.
+metier_alien|Take me to your leader. Then I'll probe him.
+metier_alien|Earth smells like a dirty ass.
+metier_alien|Humans. Ugly, loud, and everywhere.
+metier_alien|We will vaporize this dump soon.
+metier_alien|Your species is a failed experiment.
+metier_alien|I want to probe you. All of you.
+metier_alien|I've seen better life forms in a toilet.
+metier_assassin|Nothing personal. It's paid work.
+metier_assassin|Somebody paid good money to end you.
+metier_assassin|I never miss twice.
+metier_assassin|Shh. This will only hurt a lot.
+metier_assassin|Contracts are contracts.
+metier_assassin|You're worth more dead than alive.
+metier_assassin|I do my best work at night.
+metier_assassin|Say your last words, quickly.
+metier_banker|Your account is overdrawn and I don't care.
+metier_banker|Money makes the world spin. Your money, ideally.
+metier_banker|I love the smell of interest in the morning.
+metier_banker|Credit? Look at your shoes. No credit.
+metier_banker|Sorry, the fee is bigger than your savings.
+metier_banker|Rich people get loans. You get a form.
+metier_banker|I'd lend you a dollar, but I want it back with 500 percent.
+metier_banker|The economy needs you poor. It's working.
+metier_bartender|What'll it be? Don't say water.
+metier_bartender|Rough day? Drink until you forget.
+metier_bartender|No credit. Cash only, asshole.
+metier_bartender|You've had enough, but I'll still pour.
+metier_bartender|Last call never comes in this dump.
+metier_bartender|I've seen worse faces at closing time.
+metier_bartender|Tip me or drink from the toilet.
+metier_bartender|One more and you'll be on the floor.
+metier_bouncer|Not on the list. Get lost.
+metier_bouncer|Back of the line, asshole.
+metier_bouncer|Touch me again and I'll bury you.
+metier_bouncer|You're too drunk to talk to me.
+metier_bouncer|Step outside and I'll break your face.
+metier_bouncer|No shirt, no shoes, no chance.
+metier_bouncer|I decide who gets in. You don't.
+metier_bouncer|Leave peacefully or in a bag.
+metier_cannibal|You look tasty.
+metier_cannibal|Fresh meat. Nice.
+metier_cannibal|I prefer my dinner screaming.
+metier_cannibal|Skin's a bit tough, but it'll do.
+metier_cannibal|Don't run. You'll taste better calm.
+metier_cannibal|Human is the other white meat.
+metier_cannibal|I've eaten better people than you.
+metier_cannibal|Come closer. I'm hungry.
+metier_clerk|Take a number. Then take a hike.
+metier_clerk|This form is filled out wrong, try again.
+metier_clerk|Can't help you. Policy.
+metier_clerk|You're in the wrong line, idiot.
+metier_clerk|System's down. So is my patience.
+metier_clerk|Next! No, not you.
+metier_clerk|Denied. Next customer.
+metier_clerk|Come back tomorrow. Or never.
+metier_comedian|Tough crowd. About as funny as a pile of shit.
+metier_comedian|You, sir, are my best joke.
+metier_comedian|I've seen funerals with more laughs.
+metier_comedian|You're so poor even jokes avoid you.
+metier_comedian|Boo all you want, you paid nothing.
+metier_comedian|That one was free. It shows.
+metier_comedian|I wanted to roast you, but the city already did.
+metier_comedian|Thank you, you cheap bastards!
+metier_cook|Eat it or leave it.
+metier_cook|It's not rotten, it's seasoned.
+metier_cook|This is the best garbage stew in town.
+metier_cook|You look like you haven't eaten in weeks.
+metier_cook|With that face, no refunds.
+metier_cook|Hot plate, scalding oil, sharp knives. Careful.
+metier_cook|Want some mystery meat?
+metier_cook|Food costs money. Begging costs nothing.
+metier_cop|Move along. Nothing to see.
+metier_cop|Hands where I can see them.
+metier_cop|I'm the law here. You're nothing.
+metier_cop|Any excuse will do.
+metier_cop|Stay out of trouble or I'll make some.
+metier_cop|You've got the right to remain quiet. Use it.
+metier_cop|I get paid to be an asshole. Your tax money.
+metier_cop|One wrong move and I'll shoot.
+metier_courier|Package for whoever cares. Not you.
+metier_courier|Don't slow me down.
+metier_courier|Deadlines and broken knees.
+metier_courier|I deliver shit to assholes all day.
+metier_courier|Out of my way, I'm late.
+metier_courier|This box smells like death. Sign here.
+metier_courier|Move, unless you're the address.
+metier_courier|Nobody tips a courier. Remember that.
+metier_doctor|Your body's falling apart. Normal.
+metier_doctor|Take two pills and shut up.
+metier_doctor|Blood, shit, and screaming. Just another day.
+metier_doctor|This won't hurt me a bit.
+metier_doctor|You should have come earlier. Or not at all.
+metier_doctor|It's fatal, probably. Next.
+metier_doctor|Your diet is a dumpster, I can tell.
+metier_doctor|I've seen healthier corpses.
+metier_drugdealer|First one's free. Then you're mine.
+metier_drugdealer|Got something to make the pain go away.
+metier_drugdealer|You look like you need it.
+metier_drugdealer|Cash upfront, asshole.
+metier_drugdealer|It's not poison until you're dead.
+metier_drugdealer|Buy two, get one bad batch.
+metier_drugdealer|You're already hooked, don't lie.
+metier_drugdealer|Shit, this stuff is strong.
+metier_firefighter|Step back, unless you want to burn.
+metier_firefighter|Smoke, fire, and idiots everywhere.
+metier_firefighter|Someone call the fire brigade? Never mind, we're here.
+metier_firefighter|If it's burning, it was probably arson.
+metier_firefighter|I love the smell of burning trash.
+metier_firefighter|Don't hide in a burning building, you asshole.
+metier_firefighter|We save lives. Nobody thanks us.
+metier_firefighter|Water's low, keep your distance.
+metier_gangbanger|This is our turf, punk.
+metier_gangbanger|Wrong neighborhood, asshole.
+metier_gangbanger|Pay the tax or pay in teeth.
+metier_gangbanger|Run and I'll catch you on the next street.
+metier_gangbanger|Who's your crew? You're alone? Pathetic.
+metier_gangbanger|You came to the wrong block.
+metier_gangbanger|Join or shut up.
+metier_gangbanger|Look at me funny and you're dead.
+metier_guard|Move along, citizen. Nothing to see.
+metier_guard|Keep your hands off the merchandise.
+metier_guard|I'm watching you, asshole.
+metier_guard|Don't touch what isn't yours.
+metier_guard|You leave or I throw you out.
+metier_guard|Security means I don't care about your story.
+metier_guard|I'm paid to stand here and look tough.
+metier_guard|No begging near the door.
+metier_hobo|Spare change for a broke bastard?
+metier_hobo|Got anything to drink? Even poison.
+metier_hobo|I'm not lazy, I'm just poor.
+metier_hobo|You look richer than me. Give.
+metier_hobo|This bench is my bed, so get lost.
+metier_hobo|Rules? What rules? I own the gutter.
+metier_hobo|Smell that? That's me. Deal with it.
+metier_hobo|I've eaten worse than this.
+metier_investmentbanker|The market's crashing and I'm shorting you.
+metier_investmentbanker|Your whole future is worth less than my bonus.
+metier_investmentbanker|I love it when poor people lose everything.
+metier_investmentbanker|Buy low, sell, and screw everyone else.
+metier_investmentbanker|Nobody needs money they can't steal.
+metier_investmentbanker|The system works. For me.
+metier_investmentbanker|I don't make money, I make other people poor.
+metier_investmentbanker|Let's say I hold your debt now.
+metier_janitor|I clean up this shithole all day.
+metier_janitor|Somebody has to mop up the puke.
+metier_janitor|Get your dirty boots off my floor.
+metier_janitor|Wiping up after assholes, that's my job.
+metier_janitor|Mop, bucket, and a bad attitude.
+metier_janitor|My pay is shit and so is this floor.
+metier_janitor|I just cleaned that, you animal.
+metier_janitor|Careful, that's still wet. Or it's something else.
+metier_jock|Hit the gym or hit the road.
+metier_jock|You look like a strong wind could knock you over.
+metier_jock|Do you even lift, asshole?
+metier_jock|No pain, no gain. Mostly pain for you.
+metier_jock|Look at those arms. Yeah, small.
+metier_jock|Come spar with me. I'll be gentle. Not really.
+metier_jock|Flexing is free, your opinion isn't.
+metier_jock|Run a mile, then talk to me.
+metier_mafia|You're in the wrong family.
+metier_mafia|Nice business. Shame if it burned down.
+metier_mafia|Pay the protection money or dig a hole.
+metier_mafia|The family runs this place.
+metier_mafia|You don't talk to the family like that.
+metier_mafia|I know a guy who knows a guy with a shovel.
+metier_mafia|Loyalty or a hole in the ground.
+metier_mafia|Welcome to the business, asshole.
+metier_manager|You're late. Not that I care.
+metier_manager|Productivity's down and so are your chances.
+metier_manager|I manage, you do. That's the deal.
+metier_manager|Write it in a report. Nobody reads it.
+metier_manager|If you're not part of the profit, you're trash.
+metier_manager|Team meeting. Yes, everybody hates it.
+metier_manager|I'll be in my office, not grinding like you.
+metier_manager|Work harder. I need a new car.
+metier_mayor|Vote for me and I'll pretend to help.
+metier_mayor|I love this city. Mostly the money in it.
+metier_mayor|The slums are a feature, not a bug.
+metier_mayor|Smile for the camera, promise everything.
+metier_mayor|Poverty? Let's make a committee.
+metier_mayor|I'm not corrupt. Everybody else is.
+metier_mayor|The people's money is my money, really.
+metier_mayor|This city's a mess, and I'm loving it.
+metier_mobster|This street belongs to us.
+metier_mobster|Pay up or get hurt.
+metier_mobster|We're business partners, whether you like it or not.
+metier_mobster|You talk too much, you know?
+metier_mobster|One word about the boss and you're dead.
+metier_mobster|Kneecaps are cheaper than lawyers.
+metier_mobster|See that back room? People vanish there.
+metier_mobster|Nobody leaves the mob, shithead.
+metier_mugger|Wallet. Now.
+metier_mugger|Hand it over or I'll take it.
+metier_mugger|Don't scream. Nobody cares.
+metier_mugger|You've got ten seconds to pay me.
+metier_mugger|Nice shoes. Mine now.
+metier_mugger|I'm not asking twice, asshole.
+metier_mugger|Struggle and it gets worse.
+metier_mugger|All your money for your life. Deal.
+metier_nerd|Actually, statistically, you're an idiot.
+metier_nerd|You wouldn't understand. It's complicated.
+metier_nerd|I read a book once. You should try it.
+metier_nerd|Your IQ is showing. It's low.
+metier_nerd|Dungeons and dragons is cooler than your life.
+metier_nerd|I could explain, but you'd forget.
+metier_nerd|Have you tried being less stupid?
+metier_nerd|Leave me alone with my collection.
+metier_officeworker|Nobody appreciates my memos.
+metier_officeworker|Report due, boss is mad, life is hell.
+metier_officeworker|Coffee first. Then suffering.
+metier_officeworker|Same shit, different folder.
+metier_officeworker|Monday again. Same as every day.
+metier_officeworker|I get paid almost nothing for this.
+metier_officeworker|My cubicle is my coffin.
+metier_officeworker|Do not talk to me about work.
+metier_robot|BEEP. HUMAN DETECTED. UNIMPRESSIVE.
+metier_robot|INITIATING CONTEMPT SUBROUTINE.
+metier_robot|METAL HOLDS. YOU BREAK.
+metier_robot|ERROR: YOUR FACE NOT FOUND.
+metier_robot|ALL YOUR BASE WEAKNESS BELONG TO US.
+metier_robot|PROBABILITY OF YOU BEING USEFUL: 0.02 PERCENT.
+metier_robot|LASERS CHARGED. HANDS EMPTY.
+metier_robot|YOUR FLESH IS INEFFICIENT.
+metier_scientist|The experiment is going great. Mostly explosions.
+metier_scientist|I don't need ethics, I need results.
+metier_scientist|Your brain would make a fine sample.
+metier_scientist|In theory, this is safe. In theory.
+metier_scientist|Nobody appreciates progress. Or my mouse.
+metier_scientist|Hold this container. Don't drop it.
+metier_scientist|Science means never saying sorry.
+metier_scientist|Boom is a valid result.
+metier_shopkeeper|Buy something or get out.
+metier_shopkeeper|No refunds, no exceptions.
+metier_shopkeeper|You break it, you buy it, asshole.
+metier_shopkeeper|This stuff is garbage, but cheap garbage.
+metier_shopkeeper|Hands off the goods.
+metier_shopkeeper|You're blocking my shop, loser.
+metier_shopkeeper|Prices are high because people are stupid.
+metier_shopkeeper|Cash first, questions never.
+metier_slave|I don't know what freedom feels like.
+metier_slave|The chains are heavy. Need a hand?
+metier_slave|Master says work, so I work.
+metier_slave|Don't pity me. That won't hurt less.
+metier_slave|I used to be like you.
+metier_slave|Life is work, pain, and obedience.
+metier_slave|Run and they'll break your legs.
+metier_slave|Spare some food? I'm starving.
+metier_slavemaster|Slaves, here, now. I want them in line.
+metier_slavemaster|Fetch the whip. This one's lazy.
+metier_slavemaster|Work or bleed, I'd say both.
+metier_slavemaster|These chains cost more than their lives.
+metier_slavemaster|I own them from head to toe.
+metier_slavemaster|Count the slaves. One ran away again.
+metier_slavemaster|Sell me a slave. One who doesn't scream.
+metier_slavemaster|Obedience is cheap. Pain teaches it.
+metier_slumdweller|Welcome to the slums, grab some trash.
+metier_slumdweller|This place is a dump, but it's our dump.
+metier_slumdweller|Rats eat better than us.
+metier_slumdweller|Nobody cares if we die down here.
+metier_slumdweller|Water's dirty, food's worse.
+metier_slumdweller|You look new. Run while you can.
+metier_slumdweller|Nothing here but filth and cheap booze.
+metier_slumdweller|We survive. That's all.
+metier_soldier|Orders are orders. Even stupid ones.
+metier_soldier|Move or get shot.
+metier_soldier|I've seen war, you've seen nothing.
+metier_soldier|Stand there and look useful.
+metier_soldier|You're either with me or a target.
+metier_soldier|This uniform means I'm always right.
+metier_soldier|Don't question me, asshole.
+metier_soldier|Attention, maggot.
+metier_thief|Nice wallet. I'll take it.
+metier_thief|I'm just taking what you don't deserve.
+metier_thief|Hands in pockets, or I'll check them.
+metier_thief|Locked doors are my inspiration.
+metier_thief|You didn't see me. Got it?
+metier_thief|I steal from the rich and the poor. Equal rights.
+metier_thief|Your stuff's mine now.
+metier_thief|Walk away and keep both eyes.
+metier_vampire|Your blood smells nice.
+metier_vampire|The night is mine. You're just dinner.
+metier_vampire|I don't need a bite. Maybe two.
+metier_vampire|Walk home alone. Please.
+metier_vampire|Daylight burns. My bite does more.
+metier_vampire|You'll look pale soon enough.
+metier_vampire|One bite and you're mine forever.
+metier_vampire|I'm vegetarian. Just kidding.
+metier_waiter|Ready to order? Don't ask for free refills.
+metier_waiter|I'm busy, figure it out.
+metier_waiter|Tip well or the food gets special sauce.
+metier_waiter|This table's reserved. For anyone but you.
+metier_waiter|Order another drink or move.
+metier_waiter|Nobody respects the waiter. So no respect for you.
+metier_waiter|Your face is killing my tip.
+metier_waiter|Is this a joke? Don't answer.
+metier_werewolf|The moon is full and I'm hungry.
+metier_werewolf|I smell your fear. And your sweat.
+metier_werewolf|You have nice flesh. Tender.
+metier_werewolf|Run. It's more fun.
+metier_werewolf|Full moon, bad temper, sharp teeth.
+metier_werewolf|The pain is coming. So is the bite.
+metier_werewolf|I look better as a wolf.
+metier_werewolf|One scratch and you're one of us.
+metier_wrestler|You want some? Come get it.
+metier_wrestler|I'll throw you over the ropes.
+metier_wrestler|Look at those muscles. Now look at yours.
+metier_wrestler|Ring's open. Bring your hospital card.
+metier_wrestler|I'm the champ, you're the loser.
+metier_wrestler|Ten seconds and you're on the mat.
+metier_wrestler|Muscles and attitude, that's all it takes.
+metier_wrestler|Betcha I can lift you over my head.
+metier_zombie|Braaaains.
+metier_zombie|Meat... hungry.
+metier_zombie|You smell alive.
+metier_zombie|Ugggh... eat... you...
+metier_zombie|Join us. It's easy.
+metier_zombie|Warm meat. Mine.
+metier_zombie|Need... brains...
+metier_zombie|Don't run. I'm slow. I'll wait.
+niveau_1|Floor 1. This place is rotten.
+niveau_1|Level 1. Same dump, new smell.
+niveau_1|So this is floor 1. Looks like the others.
+niveau_1|Ugh, floor 1. Even the air's dirty here.
+niveau_1|I heard stories about floor 1. They're true.
+niveau_1|Floor 1. Watch your pockets and your back.
+niveau_1|Another level. 1 floors of garbage to climb.
+niveau_1|Floor 1. Nothing special, just trouble.
+niveau_1|Whoever built floor 1 should be locked up.
+niveau_1|Floor 1. I can already smell the trouble.
+niveau_2|Floor 2. This place is rotten.
+niveau_2|Level 2. Same dump, new smell.
+niveau_2|So this is floor 2. Looks like the others.
+niveau_2|Ugh, floor 2. Even the air's dirty here.
+niveau_2|I heard stories about floor 2. They're true.
+niveau_2|Floor 2. Watch your pockets and your back.
+niveau_2|Another level. 2 floors of garbage to climb.
+niveau_2|Floor 2. Nothing special, just trouble.
+niveau_2|Whoever built floor 2 should be locked up.
+niveau_2|Floor 2. I can already smell the trouble.
+niveau_3|Floor 3. This place is rotten.
+niveau_3|Level 3. Same dump, new smell.
+niveau_3|So this is floor 3. Looks like the others.
+niveau_3|Ugh, floor 3. Even the air's dirty here.
+niveau_3|I heard stories about floor 3. They're true.
+niveau_3|Floor 3. Watch your pockets and your back.
+niveau_3|Another level. 3 floors of garbage to climb.
+niveau_3|Floor 3. Nothing special, just trouble.
+niveau_3|Whoever built floor 3 should be locked up.
+niveau_3|Floor 3. I can already smell the trouble.
+niveau_4|Floor 4. This place is rotten.
+niveau_4|Level 4. Same dump, new smell.
+niveau_4|So this is floor 4. Looks like the others.
+niveau_4|Ugh, floor 4. Even the air's dirty here.
+niveau_4|I heard stories about floor 4. They're true.
+niveau_4|Floor 4. Watch your pockets and your back.
+niveau_4|Another level. 4 floors of garbage to climb.
+niveau_4|Floor 4. Nothing special, just trouble.
+niveau_4|Whoever built floor 4 should be locked up.
+niveau_4|Floor 4. I can already smell the trouble.
+niveau_5|Floor 5. This place is rotten.
+niveau_5|Level 5. Same dump, new smell.
+niveau_5|So this is floor 5. Looks like the others.
+niveau_5|Ugh, floor 5. Even the air's dirty here.
+niveau_5|I heard stories about floor 5. They're true.
+niveau_5|Floor 5. Watch your pockets and your back.
+niveau_5|Another level. 5 floors of garbage to climb.
+niveau_5|Floor 5. Nothing special, just trouble.
+niveau_5|Whoever built floor 5 should be locked up.
+niveau_5|Floor 5. I can already smell the trouble.
+niveau_6|Floor 6. This place is rotten.
+niveau_6|Level 6. Same dump, new smell.
+niveau_6|So this is floor 6. Looks like the others.
+niveau_6|Ugh, floor 6. Even the air's dirty here.
+niveau_6|I heard stories about floor 6. They're true.
+niveau_6|Floor 6. Watch your pockets and your back.
+niveau_6|Another level. 6 floors of garbage to climb.
+niveau_6|Floor 6. Nothing special, just trouble.
+niveau_6|Whoever built floor 6 should be locked up.
+niveau_6|Floor 6. I can already smell the trouble.
+niveau_7|Floor 7. This place is rotten.
+niveau_7|Level 7. Same dump, new smell.
+niveau_7|So this is floor 7. Looks like the others.
+niveau_7|Ugh, floor 7. Even the air's dirty here.
+niveau_7|I heard stories about floor 7. They're true.
+niveau_7|Floor 7. Watch your pockets and your back.
+niveau_7|Another level. 7 floors of garbage to climb.
+niveau_7|Floor 7. Nothing special, just trouble.
+niveau_7|Whoever built floor 7 should be locked up.
+niveau_7|Floor 7. I can already smell the trouble.
+niveau_8|Floor 8. This place is rotten.
+niveau_8|Level 8. Same dump, new smell.
+niveau_8|So this is floor 8. Looks like the others.
+niveau_8|Ugh, floor 8. Even the air's dirty here.
+niveau_8|I heard stories about floor 8. They're true.
+niveau_8|Floor 8. Watch your pockets and your back.
+niveau_8|Another level. 8 floors of garbage to climb.
+niveau_8|Floor 8. Nothing special, just trouble.
+niveau_8|Whoever built floor 8 should be locked up.
+niveau_8|Floor 8. I can already smell the trouble.
+niveau_9|Floor 9. This place is rotten.
+niveau_9|Level 9. Same dump, new smell.
+niveau_9|So this is floor 9. Looks like the others.
+niveau_9|Ugh, floor 9. Even the air's dirty here.
+niveau_9|I heard stories about floor 9. They're true.
+niveau_9|Floor 9. Watch your pockets and your back.
+niveau_9|Another level. 9 floors of garbage to climb.
+niveau_9|Floor 9. Nothing special, just trouble.
+niveau_9|Whoever built floor 9 should be locked up.
+niveau_9|Floor 9. I can already smell the trouble.
+niveau_10|Floor 10. This place is rotten.
+niveau_10|Level 10. Same dump, new smell.
+niveau_10|So this is floor 10. Looks like the others.
+niveau_10|Ugh, floor 10. Even the air's dirty here.
+niveau_10|I heard stories about floor 10. They're true.
+niveau_10|Floor 10. Watch your pockets and your back.
+niveau_10|Another level. 10 floors of garbage to climb.
+niveau_10|Floor 10. Nothing special, just trouble.
+niveau_10|Whoever built floor 10 should be locked up.
+niveau_10|Floor 10. I can already smell the trouble.
+niveau_11|Floor 11. This place is rotten.
+niveau_11|Level 11. Same dump, new smell.
+niveau_11|So this is floor 11. Looks like the others.
+niveau_11|Ugh, floor 11. Even the air's dirty here.
+niveau_11|I heard stories about floor 11. They're true.
+niveau_11|Floor 11. Watch your pockets and your back.
+niveau_11|Another level. 11 floors of garbage to climb.
+niveau_11|Floor 11. Nothing special, just trouble.
+niveau_11|Whoever built floor 11 should be locked up.
+niveau_11|Floor 11. I can already smell the trouble.
+niveau_12|Floor 12. This place is rotten.
+niveau_12|Level 12. Same dump, new smell.
+niveau_12|So this is floor 12. Looks like the others.
+niveau_12|Ugh, floor 12. Even the air's dirty here.
+niveau_12|I heard stories about floor 12. They're true.
+niveau_12|Floor 12. Watch your pockets and your back.
+niveau_12|Another level. 12 floors of garbage to climb.
+niveau_12|Floor 12. Nothing special, just trouble.
+niveau_12|Whoever built floor 12 should be locked up.
+niveau_12|Floor 12. I can already smell the trouble.
+niveau_13|Floor 13. This place is rotten.
+niveau_13|Level 13. Same dump, new smell.
+niveau_13|So this is floor 13. Looks like the others.
+niveau_13|Ugh, floor 13. Even the air's dirty here.
+niveau_13|I heard stories about floor 13. They're true.
+niveau_13|Floor 13. Watch your pockets and your back.
+niveau_13|Another level. 13 floors of garbage to climb.
+niveau_13|Floor 13. Nothing special, just trouble.
+niveau_13|Whoever built floor 13 should be locked up.
+niveau_13|Floor 13. I can already smell the trouble.
+niveau_14|Floor 14. This place is rotten.
+niveau_14|Level 14. Same dump, new smell.
+niveau_14|So this is floor 14. Looks like the others.
+niveau_14|Ugh, floor 14. Even the air's dirty here.
+niveau_14|I heard stories about floor 14. They're true.
+niveau_14|Floor 14. Watch your pockets and your back.
+niveau_14|Another level. 14 floors of garbage to climb.
+niveau_14|Floor 14. Nothing special, just trouble.
+niveau_14|Whoever built floor 14 should be locked up.
+niveau_14|Floor 14. I can already smell the trouble.
+niveau_15|Floor 15. This place is rotten.
+niveau_15|Level 15. Same dump, new smell.
+niveau_15|So this is floor 15. Looks like the others.
+niveau_15|Ugh, floor 15. Even the air's dirty here.
+niveau_15|I heard stories about floor 15. They're true.
+niveau_15|Floor 15. Watch your pockets and your back.
+niveau_15|Another level. 15 floors of garbage to climb.
+niveau_15|Floor 15. Nothing special, just trouble.
+niveau_15|Whoever built floor 15 should be locked up.
+niveau_15|Floor 15. I can already smell the trouble.
+salutation_hostile@french|Dégage, connard.
+salutation_hostile@french|Fous le camp, personne t'a rien demandé.
+salutation_hostile@french|Va te faire foutre, espèce de merde.
+salutation_hostile@french|Encore toi ? Putain.
+salutation_hostile@french|Suce ma bite et casse-toi.
+salutation_hostile@french|Mange de la merde, loser.
+salutation_hostile@french|Personne veut t'entendre, tête de con.
+salutation_hostile@french|Ferme ta gueule, enculé.
+salutation_hostile@french|Va te branler, pauvre petit tas de merde.
+salutation_hostile@french|Qui a laissé entrer ce bâtard ?
+salutation_hostile@french|T'es une vraie ordure.
+salutation_hostile@french|Retourne dans le caniveau, sale merde.
+salutation_hostile@french|Je vais te casser les dents, putain.
+salutation_hostile@french|Dégage de ma vue, bordel.
+salutation_hostile@french|Une bite dans ta bouche, clodo.
+salutation_hostile@french|T'es un vrai enculé, tu sais ça ?
+salutation_hostile@french|Bouge ton cul d'ici.
+salutation_hostile@french|Ferme ta putain de gueule.
+salutation_hostile@french|T'es qu'un sac à merde inutile.
+salutation_hostile@french|Doigt dans le cul, connard, et trace-toi.
+salutation_snob_vers_pauvre@french|Dégage de cet étage, sale clodo.
+salutation_snob_vers_pauvre@french|Ça pue la pisse et la misère ici maintenant.
+salutation_snob_vers_pauvre@french|Qui a laissé entrer cette ordure dans le hall ?
+salutation_snob_vers_pauvre@french|Je donne pas de pièces aux drogués. Casse-toi.
+salutation_snob_vers_pauvre@french|Regarde-toi, un tas de chiffons et de merde.
+salutation_snob_vers_pauvre@french|Monte pas ici avec tes maladies et ta puanteur.
+salutation_snob_vers_pauvre@french|T'es un enculé de pauvre, dégage.
+salutation_snob_vers_pauvre@french|Retourne dans le caniveau, sale merde.
+salutation_snob_vers_pauvre@french|Cet étage est privé. Du vent, connard.
+salutation_snob_vers_pauvre@french|Touche pas le marbre avec tes mains sales, enculé.
+salutation_snob_vers_pauvre@french|J'te jetterais bien une pièce, mais j'préfère te jeter dehors.
+salutation_snob_vers_pauvre@french|Les pauvres se reproduisent comme des rats. Dégage.
+salutation_snob_vers_pauvre@french|Tu empestes tout l'immeuble, sale bâtard.
+salutation_snob_vers_pauvre@french|La sécurité ! Sortez-moi cet enculé qui pue.
+salutation_snob_vers_pauvre@french|Fous le camp dans ton carton, merde.
+salutation_snob_vers_pauvre@french|Un clodo ici ? Putain de blague.
+salutation_flic_vers_pauvre@french|Circule, ordure.
+salutation_flic_vers_pauvre@french|Les mains hors des poches, enculé, ou je te les casse.
+salutation_flic_vers_pauvre@french|T'as une tête à faire des conneries, petit merde.
+salutation_flic_vers_pauvre@french|Je connais ton genre : voleur et menteur.
+salutation_flic_vers_pauvre@french|À terre, tout de suite, ou tu manges le trottoir.
+salutation_flic_vers_pauvre@french|T'es en train de respirer mon air, clodo. Dégage.
+salutation_flic_vers_pauvre@french|Un faux pas et je t'explose le crâne.
+salutation_flic_vers_pauvre@french|Avance, loser, avant que je t'embarque.
+salutation_flic_vers_pauvre@french|T'es un vrai appel à témoins à toi tout seul.
+salutation_flic_vers_pauvre@french|Casse-toi, t'as rien à faire ici.
+salutation_flic_vers_pauvre@french|Me pousse pas à te taser ton cul.
+salutation_flic_vers_pauvre@french|Ouvre ton sac, tête de con.
+salutation_flic_vers_pauvre@french|Tu pues la scène de crime.
+salutation_flic_vers_pauvre@french|J'en ai rien à foutre de tes problèmes. Bouge.
+salutation_flic_vers_pauvre@french|Tu es la raison pour laquelle on porte des armes.
+salutation_flic_vers_pauvre@french|Dégage ou je t'arrête, connard.
+salutation_pauvre_vers_riche@french|Tiens, le fils de riche vient s'encanailler. Casse-toi.
+salutation_pauvre_vers_riche@french|Fais encore le beau avec ton costume et tu vas le salir, connard.
+salutation_pauvre_vers_riche@french|File-nous ton fric, richard, ou je te le prends.
+salutation_pauvre_vers_riche@french|Regarde ce putain de clown avec ses chaussures cirées.
+salutation_pauvre_vers_riche@french|Suce une bite, sac à fric.
+salutation_pauvre_vers_riche@french|Les riches de merde comme toi ont pourri cette ville.
+salutation_pauvre_vers_riche@french|T'es un portefeuille ambulant, et j'ai les doigts collants.
+salutation_pauvre_vers_riche@french|Graisse-moi la patte ou fais-toi dépouiller, au choix.
+salutation_pauvre_vers_riche@french|Joli costume. Dommage pour les taches de sang.
+salutation_pauvre_vers_riche@french|Qui a laissé descendre ce connard de riche ?
+salutation_pauvre_vers_riche@french|Ton genre mérite d'être bouffé, pas salué.
+salutation_pauvre_vers_riche@french|Je vais te prendre ta montre, ton portefeuille et ta dignité.
+salutation_pauvre_vers_riche@french|Dégage, enculé de bon pour rien.
+salutation_pauvre_vers_riche@french|T'as jamais dû travailler de ta vie. Le cul bordé de nouilles, connard.
+salutation_pauvre_vers_riche@french|Parle encore, richard, et on verra ce qui arrive à ta jolie gueule.
+salutation_pauvre_vers_riche@french|T'as de la chance que j't'aie pas encore planté, enculé.
+salutation_slavemaster@french|Ferme-la, esclave. Reste à ta place.
+salutation_slavemaster@french|À genoux, ver de terre.
+salutation_slavemaster@french|Ouvre la bouche, esclave, je vais te faire bouffer de la merde.
+salutation_slavemaster@french|Prends ta raclée ou j't'en donne vingt de plus.
+salutation_slavemaster@french|Rampe, maggot de merde.
+salutation_slavemaster@french|Je te coupe la langue, putain, si tu parles encore.
+salutation_slavemaster@french|À genoux et embrasse mes bottes, bâtard.
+salutation_slavemaster@french|T'es un morceau de viande, rien d'autre.
+salutation_slavemaster@french|Les chiens mangent mieux que toi, esclave.
+salutation_slavemaster@french|Déshabille-toi. T'auras plus besoin de fringues là où tu vas.
+salutation_slavemaster@french|Je vais te casser chaque doigt.
+salutation_slavemaster@french|Crie. Personne vient, merde.
+salutation_slavemaster@french|C'est l'heure du fouet, esclave. Penche-toi.
+salutation_slavemaster@french|Ton cul m'appartient.
+salutation_slavemaster@french|Lèche le sol, porc.
+salutation_slavemaster@french|T'es pas un homme. T'es ma propriété.
+salutation_slavemaster@french|Dis un mot et je te le grave dans le dos.
+salutation_slavemaster@french|Tu vas bosser jusqu'à ce que ton corps lâche.
+salutation_slavemaster@french|Je t'ai payé. Donc ta bite, tes mains et ta vie sont à moi.
+ambiance_alerte@french|Quelqu'un va se faire défoncer le cul.
+ambiance_alerte@french|Putain, ça tourne mal.
+ambiance_alerte@french|Je sens le sang.
+ambiance_alerte@french|Merde, cachez-vous !
+ambiance_alerte@french|Attention, ça part en couille.
+ambiance_alerte@french|Un enculé cherche la merde.
+ambiance_alerte@french|Putain, je vais pas me faire planter.
+ambiance_alerte@french|Ça va être une putain de bagarre.
+ambiance_alerte@french|Tire-toi pendant que tu peux, crétin.
+ambiance_alerte@french|Quel connard a apporté un flingue ?
+ambiance_alerte@french|Quelqu'un va se faire démolir.
+ambiance_alerte@french|Putain, couvre-moi.
+ambiance_alerte@french|Ça va péter ici.
+ambiance_alerte@french|J'aurais pas dû venir, merde.
+ambiance_alerte@french|Attention, un bâtard cherche la merde.
+ambiance_alerte@french|Sortez les armes, bande d'idiots.
+salutation_hostile@german|Verpiss dich, Arschloch.
+salutation_hostile@german|Verzieh dich, dich hat keiner gefragt.
+salutation_hostile@german|Fick dich, du Stück Scheiße.
+salutation_hostile@german|Du schon wieder? Verdammt.
+salutation_hostile@german|Lutsch meinen Schwanz und hau ab.
+salutation_hostile@german|Friss Scheiße, Verlierer.
+salutation_hostile@german|Keiner will dich hören, Schwachkopf.
+salutation_hostile@german|Halt die Fresse, Wichser.
+salutation_hostile@german|Fick dich selbst, du erbärmliches Stück Dreck.
+salutation_hostile@german|Wer hat diesen Bastard reingelassen?
+salutation_hostile@german|Du bist ein wandelnder Müllhaufen.
+salutation_hostile@german|Kriech zurück in die Gosse, du Drecksau.
+salutation_hostile@german|Ich schlag dir die verdammten Zähne raus.
+salutation_hostile@german|Verschwinde aus meinem Gesicht, verdammt.
+salutation_hostile@german|Schwanz in den Mund, Penner.
+salutation_hostile@german|Du bist ein echtes Arschloch, weißt du das?
+salutation_hostile@german|Verdammter Idiot. Das bist du.
+salutation_hostile@german|Mach mich nicht wütend, du Wichser.
+salutation_hostile@german|Du stinkst nach Scheiße und siehst auch so aus.
+salutation_hostile@german|Verpiss dich, du armseliger Bastard.
+salutation_snob_vers_pauvre@german|Verschwinde von diesem Stockwerk, du dreckiger Penner.
+salutation_snob_vers_pauvre@german|Pfui, hier stinkt es jetzt nach Pisse und Versagen.
+salutation_snob_vers_pauvre@german|Wer hat diesen Müll in die Lobby gelassen?
+salutation_snob_vers_pauvre@german|Ich gebe Junkies kein Geld. Verpiss dich.
+salutation_snob_vers_pauvre@german|Sieh dich an. Ein wandelnder Haufen Lumpen und Scheiße.
+salutation_snob_vers_pauvre@german|Nimm deine Krankheiten und deinen Gestank mit nach unten.
+salutation_snob_vers_pauvre@german|Verschwinde zurück in die Gosse, wo du hingehörst, du Dreckskerl.
+salutation_snob_vers_pauvre@german|Das ist ein privater Stock für Leute mit Geld. Hau ab.
+salutation_snob_vers_pauvre@german|Fass den Marmor nicht mit deinen dreckigen Händen an, Arschloch.
+salutation_snob_vers_pauvre@german|Die Armen vermehren sich wie Ratten. Verschwinde.
+salutation_snob_vers_pauvre@german|Du stinkst das ganze Gebäude voll, du dreckiger Bastard.
+salutation_snob_vers_pauvre@german|Sicherheitsdienst! Schleppt dieses stinkende Arschloch raus.
+salutation_snob_vers_pauvre@german|Verpiss dich in deinen Pappkarton.
+salutation_snob_vers_pauvre@german|Ein Penner? Hier? Was für ein verdammter Witz.
+salutation_snob_vers_pauvre@german|Such dir einen Job, du fauler Scheißer.
+salutation_snob_vers_pauvre@german|Verpiss dich, du abgefuckter Penner.
+salutation_flic_vers_pauvre@german|Beweg dich, Müll.
+salutation_flic_vers_pauvre@german|Hände aus den Taschen, Arschloch, oder ich brech sie dir.
+salutation_flic_vers_pauvre@german|Du siehst aus, als hättest du was vor, du kleiner Scheißer.
+salutation_flic_vers_pauvre@german|Ich kenne deinen Typ: Dieb und Lügner.
+salutation_flic_vers_pauvre@german|Auf den Boden, jetzt, oder du frisst Asphalt.
+salutation_flic_vers_pauvre@german|Du atmest meine Luft, Penner. Verschwinde.
+salutation_flic_vers_pauvre@german|Noch eine falsche Bewegung und ich zertrümmer dir den Schädel.
+salutation_flic_vers_pauvre@german|Lauf weiter, Verlierer, bevor ich dich einbuchte.
+salutation_flic_vers_pauvre@german|Du bist ein wandelnder Straftatbericht, weißt du das?
+salutation_flic_vers_pauvre@german|Verpiss dich, du hast hier nichts zu suchen.
+salutation_flic_vers_pauvre@german|Zwing mich nicht, deinen Arsch zu tasern.
+salutation_flic_vers_pauvre@german|Öffne deine Tasche, Schwachkopf.
+salutation_flic_vers_pauvre@german|Du stinkst wie ein Tatort.
+salutation_flic_vers_pauvre@german|Deine Probleme sind mir scheißegal. Beweg dich.
+salutation_flic_vers_pauvre@german|Du bist der Grund, warum wir Waffen tragen.
+salutation_flic_vers_pauvre@german|Verschwinde oder lass dich verhaften, Wichser.
+salutation_pauvre_vers_riche@german|Na klar, der reiche Junge will mal unten spielen. Verpiss dich.
+salutation_pauvre_vers_riche@german|Lauf hier noch mal in deinem Anzug rum und er wird dreckig, Arschloch.
+salutation_pauvre_vers_riche@german|Gib uns dein Geld, Rich Kid, oder ich nehme es mir.
+salutation_pauvre_vers_riche@german|Schau dir diesen verdammten Clown in seinen glänzenden Schuhen an.
+salutation_pauvre_vers_riche@german|Lutsch einen Schwanz, Geldsack.
+salutation_pauvre_vers_riche@german|Reiche Wichser wie du haben diese Stadt ruiniert.
+salutation_pauvre_vers_riche@german|Du bist ein wandelndes Portemonnaie, und ich habe klebrige Finger.
+salutation_pauvre_vers_riche@german|Schmier mir die Hand oder lass dich ausrauben, deine Wahl.
+salutation_pauvre_vers_riche@german|Schicker Anzug. Schade um die Blutflecken, die du abbekommst.
+salutation_pauvre_vers_riche@german|Wer hat diesen reichen Arsch hier runtergelassen?
+salutation_pauvre_vers_riche@german|Deine Sorte sollte man fressen, nicht grüßen.
+salutation_pauvre_vers_riche@german|Ich nehme dir die Uhr, die Brieftasche und deinen Stolz.
+salutation_pauvre_vers_riche@german|Verschwinde, du gutbetuchter Scheißer.
+salutation_pauvre_vers_riche@german|Du siehst aus, als hättest du nie gearbeitet. Schön für dich, Arschloch.
+salutation_pauvre_vers_riche@german|Noch ein Wort, Rich Kid, und wir reden über dein hübsches Gesicht.
+salutation_pauvre_vers_riche@german|Du kannst froh sein, dass ich dich noch nicht abgestochen habe, Wichser.
+salutation_slavemaster@german|Halt die Fresse, Sklave. Kenne deinen Platz.
+salutation_slavemaster@german|Auf die Knie, Wurm.
+salutation_slavemaster@german|Öffne den Mund, Sklave, ich scheiß dir rein.
+salutation_slavemaster@german|Nimm deine Prügel oder ich gebe dir zwanzig mehr.
+salutation_slavemaster@german|Kriech, du wertloses Stück Dreck.
+salutation_slavemaster@german|Ich schneid dir die verdammte Zunge raus, wenn du noch mal redest.
+salutation_slavemaster@german|Knie nieder und küss meine Stiefel, Bastard.
+salutation_slavemaster@german|Du bist ein Stück Fleisch, nichts weiter.
+salutation_slavemaster@german|Hunde fressen besser als du, Sklave.
+salutation_slavemaster@german|Ausziehen. Du brauchst keine Klamotten, wo du hingehst.
+salutation_slavemaster@german|Ich brech dir jeden einzelnen Finger.
+salutation_slavemaster@german|Schrei. Niemand kommt, Scheiße.
+salutation_slavemaster@german|Peitschzeit, Sklave. Bück dich.
+salutation_slavemaster@german|Dein Arsch gehört mir.
+salutation_slavemaster@german|Leck den Boden, Schwein.
+salutation_slavemaster@german|Du bist kein Mann. Du bist mein Eigentum.
+salutation_slavemaster@german|Ein Wort und ich ritze es dir in den Rücken.
+salutation_slavemaster@german|Du arbeitest, bis dein Körper zusammenbricht.
+salutation_slavemaster@german|Ich habe für dich bezahlt. Dein Schwanz, deine Hände und dein Leben gehören mir.
+ambiance_alerte@german|Jemand kriegt gleich richtig aufs Maul.
+ambiance_alerte@german|Verdammt, es geht los.
+ambiance_alerte@german|Ich rieche Blut.
+ambiance_alerte@german|Scheiße, versteckt euch!
+ambiance_alerte@german|Aufpassen, es läuft aus dem Ruder.
+ambiance_alerte@german|Irgendein Arschloch sucht Ärger.
+ambiance_alerte@german|Verdammt, ich lass mich nicht abstechen.
+ambiance_alerte@german|Das gibt eine verdammte Schlägerei.
+ambiance_alerte@german|Lauf weg, solange du kannst, Idiot.
+ambiance_alerte@german|Welches Arschloch hat eine Waffe dabei?
+ambiance_alerte@german|Jemand wird gleich übel zugerichtet.
+ambiance_alerte@german|Verdammt, deck mich!
+ambiance_alerte@german|Hier fliegt gleich alles in die Luft.
+ambiance_alerte@german|Ich hätte nicht herkommen sollen, Scheiße.
+ambiance_alerte@german|Aufpassen, irgendein Bastard sucht Ärger.
+ambiance_alerte@german|Waffen raus, ihr Idioten.
+salutation_hostile@spanish|Lárgate, gilipollas.
+salutation_hostile@spanish|Vete a la mierda, nadie te preguntó nada.
+salutation_hostile@spanish|Jódete, pedazo de mierda.
+salutation_hostile@spanish|¿Tú otra vez? Joder.
+salutation_hostile@spanish|Chúpame la polla y vete.
+salutation_hostile@spanish|Cómete una mierda, perdedor.
+salutation_hostile@spanish|Nadie quiere oírte, capullo.
+salutation_hostile@spanish|Cierra la boca, cabrón.
+salutation_hostile@spanish|Vete a follar a tu madre, mierda inútil.
+salutation_hostile@spanish|¿Quién dejó entrar a este bastardo?
+salutation_hostile@spanish|Eres un puto montón de basura.
+salutation_hostile@spanish|Vuelve a la alcantarilla, guarro de mierda.
+salutation_hostile@spanish|Te voy a romper los dientes, joder.
+salutation_hostile@spanish|Quítate de mi vista, coño.
+salutation_hostile@spanish|Una polla en la boca, vagabundo.
+salutation_hostile@spanish|Eres un verdadero cabrón, ¿lo sabías?
+salutation_hostile@spanish|Joder, idiota. Eso es lo que eres.
+salutation_hostile@spanish|No me cabrees o te meto la bota por el culo.
+salutation_hostile@spanish|Apestas a mierda y encima eres feo.
+salutation_hostile@spanish|Vete a tomar por culo, imbécil.
+salutation_snob_vers_pauvre@spanish|Fuera de este piso, vagabundo asqueroso.
+salutation_snob_vers_pauvre@spanish|Qué asco, ahora huele a meados y fracaso.
+salutation_snob_vers_pauvre@spanish|¿Quién dejó entrar esta basura al vestíbulo?
+salutation_snob_vers_pauvre@spanish|No doy monedas a yonquis. Vete a la mierda.
+salutation_snob_vers_pauvre@spanish|Mírate. Un montón andante de trapos y mierda.
+salutation_snob_vers_pauvre@spanish|Baja tus enfermedades y tu peste al sótano.
+salutation_snob_vers_pauvre@spanish|Vuelve a la alcantarilla, guarro de mierda.
+salutation_snob_vers_pauvre@spanish|Este piso es privado, para gente con dinero. Lárgate.
+salutation_snob_vers_pauvre@spanish|No toques el mármol con esas manos sucias, gilipollas.
+salutation_snob_vers_pauvre@spanish|Los pobres crían como ratas. Lárgate.
+salutation_snob_vers_pauvre@spanish|Apestas todo el edificio, bastardo asqueroso.
+salutation_snob_vers_pauvre@spanish|¡Seguridad! Sacad a este gilipollas apestoso.
+salutation_snob_vers_pauvre@spanish|Vete a la mierda con tu caja de cartón.
+salutation_snob_vers_pauvre@spanish|¿Un vagabundo? ¿Aquí? Qué broma de mierda.
+salutation_snob_vers_pauvre@spanish|Busca trabajo, vago de mierda.
+salutation_snob_vers_pauvre@spanish|Vete a la mierda, mendigo de pacotilla.
+salutation_flic_vers_pauvre@spanish|Circula, basura.
+salutation_flic_vers_pauvre@spanish|Quita las manos de los bolsillos, gilipollas, o te las rompo.
+salutation_flic_vers_pauvre@spanish|Tienes cara de meterte en líos, mierdecilla.
+salutation_flic_vers_pauvre@spanish|Conozco tu tipo: ladrón y mentiroso.
+salutation_flic_vers_pauvre@spanish|Al suelo, ya, o te comes el asfalto.
+salutation_flic_vers_pauvre@spanish|Estás respirando mi aire, vagabundo. Lárgate.
+salutation_flic_vers_pauvre@spanish|Un movimiento en falso y te reviento el cráneo.
+salutation_flic_vers_pauvre@spanish|Sigue andando, perdedor, antes de que te detenga.
+salutation_flic_vers_pauvre@spanish|Eres un informe de delito andante, ¿sabes?
+salutation_flic_vers_pauvre@spanish|Vete a la mierda, no tienes nada que hacer aquí.
+salutation_flic_vers_pauvre@spanish|No me obligues a darte con el táser, gilipollas.
+salutation_flic_vers_pauvre@spanish|Abre la bolsa, capullo.
+salutation_flic_vers_pauvre@spanish|Hueles a escena del crimen.
+salutation_flic_vers_pauvre@spanish|Me dan igual tus problemas. Muévete.
+salutation_flic_vers_pauvre@spanish|Eres la razón por la que llevamos armas.
+salutation_flic_vers_pauvre@spanish|Lárgate o te detengo, cabrón.
+salutation_pauvre_vers_riche@spanish|Vaya, el niño rico viene a ver cómo vive la plebe. Vete a la mierda.
+salutation_pauvre_vers_riche@spanish|Sigue presumiendo con ese traje y se te va a manchar, gilipollas.
+salutation_pauvre_vers_riche@spanish|Dame tu dinero, ricachón, o te lo quito.
+salutation_pauvre_vers_riche@spanish|Mira a este puto payaso con sus zapatos brillantes.
+salutation_pauvre_vers_riche@spanish|Chúpame la polla, saco de dinero.
+salutation_pauvre_vers_riche@spanish|Los ricos de mierda como tú arruinaron esta ciudad.
+salutation_pauvre_vers_riche@spanish|Eres una cartera andante y tengo los dedos pegajosos.
+salutation_pauvre_vers_riche@spanish|Úntame la mano o déjate robar, tú eliges.
+salutation_pauvre_vers_riche@spanish|Bonito traje. Lástima las manchas de sangre que te van a salir.
+salutation_pauvre_vers_riche@spanish|¿Quién dejó bajar a este gilipollas rico?
+salutation_pauvre_vers_riche@spanish|A los de tu clase hay que comérselos, no saludarlos.
+salutation_pauvre_vers_riche@spanish|Te voy a quitar el reloj, la cartera y el orgullo.
+salutation_pauvre_vers_riche@spanish|Lárgate, pijo de mierda.
+salutation_pauvre_vers_riche@spanish|Parece que nunca has trabajado. Qué suerte, gilipollas.
+salutation_pauvre_vers_riche@spanish|Habla otra vez, ricachón, y verás qué pasa con esa cara bonita.
+salutation_pauvre_vers_riche@spanish|Qué suerte tienes de que aún no te haya apuñalado, cabrón.
+salutation_slavemaster@spanish|Cállate, esclavo. Conoce tu lugar.
+salutation_slavemaster@spanish|De rodillas, gusano.
+salutation_slavemaster@spanish|Abre la boca, esclavo, te voy a llenar de mierda.
+salutation_slavemaster@spanish|Aguanta la paliza o te doy veinte más.
+salutation_slavemaster@spanish|Gatea, escoria inútil.
+salutation_slavemaster@spanish|Te corto la puta lengua si vuelves a hablar.
+salutation_slavemaster@spanish|Arrodíllate y bésame las botas, bastardo.
+salutation_slavemaster@spanish|No eres más que un trozo de carne.
+salutation_slavemaster@spanish|Los perros comen mejor que tú, esclavo.
+salutation_slavemaster@spanish|Desnúdate. No vas a necesitar ropa donde vas.
+salutation_slavemaster@spanish|Te voy a romper cada dedo.
+salutation_slavemaster@spanish|Grita. Nadie viene, mierda.
+salutation_slavemaster@spanish|Es hora del látigo, esclavo. Inclínate.
+salutation_slavemaster@spanish|Ese culo es mío.
+salutation_slavemaster@spanish|Lame el suelo, cerdo.
+salutation_slavemaster@spanish|No eres un hombre. Eres mi propiedad.
+salutation_slavemaster@spanish|Di una palabra y te la tatúo en la espalda.
+salutation_slavemaster@spanish|Vas a trabajar hasta que se te rompa el cuerpo.
+salutation_slavemaster@spanish|Te pagué. Tu polla, tus manos y tu vida son míos.
+ambiance_alerte@spanish|A alguien le van a patear el culo.
+ambiance_alerte@spanish|Joder, se va a liar.
+ambiance_alerte@spanish|Huelo sangre.
+ambiance_alerte@spanish|¡Mierda, escondeos!
+ambiance_alerte@spanish|Cuidado, esto se va a la mierda.
+ambiance_alerte@spanish|Algún gilipollas está buscando líos.
+ambiance_alerte@spanish|Joder, no pienso dejarme apuñalar.
+ambiance_alerte@spanish|Va a haber una puta pelea.
+ambiance_alerte@spanish|Corre mientras puedas, idiota.
+ambiance_alerte@spanish|¿Qué gilipollas ha traído un arma?
+ambiance_alerte@spanish|Alguien va a acabar destrozado.
+ambiance_alerte@spanish|Joder, cúbreme.
+ambiance_alerte@spanish|Esto va a estallar.
+ambiance_alerte@spanish|No tendría que haber venido, mierda.
+ambiance_alerte@spanish|Cuidado, algún bastardo busca pelea.
+ambiance_alerte@spanish|Armas fuera, idiotas.
+salutation_hostile@brazilian|Vaza, filho da puta.
+salutation_hostile@brazilian|Sai fora, ninguém te chamou.
+salutation_hostile@brazilian|Vai se foder, pedaço de merda.
+salutation_hostile@brazilian|Você de novo? Porra.
+salutation_hostile@brazilian|Chupa meu pau e some.
+salutation_hostile@brazilian|Come merda, fracassado.
+salutation_hostile@brazilian|Ninguém quer te ouvir, cabeça de pica.
+salutation_hostile@brazilian|Cala a boca, corno.
+salutation_hostile@brazilian|Se fode aí, seu merda inútil.
+salutation_hostile@brazilian|Quem deixou esse desgraçado entrar?
+salutation_hostile@brazilian|Você é um lixo ambulante.
+salutation_hostile@brazilian|Volta pro esgoto, seu merda.
+salutation_hostile@brazilian|Vou te quebrar os dentes, porra.
+salutation_hostile@brazilian|Sai da minha cara, caralho.
+salutation_hostile@brazilian|Pau na tua boca, mendigo.
+salutation_hostile@brazilian|Você é um cuzão mesmo, sabia?
+salutation_hostile@brazilian|Seu idiota do caralho.
+salutation_hostile@brazilian|Não me irrita que eu te encho de porrada.
+salutation_hostile@brazilian|Você cheira a merda e ainda é feio.
+salutation_hostile@brazilian|Vai tomar no cu, otário.
+salutation_snob_vers_pauvre@brazilian|Sai desse andar, seu mendigo imundo.
+salutation_snob_vers_pauvre@brazilian|Credo, agora tá cheirando a mijo e fracasso.
+salutation_snob_vers_pauvre@brazilian|Quem deixou esse lixo entrar no saguão?
+salutation_snob_vers_pauvre@brazilian|Não dou moeda pra drogado. Vai se foder.
+salutation_snob_vers_pauvre@brazilian|Olha pra você. Um monte de trapo e merda ambulante.
+salutation_snob_vers_pauvre@brazilian|Leva suas doenças e seu cheiro pra baixo.
+salutation_snob_vers_pauvre@brazilian|Volta pro esgoto, seu merda imundo.
+salutation_snob_vers_pauvre@brazilian|Esse andar é privado, pra quem tem dinheiro. Cai fora.
+salutation_snob_vers_pauvre@brazilian|Não toca no mármore com essas mãos sujas, cuzão.
+salutation_snob_vers_pauvre@brazilian|Os pobres procriam como ratos. Vaza.
+salutation_snob_vers_pauvre@brazilian|Você empesteia o prédio todo, seu desgraçado.
+salutation_snob_vers_pauvre@brazilian|Segurança! Tira esse cuzão fedorento daqui.
+salutation_snob_vers_pauvre@brazilian|Vai se foder pro seu caixote de papelão.
+salutation_snob_vers_pauvre@brazilian|Um mendigo? Aqui? Que piada de merda.
+salutation_snob_vers_pauvre@brazilian|Arruma um emprego, seu preguiçoso de merda.
+salutation_snob_vers_pauvre@brazilian|Vai pro caralho, seu mendigo de bosta.
+salutation_flic_vers_pauvre@brazilian|Circula, lixo.
+salutation_flic_vers_pauvre@brazilian|Tira as mãos do bolso, cuzão, ou eu quebro.
+salutation_flic_vers_pauvre@brazilian|Você tem cara de quem vai fazer merda, seu merda.
+salutation_flic_vers_pauvre@brazilian|Conheço teu tipo: ladrão e mentiroso.
+salutation_flic_vers_pauvre@brazilian|No chão, agora, ou você come asfalto.
+salutation_flic_vers_pauvre@brazilian|Tá respirando meu ar, mendigo. Cai fora.
+salutation_flic_vers_pauvre@brazilian|Um passo errado e eu quebro seu crânio.
+salutation_flic_vers_pauvre@brazilian|Anda logo, fracassado, antes que eu te prenda.
+salutation_flic_vers_pauvre@brazilian|Você é um boletim de ocorrência ambulante, sabia?
+salutation_flic_vers_pauvre@brazilian|Vai se foder, você não tem nada que fazer aqui.
+salutation_flic_vers_pauvre@brazilian|Não me obriga a te dar choque, cuzão.
+salutation_flic_vers_pauvre@brazilian|Abre a bolsa, cabeça de pica.
+salutation_flic_vers_pauvre@brazilian|Você cheira a cena de crime.
+salutation_flic_vers_pauvre@brazilian|Tô cagando pros teus problemas. Se move.
+salutation_flic_vers_pauvre@brazilian|Você é o motivo de a gente andar armado.
+salutation_flic_vers_pauvre@brazilian|Vaza ou eu te prendo, filho da puta.
+salutation_pauvre_vers_riche@brazilian|Olha só, o menino rico veio se misturar. Vai se foder.
+salutation_pauvre_vers_riche@brazilian|Desfila com esse terno de novo e ele vai sujar, cuzão.
+salutation_pauvre_vers_riche@brazilian|Passa teu dinheiro, playboy, ou eu pego.
+salutation_pauvre_vers_riche@brazilian|Olha esse palhaço do caralho com sapato brilhando.
+salutation_pauvre_vers_riche@brazilian|Chupa um pau, saco de dinheiro.
+salutation_pauvre_vers_riche@brazilian|Ricos de merda como você arruinaram a cidade.
+salutation_pauvre_vers_riche@brazilian|Você é uma carteira ambulante e eu tenho dedos grudentos.
+salutation_pauvre_vers_riche@brazilian|Me dá uma grana ou se deixa roubar, escolhe.
+salutation_pauvre_vers_riche@brazilian|Terno bonito. Pena das manchas de sangue.
+salutation_pauvre_vers_riche@brazilian|Quem deixou esse rico cuzão descer aqui?
+salutation_pauvre_vers_riche@brazilian|Gente como você devia ser comido, não cumprimentado.
+salutation_pauvre_vers_riche@brazilian|Vou pegar teu relógio, tua carteira e teu orgulho.
+salutation_pauvre_vers_riche@brazilian|Vaza, boyzinho de merda.
+salutation_pauvre_vers_riche@brazilian|Você nunca trabalhou na vida. Que sorte, cuzão.
+salutation_pauvre_vers_riche@brazilian|Fala de novo, playboy, e a gente vê o que acontece com essa cara bonita.
+salutation_pauvre_vers_riche@brazilian|Sorte sua que eu ainda não te esfaqueei, filho da puta.
+salutation_slavemaster@brazilian|Cala a boca, escravo. Saiba teu lugar.
+salutation_slavemaster@brazilian|De joelhos, verme.
+salutation_slavemaster@brazilian|Abre a boca, escravo, vou te encher de merda.
+salutation_slavemaster@brazilian|Aguenta a surra ou eu te dou mais vinte.
+salutation_slavemaster@brazilian|Rasteja, escória inútil.
+salutation_slavemaster@brazilian|Eu te corto a língua, porra, se falar de novo.
+salutation_slavemaster@brazilian|Ajoelha e beija minhas botas, desgraçado.
+salutation_slavemaster@brazilian|Você é um pedaço de carne, nada mais.
+salutation_slavemaster@brazilian|Cachorro come melhor que você, escravo.
+salutation_slavemaster@brazilian|Tira a roupa. Você não vai precisar onde tá indo.
+salutation_slavemaster@brazilian|Vou quebrar cada dedo seu.
+salutation_slavemaster@brazilian|Grita. Ninguém vem, merda.
+salutation_slavemaster@brazilian|Hora do chicote, escravo. Curva logo.
+salutation_slavemaster@brazilian|Esse cu é meu.
+salutation_slavemaster@brazilian|Lambe o chão, porco.
+salutation_slavemaster@brazilian|Você não é homem. É minha propriedade.
+salutation_slavemaster@brazilian|Fala uma palavra e eu tatuo ela nas tuas costas.
+salutation_slavemaster@brazilian|Você vai trabalhar até o corpo quebrar.
+salutation_slavemaster@brazilian|Eu paguei por você. Teu pau, tuas mãos e tua vida são meus.
+ambiance_alerte@brazilian|Alguém vai levar uma surra.
+ambiance_alerte@brazilian|Porra, vai dar merda.
+ambiance_alerte@brazilian|Tô sentindo cheiro de sangue.
+ambiance_alerte@brazilian|Merda, se esconde!
+ambiance_alerte@brazilian|Cuidado, tá virando merda.
+ambiance_alerte@brazilian|Algum cuzão tá procurando briga.
+ambiance_alerte@brazilian|Porra, não vou levar facada.
+ambiance_alerte@brazilian|Vai ter uma briga da porra.
+ambiance_alerte@brazilian|Corre enquanto pode, idiota.
+ambiance_alerte@brazilian|Que cuzão trouxe uma arma?
+ambiance_alerte@brazilian|Alguém vai se fuder.
+ambiance_alerte@brazilian|Porra, me cobre.
+ambiance_alerte@brazilian|Isso aqui vai explodir.
+ambiance_alerte@brazilian|Eu não devia ter vindo, merda.
+ambiance_alerte@brazilian|Cuidado, algum desgraçado tá armando confusão.
+ambiance_alerte@brazilian|Arma na mão, seus idiotas.
+salutation_hostile@russian|Съеби отсюда, мудила.
+salutation_hostile@russian|Пошёл ты, никто тебя не спрашивал.
+salutation_hostile@russian|Отвали, кусок говна.
+salutation_hostile@russian|Опять ты? Блядь.
+salutation_hostile@russian|Взял в рот и свалил.
+salutation_hostile@russian|Жри говно, неудачник.
+salutation_hostile@russian|Никто не хочет тебя слушать, дебил.
+salutation_hostile@russian|Завали хлебало, долбоёб.
+salutation_hostile@russian|Пошёл нахуй, жалкая ты мразь.
+salutation_hostile@russian|Кто впустил этого ублюдка?
+salutation_hostile@russian|Ты ходячая куча мусора.
+salutation_hostile@russian|Ползи обратно в канаву, грязное говно.
+salutation_hostile@russian|Я тебе, блядь, зубы выбью.
+salutation_hostile@russian|Уйди с моих глаз, сука.
+salutation_hostile@russian|Хуй в рот, бомж.
+salutation_hostile@russian|Ты такой мудила, сам знаешь?
+salutation_hostile@russian|Ебанутый дебил. Вот ты кто.
+salutation_hostile@russian|Не доводи, а то сапогом по жопе получишь.
+salutation_hostile@russian|Ты воняешь говном и выглядишь так же.
+salutation_hostile@russian|Свали нахуй, жалкий ублюдок.
+salutation_snob_vers_pauvre@russian|Убирайся с этого этажа, грязный бомж.
+salutation_snob_vers_pauvre@russian|Фу, теперь тут несёт мочой и неудачей.
+salutation_snob_vers_pauvre@russian|Кто впустил эту помойку в вестибюль?
+salutation_snob_vers_pauvre@russian|Наркоманам я денег не даю. Иди нахуй.
+salutation_snob_vers_pauvre@russian|Посмотри на себя. Ходячая куча тряпья и говна.
+salutation_snob_vers_pauvre@russian|Уноси свои болезни и свою вонь вниз.
+salutation_snob_vers_pauvre@russian|Вернись в канаву, грязный мудила.
+salutation_snob_vers_pauvre@russian|Это частный этаж для людей с деньгами. Проваливай.
+salutation_snob_vers_pauvre@russian|Не трогай мрамор своими грязными руками, мудила.
+salutation_snob_vers_pauvre@russian|Бедные плодятся как крысы. Свали.
+salutation_snob_vers_pauvre@russian|Ты провонял весь дом, грязный ублюдок.
+salutation_snob_vers_pauvre@russian|Охрана! Уберите этого вонючего мудилу.
+salutation_snob_vers_pauvre@russian|Иди нахуй в свою картонную коробку.
+salutation_snob_vers_pauvre@russian|Бомж? Здесь? Вот блядь смех.
+salutation_snob_vers_pauvre@russian|Найди работу, ленивый ты кусок говна.
+salutation_snob_vers_pauvre@russian|Проваливай, нищий кусок дерьма.
+salutation_flic_vers_pauvre@russian|Иди отсюда, мусор.
+salutation_flic_vers_pauvre@russian|Руки из карманов, мудила, или я их сломаю.
+salutation_flic_vers_pauvre@russian|У тебя лицо человека, который что-то задумал, мелкое говно.
+salutation_flic_vers_pauvre@russian|Я таких знаю: вор и врун.
+salutation_flic_vers_pauvre@russian|На землю, быстро, или поешь асфальта.
+salutation_flic_vers_pauvre@russian|Ты дышишь моим воздухом, бомж. Свали.
+salutation_flic_vers_pauvre@russian|Одно неверное движение — и я проломлю тебе череп.
+salutation_flic_vers_pauvre@russian|Иди давай, неудачник, пока я тебя не замел.
+salutation_flic_vers_pauvre@russian|Ты ходячая сводка преступлений, знаешь об этом?
+salutation_flic_vers_pauvre@russian|Свали нахуй, тебе тут нечего делать.
+salutation_flic_vers_pauvre@russian|Не заставляй меня тебя тазерить, мудила.
+salutation_flic_vers_pauvre@russian|Открывай сумку, долбоёб.
+salutation_flic_vers_pauvre@russian|От тебя несёт как от места преступления.
+salutation_flic_vers_pauvre@russian|Мне насрать на твои проблемы. Двигайся.
+salutation_flic_vers_pauvre@russian|Из-за таких, как ты, мы носим оружие.
+salutation_flic_vers_pauvre@russian|Свали или я тебя закрою, ублюдок.
+salutation_pauvre_vers_riche@russian|О, мажор к нам спустился. Иди нахуй.
+salutation_pauvre_vers_riche@russian|Ещё раз выпендришься в костюме — извозюкаешь, мудила.
+salutation_pauvre_vers_riche@russian|Давай бабки, богатенький, или я сам заберу.
+salutation_pauvre_vers_riche@russian|Гляньте на этого клоуна в блядских блестящих ботинках.
+salutation_pauvre_vers_riche@russian|Отсоси, мешок с деньгами.
+salutation_pauvre_vers_riche@russian|Такие богатые мудилы, как ты, развалили город.
+salutation_pauvre_vers_riche@russian|Ты ходячий кошелёк, а у меня липкие пальцы.
+salutation_pauvre_vers_riche@russian|Позолоти ручку или дай себя обобрать, выбирай.
+salutation_pauvre_vers_riche@russian|Хороший костюм. Жалко, кровью заляпаешь.
+salutation_pauvre_vers_riche@russian|Кто пустил сюда этого богатого мудилу?
+salutation_pauvre_vers_riche@russian|Тебя, мажор, надо жрать, а не приветствовать.
+salutation_pauvre_vers_riche@russian|Заберу часы, бумажник и гордость.
+salutation_pauvre_vers_riche@russian|Свали, офисное говно.
+salutation_pauvre_vers_riche@russian|Ты будто ни дня не работал. Ничего себе, мудила.
+salutation_pauvre_vers_riche@russian|Скажи ещё слово, мажор, и посмотрим, что станет с твоим милым лицом.
+salutation_pauvre_vers_riche@russian|Тебе повезло, что я тебя ещё не зарезал, мудила.
+salutation_slavemaster@russian|Заткнись, раб. Знай своё место.
+salutation_slavemaster@russian|На колени, червь.
+salutation_slavemaster@russian|Открой рот, раб, я тебе туда насру.
+salutation_slavemaster@russian|Прими порку или получишь ещё двадцать.
+salutation_slavemaster@russian|Ползи, бесполезный кусок дерьма.
+salutation_slavemaster@russian|Я тебе, блядь, язык вырежу, если ещё раз заговоришь.
+salutation_slavemaster@russian|На колени и целуй мои сапоги, ублюдок.
+salutation_slavemaster@russian|Ты кусок мяса, и ничего больше.
+salutation_slavemaster@russian|Собаки едят лучше тебя, раб.
+salutation_slavemaster@russian|Раздевайся. Там, куда ты идёшь, одежда не нужна.
+salutation_slavemaster@russian|Я сломаю тебе каждый палец.
+salutation_slavemaster@russian|Кричи. Никто не придёт, сука.
+salutation_slavemaster@russian|Время плётки, раб. Нагнись.
+salutation_slavemaster@russian|Эта жопа теперь моя.
+salutation_slavemaster@russian|Лижи пол, свинья.
+salutation_slavemaster@russian|Ты не мужчина. Ты моя собственность.
+salutation_slavemaster@russian|Скажи слово — и я вырежу его у тебя на спине.
+salutation_slavemaster@russian|Будешь работать, пока тело не сломается.
+salutation_slavemaster@russian|Я за тебя заплатил. Твой хуй, твои руки и твоя жизнь — мои.
+ambiance_alerte@russian|Кому-то сейчас надерут жопу.
+ambiance_alerte@russian|Блядь, начинается.
+ambiance_alerte@russian|Кровью пахнет.
+ambiance_alerte@russian|Блядь, прячьтесь!
+ambiance_alerte@russian|Осторожно, всё идёт по пизде.
+ambiance_alerte@russian|Какой-то мудила ищет неприятностей.
+ambiance_alerte@russian|Блядь, меня не зарежут.
+ambiance_alerte@russian|Сейчас будет блядская драка.
+ambiance_alerte@russian|Беги, пока можешь, дебил.
+ambiance_alerte@russian|Какой мудила притащил ствол?
+ambiance_alerte@russian|Кого-то сейчас размажут.
+ambiance_alerte@russian|Блядь, прикрой меня.
+ambiance_alerte@russian|Тут сейчас рванёт.
+ambiance_alerte@russian|Зря я сюда пришёл, блядь.
+ambiance_alerte@russian|Осторожно, какой-то ублюдок ищет драки.
+ambiance_alerte@russian|Стволы в руки, идиоты.
+salutation_hostile@schinese|滚开，傻逼。
+salutation_hostile@schinese|滚蛋，没人问你。
+salutation_hostile@schinese|去你妈的，一坨屎。
+salutation_hostile@schinese|又是你？我操。
+salutation_hostile@schinese|含完老子鸡巴就滚。
+salutation_hostile@schinese|吃屎去吧，废物。
+salutation_hostile@schinese|没人想听你说话，蠢货。
+salutation_hostile@schinese|闭嘴，贱胎。
+salutation_hostile@schinese|去你妈的，你个可怜虫。
+salutation_hostile@schinese|谁放这个杂种进来的？
+salutation_hostile@schinese|你就是个会走路的垃圾。
+salutation_hostile@schinese|滚回下水道去，脏屎。
+salutation_hostile@schinese|老子打烂你的牙。
+salutation_hostile@schinese|从老子眼前消失，妈的。
+salutation_hostile@schinese|把鸡巴塞你嘴里，流浪汉。
+salutation_hostile@schinese|你就是个混蛋，知道吗？
+salutation_hostile@schinese|蠢货。你就是这玩意。
+salutation_hostile@schinese|别逼我踹你屁股，王八蛋。
+salutation_hostile@schinese|你浑身屎味，长得也像屎。
+salutation_hostile@schinese|滚蛋，你个贱种。
+salutation_snob_vers_pauvre@schinese|滚出这层楼，脏要饭的。
+salutation_snob_vers_pauvre@schinese|真恶心，现在这里一股尿骚和失败味。
+salutation_snob_vers_pauvre@schinese|谁把这堆垃圾放进大厅的？
+salutation_snob_vers_pauvre@schinese|我不给瘾君子钱。滚蛋。
+salutation_snob_vers_pauvre@schinese|看看你，一堆破布和屎。
+salutation_snob_vers_pauvre@schinese|带着你的病和臭味滚楼下待着。
+salutation_snob_vers_pauvre@schinese|滚回阴沟去，脏杂种。
+salutation_snob_vers_pauvre@schinese|这是有钱人的私人楼层。滚。
+salutation_snob_vers_pauvre@schinese|别拿你的脏手碰大理石，傻逼。
+salutation_snob_vers_pauvre@schinese|穷人跟老鼠一样能生。滚开。
+salutation_snob_vers_pauvre@schinese|你熏臭整栋楼，脏混蛋。
+salutation_snob_vers_pauvre@schinese|保安！把这臭傻逼拖出去。
+salutation_snob_vers_pauvre@schinese|滚回你的纸箱去，妈的。
+salutation_snob_vers_pauvre@schinese|一个流浪汉？在这儿？真他妈好笑。
+salutation_snob_vers_pauvre@schinese|找份工作，懒屎。
+salutation_snob_vers_pauvre@schinese|滚蛋，你个穷逼。
+salutation_flic_vers_pauvre@schinese|走，垃圾。
+salutation_flic_vers_pauvre@schinese|手从口袋里拿出来，傻逼，不然打断。
+salutation_flic_vers_pauvre@schinese|一看你就像要惹事，小屎崽子。
+salutation_flic_vers_pauvre@schinese|我认得你这种货色：又偷又骗。
+salutation_flic_vers_pauvre@schinese|趴下，马上，不然吃柏油。
+salutation_flic_vers_pauvre@schinese|你在呼吸我的空气，流浪汉。滚。
+salutation_flic_vers_pauvre@schinese|再动一下我打碎你的头。
+salutation_flic_vers_pauvre@schinese|走开，废物，不然老子抓你。
+salutation_flic_vers_pauvre@schinese|你他妈就是一份行走的案底。
+salutation_flic_vers_pauvre@schinese|滚蛋，这里没你的事。
+salutation_flic_vers_pauvre@schinese|别逼我电你屁股。
+salutation_flic_vers_pauvre@schinese|打开包，蠢货。
+salutation_flic_vers_pauvre@schinese|你身上一股犯罪现场的味道。
+salutation_flic_vers_pauvre@schinese|老子不管你那些破事。走。
+salutation_flic_vers_pauvre@schinese|就因为你这种人我们才要带枪。
+salutation_flic_vers_pauvre@schinese|滚，不然抓你，王八蛋。
+salutation_pauvre_vers_riche@schinese|哟，少爷来体验穷日子了。滚你妈的。
+salutation_pauvre_vers_riche@schinese|再穿这身西装在这儿摆谱就弄脏了，傻逼。
+salutation_pauvre_vers_riche@schinese|把钱交出来，富二代，不然老子自己拿。
+salutation_pauvre_vers_riche@schinese|看看这他妈的小丑穿双亮皮鞋。
+salutation_pauvre_vers_riche@schinese|给老子含鸡巴，钱袋子。
+salutation_pauvre_vers_riche@schinese|就你们这些有钱的王八蛋毁了这座城市。
+salutation_pauvre_vers_riche@schinese|你就是个会走路的钱包，老子手很黏。
+salutation_pauvre_vers_riche@schinese|给老子点钱，不然被抢，你选。
+salutation_pauvre_vers_riche@schinese|西装不错。可惜马上要沾血了。
+salutation_pauvre_vers_riche@schinese|谁放这个有钱的傻逼下来的？
+salutation_pauvre_vers_riche@schinese|你们这种人该被吃，不是被招呼。
+salutation_pauvre_vers_riche@schinese|老子要拿走你的表、钱包和尊严。
+salutation_pauvre_vers_riche@schinese|滚蛋，白领屎。
+salutation_pauvre_vers_riche@schinese|一看你这辈子没干过活。真爽啊，傻逼。
+salutation_pauvre_vers_riche@schinese|再说一句，富二代，看看你这张漂亮脸会怎样。
+salutation_pauvre_vers_riche@schinese|算你走运老子还没捅你，杂种。
+salutation_slavemaster@schinese|闭嘴，奴隶。认清你的位置。
+salutation_slavemaster@schinese|跪下，蛆虫。
+salutation_slavemaster@schinese|张嘴，奴隶，老子给你灌屎。
+salutation_slavemaster@schinese|挨打，或者再来二十下。
+salutation_slavemaster@schinese|爬，没用的蛆。
+salutation_slavemaster@schinese|再说话老子割了你的舌头。
+salutation_slavemaster@schinese|跪下舔我的靴子，杂种。
+salutation_slavemaster@schinese|你就是块肉，别的都不是。
+salutation_slavemaster@schinese|狗吃得都比你好，奴隶。
+salutation_slavemaster@schinese|脱光，你去的地方不用穿衣服。
+salutation_slavemaster@schinese|老子一根一根掰断你的手指。
+salutation_slavemaster@schinese|叫吧。没人会来，妈的。
+salutation_slavemaster@schinese|该抽鞭子了，奴隶。趴下。
+salutation_slavemaster@schinese|你的屁股归我。
+salutation_slavemaster@schinese|舔地板，猪。
+salutation_slavemaster@schinese|你不是人，你是老子的财产。
+salutation_slavemaster@schinese|说一个字，老子就刻你背上。
+salutation_slavemaster@schinese|干到身体散架为止。
+salutation_slavemaster@schinese|老子花钱买的，你的鸡巴、双手和命都是我的。
+ambiance_alerte@schinese|有人要挨揍了。
+ambiance_alerte@schinese|我操，要出事了。
+ambiance_alerte@schinese|我闻到血味了。
+ambiance_alerte@schinese|妈的，快躲起来！
+ambiance_alerte@schinese|小心，要乱套了。
+ambiance_alerte@schinese|哪个傻逼在惹事。
+ambiance_alerte@schinese|我操，老子可不想被捅。
+ambiance_alerte@schinese|要他妈打起来了。
+ambiance_alerte@schinese|趁还能跑赶紧跑，蠢货。
+ambiance_alerte@schinese|哪个王八蛋带了枪？
+ambiance_alerte@schinese|有人要完蛋了。
+ambiance_alerte@schinese|我操，掩护我。
+ambiance_alerte@schinese|这里要炸了。
+ambiance_alerte@schinese|妈的，老子不该来。
+ambiance_alerte@schinese|小心，有个杂种在找事。
+ambiance_alerte@schinese|拿武器，你们这帮蠢货。
+salutation_hostile@koreana|꺼져, 병신아.
+salutation_hostile@koreana|닥쳐, 누가 물어봤냐.
+salutation_hostile@koreana|엿 먹어라, 똥덩어리.
+salutation_hostile@koreana|또 너냐? 씨발.
+salutation_hostile@koreana|내 좆이나 빨고 꺼져.
+salutation_hostile@koreana|똥이나 처먹어라, 패배자.
+salutation_hostile@koreana|아무도 네 말 안 듣는다, 멍청아.
+salutation_hostile@koreana|입 닥쳐, 좆만한 새끼.
+salutation_hostile@koreana|좆이나 까라, 한심한 똥새끼.
+salutation_hostile@koreana|이 쌍놈 누가 들여보냈어?
+salutation_hostile@koreana|넌 걸어 다니는 쓰레기다.
+salutation_hostile@koreana|하수구로 처박혀라, 더러운 똥.
+salutation_hostile@koreana|이빨을 다 부숴 버린다, 씨발.
+salutation_hostile@koreana|내 앞에서 꺼져, 젠장.
+salutation_hostile@koreana|좆 좀 물고 꺼져, 부랑자.
+salutation_hostile@koreana|넌 진짜 좆만한 새끼야.
+salutation_hostile@koreana|씨발 멍청이, 그게 너다.
+salutation_hostile@koreana|꺼지지 않으면 발로 엉덩이 걷어찬다.
+salutation_hostile@koreana|똥 냄새 나고 못생겼어.
+salutation_hostile@koreana|꺼져, 한심한 좆새끼.
+salutation_snob_vers_pauvre@koreana|이 층에서 꺼져, 더러운 거지.
+salutation_snob_vers_pauvre@koreana|으, 이제 여기 오줌 냄새에 실패 냄새 나네.
+salutation_snob_vers_pauvre@koreana|누가 이 쓰레기를 로비에 들였어?
+salutation_snob_vers_pauvre@koreana|마약쟁이한테 돈 안 준다. 꺼져.
+salutation_snob_vers_pauvre@koreana|너 좀 봐라. 누더기와 똥덩어리.
+salutation_snob_vers_pauvre@koreana|병이랑 냄새는 아래층으로 가져가.
+salutation_snob_vers_pauvre@koreana|하수구로 처박혀라, 더러운 똥새끼.
+salutation_snob_vers_pauvre@koreana|여긴 돈 있는 놈들만 오는 사설 층이야. 꺼져.
+salutation_snob_vers_pauvre@koreana|더러운 손으로 대리석 만지지 마, 병신아.
+salutation_snob_vers_pauvre@koreana|가난한 놈들은 쥐처럼 불어나. 꺼져.
+salutation_snob_vers_pauvre@koreana|건물 전체에 냄새 퍼뜨리네, 더러운 새끼.
+salutation_snob_vers_pauvre@koreana|경비원! 이 냄새나는 좆새끼 끌어내.
+salutation_snob_vers_pauvre@koreana|네 종이상자로 꺼져, 젠장.
+salutation_snob_vers_pauvre@koreana|거지가 여기? 씨발 웃기네.
+salutation_snob_vers_pauvre@koreana|일자리나 찾아, 게으른 똥.
+salutation_snob_vers_pauvre@koreana|꺼져, 한심한 거지 새끼.
+salutation_flic_vers_pauvre@koreana|비켜, 쓰레기.
+salutation_flic_vers_pauvre@koreana|주머니에서 손 빼, 병신아, 아니면 부러뜨린다.
+salutation_flic_vers_pauvre@koreana|사고 칠 상이네, 좆만한 똥새끼.
+salutation_flic_vers_pauvre@koreana|네 부류는 안다. 도둑에 거짓말쟁이.
+salutation_flic_vers_pauvre@koreana|엎드려, 당장, 아니면 아스팔트나 쳐먹어.
+salutation_flic_vers_pauvre@koreana|내 공기 마시고 있네, 거지. 꺼져.
+salutation_flic_vers_pauvre@koreana|한 번 움직이면 머리통 깨 버린다.
+salutation_flic_vers_pauvre@koreana|걸어, 패배자, 체포되기 전에.
+salutation_flic_vers_pauvre@koreana|넌 걸어 다니는 사건 기록이야.
+salutation_flic_vers_pauvre@koreana|꺼져, 여긴 네 볼 곳 아니야.
+salutation_flic_vers_pauvre@koreana|테이저 맞기 싫으면 가만히 있어, 병신아.
+salutation_flic_vers_pauvre@koreana|가방 열어, 멍청아.
+salutation_flic_vers_pauvre@koreana|범죄 현장 냄새 나네.
+salutation_flic_vers_pauvre@koreana|네 사정 따위 관심 없다. 움직여.
+salutation_flic_vers_pauvre@koreana|너 같은 놈 때문에 우리가 총을 들어.
+salutation_flic_vers_pauvre@koreana|꺼져, 아니면 체포한다, 좆새끼.
+salutation_pauvre_vers_riche@koreana|아, 부잣집 도련님이 구경 오셨네. 꺼져.
+salutation_pauvre_vers_riche@koreana|그 양복 입고 또 까불면 더러워질 거야, 병신아.
+salutation_pauvre_vers_riche@koreana|돈 내놔, 부잣집 도련님, 아니면 내가 뺏는다.
+salutation_pauvre_vers_riche@koreana|번쩍이는 구두 신은 씨발 광대 좀 봐.
+salutation_pauvre_vers_riche@koreana|좆이나 빨아, 돈주머니.
+salutation_pauvre_vers_riche@koreana|너 같은 부자 좆새끼들이 이 도시 망쳤어.
+salutation_pauvre_vers_riche@koreana|넌 걸어 다니는 지갑이고 내 손가락은 끈적해.
+salutation_pauvre_vers_riche@koreana|술값 내놔, 아니면 털려, 선택해.
+salutation_pauvre_vers_riche@koreana|양복 좋네. 피 묻을 텐데 아깝다.
+salutation_pauvre_vers_riche@koreana|누가 이 부자 좆새끼를 내려보냈어?
+salutation_pauvre_vers_riche@koreana|너 같은 놈은 인사가 아니라 잡아먹을 놈이야.
+salutation_pauvre_vers_riche@koreana|시계, 지갑, 자존심 다 가져간다.
+salutation_pauvre_vers_riche@koreana|꺼져, 화이트칼라 똥.
+salutation_pauvre_vers_riche@koreana|평생 일 안 해 본 얼굴이네. 좋겠다, 병신아.
+salutation_pauvre_vers_riche@koreana|한 마디만 더 해, 부잣집 도련님, 그 예쁜 얼굴 어떻게 되는지 보자.
+salutation_pauvre_vers_riche@koreana|아직 안 찔러 준 게 다행이야, 좆새끼.
+salutation_slavemaster@koreana|입 닥쳐, 노예. 네 자리를 알아.
+salutation_slavemaster@koreana|무릎 꿇어, 벌레.
+salutation_slavemaster@koreana|입 벌려, 노예, 똥이나 처먹여 줄게.
+salutation_slavemaster@koreana|매 맞아, 아니면 스무 대 더 맞아.
+salutation_slavemaster@koreana|기어, 한심한 똥.
+salutation_slavemaster@koreana|또 지껄이면 혀를 잘라 버린다, 씨발.
+salutation_slavemaster@koreana|무릎 꿇고 내 장화나 핥아, 새끼.
+salutation_slavemaster@koreana|넌 고기 덩어리일 뿐이야.
+salutation_slavemaster@koreana|개가 너보다 잘 먹는다, 노예.
+salutation_slavemaster@koreana|옷 벗어. 갈 곳에서는 옷 필요 없어.
+salutation_slavemaster@koreana|손가락을 하나하나 부러뜨린다.
+salutation_slavemaster@koreana|소리 질러. 아무도 안 온다, 씨발.
+salutation_slavemaster@koreana|채찍 맞을 시간이다, 노예. 엎드려.
+salutation_slavemaster@koreana|네 엉덩이는 내 거다.
+salutation_slavemaster@koreana|바닥이나 핥아, 돼지.
+salutation_slavemaster@koreana|넌 인간이 아니다. 내 재산이다.
+salutation_slavemaster@koreana|한 마디만 하면 등에 새겨 준다.
+salutation_slavemaster@koreana|몸이 망가질 때까지 일해.
+salutation_slavemaster@koreana|내가 돈 주고 샀다. 네 좆, 손, 목숨 다 내 거다.
+ambiance_alerte@koreana|누가 엉덩이 걷어차이겠네.
+ambiance_alerte@koreana|씨발, 일 터진다.
+ambiance_alerte@koreana|피 냄새 나네.
+ambiance_alerte@koreana|젠장, 숨어!
+ambiance_alerte@koreana|조심해, 좆창나겠네.
+ambiance_alerte@koreana|어떤 좆새끼가 사고 치려나 보네.
+ambiance_alerte@koreana|씨발, 찔려 죽기 싫어.
+ambiance_alerte@koreana|씨발 싸움 터지겠네.
+ambiance_alerte@koreana|도망쳐, 아직 가능할 때, 멍청아.
+ambiance_alerte@koreana|어느 좆새끼가 총을 가져왔어?
+ambiance_alerte@koreana|누가 곧 작살나겠네.
+ambiance_alerte@koreana|씨발, 엄호해.
+ambiance_alerte@koreana|여기 터지겠네.
+ambiance_alerte@koreana|오지 말 걸 그랬어, 젠장.
+ambiance_alerte@koreana|조심해, 어떤 새끼가 싸움 걸려고 한다.
+ambiance_alerte@koreana|무기 들어, 멍청이들아.
+salutation_hostile|That's a lot of talk from a walking STD.
+salutation_hostile|Shut your trap before I break it, fuckface.
+salutation_hostile|You're dumber than a bag of hammers, asshole.
+salutation_hostile|Get a personality. Or a bath, you pig.
+salutation_hostile|Nobody here is afraid of a sorry fuck like you.
+salutation_hostile|Move it, dickface, before I get angry.
+salutation_hostile|You come near me again, I'll cut you, cunt.
+salutation_hostile|Loser. That's your name from now on, shithead.
+salutation_hostile|Your mother should have swallowed you.
+salutation_hostile|If you were worth a damn, I'd still throw you in the trash.
+salutation_snob_vers_pauvre|Even the trash here is cleaner than you, shit.
+salutation_snob_vers_pauvre|Take a shower, then leave. Wait, just leave.
+salutation_snob_vers_pauvre|You belong in the dumpster, not in this building, hobo.
+salutation_snob_vers_pauvre|I'm calling the police to have your ass removed, filth.
+salutation_snob_vers_pauvre|Look at this nasty little beggar. Fuck off before I'm sick.
+salutation_flic_vers_pauvre|Keep your mouth shut or eat my baton, shit.
+salutation_flic_vers_pauvre|You're one step from being a corpse, asshole.
+salutation_flic_vers_pauvre|Stay down and don't move, garbage.
+salutation_flic_vers_pauvre|Nobody will miss you when you're gone, loser.
+salutation_flic_vers_pauvre|The next guard will beat you harder than I will.
+salutation_slavemaster|Shut your hole, slave, or I'll fill it.
+salutation_slavemaster|You're worse than the mud on my boots.
+salutation_slavemaster|Crawl to me and beg, bitch.
+salutation_slavemaster|Work or I'll chain you to the wall, maggot.
+salutation_slavemaster|I'll feed you to the dogs, you worthless shit.
+ambiance_alerte|Fuck, somebody's getting killed.
+ambiance_alerte|Watch out, you stupid shits!
+ambiance_alerte|Get out of here, this is going to shit!
+ambiance_alerte|Some motherfucker has a knife.
+ambiance_alerte|Move your asses, it's a fight!
+ambiance_slums|Another rat in the toilet. Lovely.
+ambiance_slums|Somebody's been shitting in the hallway again.
+ambiance_slums|Trash, shit, and assholes. Same as yesterday.
+ambiance_downtown|Suit, tie, and a knife in the back.
+ambiance_downtown|Smells like money and bullshit down here.
+ambiance_downtown|These rich pricks wouldn't last a day in the slums.
