@@ -17,7 +17,7 @@ modified; every run uses workspace copies and isolated save directories.
   and a full network catalogue (659 RPCs, 176 SyncVars, 176 URLs).
 - **Offline rebuild pipeline**: the decompiled source is staged into a fresh Unity
   project, converted (C# 10 → 9, 4,544 namespace rewrites), repaired, patched with
-  **167 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
+  **171 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
   AI features, chunk packs, Workshop characters), compiled, validated
   (4/4 scenes, 902/902 prefabs, 0 errors) and built.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to
@@ -58,7 +58,7 @@ referenced in the table below).
 | [08 · Multi-platform ports](docs/08-multiplatform-ports.md) | Windows, Android on-device test, retired macOS/iOS |
 | [09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md) | `verify.py` suite, hash manifests, reproduction commands |
 | [10 · AI features and offline options menu](docs/10-ai-features-and-f1-menu.md) | Settings > Offline options menu (was F1) and the optional `sor.ai.*` NPC behaviours |
-| [OPTIM_LOG.md](OPTIM_LOG.md) | The optimization journal: every step, fix and measured number (STEPS 0–20) |
+| [OPTIM_LOG.md](OPTIM_LOG.md) | The optimization journal: every step, fix and measured number (STEPS 0–29) |
 
 ## Repository layout
 
@@ -90,7 +90,7 @@ Requires the game at the default Steam path, `ilspycmd` 9.1, .NET 9, Mono 6.12,
 cd ~/SoR-RE
 # Rebuild the offline Unity project from scratch, validate, build, launch:
 python3 scripts/complete_unity_project.py && python3 scripts/unity_validate_and_build.py
-# Full verification suite (26 checks; 20 pass, 6 historical failures documented):
+# Full verification suite (26 checks):
 python3 scripts/verify.py && cat reports/verification.json
 # Multi-platform builds (Windows / Android; macOS/iOS retired):
 python3 scripts/unity_build_platforms.py
@@ -107,9 +107,10 @@ dumps, network scan, BepInEx runtime validation) are in
 
 - Personal-use reverse engineering; the Steam install (239-file SHA-256 manifest)
   and real saves stay byte-identical, checked by `scripts/verify.py`.
-- `verify.py` currently reports 20/26 passing checks; the 6 failures are historical
-  drift/report-age items, documented in
-  [docs/09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md).
+- `verify.py` checks the frozen proofs of the earlier phases against their archived
+  evidence; later changes in the live Steam saves, `./unity.lock` and live prefs are
+  recorded as drift in `reports/archive/live-state-drift-2026-12-31.json` (see
+  [docs/09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md)).
 - Gameplay input, audio/UI behavior and Play mode in the rebuilt player are not
   tested; coverage gaps are listed in
   [`analysis/08-coverage-gaps.md`](analysis/08-coverage-gaps.md) and

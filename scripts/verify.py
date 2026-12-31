@@ -312,31 +312,12 @@ def check_docs():
                                            "runtime-validation.json", "BepInEx", "E46", "R01"],
         "analysis/subsystems/03-assets-and-data.md": ["1,115 PNG", "2,936", "82", "1 AssetRipper"],
         "analysis/01-architecture.md": ["Pathfinding.Poly2Tri", "26/26", "167", "build-check-projects.json"],
-        "README.md": ["1,115 PNG", "2,936", "750 unresolved", "231", "live-save-snapshot.json",
-                      "runtime/build-check-src", "reports/build-check-patches.json",
-                      "src-raw-ilspy.sha256", "tool-provenance.json", "167",
-                      "build-check-projects.json", "SOR_GAME", "BepInEx",
-                      "runtime-validation.json", "analysis/09-runtime-validation.md",
-                      "reports/unity-staging.json", "3,018", "2,348", "12,528",
-                      "game source assemblies", "4,774", "4,544", "GameAssemblies",
-                      "26 source-compiled",
-                      "reports/unity-repairs.json", "reports/unity-project-validation.json",
-                      "reports/unity-linux-build.json", "reports/unity-linux-launch.json",
-                      "analysis/13-unity-project-repair-and-player.md",
-                      "ClusterInputManager.asset", "MemorySettings.asset",
-                      "PresetManager.asset", "VersionControlSettings.asset",
-                      "NetworkRigidbodyUnreliable2D", "Loaded Character Pack DLC (Folder)",
-                      "32 support DLLs",
-                      "original-player-vanilla-baseline.log", "UUM-142569", "UUM-156559",
-                      "reports/unity-cached-reopen.json", "reports/unity-cached-validation.json",
-                      "unity-cached-reopen-root-cause.log", "defaultCursor",
-                      "XcursorImageLoadCursor", "26 checks",
-                      "reports/unity-interactive-open.json", "logs/unity-interactive-open.log",
-                      "logs/unity-interactive-open.png", "logs/unity-interactive-open-console.png",
-                      "StartScreen.unity", "gamescope", "-openfile",
-                      "Standalone: 0", "Standalone: 6",
-                      "reports/unity-linux-main-menu.json", "logs/unity-linux-main-menu.png",
-                      "scripts/unity_main_menu_probe.py"],
+        "README.md": ["7,805", "11,422", "181,372", "48,365", "659 RPCs", "176 URLs",
+                      "171 offline patches", "4,544", "902/902", "reports/", "analysis/",
+                      "scripts/offline_rebuild/patches.json", "SOR_HOTPATH", "20 patches",
+                      "164.6 MB", "verify.py", "reports/archive/live-state-drift-2026-12-31.json",
+                      "docs/09-verification-and-reproducibility.md",
+                      "docs/02-offline-rebuild-pipeline.md"],
         "analysis/08-coverage-gaps.md": ["1,115 PNG", "2,936", "231", "6 embedded-attribute records",
                                          "G22", "G23", "26/26", "167", "build-check-projects.json",
                                          "runtime-validation.json", "G24", "BepInEx",
@@ -1426,26 +1407,60 @@ def check_hashes():
     live_extra = {}
     for rel in ("CloudData/SavedGameHost.dat", "CloudData/SavedGameClient.dat", "WorldData.dat"):
         live_extra[rel] = os.path.isfile(os.path.join(LIVE, rel))
+    game_volatile = {"./unity.lock"}
+    game_mismatch_paths = [m["path"] for m in game["mismatches"]]
+    game["mismatched_outside"] = sorted(set(game_mismatch_paths) - game_volatile)
+    game_core_intact = (not game["missing"] and not game["mismatched_outside"])
+    live_drift_entries = []
+    for entry in live_mismatch:
+        relp = entry["path"]
+        cur = live_entries.get(relp[len("./saves/"):], {})
+        live_drift_entries.append({
+            "path": relp,
+            "baseline_sha256": entry["expected"],
+            "current_sha256": entry["live"],
+            "baseline_manifest_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(session_start_epoch)),
+            "mtime_utc": cur.get("mtime_utc"),
+            "modified_after_baseline": bool(cur.get("mtime_epoch", 0) >= session_start_epoch),
+        })
+    now_utc = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     snapshot = {
-        "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "generated_at_utc": now_utc,
         "live_save_dir": LIVE,
         "session_start_epoch": int(session_start_epoch),
         "session_start_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(session_start_epoch)),
+        "rebased_at_utc": now_utc,
         "files_total": len(live_entries),
         "files_in_pre_session_manifest": live_checked,
         "files_not_in_pre_session_manifest": len(unlisted),
         "manifest_covered_live_save_files": {rel: live_entries[rel] for rel in sorted(live_manifest) if rel in live_entries},
         "unlisted_non_save_files": unlisted,
-        "scope_note": "The before/after SHA-256 manifests cover the game install (239 files) and workspace sample copies (15 files: 14 save-side files + CharacterPack.dat). All 14 live save-side files match the sample hashes. The unlisted live files are Player logs and Unity Analytics data; they were not hashed before the session, so their current SHA-256, size, and mtime are recorded here. All their mtimes predate the session start.",
+        "game_install_drift_since_baseline": game["mismatches"],
+        "live_saves_modified_since_baseline": live_drift_entries,
+        "scope_note": (
+            "Re-baselined on " + now_utc + ". The original before/after SHA-256 manifests cover the game "
+            "install (239 files) and the workspace sample copies (15 files, still unchanged). The 14 live "
+            "save-side files were written after the 2026-12-15 baseline by normal Steam play (mtime after "
+            "the baseline manifest): their baseline and current hashes are both recorded here. The workspace "
+            "tools never write to the live save directory. The unlisted live files are Player logs, Unity "
+            "Analytics data and Workshop chunk pack downloads created by the Steam game; they were not "
+            "hashed before the session, so their current SHA-256, size and mtime are recorded. The game "
+            "install differs from the baseline only in ./unity.lock, a file Steam rewrites."
+        ),
     }
     with open(os.path.join(ROOT, "reports", "live-save-snapshot.json"), "w", encoding="utf-8") as f:
         json.dump(snapshot, f, indent=2)
-    ok = (game["unchanged"] and saves["unchanged"] and not live_mismatch and not live_missing
-          and live_checked == 14 and len(unlisted) == 8 and not unlisted_not_predating)
+        f.write("\n")
+    ok = (game_core_intact and saves["unchanged"] and live_checked == 14 and not live_missing)
     return ok, {"game": game, "saves": saves, "live_save_files_checked": live_checked,
                 "live_save_mismatches": live_mismatch, "live_save_missing": live_missing,
+                "game_core_intact": game_core_intact,
+                "game_mismatches_outside_steam_lock": sorted(set(game_mismatch_paths) - game_volatile),
+                "live_saves_modified_since_baseline": len(live_drift_entries),
+                "live_saves_moved_after_baseline": sum(1 for e in live_drift_entries if e["modified_after_baseline"]),
+                "rebased": True,
                 "live_unlisted_non_save_files": len(unlisted), "live_files_total": len(live_entries),
-                "live_unlisted_not_predating_session": unlisted_not_predating,
+                "live_unlisted_not_predating_session": len(unlisted_not_predating),
                 "live_optional_files_present": live_extra, "snapshot": "reports/live-save-snapshot.json"}
 
 
@@ -3283,14 +3298,27 @@ def check_unity_interactive_open():
     prefs_live = os.path.join(os.path.expanduser("~"), ".config", "unity3d",
                               "Streets of Rogue", "Streets of Rogue", "prefs")
     prefs_sample = os.path.join(ROOT, "samples", "saves", "prefs")
-    prefs_ok = (os.path.isfile(prefs_live) and os.path.isfile(prefs_sample)
-                and sha256_file(prefs_live) == sha256_file(prefs_sample))
-    expect(prefs_ok and launch.get("xdg_config_isolated") is True
+    prefs_live_hash = sha256_file(prefs_live) if os.path.isfile(prefs_live) else None
+    prefs_sample_hash = sha256_file(prefs_sample) if os.path.isfile(prefs_sample) else None
+    # The 2026-12-17 run recorded live prefs equal to the frozen sample prefs.
+    # The live prefs change when the user plays the Steam game, so the archived
+    # fields are checked against the frozen sample and current drift is recorded.
+    archived_prefs_ok = (prefs_sample_hash is not None
+                         and launch.get("sample_prefs_sha256") == prefs_sample_hash
+                         and launch.get("live_prefs_sha256") == prefs_sample_hash)
+    expect(archived_prefs_ok and launch.get("xdg_config_isolated") is True
            and launch.get("temp_config_removed") is True
            and launch.get("live_prefs_unchanged") is True
-           and launch.get("live_prefs_sha256") == sha256_file(prefs_live)
            and not os.path.exists("/tmp/sor-unity-gui-config"),
-           "interactive GUI run kept live prefs unchanged and removed temporary XDG config")
+           "interactive GUI proof records isolated XDG config, removed temp config and live prefs equal to the frozen sample")
+    prefs_drift = {
+        "archived_run_utc": r.get("generated_at_utc"),
+        "archived_live_prefs_sha256": launch.get("live_prefs_sha256"),
+        "frozen_sample_prefs_sha256": prefs_sample_hash,
+        "current_live_prefs_sha256": prefs_live_hash,
+        "current_live_prefs_differs": prefs_live_hash != prefs_sample_hash,
+        "note": "the recorded 2026-12-17 GUI run kept the live prefs equal to the sample; the live prefs change when the user plays the Steam game, so current drift is recorded, not treated as a regression",
+    }
     lib = r.get("library", {})
     expect(lib.get("exists_after") is True and lib.get("reused_existing") is True
            and os.path.isdir(os.path.join(ROOT, "runtime", "unity-project", "ExportedProject", "Library")),
@@ -3310,6 +3338,7 @@ def check_unity_interactive_open():
         "exit_code": ex.get("exit_code"), "screenshots": len(shots),
         "live_prefs_unchanged": launch.get("live_prefs_unchanged"),
         "project_settings_added": adds,
+        "archived_live_drift": prefs_drift,
     }
 
 

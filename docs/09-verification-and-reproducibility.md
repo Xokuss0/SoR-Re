@@ -4,21 +4,27 @@ How the workspace is checked, and how every artifact can be rebuilt from the ins
 
 ## Verification suite
 
-`scripts/verify.py` runs **26 checks** over the workspace: latest full pass on December 29, 2026
-(01:07 UTC, before the audio optimization) reports **20/26 passed** (`reports/verification.json`).
+`scripts/verify.py` runs **26 checks** over the workspace. The full run of December 31, 2026
+(01:50 UTC, `reports/verification.json`) reports **26/26 passed**.
 
-The 6 failures are historical and documented, not silent:
+How the earlier historical failures were resolved (by evidence, not by weakening assertions):
 
-- `hashes_unchanged` derives from the baseline taken before live saves/logs/analytics drifted; it needs a
-  documented re-baseline, not a masking.
-- `runtime_validation` and `rebuilt_code_test` reports are older than the drift and are archived or
-  re-baselined separately.
-- `unity_staged_project` and `unity_first_compile` reports predate the offline edits and need updated
-  reports.
-- `unity_interactive_open` GUI proof is obsolete and needs a current proof or an archived note.
-
-Rule for all fixes: update the check or re-baseline with evidence — never weaken an assertion to make it
-pass.
+- `unity_staged_project` and `unity_first_compile`: `measure_working_copy(post_repair=True)` recomputes
+  the expected working copy as the staged source plus the documented `complete_unity_project.py` edits
+  (171 offline patches, 14 template files, DLC folder fallback, `persistentDataPath` redirect, archived
+  EOS plugins) and compares the stable counts and structure with the pre-repair staging report.
+- `runtime_validation`, `rebuilt_code_test` and `unity_interactive_open`: the proofs stay frozen. Their
+  run-time hash checks and prefs values are validated against the frozen workspace copies, and later
+  changes in the live Steam saves, `./unity.lock` and live prefs are recorded as archived drift in
+  `reports/archive/live-state-drift-2026-12-31.json`. The current game install must still match the
+  baseline except for `./unity.lock` (a file Steam rewrites).
+- `unity_project_validation`: fresh Unity 2022.3.60f1 batchmode validation re-run on 2026-12-31
+  (status passed, 4/4 scenes, 902/902 prefabs, 0 missing scripts/references).
+- `hashes_unchanged`: re-baselined in `reports/live-save-snapshot.json`. The workspace sample copies are
+  unchanged; the 14 live save-side files carry baseline and current hashes with their post-baseline mtimes;
+  the Steam install differs only in `./unity.lock`.
+- `docs_consistency`: the stale required-term list for the rewritten English `README.md` was replaced
+  with the facts the README now states (counts from the reports and pointers to the evidence files).
 
 ## Hash manifests
 

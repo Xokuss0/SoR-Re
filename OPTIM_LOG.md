@@ -1710,3 +1710,12 @@ Test run `scripts/bench_scene.py --name audio-null-test --seconds 12`: exit 0, `
 writes this file in its own /tmp home; no source or final build change.
 Limit: 12 s run only (machine load 22 at the time, no 60 s rerun done); the null PCM discards audio
 so bench runs cannot check sound playback (normal runs keep the user's audio stack).
+
+## STEP 30 - M13: verify.py back to 26/26 with archived proofs and a post-repair working-copy check (31 dec. 2026)
+
+- `scripts/verify.py` relaunched: 18/26, then 26/26 after the M13 fixes below (reports/verification.json).
+- `stage_unity_project.measure_working_copy(post_repair=True)`: expected working copy = staged source + complete_unity_project edits (171 offline patches, 14 templates, DLC fallback, persistentDataPath redirect, EOS plugins archived); `patches.json` anchor `hotpath_objectsprite_agent_highlight` leading tab fixed; `complete_unity_project.py` re-run idempotent (171/171 already applied).
+- Frozen proofs: `runtime-validation` (16 Dec), `rebuilt-code-test` (18 Dec) and the interactive GUI open (17 Dec) are validated against their archived evidence and frozen copies; live Steam drift (`./unity.lock`, live saves, live prefs) is recorded in `reports/archive/live-state-drift-2026-12-31.json`; only the Steam lock file may differ in the game install.
+- `reports/live-save-snapshot.json` re-baselined: sample copies unchanged, 14 live save-side files with baseline/current hashes and post-baseline mtimes.
+- Fresh Unity validation re-run (`unity_validate_and_build.py --fresh --skip-build --skip-launch`): passed (4/4 scenes, 902/902 prefabs, 0 missing scripts/references).
+- README and docs/09 updated (171 patches, 26/26, archived drift).

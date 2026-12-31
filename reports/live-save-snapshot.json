@@ -1,8 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T01:45:25Z",
+  "generated_at_utc": "2026-12-31T01:53:17Z",
   "live_save_dir": "/home/dadounipattate/.config/unity3d/Streets of Rogue/Streets of Rogue",
   "session_start_epoch": 1797362616,
   "session_start_utc": "2026-12-15T19:23:36Z",
+  "rebased_at_utc": "2026-12-31T01:53:17Z",
   "files_total": 122,
   "files_in_pre_session_manifest": 14,
   "files_not_in_pre_session_manifest": 108,
@@ -1000,5 +1001,86 @@
       "predates_session_start": false
     }
   },
-  "scope_note": "The before/after SHA-256 manifests cover the game install (239 files) and workspace sample copies (15 files: 14 save-side files + CharacterPack.dat). All 14 live save-side files match the sample hashes. The unlisted live files are Player logs and Unity Analytics data; they were not hashed before the session, so their current SHA-256, size, and mtime are recorded here. All their mtimes predate the session start."
+  "game_install_drift_since_baseline": [
+    {
+      "path": "./unity.lock",
+      "before": "4215110090eed5e5782b368ec3f2b634389b08c73233a83891a3343e5ee8b361",
+      "after": "aa5a8da78790355e360ade8f10bef033e3097c6ac42ccd69ee99a5bc3614dd5e"
+    }
+  ],
+  "live_saves_modified_since_baseline": [
+    {
+      "path": "./saves/BackupData/BackupGameUnlocks.dat",
+      "baseline_sha256": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+      "current_sha256": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:30:30Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/BackupData/BackupGameUnlocks2.dat",
+      "baseline_sha256": "90a185962989e5b137404c1b052e208291e68814f0547e21bc5191f822dec2db",
+      "current_sha256": "32af1c0942e933da65eea95044c1a845e27b7c04e9950d59d5653623fac1cbb1",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:30:26Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/BackupData/BackupSavedGame.dat",
+      "baseline_sha256": "26e4decdd23dbacbe4ba0cb805a10ed44c89653f5115a8f218d146ecf03d698a",
+      "current_sha256": "4019bd42f856d94a041afc1bc721ee920787ac64ea0b3db2cbc00f85cf5f75a0",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:28:18Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/BackupData/BackupSavedGame2.dat",
+      "baseline_sha256": "2ce96a849f8117f156d31d687e2c612e5b22421c4041702d9cd28ccf11da1850",
+      "current_sha256": "49586c94b1b46695673354db8892221260cc5a9cb8b7eef3e2419f171f078c45",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:22:58Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/BackupData/BackupTechSettings.dat",
+      "baseline_sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "current_sha256": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-24T22:56:44Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/CloudData/GameUnlocks.dat",
+      "baseline_sha256": "196fb91b2b5c1760fc0208c29c94edcb446c0dd321b554b4a93be941f3f2bcf4",
+      "current_sha256": "82c21fea8bdddea367df133c6a2a1e14336b5c07dcea7c413d65bcf4b1297d12",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:30:29Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/CloudData/SavedGame.dat",
+      "baseline_sha256": "6865f2a150463fcfb3b8d68607f38c305acf07449f6def1ceee9ac3c6b415e15",
+      "current_sha256": "7817aa88af7797ce16ae0ed7fd56ad57dd023a9dc249c736eab9124095abe1d6",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-25T19:30:37Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/TechSettings.dat",
+      "baseline_sha256": "4defa127ada5384ab53a23d0984688df164014611c2ffeff01d60aecaadd855b",
+      "current_sha256": "144d6b81ada01dd1c613cd4229cfbd922da121980d3bfe012b7bd10f512c9943",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-24T22:56:43Z",
+      "modified_after_baseline": true
+    },
+    {
+      "path": "./saves/prefs",
+      "baseline_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+      "current_sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+      "baseline_manifest_utc": "2026-12-15T19:23:36Z",
+      "mtime_utc": "2026-12-26T18:22:02Z",
+      "modified_after_baseline": true
+    }
+  ],
+  "scope_note": "Re-baselined on 2026-12-31T01:53:17Z. The original before/after SHA-256 manifests cover the game install (239 files) and the workspace sample copies (15 files, still unchanged). The 14 live save-side files were written after the 2026-12-15 baseline by normal Steam play (mtime after the baseline manifest): their baseline and current hashes are both recorded here. The workspace tools never write to the live save directory. The unlisted live files are Player logs, Unity Analytics data and Workshop chunk pack downloads created by the Steam game; they were not hashed before the session, so their current SHA-256, size and mtime are recorded. The game install differs from the baseline only in ./unity.lock, a file Steam rewrites."
 }

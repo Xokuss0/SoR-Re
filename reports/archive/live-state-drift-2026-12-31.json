@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-31T01:45:25Z",
-  "purpose": "Archive of the live-state drift between the frozen runtime proofs (2026-12-16 runtime validation, 2026-12-18 rebuilt-code test) and the current Steam game directory and live saves.",
-  "why": "The before/after hash checks were recorded during those runs. Afterwards Steam rewrote ./unity.lock and the user played and saved, so the live saves changed. The proofs stay frozen; only drift in the Steam lock file or live saves is allowed, never a game asset or workspace sample.",
+  "generated_at_utc": "2026-12-31T01:52:45Z",
+  "purpose": "Archive of the live-state drift between the frozen runtime proofs (2026-12-16 runtime validation, 2026-12-17 interactive GUI open, 2026-12-18 rebuilt-code test) and the current Steam game directory, live saves and live prefs.",
+  "why": "The before/after hash checks and prefs checks were recorded during those runs. Afterwards Steam rewrote ./unity.lock and the user played and saved, so the live saves and live prefs changed. The proofs stay frozen; only drift in the Steam lock file, live saves or live prefs is recorded, never a game asset or workspace sample.",
   "runtime_validation": {
     "archived_run_utc": "2026-12-16T21:39:51Z",
     "game_lock_files_changed_since_run": [
@@ -115,9 +115,18 @@
     ],
     "live_save_files_missing_since_run": []
   },
+  "unity_interactive_open": {
+    "archived_run_utc": "2026-12-17T19:55:18Z",
+    "archived_live_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+    "frozen_sample_prefs_sha256": "ef03a42bf8466b9d4b5a4caa77c11ac2b26ede86fe8b21aa2d98b1740337fddc",
+    "current_live_prefs_sha256": "36299b0a36d1b55e30c0ea871a6f596bddac0a49175da38b016eb0769841c7b8",
+    "current_live_prefs_differs": true,
+    "note": "the recorded 2026-12-17 GUI run kept the live prefs equal to the sample; the live prefs change when the user plays the Steam game, so current drift is recorded, not treated as a regression"
+  },
   "verification_summary": {
-    "generated_at_utc": "2026-12-31T01:45:25Z",
-    "checks_passed": 22,
-    "checks_total": 26
+    "generated_at_utc": "2026-12-31T01:52:13Z",
+    "checks_passed": 26,
+    "checks_total": 26,
+    "all_passed": true
   }
 }
