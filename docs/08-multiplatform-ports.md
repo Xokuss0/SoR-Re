@@ -14,6 +14,17 @@ Status of the Windows and Android ports; the macOS/iOS targets are retired. Jour
 - Fresh Wine 11.23 + gamescope headless smoke test on this build passed: main menu reached, 37
   Integrated Workshop files installed (15 chunk packs + 22 characters), Galaxy disabled, 0
   exceptions, only the expected `LightFX.dll` fallback (`reports/multiplatform/windows-wine-smoke.json`).
+- Verified commands:
+  ```bash
+  cd ~/SoR-RE
+  python3 scripts/unity_build_platforms.py --platforms windows        # rebuild + 15 static controls
+  T=/tmp/winesor-smoke; rm -rf "$T"; mkdir -p "$T/home"
+  HOME="$T/home" WINEPREFIX="$T/prefix" WINEDEBUG=fixme-all,err+all timeout 60 \
+    gamescope -W 1280 -H 720 -r 60 --backend headless -- \
+    wine "$PWD/runtime/unity-project/windows-build/StreetsOfRogue.exe" \
+    -screen-width 1280 -screen-height 720 -logFile "Z:$T/player.log"
+  # rc=124 is expected (timeout once the main menu is reached); read "$T/player.log"
+  ```
 - Pending: a native Windows test (no Windows PC here).
 
 ## Android
