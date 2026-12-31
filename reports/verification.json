@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T01:53:17Z",
-  "elapsed_sec": 26.7,
+  "generated_at_utc": "2026-12-31T01:56:43Z",
+  "elapsed_sec": 26.47,
   "checks_total": 26,
   "checks_passed": 26,
   "checks_failed": 0,
@@ -13,7 +13,7 @@
     {
       "name": "deliverables",
       "ok": true,
-      "seconds": 0.1,
+      "seconds": 0.08,
       "detail": {
         "required_docs_checked": 21,
         "missing": [],
@@ -69,7 +69,7 @@
     {
       "name": "inventory_181372",
       "ok": true,
-      "seconds": 0.31,
+      "seconds": 0.21,
       "detail": {
         "rows": 181372,
         "columns": [
@@ -91,7 +91,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.96,
+      "seconds": 0.59,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +121,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.4,
+      "seconds": 0.28,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -159,7 +159,7 @@
     {
       "name": "monoscripts_2997",
       "ok": true,
-      "seconds": 0.03,
+      "seconds": 0.02,
       "detail": {
         "total": 2997,
         "mapped": 2247,
@@ -190,7 +190,7 @@
     {
       "name": "monobehaviours_48751",
       "ok": true,
-      "seconds": 0.33,
+      "seconds": 0.25,
       "detail": {
         "total": 48751,
         "decoded": 48365,
@@ -261,7 +261,7 @@
     {
       "name": "assetripper_export",
       "ok": true,
-      "seconds": 0.53,
+      "seconds": 0.35,
       "detail": {
         "checks": {
           "total_files_13054": true,
@@ -315,7 +315,7 @@
     {
       "name": "tool_provenance",
       "ok": true,
-      "seconds": 0.09,
+      "seconds": 0.1,
       "detail": {
         "assetripper_file_checks": {
           "AssetRipper.GUI.Free": true,
@@ -332,7 +332,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 1.14,
+      "seconds": 0.84,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -379,7 +379,7 @@
     {
       "name": "tables_and_textassets",
       "ok": true,
-      "seconds": 0.24,
+      "seconds": 0.19,
       "detail": {
         "so_classes_declared": 32,
         "so_classes_with_instances": 13,
@@ -530,7 +530,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.24,
+      "seconds": 0.29,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -574,7 +574,7 @@
     {
       "name": "runtime_validation",
       "ok": true,
-      "seconds": 4.14,
+      "seconds": 5.02,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -614,7 +614,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": true,
-      "seconds": 2.41,
+      "seconds": 2.88,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -758,7 +758,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.56,
+      "seconds": 3.82,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -789,7 +789,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.63,
+      "seconds": 3.52,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -834,7 +834,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.76,
+      "seconds": 1.57,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -859,7 +859,7 @@
     {
       "name": "unity_project_validation",
       "ok": true,
-      "seconds": 1.39,
+      "seconds": 1.34,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -878,7 +878,7 @@
     {
       "name": "unity_player_build_launch",
       "ok": true,
-      "seconds": 1.53,
+      "seconds": 1.44,
       "detail": {
         "errors": [],
         "build_status": "passed",
@@ -953,7 +953,7 @@
     {
       "name": "hashes_unchanged",
       "ok": true,
-      "seconds": 3.8,
+      "seconds": 3.6,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
@@ -1048,12 +1048,12 @@
     {
       "name": "reports_integrity",
       "ok": true,
-      "seconds": 0.02,
+      "seconds": 0.01,
       "detail": {
-        "reports_json_valid": 44,
+        "reports_json_valid": 40,
         "missing_required": [],
         "bad_json": [],
-        "logs_count": 154
+        "logs_count": 152
       }
     }
   ]

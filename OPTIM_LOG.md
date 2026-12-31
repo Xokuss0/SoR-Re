@@ -1719,3 +1719,9 @@ so bench runs cannot check sound playback (normal runs keep the user's audio sta
 - `reports/live-save-snapshot.json` re-baselined: sample copies unchanged, 14 live save-side files with baseline/current hashes and post-baseline mtimes.
 - Fresh Unity validation re-run (`unity_validate_and_build.py --fresh --skip-build --skip-launch`): passed (4/4 scenes, 902/902 prefabs, 0 missing scripts/references).
 - README and docs/09 updated (171 patches, 26/26, archived drift).
+
+## STEP 31 - M13: macOS/iOS archived and removed from the scripts and docs (31 dec. 2026)
+
+- Archived the four macOS/iOS JSON reports, the two gzipped build logs and a SHA-256 manifest of 3,487 output files under `reports/archive/macos-ios/`; the 1.7 GB outputs moved to `runtime/archive/macos-ios` (gitignored).
+- `scripts/unity_build_platforms.py`: targets are now `windows` and `android` only (`--platforms` choices, default `all`); removed `macos`/`ios` platform configs, `macho_arches`, `verify_macos`, `verify_ios`; summary JSON updated with the archive pointer.
+- Docs updated: `docs/08-multiplatform-ports.md`, `docs/00-overview.md`; `reports/unity-multiplatform-builds.json` keeps Windows/Android and points to the archive.

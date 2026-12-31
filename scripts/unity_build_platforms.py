@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Build and statically verify Streets of Rogue for Windows, macOS, Android and iOS.
+"""Build and statically verify Streets of Rogue for Windows and Android.
 
 Linux keeps its dedicated runtime-validated pipeline in unity_validate_and_build.py.
+The macOS and iOS targets are retired; their old reports and outputs are archived
+under reports/archive/macos-ios (see its manifest.json).
 This script runs the shared Unity Editor build entry point UnityBuildPlatform.Build
 for each requested target (fresh Library per target), then verifies the produced
-artifact without needing the target OS: PE/Mach-O headers, APK zip contents and
-signature, Xcode project structure, managed Assembly-CSharp.dll, Character Pack and
-all 37 bundled IntegratedWorkshopContent .dat.gz files (decompressed SHA256 checked
-against scripts/integrated_workshop_content/manifest.json).
+artifact without needing the target OS: PE headers, APK zip contents and
+signature, managed Assembly-CSharp.dll, Character Pack and all 37 bundled
+IntegratedWorkshopContent .dat.gz files (decompressed SHA256 checked against
+scripts/integrated_workshop_content/manifest.json).
 """
 import argparse
 import hashlib
 import json
 import os
-import plistlib
 import re
 import shutil
 import struct
@@ -45,14 +46,6 @@ PLATFORMS = {
         "modules": ["WindowsStandaloneSupport"],
         "label": "Windows x86_64 (Mono)",
     },
-    "macos": {
-        "output": os.path.join(BASE, "macos-build", "StreetsOfRogue.app"),
-        "report": os.path.join(REPORTS, "unity-macos-build.json"),
-        "verification": os.path.join(REPORTS, "unity-macos-verification.json"),
-        "log": os.path.join(LOGS, "unity-macos-build.log"),
-        "modules": ["MacStandaloneSupport"],
-        "label": "macOS (.app, Mono)",
-    },
     "android": {
         "output": os.path.join(BASE, "android-build", "StreetsOfRogue.apk"),
         "report": os.path.join(REPORTS, "unity-android-build.json"),
@@ -60,14 +53,6 @@ PLATFORMS = {
         "log": os.path.join(LOGS, "unity-android-build.log"),
         "modules": ["AndroidPlayer", "AndroidPlayer/SDK", "AndroidPlayer/NDK", "AndroidPlayer/OpenJDK"],
         "label": "Android APK (IL2CPP arm64-v8a)",
-    },
-    "ios": {
-        "output": os.path.join(BASE, "ios-build"),
-        "report": os.path.join(REPORTS, "unity-ios-build.json"),
-        "verification": os.path.join(REPORTS, "unity-ios-verification.json"),
-        "log": os.path.join(LOGS, "unity-ios-build.log"),
-        "modules": ["iOSSupport"],
-        "label": "iOS Xcode project (IL2CPP)",
     },
 }
 SUMMARY = os.path.join(REPORTS, "unity-multiplatform-builds.json")
@@ -224,94 +209,6 @@ def verify_windows(info):
     return checks, {"data_directory": rel(data_dir), "iwc": iwc_detail}
 
 
-def macho_arches(path):
-    with open(path, "rb") as f:
-        data = f.read(4096)
-    if len(data) < 8:
-        return [], "too_short"
-    magic_le = struct.unpack_from("<I", data, 0)[0]
-    cpu_names = {0x01000007: "x86_64", 0x0100000C: "arm64", 7: "x86", 12: "arm"}
-    if data[:4] in (b"\xcf\xfa\xed\xfe", b"\xce\xfa\xed\xfe"):
-        cputype = struct.unpack_from("<I", data, 4)[0]
-        return [cpu_names.get(cputype, hex(cputype))], "macho_le"
-    if data[:4] in (b"\xca\xfe\xba\xbe",):
-        nfat = struct.unpack_from(">I", data, 4)[0]
-        arches = []
-        for i in range(min(nfat, 16)):
-            off = 8 + i * 20
-            if off + 20 > len(data):
-                break
-            cputype = struct.unpack_from(">I", data, off)[0]
-            arches.append(cpu_names.get(cputype, hex(cputype)))
-        return arches, "macho_fat"
-    if data[:4] in (b"\xfe\xed\xfa\xcf", b"\xfe\xed\xfa\xce"):
-        cputype = struct.unpack_from(">I", data, 4)[0]
-        return [cpu_names.get(cputype, hex(cputype))], "macho_be"
-    return [], "not_macho:" + data[:4].hex()
-
-
-def verify_macos(info):
-    checks = []
-    app = info.get("output_path") or PLATFORMS["macos"]["output"]
-    checks.append(check("app_bundle_exists", os.path.isdir(app), rel(app)))
-    contents = os.path.join(app, "Contents")
-    macos_dir = os.path.join(contents, "MacOS")
-    plist_path = os.path.join(contents, "Info.plist")
-    exec_name = "StreetsOfRogue"
-    plist_data = {}
-    if os.path.isfile(plist_path):
-        try:
-            with open(plist_path, "rb") as f:
-                plist_data = plistlib.load(f)
-            exec_name = plist_data.get("CFBundleExecutable") or exec_name
-        except Exception as exc:
-            checks.append(check("info_plist_parse", False, str(exc)))
-    checks.append(check("info_plist_exists", os.path.isfile(plist_path), rel(plist_path)))
-    if plist_data:
-        checks.append(check("info_plist_bundle_id",
-                            plist_data.get("CFBundleIdentifier") == "com.streetsofrogue.offline",
-                            str(plist_data.get("CFBundleIdentifier"))))
-    exe_path = os.path.join(macos_dir, exec_name)
-    checks.append(check("app_executable_exists", os.path.isfile(exe_path), rel(exe_path)))
-    arches, magic = [], ""
-    if os.path.isfile(exe_path):
-        arches, magic = macho_arches(exe_path)
-        checks.append(check("app_executable_is_macho", bool(arches), "%s %s" % (magic, arches)))
-        checks.append(check("app_executable_has_arm64_or_universal", "arm64" in arches or len(arches) > 1 or "x86_64" in arches,
-                            "%s %s" % (magic, arches)))
-    data_dir = info.get("data_directory") or os.path.join(contents, "Resources", "Data")
-    if not os.path.isdir(data_dir) and os.path.isdir(os.path.join(contents, "Data")):
-        data_dir = os.path.join(contents, "Data")
-    checks.append(check("data_directory_exists", os.path.isdir(data_dir), rel(data_dir)))
-    managed = os.path.join(data_dir, "Managed", "Assembly-CSharp.dll")
-    checks.append(check("managed_assembly_exists", os.path.isfile(managed), rel(managed)))
-    if os.path.isfile(managed):
-        checks.append(check("managed_assembly_matches_build_report",
-                            sha256_file(managed) == (info.get("managed_assembly_sha256") or sha256_file(managed)),
-                            sha256_file(managed)))
-    framework = os.path.join(contents, "Frameworks", "UnityPlayer.dylib")
-    checks.append(check("unityplayer_dylib_exists", os.path.isfile(framework), rel(framework)))
-    if os.path.isfile(framework):
-        farches, fmagic = macho_arches(framework)
-        checks.append(check("unityplayer_dylib_is_macho", bool(farches), "%s %s" % (fmagic, farches)))
-    iwc_dir = os.path.join(data_dir, "StreamingAssets", "IntegratedWorkshopContent")
-    entries = load_manifest()["entries"]
-    iwc_checks, iwc_detail = verify_iwc_dir(iwc_dir, entries, "macos")
-    checks.extend(iwc_checks)
-    checks.extend(find_char_pack_checks([
-        os.path.join(data_dir, "StreamingAssets", "Character Pack", "CharacterPack.dat"),
-        os.path.join(os.path.dirname(app), "Character Pack", "CharacterPack.dat"),
-    ], "macos"))
-    eos = []
-    for dp, _, fs in os.walk(app):
-        for name in fs:
-            if "EOSSDK" in name:
-                eos.append(rel(os.path.join(dp, name)))
-    checks.append(check("no_eos_native_plugin", not eos, eos[:5]))
-    return checks, {"bundle_id": plist_data.get("CFBundleIdentifier"), "architectures": arches,
-                    "macho_magic": magic, "data_directory": rel(data_dir), "iwc": iwc_detail}
-
-
 def sdk_tool(name):
     root = os.path.join(ENGINES, "AndroidPlayer", "SDK", "build-tools")
     if os.path.isdir(root):
@@ -456,82 +353,10 @@ def verify_android(info):
     return checks, {"apk": rel(apk), "iwc": iwc_detail, "signing": signing, "badging": badging}
 
 
-def verify_ios(info):
-    checks = []
-    out = info.get("output_path") or PLATFORMS["ios"]["output"]
-    checks.append(check("xcode_output_dir_exists", os.path.isdir(out), rel(out)))
-    pbx = os.path.join(out, "Unity-iPhone.xcodeproj", "project.pbxproj")
-    checks.append(check("xcode_project_exists", os.path.isfile(pbx), rel(pbx)))
-    plist_candidates = [os.path.join(out, "Info.plist"), os.path.join(out, "Unity-iPhone", "Info.plist")]
-    plist_path = next((p for p in plist_candidates if os.path.isfile(p)), None)
-    plist_data = {}
-    if plist_path:
-        try:
-            with open(plist_path, "rb") as f:
-                plist_data = plistlib.load(f)
-        except Exception as exc:
-            checks.append(check("ios_info_plist_parse", False, str(exc)))
-    checks.append(check("ios_info_plist_exists", bool(plist_path), rel(plist_path) if plist_path else "missing"))
-    pbx_text = open(pbx, encoding="utf-8", errors="replace").read() if os.path.isfile(pbx) else ""
-    xcode_bundle_ok = "PRODUCT_BUNDLE_IDENTIFIER = com.streetsofrogue.offline;" in pbx_text
-    checks.append(check("ios_xcode_bundle_id", xcode_bundle_ok, "PRODUCT_BUNDLE_IDENTIFIER = com.streetsofrogue.offline"))
-    if plist_data:
-        bundle_id = plist_data.get("CFBundleIdentifier")
-        plist_ok = bundle_id == "com.streetsofrogue.offline" or (
-            bundle_id == "${PRODUCT_BUNDLE_IDENTIFIER}" and xcode_bundle_ok)
-        checks.append(check("ios_info_plist_bundle_id", plist_ok, str(bundle_id)))
-    data_dir = os.path.join(out, "Data")
-    checks.append(check("ios_data_dir_exists", os.path.isdir(data_dir), rel(data_dir)))
-    # The iOS target is IL2CPP: there is no Assembly-CSharp.dll. Verification checks
-    # the IL2CPP metadata, the generated Xcode project and native IL2CPP libraries.
-    metadata = os.path.join(data_dir, "Managed", "Metadata", "global-metadata.dat")
-    checks.append(check("ios_il2cpp_metadata_exists", os.path.isfile(metadata), rel(metadata)))
-    checks.append(check("ios_il2cpp_build_layout_no_mono_dll",
-                        not os.path.isfile(os.path.join(data_dir, "Managed", "Assembly-CSharp.dll")),
-                        "IL2CPP attendu sans Assembly-CSharp.dll"))
-    il2cpp_lib = os.path.join(out, "Libraries", "libil2cpp.a")
-    checks.append(check("ios_il2cpp_library_present", os.path.isfile(il2cpp_lib), rel(il2cpp_lib)))
-    if os.path.isfile(metadata):
-        meta_bytes = open(metadata, "rb").read()
-        checks.append(check("ios_il2cpp_metadata_contains_workshop_installer",
-                            b"IntegratedWorkshopContent" in meta_bytes and b"OfflineSaveStore" in meta_bytes,
-                            "IntegratedWorkshopContent + OfflineSaveStore"))
-    entries = load_manifest()["entries"]
-    iwc_root = None
-    for dp, dns, _ in os.walk(out):
-        if "IntegratedWorkshopContent" in dns:
-            iwc_root = os.path.join(dp, "IntegratedWorkshopContent")
-            break
-    if iwc_root:
-        iwc_checks, iwc_detail = verify_iwc_dir(iwc_root, entries, "ios")
-        checks.extend(iwc_checks)
-    else:
-        iwc_detail = {"matched": 0, "expected": len(entries), "missing": ["IntegratedWorkshopContent"], "mismatched": []}
-        checks.append(check("ios_streaming_assets_dir", False, "IntegratedWorkshopContent not found under " + rel(out)))
-    char_candidates = []
-    for dp, _, fs in os.walk(out):
-        if "CharacterPack.dat" in fs:
-            char_candidates.append(os.path.join(dp, "CharacterPack.dat"))
-    checks.extend(find_char_pack_checks(char_candidates, "ios"))
-    libs = []
-    for dp, _, fs in os.walk(out):
-        for name in fs:
-            if "EOSSDK" in name:
-                libs.append(rel(os.path.join(dp, name)))
-    checks.append(check("ios_no_eos_native_library", not libs, libs[:5]))
-    checks.append(check("ios_native_project_sources_present",
-                        os.path.isdir(os.path.join(out, "Classes")) or os.path.isdir(os.path.join(out, "Libraries")),
-                        "Classes/Libraries"))
-    return checks, {"xcode_project": rel(pbx), "bundle_id": plist_data.get("CFBundleIdentifier"),
-                    "iwc": iwc_detail, "xcode_available": bool(shutil.which("xcodebuild"))}
-
-
 def verify_platform(platform, info):
     verifier = {
         "windows": verify_windows,
-        "macos": verify_macos,
         "android": verify_android,
-        "ios": verify_ios,
     }[platform]
     checks, details = verifier(info)
     log_path = PLATFORMS[platform]["log"]
@@ -558,9 +383,7 @@ def verify_platform(platform, info):
     runtime_scope = smoke.get("runtime_scope") if smoke else None
     output_kind = {
         "windows": "exe_file_bytes",
-        "macos": "app_bundle_tree_bytes",
         "android": "apk_file_bytes",
-        "ios": "xcode_project_tree_bytes",
     }[platform]
     report = {
         "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
@@ -583,9 +406,7 @@ def verify_platform(platform, info):
         "runtime_scope": runtime_scope,
         "runtime_note": {
             "windows": "Exécutable PE x86_64 vérifié statiquement ; smoke de démarrage sous Wine 11.23 (pas de Windows natif).",
-            "macos": "Bundle .app Mach-O vérifié statiquement ; lancement réel impossible sur Linux (pas de macOS).",
             "android": "APK signé vérifié statiquement ; test sur appareil HONOR Android 15 : lancement, menu, Options>Graphiques 1600x720, 37 .dat, 32 personnages DLC ; gameplay tactile et FPS non testés.",
-            "ios": "Projet Xcode vérifié statiquement ; compilation/signature IPA et exécution impossibles sur Linux (Xcode/macOS requis).",
         }[platform],
     }
     write_json(PLATFORMS[platform]["verification"], report)
@@ -651,8 +472,8 @@ def run_build(platform, args):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--platforms", nargs="+", default=["all"],
-                    choices=["all", "windows", "macos", "android", "ios"],
-                    help="targets to build/verify (default: all non-Linux targets)")
+                    choices=["all", "windows", "android"],
+                    help="targets to build/verify (default: all non-Linux targets: windows and android)")
     ap.add_argument("--verify-only", action="store_true", help="skip Unity builds; re-verify existing artifacts")
     ap.add_argument("--no-fresh", dest="fresh", action="store_false", default=True,
                     help="reuse project Library between builds (faster, less isolated)")
@@ -661,7 +482,7 @@ def main():
     args = ap.parse_args()
     targets = []
     if "all" in args.platforms:
-        targets = ["windows", "macos", "android", "ios"]
+        targets = ["windows", "android"]
     else:
         for p in args.platforms:
             if p not in targets:
@@ -757,13 +578,11 @@ def main():
             "linux": "headless launch to main menu + 37/37 IWC + 0 exception",
             "windows": "Wine 11.23 headless: boot to main menu, 37 IWC files present, Galaxy disabled, 0 exception",
             "android": "device: cold start, main menu, Options>Graphics 1600x720, 37 .dat, 32 characters (6 DLC); gameplay/touch/FPS untested",
-            "macos": "not run (no macOS host)",
-            "ios": "not built/signed/run (no macOS/Xcode)",
         },
         "limits": [
-            "La validation du script pour Windows/macOS/Android/iOS est statique (structure, binaires, signature APK, 37 contenus décompressés vérifiés par SHA256) ; les preuves d'exécution Windows (Wine) et Android (appareil) viennent de rapports de smoke séparés lus par le script.",
-            "iOS : Unity Linux peut générer le projet Xcode ; la compilation IPA, la signature et l'exécution exigent macOS + Xcode.",
-            "Les bibliothèques natives Rewired Windows/macOS/Android/iOS ne sont pas fournies par l'export Linux d'origine ; Rewired retombe sur l'entrée Unity (clavier/souris limité, pas de tactile dédié).",
+            "La validation du script pour Windows/Android est statique (structure, binaires, signature APK, 37 contenus décompressés vérifiés par SHA256) ; les preuves d'exécution Windows (Wine) et Android (appareil) viennent de rapports de smoke séparés lus par le script.",
+            "Les cibles macOS et iOS sont retirées ; leurs anciens rapports et sorties sont archivés sous reports/archive/macos-ios (manifest.json).",
+            "Les bibliothèques natives Rewired Windows/Android ne sont pas fournies par l'export Linux d'origine ; Rewired retombe sur l'entrée Unity (clavier/souris limité, pas de tactile dédié).",
             "Aucun plugin natif RakNet/Steam n'est embarqué sur ces cibles : le mode hors ligne fonctionne sans, le multijoueur en ligne/LAN n'est pas garanti.",
         ],
     }

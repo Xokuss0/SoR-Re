@@ -18,7 +18,7 @@ and the analysis notes in [`analysis/`](../analysis/) document what was found in
 | Linux build | Playable and validated: 164.6 MB, launch proof passed, Mono runtime stripped |
 | Windows build | Generated, Wine smoke test passed on an earlier build; native rebuild pending |
 | Android build | Generated and tested on a real device (HONOR NLA-LX1): menu, saves, 37 integrated Workshop files |
-| macOS / iOS | Retired: builds were produced but the targets are abandoned (unsigned, never launched) |
+| macOS / iOS | Retired and archived (unsigned, never launched); see [08-multiplatform-ports.md](08-multiplatform-ports.md) |
 | Hot-path optimization | Benchmarked A/B: per-call cost of `UpdateItem` −52%, `UpdateAnim` −61…−76%; patches kept ON by default |
 | Runtime validation | BepInEx 5.4.23.6 harness: boot, save load, LAN host+client proofs |
 | Verification suite | `scripts/verify.py`: 20/26 checks pass, 6 historical failures documented |

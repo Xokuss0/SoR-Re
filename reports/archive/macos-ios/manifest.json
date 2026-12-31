@@ -1,0 +1,145 @@
+{
+  "generated_at_utc": "2026-12-31T01:54:56Z",
+  "reason": "macOS and iOS targets are retired: the project targets Linux, Windows and Android only.",
+  "archived_outputs_local_dir": "runtime/archive/macos-ios",
+  "outputs_file_count": 3487,
+  "outputs_total_bytes": 1745690993,
+  "outputs_sha256": "sha256:90198d8479b58f6e7fa42e9f5b099377333b5b56b4314ab5fa7c19daa4cd5065",
+  "outputs_sample": [
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/data.unity3d",
+      "bytes": 10145954,
+      "sha256": "57f1fbdd49d9a83178e0bb6d10e2451fc1cc7619d13fb5b061c5b8a61b1edab9"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/sharedassets0.resource",
+      "bytes": 70633376,
+      "sha256": "9c2fdbafadd7c8cb566fa1f32cdd3239044eceaa52ac8708fc9f69578e111669"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "bytes": 8656384,
+      "sha256": "a2fd3df367b990931653894b48ee043ce6513a657af26e600575b7c2fabd469a"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/Mirror.BouncyCastle.Cryptography.dll",
+      "bytes": 7238144,
+      "sha256": "af493e77aac23a4b6e18de4ea05c628629dc709ba04346b9c495c6b8a6122831"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/Rewired_Core.dll",
+      "bytes": 2135552,
+      "sha256": "f0abbc2c0b16e9c1b67bdb7ed79ea888126b753fc1d0d9c6f3f28727fbfb24a1"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/System.Core.dll",
+      "bytes": 1115136,
+      "sha256": "3a9b7c8b7653d5a3d188660d3aee177ca1b9e2a98b4bd27bf15d9e2f707dc20c"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/System.Data.dll",
+      "bytes": 2105344,
+      "sha256": "111176eae5c1bcc87e7e6602cffa77e6cac64b9ec00c63962bd9fc9db22b2946"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/System.Xml.dll",
+      "bytes": 3160064,
+      "sha256": "96a814785fccc027deff1048381ced515766cf9869d80e0a6486d1b3fefbe6cc"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/System.dll",
+      "bytes": 2700800,
+      "sha256": "5c1f1dac1ec47ff23221f61938a51b4f2a7f9cb03ce92235b01b1c7104e40fb9"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/UnityEngine.CoreModule.dll",
+      "bytes": 1381376,
+      "sha256": "4006cde740f91b9949e0fba2efeb39c0bc8388ca07eb73ed8e88b56c10a886c2"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/UnityEngine.UIElementsModule.dll",
+      "bytes": 1524736,
+      "sha256": "00cfe084f7a838fab5669bd2871361d75d37ecf0a561767f9d3ee85697b15443"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Resources/Data/Managed/mscorlib.dll",
+      "bytes": 4624896,
+      "sha256": "bbd180f815fdf995ffc4dbb8a578485f1802ce69c722dd4a4158eef85fb075fa"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Frameworks/UnityPlayer.dylib",
+      "bytes": 56585152,
+      "sha256": "0efdcbc16877ae6b8f0379bff63646cd1c0574a74a278628b34f73f52bd5c348"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Frameworks/libmono-native.dylib",
+      "bytes": 1665952,
+      "sha256": "d51ebebbe4960fde46887dc3481c083d5a76ca2e6ee5ffa2ec6879bfbdce9165"
+    },
+    {
+      "path": "macos-build/StreetsOfRogue.app/Contents/Frameworks/libmonobdwgc-2.0.dylib",
+      "bytes": 7051984,
+      "sha256": "c5c686b97fcfa06e73b7ac908112d8ae18191f376650909fa2585beaaad21a79"
+    },
+    {
+      "path": "ios-build/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/Microsoft.VisualBasic.Core.dll",
+      "bytes": 1233056,
+      "sha256": "cfbff4e64b853103f442f6762de97418ae05b56e45a0a229814874a82b4eafb2"
+    },
+    {
+      "path": "ios-build/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/System.Data.Common.dll",
+      "bytes": 3016832,
+      "sha256": "5ffe7297325f40f15f878e51d8adf0f2b588166955dfd75380017e07e6ab52c8"
+    },
+    {
+      "path": "ios-build/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/System.Linq.Expressions.dll",
+      "bytes": 3901104,
+      "sha256": "e86ffb0ac74678c9ba799d1b7580828df3d0dedcf874ac1a119a35c573f5a501"
+    },
+    {
+      "path": "ios-build/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/System.Net.Http.dll",
+      "bytes": 1793184,
+      "sha256": "6067be35330ad87f611167ca7b47ba91a5767a2fb862bf611f04062dffe8a60d"
+    },
+    {
+      "path": "ios-build/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/System.Private.CoreLib.dll",
+      "bytes": 10406048,
+      "sha256": "18290f302ecc62b3ec378e72f30908597423e53aaf74ccdba89c5e51cbb6085b"
+    }
+  ],
+  "reports": [
+    {
+      "path": "reports/archive/macos-ios/unity-ios-build.json",
+      "bytes": 4323,
+      "sha256": "6c375811ee24476ea7104cde17680bb7f3bf089023328d65de9087167e2fb64a"
+    },
+    {
+      "path": "reports/archive/macos-ios/unity-ios-verification.json",
+      "bytes": 3492,
+      "sha256": "667a40da3951682fcad6c7ffd0088fd43924da5d4fbb2621fdca1f6dd8eebf72"
+    },
+    {
+      "path": "reports/archive/macos-ios/unity-macos-build.json",
+      "bytes": 4597,
+      "sha256": "c0cbf02f913e127fa28744a430d56829324a6f0711ea9ff7348d8ff5f353e3fc"
+    },
+    {
+      "path": "reports/archive/macos-ios/unity-macos-verification.json",
+      "bytes": 3797,
+      "sha256": "3c37569beda1a562694f188a1bab609eca2452fff3c220d7f2e164f51e07d8f6"
+    }
+  ],
+  "logs_gz": [
+    {
+      "path": "reports/archive/macos-ios/logs/unity-ios-build.log.gz",
+      "bytes": 439401,
+      "sha256": "d471009dfb768648946ba236068d866033b9cba543a8551bdb8d4f9a01e82189"
+    },
+    {
+      "path": "reports/archive/macos-ios/logs/unity-macos-build.log.gz",
+      "bytes": 314786,
+      "sha256": "4b4218dbb1280ee746ff007f30a1fdc8372d48fd293f2549d0530a68ffcace27"
+    }
+  ],
+  "note": "The 1.7 GB of build outputs stay on this machine under runtime/archive/macos-ios (gitignored); this manifest records every file hash. The four JSON reports and gzipped build logs are tracked here."
+}

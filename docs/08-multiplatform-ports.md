@@ -1,8 +1,9 @@
 # Multi-Platform Ports
 
-Status of the Windows and Android ports, and the retired macOS/iOS targets. Journal entry:
-[`../OPTIM_LOG.md`](../OPTIM_LOG.md) (STEP 19). Build reports: `reports/unity-multiplatform-builds.json`,
-per-platform `reports/unity-*-build.json` and `reports/unity-*-verification.json`.
+Status of the Windows and Android ports; the macOS/iOS targets are retired. Journal entry:
+[`../OPTIM_LOG.md`](../OPTIM_LOG.md) (STEP 19, STEP 31). Build reports:
+`reports/unity-multiplatform-builds.json`, `reports/unity-windows-*.json`,
+`reports/unity-android-*.json`.
 
 ## Windows
 
@@ -36,19 +37,22 @@ Pending: APK rebuild with the audio-optimized `.meta` files (current APK 177.4 M
 and touch action buttons, an FPS probe for a measurement build, real-device FPS/1% low, and a
 battery/temperature session — all tracked as open tasks.
 
-## macOS / iOS (retired)
+## macOS / iOS (retired, archived)
 
-macOS and iOS builds were generated during the porting phase (`reports/unity-macos-build.json`,
-`reports/unity-ios-build.json`, `reports/unity-macos-verification.json`,
-`reports/unity-ios-verification.json`) but the targets are **retired**: the builds are unsigned and were
-never launched on a device. They are kept as historical evidence only; the project now targets Linux,
-Windows and Android exclusively.
+The macOS and iOS targets are **retired**: the project targets Linux, Windows and Android only.
+The four old JSON reports (`unity-macos-build.json`, `unity-macos-verification.json`,
+`unity-ios-build.json`, `unity-ios-verification.json`), the two gzipped build logs and a
+SHA-256 manifest of the 3,487 archived output files are in
+[`../reports/archive/macos-ios/`](../reports/archive/macos-ios/manifest.json). The local
+outputs (1.7 GB) stay under `runtime/archive/macos-ios`. `scripts/unity_build_platforms.py`
+builds and verifies Windows and Android only.
 
 ## References
 
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the audio/strip work the ports must pick up.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — verification suite.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 19 (multi-platform builds and device test).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 19 (multi-platform builds and device test), STEP 31 (macOS/iOS cleanup).
+- [`../reports/archive/macos-ios/manifest.json`](../reports/archive/macos-ios/manifest.json) — archived macOS/iOS reports, logs and output hashes.
 - [`../reports/unity-multiplatform-builds.json`](../reports/unity-multiplatform-builds.json),
   [`../reports/unity-windows-build.json`](../reports/unity-windows-build.json),
   [`../reports/unity-android-build.json`](../reports/unity-android-build.json),
