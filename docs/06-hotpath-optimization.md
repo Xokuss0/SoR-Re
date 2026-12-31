@@ -140,12 +140,37 @@ external machine load (FPS 148–658, invalid for FPS); raw files are in `report
 The third screenshot shows the allocation-diagnostic run that led to the GC fixes; the benchmark
 sessions recorded 0 GC pauses and ~18–82 bytes allocated per frame in both arms.
 
+## Desktop 60 s run on the current code (31 Dec. 2026)
+
+`reports/perf-runs/final-desktop-60s-r2.json` (harness `scripts/bench_scene.py --seconds 60`,
+scene `resume_save_level_7_scripted_60s`, measurement build of the 171-patch code, 60.002 s):
+
+| Metric | Value |
+|---|---:|
+| Frames | 31,976 |
+| Average FPS | 532.92 |
+| 1% low FPS | 132.37 |
+| Frame p50 / p95 / p99 | 1.615 / 3.554 / 5.790 ms |
+| Worst frame | 11.812 ms |
+| Allocated bytes / frame | 358.5 |
+| GC collections / pauses | 0 / 0 |
+| RAM RSS peak | 1,505,656 KB |
+| Scene stable | true |
+
+The earlier run `final-desktop-60s.json` (203.26 FPS average, 71.52 1% low) was taken under an
+external machine load of about 25 and is not comparable. The load average was 1.63 before this
+build and 11.38 just after the run; it was not sampled inside the 60 s window. Desktop FPS on
+this shared machine still vary between sessions.
+
+The final build was rebuilt with the idempotence fix of the `chunkpacks_trace_restart` patch
+(log moved after `restartingGame = true;`): 164,679,941 B, DLL SHA-256 `896b1fdd…`.
+
 ## References
 
 - [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — how patches are applied.
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the final build the patches ship in.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — how to re-run checks.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits), STEP 27 (desktop 60 s run, 31 Dec. 2026).
 - [`../scripts/bench_scene.py`](../scripts/bench_scene.py),
   [`../scripts/offline_rebuild/OfflineOptions.cs`](../scripts/offline_rebuild/OfflineOptions.cs),
   [`../scripts/offline_rebuild/measurement/OfflinePerf.cs`](../scripts/offline_rebuild/measurement/OfflinePerf.cs)

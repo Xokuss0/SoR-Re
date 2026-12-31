@@ -11876,5 +11876,75 @@
       "Only The Manager was loaded/saved/played; the other 21 were verified visible in the LOAD CHARACTER list screenshots.",
       "Names read on screenshots (no text dump in log)."
     ]
+  },
+  "benchmarkFinalDesktop": {
+    "date": "2026-12-31",
+    "scope": "M10: 60 s desktop benchmark redone on the current code (171 patches measurement build, scene resume_save_level_7_scripted_60s).",
+    "resultFile": "reports/perf-runs/final-desktop-60s-r2.json",
+    "label": "final-desktop-60s-r2 (171 patches, measurement build, low load)",
+    "scene": "resume_save_level_7_scripted_60s",
+    "durationSeconds": 60.002,
+    "frames": 31976,
+    "fpsAvg": 532.915,
+    "fps1Low": 132.371,
+    "frameMsAvg": 1.873,
+    "frameMsP50": 1.615,
+    "frameMsP95": 3.554,
+    "frameMsP99": 5.79,
+    "frameMsWorst": 11.812,
+    "gcAllocBytesPerFrame": 358.547,
+    "gcCollections": {
+      "gen0": 0,
+      "gen1": 0,
+      "gen2": 0
+    },
+    "gcPauseCount": 0,
+    "ramRssPeakKb": 1505656,
+    "sceneStable": true,
+    "measurementBuild": {
+      "generated_at_utc": "2026-12-31T00:47:02Z",
+      "patches": "171/171",
+      "total_size_bytes": 164714152,
+      "assemblyCSharpSha256": "204eea4f00f6e85c7c8259a7995837c86483fcdc9aa63e1a63e15a2a32c403e4"
+    },
+    "previousRun": {
+      "file": "reports/perf-runs/final-desktop-60s.json",
+      "fpsAvg": 203.262,
+      "fps1Low": 71.524,
+      "note": "measured under external load ~25, not comparable"
+    },
+    "load": {
+      "beforeBuild": [
+        1.63,
+        3.31,
+        4.04
+      ],
+      "afterRun": [
+        11.38,
+        6.58,
+        4.87
+      ],
+      "note": "not sampled during the 60 s window"
+    },
+    "idempotenceFix": {
+      "patch": "chunkpacks_trace_restart",
+      "issue": "Debug.Log inserted between '{' and FollowerPlus marker in LoadLevel.RestartGame, second complete_unity_project.py run failed with missing anchor",
+      "fix": "anchor on restartingGame = true; (unique) and insert the log after it",
+      "verified": "two consecutive complete_unity_project.py runs pass; second reports 171/171 already_applied"
+    },
+    "finalBuild": {
+      "rebuilt": true,
+      "generated_at_utc": "2026-12-31T00:56:38Z",
+      "status": "passed",
+      "launch": "passed",
+      "total_size_bytes": 164679941,
+      "dll_bytes": 8719360,
+      "assemblyCSharpSha256": "896b1fdd2e6b8b6d758eb027bd30464db5e8e8ffd26faf09a84112fffb2f9e13"
+    },
+    "limits": [
+      "Machine load was not sampled during the 60 s window; load average was 1.63 before the build and 11.38 just after the run.",
+      "Desktop FPS vary with shared-machine load; absolute FPS are not strictly comparable between sessions.",
+      "The final build has no probe; the run uses the separate measurement build of the same patches."
+    ]
   }
 }

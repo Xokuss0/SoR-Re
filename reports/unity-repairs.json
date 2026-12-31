@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T00:18:38Z",
+  "generated_at_utc": "2026-12-31T00:52:25Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -174,28 +174,28 @@
         "template": "scripts/unity_shaders/alphareplace.shader",
         "bytes": 791,
         "sha256": "71ebb07e26de5f0773b5a7df1cc8111e7c420fd8e3eff83b1ee48be69c657f19",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/ambientlightcomputer.shader",
         "template": "scripts/unity_shaders/ambientlightcomputer.shader",
         "bytes": 2494,
         "sha256": "acee99874a28baa03e3c0f238c0bc046402cb097c6ad44dd608fcf162192188f",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/fastblur.shader",
         "template": "scripts/unity_shaders/fastblur.shader",
         "bytes": 1717,
         "sha256": "ce5b1afa0224fcabe54c6ea7b19d73edfa85b3e4fc715ef075a4ea0fe07d2216",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/light1.shader",
         "template": "scripts/unity_shaders/light1.shader",
         "bytes": 1750,
         "sha256": "43864641e96788c5ecc9c480f3183ad7e4d2f5233633fa27a5162d993da39940",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/light20.shader",
@@ -272,42 +272,42 @@
         "template": "scripts/unity_shaders/lightblender.shader",
         "bytes": 785,
         "sha256": "17a4dfd5df8a6ea19a8711ef2010c5245ff32bb8b9def850f17210bf10ab99d4",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/lightignoreobstacles.shader",
         "template": "scripts/unity_shaders/lightignoreobstacles.shader",
         "bytes": 1550,
         "sha256": "e72c08fbb1c5c27e41e9dcd272759cb073966e1706ca9cae55c40142e30560e9",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/lightoverlay.shader",
         "template": "scripts/unity_shaders/lightoverlay.shader",
         "bytes": 2368,
         "sha256": "ed5b5f81bafc8481721d565c0639cd0b551a379ea21e498874142540d054d054",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/lightoverlaysinglecamera.shader",
         "template": "scripts/unity_shaders/lightoverlaysinglecamera.shader",
         "bytes": 2438,
         "sha256": "57b92531e91e21bea0677bd9ce7144d9838168b7536428d420f46659441e07c3",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/normalmap.shader",
         "template": "scripts/unity_shaders/normalmap.shader",
         "bytes": 1729,
         "sha256": "147877203d5250a46c03e1e7a71b6e7d62da112a9af916747ac1209ea2d46613",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/normalmappedlight.shader",
         "template": "scripts/unity_shaders/normalmappedlight.shader",
         "bytes": 1577,
         "sha256": "0ed801e866b0f16eadc67a4c358703d57a827190dfae3f28121202946d545f87",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/obstacletexturepostprocessor.shader",
@@ -321,21 +321,21 @@
         "template": "scripts/unity_shaders/transparentdualcolornormalmapped.shader",
         "bytes": 1528,
         "sha256": "4d3c6050df30550c9c805829713fb6baa9a262a2afbbb347cfd97f625f963cdc",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/transparentnormalmapped.shader",
         "template": "scripts/unity_shaders/transparentnormalmapped.shader",
         "bytes": 1184,
         "sha256": "1fa8ce41a804c99df5dc9b91c1a56c183b33ba5ce9b05107c2700bacd65173db",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/transparentvertexcolor.shader",
         "template": "scripts/unity_shaders/transparentvertexcolor.shader",
         "bytes": 683,
         "sha256": "f95c160b80b26c01439f70f67258195dfb8fd3a32efd16b0b6387d06d1890045",
-        "changed": true
+        "changed": false
       },
       {
         "path": "Assets/Resources/shaders/unlittransparentdualcolor.shader",
@@ -372,7 +372,7 @@
         "template": "scripts/unity_shaders/LightBase.cginc",
         "bytes": 2764,
         "sha256": "894d628033e91550ad3864e2724fa61c435e7d88465aa011a545c3605e88b8ef",
-        "changed": true
+        "changed": false
       }
     ],
     "unmapped": [],
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-31T00:18:34Z",
+    "generated_at_utc": "2026-12-31T00:52:23Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1545,8 +1545,8 @@
         "folder_guid": "a1e3a9919627269a9002145aedd05080"
       }
     ],
-    "status": "applied",
-    "changed_this_run": true,
+    "status": "already_applied",
+    "changed_this_run": false,
     "files": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineSaveStore.cs",
@@ -2675,26 +2675,26 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/MenuGUI.cs",
         "patch": "chunkpacks_trace_menu",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
         "patch": "chunkpacks_trace_loadchunklist",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
         "patch": "chunkpacks_trace_restart",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/SaveGame.cs",
         "patch": "chunkpacks_trace_save",
-        "status": "applied",
-        "changed_this_run": true
+        "status": "already_applied",
+        "changed_this_run": false
       }
     ],
     "persistent_data_path_redirect": {

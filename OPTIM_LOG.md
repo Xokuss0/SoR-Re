@@ -1650,3 +1650,29 @@ Custom`, `LEVEL NUM: 1 - 1`, `Player Info: Playerr (Agent) - Custom`; decoded un
 `The Manager`. Proof JSON: `workshopCharacters`. Limits: one character loaded/played, other 21
 seen in the list screenshots; names read on screenshots (no text dump). Evidence:
 `reports/offline-rebuild-proof/workshop-characters/` (README, harness, proof/ 10 files).
+
+## STEP 27 - M10: desktop 60 s benchmark redone on a low-load run + rebuild idempotence fix (31 dec. 2026)
+
+- Measurement build rebuilt from current code (`complete_unity_project.py --measurement`, 171
+  patches, `reports/unity-linux-build-measure.json` 2026-12-31T00:47:02Z, 164 714 152 o, DLL
+  `204eea4f...`). Run: `scripts/bench_scene.py --name final-desktop-60s-r2 --seconds 60`
+  (scene `resume_save_level_7_scripted_60s`, profile measurement, level 7 start saved game, HOME
+  isolated, gamescope headless 1280x800). Result (`reports/perf-runs/final-desktop-60s-r2.json`,
+  exit 0): 31 976 frames, **532,92 FPS moyens**, 1 % low **132,37**, p50 1,615 ms, p95 3,554 ms,
+  p99 5,790 ms, pire frame 11,812 ms, 358,5 o/frame alloues (`GC_get_total_bytes`), 0 collection,
+  0 pause GC, 0,5734 Ms de RAM pic, `sceneStable=true`, jeu identique au debut et a la fin
+  (curLevel 7, 43 agents, sante joueur 74/80). Load average 1,63 avant le build, 11,38 (1 min)
+  juste apres le run (le build venait de finir ; la charge pendant la fenetre de 60 s n'a pas ete
+  echantillonnee). La mesure precedente `final-desktop-60s.json` (203,26 FPS) etait prise sous
+  charge ~25 ; cette mesure-ci est la reference a charge basse. Les FPS desktop ne sont pas
+  comparables strictement d'une session a l'autre (machine partagee).
+- Bug d'idempotence corrige au passage : le patch `chunkpacks_trace_restart` (M08) inserait son
+  `Debug.Log` juste apres `{` de `LoadLevel.RestartGame(int)`, entre `{` et le marqueur du patch
+  FollowerPlus `restart_game_clears_follower_leases` ; une 2e passe de `complete_unity_project.py`
+  echouait (`expected 1 anchor in LoadLevel.cs, found 0`) et bloquait le profil measurement. Le
+  patch ancre maintenant sur `restartingGame = true;` (unique) et insere le log apres cette
+  ligne : 2 passes de `complete_unity_project.py` OK (2e : `already_applied` 171/171).
+- Build final reconstruit avec ce patch corrige : `[build] passed`, `[launch] passed`, 406,15 s,
+  164 679 941 o, `reports/unity-linux-build.json` 2026-12-31T00:56:38Z, DLL 8 719 360 o sha256
+  `896b1fdd2e6b8b6d758eb027bd30464db5e8e8ffd26faf09a84112fffb2f9e13` (seul changement : position
+  du log `[ChunkPacks] RestartGame`, meme taille). Limites : pas de mesure Android de la charge.

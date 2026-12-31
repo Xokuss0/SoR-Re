@@ -1351,8 +1351,8 @@
     "file": "Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
     "name": "chunkpacks_trace_restart",
     "marker": "[ChunkPacks] RestartGame",
-    "old": "\tpublic void RestartGame(int myLevel)\n\t{\n",
-    "new": "\tpublic void RestartGame(int myLevel)\n\t{\n\t\tDebug.Log(\"[ChunkPacks] RestartGame level=\" + myLevel + \" chunkPacks=\" + chunkPacks.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" useOnly=\" + gc.sessionDataBig.useOnlyChunkPackChunks);\n",
+    "old": "\t\trestartingGame = true;\n\t\tif (gc.menuGUI.onMenu)\n",
+    "new": "\t\trestartingGame = true;\n\t\tDebug.Log(\"[ChunkPacks] RestartGame level=\" + myLevel + \" chunkPacks=\" + chunkPacks.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" useOnly=\" + gc.sessionDataBig.useOnlyChunkPackChunks);\n\t\tif (gc.menuGUI.onMenu)\n",
     "all": false
   },
   {
