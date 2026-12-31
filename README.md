@@ -17,7 +17,7 @@ modified; every run uses workspace copies and isolated save directories.
   and a full network catalogue (659 RPCs, 176 SyncVars, 176 URLs).
 - **Offline rebuild pipeline**: the decompiled source is staged into a fresh Unity
   project, converted (C# 10 → 9, 4,544 namespace rewrites), repaired, patched with
-  **172 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
+  **177 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
   AI features, chunk packs, Workshop characters), compiled, validated
   (4/4 scenes, 902/902 prefabs, 0 errors) and built.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to
@@ -33,8 +33,8 @@ modified; every run uses workspace copies and isolated save directories.
   735.8 → 795.1 (+8.1 %), 1% low +84–89 %, p99 −17–24 % (see
   [docs/06-hotpath-optimization.md](docs/06-hotpath-optimization.md)).
 - **Multi-platform builds**: Windows (Wine smoke test), Android (tested on a real
-  device: boot, menu, saves; touch gameplay controls not yet built). macOS/iOS
-  targets are retired.
+  HONOR NLA-LX1: boot, menu, saves, virtual joystick + Attack / Interact / Items
+  touch controls, on-device FPS probe). macOS/iOS targets are retired.
 
 ![Optimized level 7 run](docs/images/gameplay-chatter.png)
 

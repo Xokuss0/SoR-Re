@@ -29,30 +29,64 @@ Status of the Windows and Android ports; the macOS/iOS targets are retired. Jour
 
 ## Android
 
-Build tested on a real device (HONOR NLA-LX1):
+Build tested on a real device (HONOR NLA-LX1, Android 15):
 
 | Check | Result |
 |---|---|
-| Cold start | Passed |
+| Cold start | Passed (985 ms then 525 ms after install) |
 | Main menu at 1600×720 | Passed |
-| Integrated Workshop files | 37 `.dat` installed |
+| Offline options (Display page) | Mobile profile applied on first launch (Fastest, 50 % particles, AI 33 %, 60 FPS); `Default values` restores Simple / 100 % / Unlimited |
+| Integrated Workshop files | 37 `.dat` installed on fresh data |
 | Character select | 32 icons = 26 base + 6 DLC |
-| Saves | Written on device |
-| Touch gameplay controls | Absent (not yet built) |
-| FPS measurement | Not done (release build exposes no Unity logs) |
+| Saves | `SavedGame.ssvsave` (9,223 B), `GameSettings`, `TechSettings`, `GameUnlocks` written on device |
+| Gameplay level 1-1 | Reached and playable |
+| Touch gameplay controls | Virtual joystick + Attack / Interact / Items (uGUI canvas, landscape 1600×720) |
+| Joystick movement | Passed: drag up/left moves the character, camera follows |
+| Items button | Passed: opens then closes the inventory (Items stays visible while open) |
+| Attack / Interact buttons | Press highlight observed and routed through `PlayerControl.keyCheck`; effect on a target not observed visually |
+| FPS probe | `OfflineFpsProbe` writes `fpsprobe-result.json` when `fpsprobe.on` exists |
+| Real-device FPS (30 s, level 1-1, Fastest) | 51.7 avg, 1 % low 28.1, p50 16.66 ms, p99 33.36 ms, max 50.0 ms — 60 FPS budget not met on average |
+| Battery / temperature (~4 min) | USB powered, 100 %; battery 28.2 → 30.9 °C, SoC 52.1 → 53.5 °C, Thermal Status 0 |
+| Crashes | 0 `FATAL EXCEPTION` / AndroidRuntime error |
 
-![Android main menu at 1600x720](../reports/multiplatform/android-main-menu.png)
-![Android graphics settings at 1600x720](../reports/multiplatform/android-settings-graphics-1600x720.png)
-![Android main menu after settings](../reports/multiplatform/android-main-menu-after-settings.png)
-![Android character select, 32 characters](../reports/multiplatform/android-character-select-32.png)
+![Android touch controls in gameplay](../reports/multiplatform/android-touch-gameplay.png)
+![Android inventory open with Items button](../reports/multiplatform/android-touch-items-open.png)
+![Android inventory closed](../reports/multiplatform/android-touch-items-closed.png)
+![Android main menu at 1600x720](../reports/multiplatform/android-rebuild-main-menu.png)
+![Android offline options, mobile profile](../reports/multiplatform/android-rebuild-offline-options-mobile-profile.png)
+![Android character select, 32 characters](../reports/multiplatform/android-rebuild-character-select-32.png)
+![Android gameplay level 1-1](../reports/multiplatform/android-rebuild-level-1-1.png)
 
-APK rebuilt on 31 Dec. 2026 with the audio-optimized `.meta` files: 165,864,479 bytes (was
-177,367,329 before the Vorbis conversion and strip), 20/20 controls, 4 scenes, IL2CPP arm64-v8a
-(`reports/unity-android-build.json`, `reports/unity-android-verification.json`).
+Evidence: `reports/multiplatform/android-device-smoke.json` (fresh rebuild smoke),
+`android-touch-session.json` (touch tests, FPS probe, battery/thermal),
+`android-fps-probe.json`, `android-touch-video-sheet-{1,2}.jpg`.
 
-Pending: reinstalling this APK on the device for a new smoke test (no Android device connected),
-a virtual joystick and touch action buttons, an FPS probe for a measurement build, real-device
-FPS/1% low, and a battery/temperature session — all tracked as open tasks.
+APK rebuilt on 31 Dec. 2026 (14:5x UTC): 165,893,466 bytes, SHA-256 `1e91892f…`, 177 offline
+patches, 20/20 controls, 4 scenes, IL2CPP arm64-v8a (`reports/unity-android-build.json`,
+`reports/unity-android-verification.json`). Earlier audio-only rebuild: 165,864,479 bytes.
+
+Touch code: `scripts/offline_rebuild/OfflineTouch.cs` (inactive off mobile), 5 patches
+(`touch_playercontrol_apply`, `touch_playercontrol_keycheck_buttondown{,2}`,
+`touch_playercontrol_keycheckheld`, `touch_movement_analog_joystick`), trackpad mode forced on
+Android so attacks aim along the facing direction. FPS probe: `OfflineFpsProbe.cs` (active only
+when `fpsprobe.on` exists in `StreetsOfRogue-Rebuild`).
+
+Verified commands:
+```bash
+cd ~/SoR-RE
+python3 scripts/complete_unity_project.py                              # 177 patches, 16 files
+python3 scripts/unity_build_platforms.py --platforms android --skip-complete  # ~530 s
+adb install -r runtime/unity-project/android-build/StreetsOfRogue.apk
+adb shell pm clear com.streetsofrogue.offline
+adb shell am start -W -n com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity
+# FPS probe: after launch, write the flag in the save root, then play 30 s in level 1-1
+adb shell "echo on > /sdcard/Android/data/com.streetsofrogue.offline/files/StreetsOfRogue-Rebuild/fpsprobe.on"
+# read /sdcard/Android/data/com.streetsofrogue.offline/files/StreetsOfRogue-Rebuild/fpsprobe-result.json
+```
+
+Pending: visual confirmation of Attack and Interact on a target (NPC or breakable object),
+a battery test while unplugged (the phone stayed plugged in at 100 %), and the native Windows
+test.
 
 ## macOS / iOS (retired, archived)
 

@@ -1370,5 +1370,45 @@
     "old": "\t\telse if (!debugMode)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tif (levelEditing)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n",
     "new": "\t\telse if (!debugMode)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tif (levelEditing)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tlightingType = OfflineOptions.LightingOverride(lightingType);\n",
     "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_playercontrol_apply",
+    "marker": "OfflineTouch.Apply(this, i);",
+    "old": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(selectPrevStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedSelectPrev[i] = true;\n\t\t\t\t\t}\n\t\t\t\t\tif (i == 0)\n",
+    "new": "\t\t\t\t\tif (rewiredPlayer[i].GetButtonDown(selectPrevStr[i]))\n\t\t\t\t\t{\n\t\t\t\t\t\tpressedSelectPrev[i] = true;\n\t\t\t\t\t}\n\t\t\t\t\tOfflineTouch.Apply(this, i);\n\t\t\t\t\tif (i == 0)\n",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_playercontrol_keycheck_buttondown",
+    "marker": "bool buttonDown = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text) || (OfflineTouch.TouchPlayer(myAgent) && OfflineTouch.PressedButton(text));",
+    "old": "\t\t\t\tbool buttonDown = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text);",
+    "new": "\t\t\t\tbool buttonDown = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text) || (OfflineTouch.TouchPlayer(myAgent) && OfflineTouch.PressedButton(text));",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_playercontrol_keycheck_buttondown2",
+    "marker": "bool buttonDown2 = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text) || (OfflineTouch.TouchPlayer(myAgent) && OfflineTouch.PressedButton(text));",
+    "old": "\t\t\t\tbool buttonDown2 = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text);",
+    "new": "\t\t\t\tbool buttonDown2 = rewiredPlayer[myAgent.isPlayer - 1].GetButtonDown(text) || (OfflineTouch.TouchPlayer(myAgent) && OfflineTouch.PressedButton(text));",
+    "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+    "name": "touch_playercontrol_keycheckheld",
+    "marker": "OfflineTouch.HeldButton(text)",
+    "old": "if (rewiredPlayer[myAgent.isPlayer - 1].GetButton(text) && useItemCheck(button, isPlayer) && heldAttack[isPlayer - 1])",
+    "new": "if ((rewiredPlayer[myAgent.isPlayer - 1].GetButton(text) || (OfflineTouch.TouchPlayer(myAgent) && OfflineTouch.HeldButton(text))) && useItemCheck(button, isPlayer) && heldAttack[isPlayer - 1])",
+    "all": true
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/Movement.cs",
+    "name": "touch_movement_analog_joystick",
+    "marker": "agent.isPlayer == 1 && OfflineTouch.Enabled",
+    "old": "\t\t\tif (agent.stomping || agent.stomping2)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tif (agent.controllerType != \"Keyboard\")\n\t\t\t{\n\t\t\t\tif (!agent.mainGUI.openedInventory",
+    "new": "\t\t\tif (agent.stomping || agent.stomping2)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tif (agent.controllerType != \"Keyboard\" || (agent.isPlayer == 1 && OfflineTouch.Enabled))\n\t\t\t{\n\t\t\t\tif (!agent.mainGUI.openedInventory",
+    "all": false
   }
 ]

@@ -1,0 +1,18 @@
+12-31 14:52:30.022  1881  2800 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity pid=13513 activityId:27114404 state:1
+12-31 14:52:30.023   979   979 I MTK_APPList: [notifyAPPstate] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid=13513, activityId=27114404, uid=10051, state:RESUMED, fps:-1, win:0
+12-31 14:52:30.023   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:30.023   979   979 I MTK_APPList: [notifyAPPstate] foreground:com.streetsofrogue.offline, pid:13513, activityId:27114404, uid:10051
+12-31 14:52:30.026   979   979 I MTK_APPList: [notifyAPPstate] pc:0, net.oxog.phonebox.deskpanel => com.streetsofrogue.offline
+12-31 14:52:30.622   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:31.123   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:31.361   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:32.144   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:34.305   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:35.295   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:36.475   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:37.537   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:39.989   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:40.978   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:52:44.498   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:54:02.208   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0
+12-31 14:56:00.704   979   979 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.streetsofrogue.offline/com.unity3d.player.UnityPlayerActivity, pid:13513, activityId:27114404, fps:-1, isMultiWindow:0

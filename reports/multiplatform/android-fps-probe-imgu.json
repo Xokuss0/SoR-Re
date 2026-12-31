@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "complete": true,
+  "duration_seconds": 30.03,
+  "frames": 1147,
+  "fps_avg": 38.2,
+  "fps_1_percent_low": 17.4,
+  "fps_min": 12.0,
+  "frame_ms_p50": 33.29,
+  "frame_ms_p99": 49.96,
+  "frame_ms_max": 83.28,
+  "width": 1600,
+  "height": 720,
+  "quality": "Fastest",
+  "target_frame_rate": 60,
+  "vsync": 1,
+  "level": 1,
+  "level_type": "Normal",
+  "device_model": "HONOR NLA-LX1",
+  "processor": "ARM64",
+  "unity_version": "2022.3.60f1",
+  "error": ""
+}

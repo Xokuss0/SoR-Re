@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T12:34:06Z",
+  "generated_at_utc": "2026-12-31T13:43:10Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-31T12:34:05Z",
+    "generated_at_utc": "2026-12-31T13:43:09Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1529,16 +1529,10 @@
     "source_dir": "scripts/offline_rebuild",
     "patches_file": "scripts/offline_rebuild/patches.json",
     "build_profile": "final",
-    "file_count": 14,
-    "stale_measurement_files_removed": [
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
-    ],
-    "stale_profile_files_removed": [
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
-    ],
-    "patch_count": 172,
+    "file_count": 16,
+    "stale_measurement_files_removed": [],
+    "stale_profile_files_removed": [],
+    "patch_count": 177,
     "streaming_assets": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
@@ -1575,8 +1569,8 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOptions.cs",
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
-        "status": "applied",
-        "changed_this_run": true,
+        "status": "already_applied",
+        "changed_this_run": false,
         "bytes": 37292,
         "sha256": "e2008dd8a5712e1cbe5e4bebd250fe9bf178e93a53b56b357c877ab93cf7fb2b",
         "guid": "99c94611cd25c8001c6f747480e837cd"
@@ -1584,10 +1578,10 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineLang.cs",
         "template": "scripts/offline_rebuild/OfflineLang.cs",
-        "status": "applied",
-        "changed_this_run": true,
-        "bytes": 20535,
-        "sha256": "8381ba0cf3af1d3c436f5198933597dd46ff3edef1e0de766044e8f8bc6924db",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 20814,
+        "sha256": "cfbccd3eadb26dd7297d83738986b8e4361761d6ff056320fd53cc3c3dde985c",
         "guid": "31b54b95041e73af39726ef9a5270c43"
       },
       {
@@ -1607,6 +1601,24 @@
         "bytes": 497,
         "sha256": "0117190ef829170d86f55858c084de02edb63f31de18b23bb7501d70d57855f2",
         "guid": "e0bbe6b1b13b221bde53a90b19aed9ba"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineTouch.cs",
+        "template": "scripts/offline_rebuild/OfflineTouch.cs",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 17400,
+        "sha256": "4febc57ac7534d955946605602a48ad4ba13414cb81ffc49ee0bf99686792f1e",
+        "guid": "c6e99287a46779160b4b328ae50dfcaa"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineFpsProbe.cs",
+        "template": "scripts/offline_rebuild/OfflineFpsProbe.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 8872,
+        "sha256": "9ce60ba8f505755c0b6f5df30637f210145890a1c5b6cff81e52b372316ebaf9",
+        "guid": "6124ec988e6dca7f1691479c26af7528"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAI.cs",
@@ -1661,8 +1673,8 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Updater.cs",
         "template": "scripts/offline_rebuild/Updater.cs",
-        "status": "applied",
-        "changed_this_run": true,
+        "status": "already_applied",
+        "changed_this_run": false,
         "bytes": 17404,
         "sha256": "813e484d8646c064bd229aaa8852a79987b7d69e3d7cb468871bb43ee51db53c"
       },
@@ -2705,6 +2717,36 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
         "patch": "offline_lighting_override",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_apply",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheck_buttondown",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheck_buttondown2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheckheld",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Movement.cs",
+        "patch": "touch_movement_analog_joystick",
         "status": "already_applied",
         "changed_this_run": false
       }
