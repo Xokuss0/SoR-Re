@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T11:08:18Z",
-  "elapsed_sec": 25.13,
+  "generated_at_utc": "2026-12-31T11:08:56Z",
+  "elapsed_sec": 25.06,
   "checks_total": 26,
   "checks_passed": 26,
   "checks_failed": 0,
@@ -13,7 +13,7 @@
     {
       "name": "deliverables",
       "ok": true,
-      "seconds": 0.06,
+      "seconds": 0.07,
       "detail": {
         "required_docs_checked": 21,
         "missing": [],
@@ -91,7 +91,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.46,
+      "seconds": 0.47,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +121,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.23,
+      "seconds": 0.25,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -332,7 +332,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.81,
+      "seconds": 0.74,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -379,7 +379,7 @@
     {
       "name": "tables_and_textassets",
       "ok": true,
-      "seconds": 0.17,
+      "seconds": 0.16,
       "detail": {
         "so_classes_declared": 32,
         "so_classes_with_instances": 13,
@@ -530,7 +530,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.23,
+      "seconds": 0.27,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -574,7 +574,7 @@
     {
       "name": "runtime_validation",
       "ok": true,
-      "seconds": 4.52,
+      "seconds": 4.37,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -614,7 +614,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": true,
-      "seconds": 2.57,
+      "seconds": 2.53,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -758,7 +758,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.39,
+      "seconds": 3.45,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -789,7 +789,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.41,
+      "seconds": 3.44,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -834,7 +834,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.73,
+      "seconds": 1.75,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -859,7 +859,7 @@
     {
       "name": "unity_project_validation",
       "ok": true,
-      "seconds": 1.48,
+      "seconds": 1.5,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -953,7 +953,7 @@
     {
       "name": "hashes_unchanged",
       "ok": true,
-      "seconds": 3.61,
+      "seconds": 3.6,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
@@ -1035,7 +1035,7 @@
         "live_saves_moved_after_baseline": 9,
         "rebased": true,
         "snapshot_rewritten": false,
-        "snapshot_rebased_at_utc": "2026-12-31T11:04:58Z",
+        "snapshot_rebased_at_utc": "2026-12-31T01:56:43Z",
         "live_unlisted_non_save_files": 108,
         "live_files_total": 122,
         "live_unlisted_not_predating_session": 107,
