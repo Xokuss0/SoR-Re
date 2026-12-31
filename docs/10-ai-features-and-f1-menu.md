@@ -18,7 +18,9 @@ offline patches and proved in `reports/offline-rebuild-proof.json` (steps `aiOpt
 - **Ambiance** — the ambient-line settings.
 
 Settings apply live (no restart), and the feature texts live in an external `repliques.txt`
-file (40 lines, 16 categories) so they can be edited without recompiling.
+file (2,131 English lines in 76 categories, all 76 categories translated into the 7 other game
+languages: 2,234 lines per language, including 103 extra PEGI-18 insult lines per language)
+so they can be edited without recompiling.
 
 The menu uses a HUD-like skin since 30 Dec. 2026: the game pixel font (`gc.munroFont`), a dark panel
 with a pale border, white/grey text and the health-bar yellow for the active tab and enabled toggles
@@ -81,7 +83,7 @@ same language: `OfflineLang.cs` holds the 52 offline menu strings for all 8 lang
 menu font (Munro, Munro expanded for accented Latin, Russian font, dynamic OS CJK font);
 `OfflineOptions.cs` takes every label, hint, tab, button and status line from `OfflineLang.T`.
 `repliques.txt` uses `categorie[@langue]|texte`: a plain line is the English default and fallback,
-`suffix @langue` adds a language; the file holds 40 lines per language (320 lines, 16 categories).
+`suffix @langue` adds a language; the default English pools hold 2,131 lines in 76 categories (greetings, noise/alert, indoor/outdoor, 6 level themes, floors 1..15, 40 jobs, 82 chatter pairs). Lines are drawn from shuffle bags so a pool runs out before it repeats. Neutral strangers say at most one short "hi" once; Slavemaster uses only contempt lines; rich/authority NPCs toward a poor player on floors 3..5 use snob/police lines; ambient/salutation/chatter delays are longer (15 s global gap, 40-90 s ambient delay, 35-80 s chatter delay). All 76 categories (greetings, ambiance, jobs, floors, chatter pairs) now exist in french, german, spanish, brazilian, russian, schinese and koreana (2,131 translated lines per language), plus 103 extra hand-written PEGI 18 insult lines per language in the six insult-bearing categories (`salutation_hostile`, `salutation_snob_vers_pauvre`, `salutation_flic_vers_pauvre`, `salutation_pauvre_vers_riche`, `salutation_slavemaster`, `ambiance_alerte`): 2,234 lines per language, with English as the fallback for any missing line.
 `OfflineAI.GetLines` picks the current language and logs
 `[OfflineAI] langue active=<lang> lignes=40`. Evidence: in-game sessions in the 8 languages
 (menu pages, speech bubble, zero exceptions, .ssvsave intact) in

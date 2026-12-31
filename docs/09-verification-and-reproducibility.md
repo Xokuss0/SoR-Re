@@ -11,7 +11,7 @@ How the earlier historical failures were resolved (by evidence, not by weakening
 
 - `unity_staged_project` and `unity_first_compile`: `measure_working_copy(post_repair=True)` recomputes
   the expected working copy as the staged source plus the documented `complete_unity_project.py` edits
-  (172 offline patches, 14 template files, DLC folder fallback, `persistentDataPath` redirect, archived
+  (204 offline patches, 17 template files, DLC folder fallback, `persistentDataPath` redirect, archived
   EOS plugins) and compares the stable counts and structure with the pre-repair staging report.
 - `runtime_validation`, `rebuilt_code_test` and `unity_interactive_open`: the proofs stay frozen. Their
   run-time hash checks and prefs values are validated against the frozen workspace copies, and later

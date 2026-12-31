@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T11:32:34Z",
+  "generated_at_utc": "2026-12-31T17:53:52Z",
   "platform": "android",
   "label": "Android APK (IL2CPP arm64-v8a)",
   "status": "passed",
@@ -102,7 +102,7 @@
     {
       "name": "editor_log_batchmode_clean_exit",
       "ok": true,
-      "detail": "log=logs/unity-android-build.log bytes=9260451"
+      "detail": "log=logs/unity-android-build.log bytes=9259552"
     },
     {
       "name": "editor_log_no_script_errors",
@@ -140,12 +140,12 @@
       "native_code": "'arm64-v8a'",
       "raw": "package: name='com.streetsofrogue.offline' versionCode='1' versionName='1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'\ninstall-location:'auto'\nsdkVersion:'22'\ntargetSdkVersion:'35'\nuses-permission: name='android.permission.INTERNET'\nuses-permission: name='android.permission.ACCESS_NETWORK_STATE'\napplication-label:'Streets of Rogue'\napplication-icon-160:'res/Qu.xml'\napplication-icon-65534:'res/Qu.xml'\napplication: label='Streets of Rogue' icon='res/Qu.xml'\nlaunchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''\nfeature-group: label=''\n  uses-gl-es: '0x30000'\n  uses-feature-not-required: name='android.hardware.sensor.accelerometer'\n  uses-feature-not-required: name='android.hardware.touchscreen'\n  uses-feature-not-required: name='android.hardware.touchscreen.multitouch'\n  uses-feature-not-required: name='android.hardware.touchscreen.multitouch.distinct'\n  uses-feature-not-required: name='android.hardware.type.pc'\n  uses-feature-not-required: name='android.hardware.vulkan.version'\n  uses-feature: name='android.hardware.screen.landscape'\n  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'\nmain\nsupports-screens: 'small' 'normal' 'large' 'xlarge'\nsupports-any-density: 'true'\nlocales: '--_--'\ndensities: '160' '65534'\nnative-code: 'arm64-v8a'\n"
     },
-    "editor_log_sha256": "cc05f02482937bfd9c0fc58874e028640f413949cda53caa495cffb059d2048e"
+    "editor_log_sha256": "fedb4476690e4636f3a3cd08c6f36e9ddade55907a28870c0db06ddea0992a6e"
   },
   "build_report": "reports/unity-android-build.json",
   "build_log": "logs/unity-android-build.log",
-  "runtime_tested": true,
+  "runtime_tested": false,
   "runtime_evidence": "reports/multiplatform/android-device-smoke.json",
-  "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
+  "runtime_scope": null,
   "runtime_note": "APK signé vérifié statiquement ; test sur appareil HONOR Android 15 : lancement, menu, Options>Graphiques 1600x720, 37 .dat, 32 personnages DLC ; gameplay tactile et FPS non testés."
 }

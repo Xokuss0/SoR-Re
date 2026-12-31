@@ -35,7 +35,7 @@ public static partial class OfflineAI
 	public const string TextRelativePath = "StreamingAssets/OfflineAI/repliques.txt";
 	public const string TextSubDirectory = "OfflineAI";
 	public const string TextFileName = "repliques.txt";
-	public const float MinAmbientGapSeconds = 4f;
+	public const float MinAmbientGapSeconds = 15f;
 	// Step 2 "Curiosite prudente" tuning (used by GoalNoiseReact).
 	public const float CuriositeSafeStopDistance = 6f;
 	public const float CuriositeCloseSourceDistance = 2.5f;
@@ -59,10 +59,10 @@ public static partial class OfflineAI
 	// Step 6 "Salutations + repliques d'ambiance" tuning (used by AgentUpdate hook).
 	public const float SalutationRange = 2.5f;
 	public const float SalutationResetRange = 4f;
-	public const float SalutationCooldown = 30f;
+	public const float SalutationCooldown = 60f;
 	public const float AmbianceRange = 9f;
-	public const float AmbianceMinDelay = 8f;
-	public const float AmbianceMaxDelay = 18f;
+	public const float AmbianceMinDelay = 40f;
+	public const float AmbianceMaxDelay = 90f;
 	public const float AmbiancePollInterval = 0.25f;
 	public const float AmbianceEventWindow = 12f;
 	public const float AmbianceEventRange = 10f;
@@ -74,12 +74,12 @@ public static partial class OfflineAI
 	public const int AmbianceCalmMaxNeighbors = 1;
 	// Step 7 "Bavardages entre voisins" tuning (used by ChatterTick).
 	public const float ChatterPairRange = 3f;
-	public const float ChatterMinDelay = 8f;
-	public const float ChatterMaxDelay = 18f;
-	public const float ChatterCooldown = 30f;
+	public const float ChatterMinDelay = 35f;
+	public const float ChatterMaxDelay = 80f;
+	public const float ChatterCooldown = 120f;
 	public const float ChatterPollInterval = 0.25f;
 	public const float ChatterReplyDelay = 1.2f;
-	public const float ChatterGlobalGap = 6f;
+	public const float ChatterGlobalGap = 22f;
 	// Trace-only throttle for [OfflineAmbiance] mute lines (SOR_AI_TRACE=1).
 	private const float AmbianceMuteTraceInterval = 2f;
 
@@ -119,6 +119,8 @@ public static partial class OfflineAI
 	private static List<string> textBaseCategories = new List<string>();
 	private static Dictionary<string, string[]> textLines = new Dictionary<string, string[]>();
 	private static System.Random textRandom = new System.Random(Environment.TickCount);
+	private static readonly Dictionary<string, List<int>> textBags = new Dictionary<string, List<int>>();
+	private static readonly Dictionary<string, int> textLastIndex = new Dictionary<string, int>();
 	private static float nextAmbientLineTime;
 
 	public static bool ClassicMode
@@ -406,6 +408,8 @@ public static partial class OfflineAI
 		textLangLogged = "";
 		textLines.Clear();
 		textBaseCategories.Clear();
+		textBags.Clear();
+		textLastIndex.Clear();
 		string path = TextFullPath;
 		if (string.IsNullOrEmpty(path) || !File.Exists(path))
 		{
@@ -539,7 +543,38 @@ public static partial class OfflineAI
 		{
 			return lines[0];
 		}
-		return lines[textRandom.Next(lines.Length)];
+		// Shuffle bag: every line of the category is used once before any line repeats.
+		List<int> bag;
+		if (!textBags.TryGetValue(category, out bag) || bag == null || bag.Count == 0)
+		{
+			int count = lines.Length;
+			bag = new List<int>(count);
+			for (int i = 0; i < count; i++)
+			{
+				bag.Add(i);
+			}
+			int last;
+			if (textLastIndex.TryGetValue(category, out last) && last >= 0 && last < count && count > 1)
+			{
+				int lastPos = bag.IndexOf(last);
+				if (lastPos >= 0)
+				{
+					bag.RemoveAt(lastPos);
+				}
+			}
+			textBags[category] = bag;
+		}
+		int idx = bag[bag.Count - 1];
+		int pos = textRandom.Next(bag.Count);
+		idx = bag[pos];
+		bag[pos] = bag[bag.Count - 1];
+		bag.RemoveAt(bag.Count - 1);
+		if (idx < 0 || idx >= lines.Length)
+		{
+			return lines[textRandom.Next(lines.Length)];
+		}
+		textLastIndex[category] = idx;
+		return lines[idx];
 	}
 
 	// ----- Frequency limits (Time.time based, no allocation) -----

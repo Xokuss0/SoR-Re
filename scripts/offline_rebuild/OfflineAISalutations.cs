@@ -9,6 +9,111 @@ public static partial class OfflineAI
 {
 	// ----- Step 6: greetings + contextual ambient lines (sor.ai.salutations, sor.ai.ambiance) -----
 
+	private enum SpeakerStyle
+	{
+		Other,
+		Poor,
+		Rich,
+		Authority,
+		Criminal,
+		Slavemaster
+	}
+
+	private static bool HasWord(string name, string token)
+	{
+		return name.IndexOf(token, StringComparison.Ordinal) >= 0;
+	}
+
+	/// <summary>Character style from the NPC name (rich/authority/criminal/poor/slavemaster).</summary>
+	private static SpeakerStyle ClassifySpeaker(string agentName)
+	{
+		if (string.IsNullOrEmpty(agentName))
+		{
+			return SpeakerStyle.Other;
+		}
+		string n = agentName.ToLowerInvariant();
+		if (HasWord(n, "slavemaster") || HasWord(n, "slave master"))
+		{
+			return SpeakerStyle.Slavemaster;
+		}
+		if (HasWord(n, "cop") || HasWord(n, "guard") || HasWord(n, "soldier") || HasWord(n, "bouncer")
+			|| HasWord(n, "officer") || HasWord(n, "marshal") || HasWord(n, "sheriff") || HasWord(n, "warden")
+			|| HasWord(n, "riot") || HasWord(n, "captain") || HasWord(n, "sergeant") || HasWord(n, "general")
+			|| HasWord(n, "inspector") || HasWord(n, "operative") || HasWord(n, "security"))
+		{
+			return SpeakerStyle.Authority;
+		}
+		if (HasWord(n, "rich") || HasWord(n, "banker") || HasWord(n, "investor") || HasWord(n, "mayor")
+			|| HasWord(n, "manager") || HasWord(n, "board") || HasWord(n, "aristocrat") || HasWord(n, "ceo")
+			|| HasWord(n, "tycoon") || HasWord(n, "socialite") || HasWord(n, "snob") || HasWord(n, "landlord")
+			|| HasWord(n, "yuppie") || HasWord(n, "diplomat") || HasWord(n, "gourmet") || HasWord(n, "shopper")
+			|| HasWord(n, "loyalty") || HasWord(n, "lord") || HasWord(n, "lady"))
+		{
+			return SpeakerStyle.Rich;
+		}
+		if (HasWord(n, "hobo") || HasWord(n, "slum") || HasWord(n, "beggar") || HasWord(n, "tramp")
+			|| HasWord(n, "vagrant") || HasWord(n, "bum") || HasWord(n, "shanty") || HasWord(n, "refugee")
+			|| HasWord(n, "homeless") || HasWord(n, "urchin") || HasWord(n, "pauper") || HasWord(n, "slave"))
+		{
+			return SpeakerStyle.Poor;
+		}
+		if (HasWord(n, "gang") || HasWord(n, "mobster") || HasWord(n, "thief") || HasWord(n, "mugger")
+			|| HasWord(n, "assassin") || HasWord(n, "cannibal") || HasWord(n, "bandit") || HasWord(n, "drug")
+			|| HasWord(n, "dealer") || HasWord(n, "smuggler") || HasWord(n, "hitman") || HasWord(n, "robber")
+			|| HasWord(n, "pirate") || HasWord(n, "mafia"))
+		{
+			return SpeakerStyle.Criminal;
+		}
+		return SpeakerStyle.Other;
+	}
+
+	private static SpeakerStyle SpeakerStyleOf(Agent agent)
+	{
+		return (agent == null) ? SpeakerStyle.Other : ClassifySpeaker(agent.agentName);
+	}
+
+	private static SpeakerStyle PlayerStyle(GameController gc)
+	{
+		if (gc == null || gc.playerAgent == null)
+		{
+			return SpeakerStyle.Other;
+		}
+		return ClassifySpeaker(gc.playerAgent.agentName);
+	}
+
+	private static int ThemeOf(GameController gc)
+	{
+		try
+		{
+			return gc != null ? gc.levelTheme : 0;
+		}
+		catch
+		{
+			return 0;
+		}
+	}
+
+	private static string ThemeCategory(int theme)
+	{
+		switch (theme)
+		{
+		case 0:
+			return "ambiance_slums";
+		case 1:
+			return "ambiance_industrial";
+		case 2:
+			return "ambiance_park";
+		case 3:
+			return "ambiance_downtown";
+		case 4:
+			return "ambiance_uptown";
+		case 5:
+			return "ambiance_mayor";
+		default:
+			return null;
+		}
+	}
+
 	/// <summary>Called by SpawnerMain.SpawnNoise: remembers the last loud noise as a recent event (idea 9 context).</summary>
 	public static void AmbianceNoteNoise(Vector3 pos, float volume)
 	{
@@ -20,8 +125,36 @@ public static partial class OfflineAI
 		ambianceEventPos = pos;
 	}
 
-	private static string SalutationCategory(relStatus rel)
+	/// <summary>
+	/// Greeting category from the NPC style, the player character and the level.
+	/// - Slavemaster never uses a normal greeting (contempt/command lines only).
+	/// - Rich/authority NPCs toward a poor player on floors 3..5 (downtown/uptown/mayor)
+	///   use snob/police contempt lines, even if their relation is friendly.
+	/// - Poor/criminal NPCs toward a rich player on floors 0..1 (slums/industrial) mock the rich.
+	/// - Otherwise: relation to the player (friendly / hostile / neutral).
+	/// </summary>
+	private static string SalutationCategory(GameController gc, Agent agent, relStatus rel, SpeakerStyle style, SpeakerStyle playerStyle, int theme)
 	{
+		if (style == SpeakerStyle.Slavemaster)
+		{
+			return "salutation_slavemaster";
+		}
+		bool richFloor = theme >= 3;
+		if (richFloor && playerStyle == SpeakerStyle.Poor)
+		{
+			if (style == SpeakerStyle.Rich)
+			{
+				return "salutation_snob_vers_pauvre";
+			}
+			if (style == SpeakerStyle.Authority)
+			{
+				return "salutation_flic_vers_pauvre";
+			}
+		}
+		if (theme <= 1 && playerStyle == SpeakerStyle.Rich && (style == SpeakerStyle.Poor || style == SpeakerStyle.Criminal))
+		{
+			return "salutation_pauvre_vers_riche";
+		}
 		if (rel == relStatus.Friendly || rel == relStatus.Loyal || rel == relStatus.Aligned)
 		{
 			return "salutation_amicale";
@@ -33,9 +166,11 @@ public static partial class OfflineAI
 		return "salutation_neutre";
 	}
 
-	/// <summary>Context category (idea 9): recent loud noise, alert (danger nearby or speaker hostile/annoyed
-	/// toward the player), class (metier_*), place, then outdoor mood: busy street (ambiance_ville,
-	/// >= 4 neighbours), calm (ambiance_calme, <= 1 neighbour), else lieu_exterieur.</summary>
+	/// <summary>
+	/// Context category (idea 9): recent loud noise, alert (danger nearby or speaker hostile/annoyed
+	/// toward the player), slavemaster job lines, then theme/floor context (ambiance_slums/industrial/
+	/// park/downtown/uptown/mayor mixed with niveau_1..15), class (metier_*), place, then outdoor mood.
+	/// </summary>
 	private static string AmbianceCategory(Agent agent)
 	{
 		GameController gc = GameController.gameController;
@@ -76,12 +211,22 @@ public static partial class OfflineAI
 				}
 			}
 		}
-		ambianceDebugCtx = (indoors ? "in" : "out") + "/n" + neighbors + (danger ? "/danger" : "");
+		int theme = ThemeOf(gc);
+		int lvl = 0;
+		try
+		{
+			lvl = (gc != null && gc.sessionDataBig != null) ? gc.sessionDataBig.curLevel : 0;
+		}
+		catch
+		{
+			lvl = 0;
+		}
+		ambianceDebugCtx = (indoors ? "in" : "out") + "/n" + neighbors + "/t" + theme + "/l" + lvl + (danger ? "/danger" : "");
 		if (Time.time - ambianceEventTime <= AmbianceEventWindow)
 		{
 			float ex = ambianceEventPos.x - agent.tr.position.x;
 			float ey = ambianceEventPos.y - agent.tr.position.y;
-			if (ex * ex + ey * ey <= AmbianceEventRange * AmbianceEventRange && GetLines("evenement_bruit") != null)
+			if (ex * ex + ey * ey <= AmbianceEventRange * AmbianceEventRange && GetLines("evenement_bruit") != null && UnityEngine.Random.value < 0.6f)
 			{
 				return "evenement_bruit";
 			}
@@ -91,6 +236,26 @@ public static partial class OfflineAI
 			return "ambiance_alerte";
 		}
 		string name = agent.agentName;
+		if (SpeakerStyleOf(agent) == SpeakerStyle.Slavemaster && GetLines("metier_slavemaster") != null)
+		{
+			return "metier_slavemaster";
+		}
+		string themeCat = ThemeCategory(theme);
+		string lvlCat = (lvl >= 1 && lvl <= 15) ? ("niveau_" + lvl) : null;
+		bool hasTheme = themeCat != null && GetLines(themeCat) != null;
+		bool hasLvl = lvlCat != null && GetLines(lvlCat) != null;
+		if (hasTheme && hasLvl)
+		{
+			return (UnityEngine.Random.value < 0.4f) ? lvlCat : themeCat;
+		}
+		if (hasTheme)
+		{
+			return themeCat;
+		}
+		if (hasLvl)
+		{
+			return lvlCat;
+		}
 		if (!string.IsNullOrEmpty(name))
 		{
 			string jobCat = "metier_" + name.ToLowerInvariant();
@@ -185,11 +350,12 @@ public static partial class OfflineAI
 	/// <summary>
 	/// Step 6 hook (top of Agent.AgentUpdate, once per agent per frame).
 	/// Fast return when sor.ai.salutations and sor.ai.ambiance are both off (vanilla: no bubble, no lookup).
-	/// Idea 7 greeting when the player comes in range (category from the NPC relation to the player) and
-	/// idea 9 contextual ambient line; both use the vanilla 3 s speech bubble (Agent.Say): one bubble per
-	/// NPC (never overwrite a bubble still showing), never in combat (Battle/Flee goal or inCombat),
-	/// rate limited per NPC (salutation 30 s cooldown, ambiance 8-18 s random delay) plus the global 4 s gap.
-	/// No allocation per frame (per-NPC dictionaries, one entry per agent).
+	/// Idea 7 greeting when the player comes in range (category from relation + NPC/player style + level)
+	/// and idea 9 contextual ambient line; both use the vanilla 3 s speech bubble (Agent.Say): one bubble per
+	/// NPC (never overwrite a bubble still showing), never in combat (Battle/Flee goal or inCombat).
+	/// Neutral strangers speak at most one short "hi" once ever (40% chance); other greetings have a 60 s
+	/// cooldown per NPC; ambiance lines are rare (40-90 s per NPC) with a 15 s global gap. PickLine uses a
+	/// shuffle bag so lines from a category do not repeat until the pool is used up.
 	/// </summary>
 	public static void AmbianceTick(Agent agent)
 	{
@@ -263,20 +429,50 @@ public static partial class OfflineAI
 			lineReady = false;
 		}
 		float d = Mathf.Sqrt(d2);
-		// idea 7: greeting when the player comes close, category from the relation to the player
-		// (not tied to the ambient delay: immediate when in range, then 30 s cooldown per NPC)
-		bool greetCooldown = state.GreetNext > Time.time;
-		if (greet && !greetCooldown && d2 <= SalutationRange * SalutationRange && state.GreetReady)
+		// idea 7: greeting when the player comes close
+		if (greet && d2 <= SalutationRange * SalutationRange && state.GreetReady)
 		{
 			relStatus rel = agent.relationships.GetRelCode(pl);
-			string cat = SalutationCategory(rel);
-			string text = PickLine(cat);
-			if (text != null && TryReserveAmbientLine())
+			SpeakerStyle style = SpeakerStyleOf(agent);
+			SpeakerStyle playerStyle = PlayerStyle(gc);
+			int theme = ThemeOf(gc);
+			string cat = SalutationCategory(gc, agent, rel, style, playerStyle, theme);
+			if (cat == "salutation_neutre")
 			{
-				AmbianceSay(agent, text, "salutation", cat, rel, d);
-				state.GreetReady = false;
-				state.GreetNext = RateStamp(SalutationCooldown);
-				return;
+				// stranger: nothing, or a single short "hi" once ever (40% chance)
+				if (!state.GreetOnceSeeded)
+				{
+					state.GreetOnceSeeded = true;
+					state.WillGreetOnce = UnityEngine.Random.value < 0.4f;
+				}
+				if (state.WillGreetOnce && !state.GreetNeutralBlocked)
+				{
+					state.GreetNeutralBlocked = true;
+					state.GreetReady = false;
+					if (TryReserveAmbientLine())
+					{
+						string hi = PickLine(cat);
+						if (hi != null)
+						{
+							AmbianceSay(agent, hi, "salutation", cat, rel, d);
+							return;
+						}
+					}
+				}
+			}
+			else if (state.GreetNext <= Time.time)
+			{
+				if (TryReserveAmbientLine())
+				{
+					string text = PickLine(cat);
+					if (text != null)
+					{
+						AmbianceSay(agent, text, "salutation", cat, rel, d);
+						state.GreetReady = false;
+						state.GreetNext = RateStamp(SalutationCooldown);
+						return;
+					}
+				}
 			}
 		}
 		// idea 9: contextual ambient line while the player is nearby

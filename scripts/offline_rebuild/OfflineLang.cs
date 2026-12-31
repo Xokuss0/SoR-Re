@@ -76,7 +76,10 @@ amb_reload_btn|Reload texts|Recharger les textes|Texte neu laden|Recargar textos
 amb_reload_hint|External file, editable without rebuilding.|Fichier externe, modifiable sans rebuild.|Externe Datei, ohne Neubau änderbar.|Archivo externo, editable sin recompilar.|Arquivo externo, editável sem recompilar.|Внешний файл, правится без пересборки.|外部文件，无需重新构建即可修改。|외부 파일, 재빌드 없이 수정 가능.
 back|Back|Retour|Zurück|Volver|Voltar|Назад|返回|뒤로
 settings_tab|Offline options|Options hors ligne|Offline-Optionen|Opciones offline|Opções offline|Настройки офлайн|离线选项|오프라인 옵션
-amb_note|Switches 7, 8 and 9 are the same as on the AI page.|Les interrupteurs 7, 8 et 9 sont les mêmes que sur la page IA.|Die Schalter 7, 8 und 9 sind dieselben wie auf der KI-Seite.|Los interruptores 7, 8 y 9 son los mismos que en la página de IA.|Os interruptores 7, 8 e 9 são os mesmos da página de IA.|Переключатели 7, 8 и 9 те же, что на вкладке ИИ.|开关 7、8 和 9 与 AI 页面相同。|스위치 7, 8, 9는 AI 페이지와 같습니다.";
+amb_note|Switches 7, 8 and 9 are the same as on the AI page.|Les interrupteurs 7, 8 et 9 sont les mêmes que sur la page IA.|Die Schalter 7, 8 und 9 sind dieselben wie auf der KI-Seite.|Los interruptores 7, 8 y 9 son los mismos que en la página de IA.|Os interruptores 7, 8 e 9 são os mesmos da página de IA.|Переключатели 7, 8 и 9 те же, что на вкладке ИИ.|开关 7、8 和 9 与 AI 页面相同。|스위치 7, 8, 9는 AI 페이지와 같습니다.
+touch_attack|Attack|Attaque|Angriff|Atacar|Atacar|Атака|攻击|공격
+touch_interact|Interact|Interagir|Interagieren|Interactuar|Interagir|Взаимодействие|互动|상호작용
+touch_items|Items|Objets|Gegenstände|Objetos|Itens|Предметы|物品|아이템";
 
 	private static Dictionary<string, string[]> table;
 	private static Font cachedCjkFont;

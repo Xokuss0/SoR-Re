@@ -950,6 +950,9 @@ OFFLINE_REBUILD_NEW_FILES = [
     ("OfflineLang.cs", "OfflineLang.cs", "Assets/Scripts/Assembly-CSharp/OfflineLang.cs"),
     ("OfflineFast.cs", "OfflineFast.cs", "Assets/Scripts/Assembly-CSharp/OfflineFast.cs"),
     ("OfflineOverlay.cs", "OfflineOverlay.cs", "Assets/Scripts/Assembly-CSharp/OfflineOverlay.cs"),
+    ("OfflineTouch.cs", "OfflineTouch.cs", "Assets/Scripts/Assembly-CSharp/OfflineTouch.cs"),
+    ("OfflineFpsProbe.cs", "OfflineFpsProbe.cs", "Assets/Scripts/Assembly-CSharp/OfflineFpsProbe.cs"),
+    ("OfflineLoadTiming.cs", "OfflineLoadTiming.cs", "Assets/Scripts/Assembly-CSharp/OfflineLoadTiming.cs"),
     ("OfflineAI.cs", "OfflineAI.cs", "Assets/Scripts/Assembly-CSharp/OfflineAI.cs"),
     ("OfflineAITemoignage.cs", "OfflineAITemoignage.cs", "Assets/Scripts/Assembly-CSharp/OfflineAITemoignage.cs"),
     ("OfflineAILaisserPasser.cs", "OfflineAILaisserPasser.cs", "Assets/Scripts/Assembly-CSharp/OfflineAILaisserPasser.cs"),
@@ -2220,7 +2223,7 @@ def repair_offline_rebuild(errors, profile="final"):
         rec["bytes"] = len(source_bytes)
         rec["sha256"] = sha256_bytes(source_bytes)
         entry["files"].append(rec)
-        if dst_name in ("OfflineSaveStore.cs", "OfflineRuntime.cs", "OfflinePerf.cs", "OfflineOptions.cs", "OfflineLang.cs", "OfflineFast.cs", "OfflineOverlay.cs", "OfflineAI.cs", "OfflineErrands.cs", "OfflineCam.cs"):
+        if dst_name in ("OfflineSaveStore.cs", "OfflineRuntime.cs", "OfflinePerf.cs", "OfflineOptions.cs", "OfflineLang.cs", "OfflineFast.cs", "OfflineOverlay.cs", "OfflineTouch.cs", "OfflineFpsProbe.cs", "OfflineLoadTiming.cs", "OfflineAI.cs", "OfflineErrands.cs", "OfflineCam.cs"):
             meta_path = dst + ".meta"
             guid = hashlib.md5(("sor-offline-rebuild:" + dst_name).encode("utf-8")).hexdigest()
             meta_text = default_asset_meta(guid, False)

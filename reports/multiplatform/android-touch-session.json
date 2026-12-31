@@ -1,0 +1,112 @@
+{
+  "platform": "android",
+  "device": "HONOR NLA-LX1 (NLA_LX1), Android 15 (SDK 35), arm64-v8a",
+  "serial": "A5XBBB5B19100099",
+  "apk": "runtime/unity-project/android-build/StreetsOfRogue.apk",
+  "apk_sha256": "1e91892f05303c12c9ff9792069b23244d460b7b29265989d047c67da661ec51",
+  "apk_bytes": 165893466,
+  "apk_build": "31 dec. 2026, IL2CPP arm64-v8a, 20/20 controles, 177 offline patches, OfflineTouch (uGUI) + OfflineFpsProbe",
+  "fresh_state": "adb install -r, pm clear, lancement froid (TotalTime 525 ms), 37 .dat reinstalles, Quick-Start 1 joueur, personnage par defaut, niveau 1-1",
+  "touch_controls": {
+    "drawing": "uGUI Canvas runtime (Image + Text, cercles generes en textures 64x64), lisible en paysage 1600x720",
+    "joystick": "zone bas-gauche dynamique (rayon 0,17 x hauteur), axe analogique -1..1 lu par Movement (branche analogique) via OfflineTouch.Apply",
+    "buttons": [
+      "Attack",
+      "Interact",
+      "Items"
+    ],
+    "inventory_toggle": "Items ouvre l'inventaire ; seul le bouton Items reste affiche et le referme (captures android-touch-items-open.png / android-touch-items-closed.png)",
+    "trackpad_mode": "active sur Android (attaque dans la direction du regard au lieu du pointeur souris)",
+    "desktop": "inactif hors mobile (Enabled=false) : clavier/souris/manette inchanges",
+    "observed": [
+      "Deplacement: swipe joystick vers le haut puis la gauche, le personnage se deplace et la camera suit (planche android-touch-video-sheet-1/2.jpg)",
+      "Boutons: surbrillance jaune visible quand Attack / Interact / Items sont touches (planches)",
+      "Objets: ouverture et fermeture de l'inventaire confirmees par captures",
+      "Attaque/Interaction: appui detecte et transmis (keyCheck patché), mais aucun effet visible sur cible pendant la session (canette non detruite, aucun PNJ adjacent)"
+    ]
+  },
+  "fps_probe": {
+    "mechanism": "OfflineFpsProbe.cs (build final) : actif si fpsprobe.on existe dans StreetsOfRogue-Rebuild ; 3 s de stabilisation, 30 s de Time.unscaledDeltaTime, ecrit fpsprobe-result.json et supprime le drapeau",
+    "final_build_run": {
+      "fps_avg": 51.7,
+      "fps_1_percent_low": 28.1,
+      "fps_min": 20.0,
+      "frame_ms_p50": 16.66,
+      "frame_ms_p99": 33.36,
+      "frame_ms_max": 49.98,
+      "frames": 1552,
+      "duration_seconds": 30.01,
+      "quality": "Fastest",
+      "target_frame_rate": 60,
+      "vsync": 1,
+      "level": 1
+    },
+    "budget_60_fps": "non atteint en moyenne (51,7 FPS ; mediane 60 FPS a 16,66 ms ; 1 % low 28,1 FPS) sur ce telephone",
+    "earlier_run_imgu_overlay": {
+      "fps_avg": 38.2,
+      "fps_1_percent_low": 17.4,
+      "frame_ms_p50": 33.29,
+      "note": "premier build avec overlay IMGUI (avant passage uGUI) : mediane 33,3 ms"
+    },
+    "intermediate_run_imgu_and_inventory_fix": {
+      "fps_avg": 35.4,
+      "fps_1_percent_low": 21.4,
+      "frame_ms_p50": 33.3,
+      "note": "build 2 (IMGUI), non archive en JSON, valeurs lues sur le telephone"
+    }
+  },
+  "battery_thermal": {
+    "start_local": "2026-12-31 14:54:00 CET",
+    "end_local": "2026-12-31 14:58:19 CET",
+    "duration": "~4 min de jeu (dont 30 s de mesure FPS)",
+    "before": {
+      "level_pct": 100,
+      "usb_powered": true,
+      "status": "5 (full)",
+      "battery_temp_c": 28.2,
+      "soc_temp_c": 52.1,
+      "thermal_status": 0
+    },
+    "after": {
+      "level_pct": 100,
+      "usb_powered": true,
+      "status": "5 (full)",
+      "voltage_mv": 4367,
+      "battery_temp_c": 30.9,
+      "skin_temp_c": 30.7,
+      "soc_temp_c": 53.5,
+      "cpu_temp_c": 53.5,
+      "thermal_status": 0
+    },
+    "note": "Telephone branche en USB et charge a 100 % : la batterie ne peut pas baisser. Pas de throttling thermique (Thermal Status 0). batterystats --reset n'a donne aucune valeur exploitable (0 mAh, charge USB)."
+  },
+  "crashes": {
+    "fatal_exceptions": 0,
+    "androidruntime_errors": 0
+  },
+  "limits": [
+    "Attaque et Interaction : appui detecte et transmis, effet sur cible non observe visuellement.",
+    "Budget 60 FPS non atteint en moyenne sur HONOR NLA-LX1 (51,7 FPS, 1 % low 28,1).",
+    "Mesure batterie en pourcentage impossible telephone en charge USB a 100 %."
+  ],
+  "evidence": [
+    "reports/multiplatform/android-touch-gameplay.png",
+    "reports/multiplatform/android-touch-items-open.png",
+    "reports/multiplatform/android-touch-items-closed.png",
+    "reports/multiplatform/android-touch-video-sheet-1.jpg",
+    "reports/multiplatform/android-touch-video-sheet-2.jpg",
+    "reports/multiplatform/android-fps-probe.json",
+    "reports/multiplatform/android-fps-probe-imgu.json",
+    "reports/multiplatform/android-touch-logcat.log"
+  ],
+  "evidence_sha256": {
+    "android-touch-gameplay.png": "0f38523bcb6b0139d86a9f1db209b5e07220b1abbfc4226ee6573491263b637d",
+    "android-touch-items-open.png": "7bf6734b6d327cba917258b9468445bd482ade8dba710b6abdbc6d9997f582f3",
+    "android-touch-items-closed.png": "f9ef9fb7c3ea84ebb54843afa6fff21c2dfe6a4401d5d7c3506fc024ac2cc928",
+    "android-touch-video-sheet-1.jpg": "5272cac554ddc8804bc964412a9570ac393298bbe2a75445f3420b7d06e0ec43",
+    "android-touch-video-sheet-2.jpg": "a9e67cec9ba167b6b69e7e1462851324fbf1249cf2923164f05f7ef16400532d",
+    "android-fps-probe.json": "0acce755a3d60a6be5b08750221a666341c6ebab8e46ff8fb2c8a634ed5faa4d",
+    "android-fps-probe-imgu.json": "40504efa3ee2978848ad57e98769fd42bfd101a25410f2733983acc629ea3573",
+    "android-touch-logcat.log": "5d2857822637f310720c53253d92a380e030695cda310de1c3cded7b38aa263c"
+  }
+}

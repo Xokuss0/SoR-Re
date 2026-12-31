@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using UnityEngine;
 
 /// <summary>
@@ -220,7 +221,6 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		}
 		Initialized = true;
 		string lightingPref = PlayerPrefs.GetString(PrefLighting, "");
-		LightingMode = (lightingPref == "Med" || lightingPref == "None") ? lightingPref : "Full";
 		OriginalQualityLevel = QualitySettings.GetQualityLevel();
 		// SOR_MOBILE_PROFILE=1 simulates a mobile platform on desktop: first launch applies and
 		// saves the preset, later launches take the saved-prefs branch like a real mobile device.
@@ -228,6 +228,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			|| Application.platform == RuntimePlatform.Android
 			|| Application.platform == RuntimePlatform.IPhonePlayer
 			|| Environment.GetEnvironmentVariable("SOR_MOBILE_PROFILE") == "1";
+		// Mobile default lighting is None (measured on device: 49.5 -> 59.9 FPS average,
+		// 1 % low 25.5 -> 44.2, frame spike 33 -> 17 ms). An explicit F1 setting still wins.
+		LightingMode = (lightingPref == "Med" || lightingPref == "None") ? lightingPref : ((lightingPref == "" && mobileProfile) ? "None" : "Full");
 		if (mobileProfile && !PlayerPrefs.HasKey(PrefMobileProfile))
 		{
 			ApplyMobilePreset();
@@ -272,6 +275,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			UnityEngine.Debug.Log("[OfflineOptions] OfflineAI init failed: " + e.Message);
 		}
+		ApplyPerfFile();
 		UnityEngine.Debug.Log("[OfflineOptions] defaults: quality=" + QualitySettings.names[OriginalQualityLevel] + " particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=" + QualitySettings.names[Mathf.Clamp(QualityLevel, 0, QualitySettings.names.Length - 1)] + " particles=" + Mathf.RoundToInt(ParticleLimit * 100f) + "% camera=" + CameraDistance.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + " aiDiv=" + AiTickDivisor + " maxFps=" + MaxFps);
 	}
 
@@ -292,16 +296,121 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			}
 			UnityEngine.Debug.Log("[OfflineOptions] lighting override ignored (use Full, Med or None): " + value);
 		}
-		string pref = PlayerPrefs.GetString(PrefLighting, "");
-		if (pref == "Med" || pref == "None")
+		if (LightingMode == "Med" || LightingMode == "None")
 		{
-			if (pref != current)
+			if (LightingMode != current)
 			{
-				UnityEngine.Debug.Log("[OfflineOptions] lighting override: " + current + " -> " + pref + " (F1 setting)");
+				UnityEngine.Debug.Log("[OfflineOptions] lighting override: " + current + " -> " + LightingMode + " (F1 setting)");
 			}
-			return pref;
+			return LightingMode;
 		}
 		return current;
+	}
+
+	/// <summary>Diagnostic overrides for on-device measurements (file perf.cfg in the data root:
+	/// key=value lines, lighting=Full|Med|None, camera=0.5..2, particles=0.1..1, ai=1..8, fps=N,
+	/// quality=index, vsync=0|1). Never saved; ignored when the file is absent.</summary>
+	private void ApplyPerfFile()
+	{
+		try
+		{
+			string root = OfflineSaveStore.DataRoot;
+			if (string.IsNullOrEmpty(root))
+			{
+				return;
+			}
+			string path = Path.Combine(root, "perf.cfg");
+			if (!File.Exists(path))
+			{
+				return;
+			}
+			string[] lines = File.ReadAllText(path).Split('\n');
+			for (int i = 0; i < lines.Length; i++)
+			{
+				string line = lines[i].Trim();
+				if (line.Length == 0 || line.StartsWith("#"))
+				{
+					continue;
+				}
+				int eq = line.IndexOf('=');
+				if (eq <= 0)
+				{
+					continue;
+				}
+				string key = line.Substring(0, eq).Trim().ToLowerInvariant();
+				string val = line.Substring(eq + 1).Trim();
+				float fv;
+				int iv;
+				switch (key)
+				{
+				case "lighting":
+					if (val == "Full" || val == "Med" || val == "None")
+					{
+						LightingMode = val;
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg lighting=" + val);
+					}
+					break;
+				case "camera":
+					if (float.TryParse(val, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out fv))
+					{
+						CameraDistance = Mathf.Clamp(fv, 0.5f, 2f);
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg camera=" + CameraDistance.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture));
+					}
+					break;
+				case "particles":
+					if (float.TryParse(val, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out fv))
+					{
+						ParticleLimit = Mathf.Clamp(fv, 0.1f, 1f);
+						ApplyParticleLimit();
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg particles=" + Mathf.RoundToInt(ParticleLimit * 100f) + "%");
+					}
+					break;
+				case "ai":
+					if (int.TryParse(val, out iv))
+					{
+						AiTickDivisor = Mathf.Clamp(iv, 1, 8);
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg ai=" + AiTickDivisor);
+					}
+					break;
+				case "fps":
+					if (int.TryParse(val, out iv))
+					{
+						MaxFps = Mathf.Max(0, iv);
+						if (MaxFps > 0)
+						{
+							QualitySettings.vSyncCount = 0;
+						}
+						Application.targetFrameRate = MaxFps;
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg fps=" + MaxFps);
+					}
+					break;
+				case "quality":
+					if (int.TryParse(val, out iv))
+					{
+						QualityLevel = Mathf.Clamp(iv, 0, QualitySettings.names.Length - 1);
+						qualityChanged = true;
+						QualitySettings.SetQualityLevel(QualityLevel, applyExpensiveChanges: true);
+						if (MaxFps > 0 || MobileProfileActive)
+						{
+							QualitySettings.vSyncCount = 0;
+						}
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg quality=" + QualitySettings.names[QualityLevel]);
+					}
+					break;
+				case "vsync":
+					if (int.TryParse(val, out iv))
+					{
+						QualitySettings.vSyncCount = Mathf.Clamp(iv, 0, 1);
+						UnityEngine.Debug.Log("[OfflineOptions] perf.cfg vsync=" + QualitySettings.vSyncCount);
+					}
+					break;
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			UnityEngine.Debug.LogWarning("[OfflineOptions] perf.cfg failed: " + e.Message);
+		}
 	}
 
 	public static bool ShouldSkipAi(Agent agent, int index)
@@ -333,10 +442,12 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		Application.targetFrameRate = MaxFps;
 		ApplyParticleLimit();
 		PlayerPrefs.SetInt(PrefMobileProfile, 1);
+		LightingMode = "None";
+		PlayerPrefs.SetString(PrefLighting, LightingMode);
 		Save();
 		UnityEngine.Debug.Log("[OfflineOptions] mobile profile applied: quality=" + QualitySettings.names[QualityLevel]
 			+ " particles=" + Mathf.RoundToInt(ParticleLimit * 100f) + "% camera=" + CameraDistance.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture)
-			+ " aiDiv=" + AiTickDivisor + " vSync=" + QualitySettings.vSyncCount + " maxFps=" + MaxFps);
+			+ " aiDiv=" + AiTickDivisor + " lighting=" + LightingMode + " vSync=" + QualitySettings.vSyncCount + " maxFps=" + MaxFps);
 	}
 
 	private void Save()

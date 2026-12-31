@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T12:34:06Z",
+  "generated_at_utc": "2026-12-31T17:45:16Z",
   "status": "passed",
   "errors": [],
   "working_copy": "runtime/unity-project/ExportedProject",
@@ -622,7 +622,7 @@
     }
   },
   "audio_optimization": {
-    "generated_at_utc": "2026-12-31T12:34:05Z",
+    "generated_at_utc": "2026-12-31T17:45:15Z",
     "status": "passed",
     "errors": [],
     "policy": {
@@ -1515,8 +1515,8 @@
       "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/IntegratedWorkshopContent.cs",
       "status": "already_applied",
       "changed_this_run": false,
-      "bytes": 10290,
-      "sha256": "32751d0f09506527e8f88d9ad0a6e799f0d27dbf35e3728aa91851faa9cb9167"
+      "bytes": 13283,
+      "sha256": "3e328dbee54ca0c3b8d30f64081c68e7415a1660c90064fa699c7dee99b3435a"
     },
     "meta": {
       "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/IntegratedWorkshopContent.cs.meta",
@@ -1529,24 +1529,18 @@
     "source_dir": "scripts/offline_rebuild",
     "patches_file": "scripts/offline_rebuild/patches.json",
     "build_profile": "final",
-    "file_count": 14,
-    "stale_measurement_files_removed": [
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
-    ],
-    "stale_profile_files_removed": [
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs",
-      "Assets/Scripts/Assembly-CSharp/OfflinePerf.cs.meta"
-    ],
-    "patch_count": 172,
+    "file_count": 17,
+    "stale_measurement_files_removed": [],
+    "stale_profile_files_removed": [],
+    "patch_count": 204,
     "streaming_assets": [
       {
         "path": "runtime/unity-project/ExportedProject/Assets/StreamingAssets/OfflineAI/repliques.txt",
         "template": "scripts/offline_rebuild/StreamingAssets/OfflineAI/repliques.txt",
-        "status": "already_applied",
-        "changed_this_run": false,
-        "bytes": 16741,
-        "sha256": "46e84ca1a739d7c5bb327512db7fe81d2d6754d7695e6ec61984fdde87a5df10",
+        "status": "applied",
+        "changed_this_run": true,
+        "bytes": 1222226,
+        "sha256": "a1daa3b0212b8e5358af594d3e725259e97b11fb6135976be52e586bd9692b4f",
         "guid": "a0e4356e1bf0bedc0703fffb0ece5c3b",
         "folder_guid": "a1e3a9919627269a9002145aedd05080"
       }
@@ -1575,19 +1569,19 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineOptions.cs",
         "template": "scripts/offline_rebuild/OfflineOptions.cs",
-        "status": "applied",
-        "changed_this_run": true,
-        "bytes": 37292,
-        "sha256": "e2008dd8a5712e1cbe5e4bebd250fe9bf178e93a53b56b357c877ab93cf7fb2b",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 40908,
+        "sha256": "ebdf64e343d90fe32f0ce64ddc36d746aa620becf12c62794eb4cf76aa9a6300",
         "guid": "99c94611cd25c8001c6f747480e837cd"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineLang.cs",
         "template": "scripts/offline_rebuild/OfflineLang.cs",
-        "status": "applied",
-        "changed_this_run": true,
-        "bytes": 20535,
-        "sha256": "8381ba0cf3af1d3c436f5198933597dd46ff3edef1e0de766044e8f8bc6924db",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 20814,
+        "sha256": "cfbccd3eadb26dd7297d83738986b8e4361761d6ff056320fd53cc3c3dde985c",
         "guid": "31b54b95041e73af39726ef9a5270c43"
       },
       {
@@ -1609,12 +1603,39 @@
         "guid": "e0bbe6b1b13b221bde53a90b19aed9ba"
       },
       {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineTouch.cs",
+        "template": "scripts/offline_rebuild/OfflineTouch.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 22806,
+        "sha256": "1531b7a8423c9bd2a23ffd116ef862351fd06c9b87583972a147e6c85bedd73b",
+        "guid": "c6e99287a46779160b4b328ae50dfcaa"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineFpsProbe.cs",
+        "template": "scripts/offline_rebuild/OfflineFpsProbe.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 15484,
+        "sha256": "10f81c98f49b40f77446dd124b8b9383a62585255a001696f8a9dd38ee72cd1b",
+        "guid": "6124ec988e6dca7f1691479c26af7528"
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineLoadTiming.cs",
+        "template": "scripts/offline_rebuild/OfflineLoadTiming.cs",
+        "status": "already_applied",
+        "changed_this_run": false,
+        "bytes": 1400,
+        "sha256": "d865af0639cc43c530e437626f7445ed781a4e60088e146bae964d17cae23960",
+        "guid": "ac44cb771506a4ae265eefc64dffb57c"
+      },
+      {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAI.cs",
         "template": "scripts/offline_rebuild/OfflineAI.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 18018,
-        "sha256": "277cecbbd7871167a2db97178f1e6956281943a95e78b1082d918020b431360c",
+        "bytes": 19079,
+        "sha256": "169b624917ff2dab3eec76777b315c0320d96ad4955706a227e0df657b20a010",
         "guid": "738b4de85b27477adb1f1d628845e2c5"
       },
       {
@@ -1630,24 +1651,24 @@
         "template": "scripts/offline_rebuild/OfflineAILaisserPasser.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 11684,
-        "sha256": "6c7b38e335df5ff611b015919c0eb8f7b7e5a1c8169ee79bf4bd7d192bd0c753"
+        "bytes": 11779,
+        "sha256": "618d7a0c00d23848560ce236394a0aa1451ae9dbddbf6d64f9e8fb878694aa49"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAISalutations.cs",
         "template": "scripts/offline_rebuild/OfflineAISalutations.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 9636,
-        "sha256": "949dc7c1988ea8653bfae17c770df21ebabdce6b9a3c9c59ebc356f4e701cdbb"
+        "bytes": 15484,
+        "sha256": "c0063eefb17ce023db722947efa4d5e912729f19d71a4c9372063e79817444e4"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineAIChatter.cs",
         "template": "scripts/offline_rebuild/OfflineAIChatter.cs",
         "status": "already_applied",
         "changed_this_run": false,
-        "bytes": 8385,
-        "sha256": "7e35c0b5bbae2639698e53eb39341d87c43f0124e7b237bc9452e28347351607"
+        "bytes": 8799,
+        "sha256": "d8de661ce3f7499510d9fb88105bfe6430646e22a77fa361ecdf200ad39171a7"
       },
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/OfflineErrands.cs",
@@ -1661,8 +1682,8 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Updater.cs",
         "template": "scripts/offline_rebuild/Updater.cs",
-        "status": "applied",
-        "changed_this_run": true,
+        "status": "already_applied",
+        "changed_this_run": false,
         "bytes": 17404,
         "sha256": "813e484d8646c064bd229aaa8852a79987b7d69e3d7cb468871bb43ee51db53c"
       },
@@ -2705,6 +2726,198 @@
       {
         "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
         "patch": "offline_lighting_override",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_apply",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheck_buttondown",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheck_buttondown2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_playercontrol_keycheckheld",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/Movement.cs",
+        "patch": "touch_movement_analog_joystick",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+        "patch": "loadtiming_cs_realstart",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+        "patch": "loadtiming_cs_loop",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+        "patch": "loadtiming_cs_done",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/CharacterSelect.cs",
+        "patch": "loadtiming_cs_stats",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore_start",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_doorwindow_loop",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_doorwindow_end",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore_afterloops",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore2_2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore3",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore3_3",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore3_2",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_setupmore4",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_doorwindow_begin",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_doorwindow_endmark",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_loadcomplete",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LoadLevel.cs",
+        "patch": "loadtiming_loadcompletereally",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/LevelTransition.cs",
+        "patch": "loadtiming_leveltransition",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/RandomSelection.cs",
+        "patch": "fast_random_list_build",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/RandomSelection.cs",
+        "patch": "fast_random_list_shuffle",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/GameController.cs",
+        "patch": "workshop_fill_custom_slots",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_gamepad_attack_down",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_gamepad_attack_held",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_gamepad_ability_down",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/PlayerControl.cs",
+        "patch": "touch_gamepad_ability_held",
+        "status": "already_applied",
+        "changed_this_run": false
+      },
+      {
+        "path": "runtime/unity-project/ExportedProject/Assets/Scripts/Assembly-CSharp/InvSlot.cs",
+        "patch": "touch_inventory_tap_use",
         "status": "already_applied",
         "changed_this_run": false
       }

@@ -313,7 +313,7 @@ def check_docs():
         "analysis/subsystems/03-assets-and-data.md": ["1,115 PNG", "2,936", "82", "1 AssetRipper"],
         "analysis/01-architecture.md": ["Pathfinding.Poly2Tri", "26/26", "167", "build-check-projects.json"],
         "README.md": ["7,805", "11,422", "181,372", "48,365", "659 RPCs", "176 URLs",
-                      "172 offline patches", "4,544", "902/902", "reports/", "analysis/",
+                      "204 offline patches", "4,544", "902/902", "reports/", "analysis/",
                       "scripts/offline_rebuild/patches.json", "SOR_HOTPATH", "20 patches",
                       "164.6 MB", "verify.py", "reports/archive/live-state-drift-2026-12-31.json",
                       "docs/09-verification-and-reproducibility.md",
