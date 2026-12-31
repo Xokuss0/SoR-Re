@@ -877,13 +877,82 @@ def repair_cursor_meta():
 _DEFAULT_EXPECTED_GAPS = object()
 
 
-def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
+def post_repair_plan():
+    """Describe the deterministic edits complete_unity_project.py applies after staging.
+
+    Returns a dict with a text transform (FollowerPlus, CrueltyOfRogue,
+    RandomChimpEvent, IntegratedWorkshopContent and offline rebuild patches,
+    DLC folder fallback and the persistentDataPath redirect), the template
+    files copied into the working copy, and the native plugins relocated to
+    UnusedPlugins/EOS.
+    """
+    import complete_unity_project as cup
+    with open(cup.OFFLINE_REBUILD_PATCHES_FILE, encoding="utf-8") as f:
+        patches = json.load(f)
+    patch_sets = [cup.FOLLOWER_PLUS_PATCHES, cup.CRUELTY_OF_ROGUE_PATCHES,
+                  cup.RANDOM_CHIMP_EVENT_PATCHES, cup.INTEGRATED_WORKSHOP_PATCHES, patches]
+    templates = {}
+    for tname, dst, relp in cup.offline_rebuild_profile_files("final"):
+        templates[relp] = os.path.join(cup.OFFLINE_REBUILD_SRC_DIR, *tname.split("/"))
+    templates[cup.FOLLOWER_PLUS_RELP] = cup.FOLLOWER_PLUS_SRC
+    templates[cup.CRUELTY_OF_ROGUE_RELP] = cup.CRUELTY_OF_ROGUE_SRC
+    templates[cup.RANDOM_CHIMP_EVENT_RELP] = cup.RANDOM_CHIMP_EVENT_SRC
+    templates[cup.INTEGRATED_WORKSHOP_CS_RELP] = cup.INTEGRATED_WORKSHOP_CS_SRC
+    for relp, src in templates.items():
+        if not os.path.isfile(src):
+            raise RuntimeError("post-repair template missing: " + src)
+
+    def transform(relp, txt):
+        if relp == "Assets/Scripts/Assembly-CSharp/SteamGog.cs":
+            if cup.DLC_FALLBACK_MARKER not in txt and cup.DLC_OLD_BLOCK in txt:
+                txt = txt.replace(cup.DLC_OLD_BLOCK, cup.DLC_NEW_BLOCK, 1)
+        for patch_set in patch_sets:
+            for patch in patch_set:
+                if patch["file"] != relp:
+                    continue
+                if patch["marker"] in txt and (patch.get("allow_partial_new") or patch["new"] in txt):
+                    continue
+                anchor_count = txt.count(patch["old"])
+                if patch.get("all"):
+                    if anchor_count < 1:
+                        raise RuntimeError("post-repair patch %s: no anchor in %s" % (patch["name"], relp))
+                    txt = txt.replace(patch["old"], patch["new"])
+                else:
+                    if anchor_count != 1:
+                        raise RuntimeError("post-repair patch %s: %d anchors in %s" % (patch["name"], anchor_count, relp))
+                    txt = txt.replace(patch["old"], patch["new"], 1)
+        if relp.startswith("Assets/Scripts/Assembly-CSharp/"):
+            name = relp[len("Assets/Scripts/Assembly-CSharp/"):]
+            if "/" not in name and name not in ("OfflineSaveStore.cs", "OfflineRuntime.cs"):
+                txt = txt.replace("Application.persistentDataPath", "OfflineSaveStore.DataRoot")
+        return txt
+
+    def expected_bytes(relp, staged_bytes):
+        if relp in templates:
+            with open(templates[relp], "rb") as f:
+                txt = f.read().decode("utf-8")
+        else:
+            txt = staged_bytes.decode("utf-8")
+        return transform(relp, txt).encode("utf-8")
+
+    return {
+        "templates": templates,
+        "relocated_native": set(cup.UNUSED_EOS_PLUGIN_RELPATHS),
+        "expected_bytes": expected_bytes,
+    }
+
+
+def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS, post_repair=False):
     """Recompute staged working-copy facts and return (state, errors).
 
     ``expected_gaps=None`` lets post-repair verification check all staged
     invariants without requiring the historical pre-repair gap counts.
+    ``post_repair=True`` checks the working copy after complete_unity_project.py:
+    staged files must equal the staged content plus the documented repairs and
+    patches, and the copied template files must match their templates.
     """
     errors = []
+    plan = post_repair_plan() if post_repair else None
     cfg = load_game_source_config()
     game_names = game_assembly_names(cfg)
     game_set = set(game_names)
@@ -958,7 +1027,13 @@ def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
                 allow_unsafe = True
             if has_unsigned_right_shift(txt):
                 needs_rsp = True
+            rel_proj_dir = f"Assets/GameAssemblies/{asm}"
             expected_bytes = txt.encode("utf-8")
+            if plan:
+                try:
+                    expected_bytes = plan["expected_bytes"](f"{rel_proj_dir}/{rel_in}", expected_bytes)
+                except Exception as e:
+                    errors.append(f"post-repair transform failed: {asm}/{rel_in}: {e}")
             actual_bytes = None
             if os.path.isfile(dst):
                 with open(dst, "rb") as f:
@@ -1092,11 +1167,24 @@ def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
         converted_count = 0
         staged_entries = []
         meta_entries = []
+        proj_prefix = f"Assets/Scripts/{asm}"
+        template_extras = {}
+        if plan:
+            for trelp in plan["templates"]:
+                if trelp.startswith(proj_prefix + "/"):
+                    sub = trelp[len(proj_prefix) + 1:]
+                    if sub not in mapping:
+                        template_extras[sub] = trelp
         for relp, src in mapping.items():
             dst = os.path.join(target_root, *relp.split("/"))
             expected_txt, converted = convert_file_scoped_namespace(read_text(src))
             converted_count += converted
             expected_bytes = expected_txt.encode("utf-8")
+            if plan:
+                try:
+                    expected_bytes = plan["expected_bytes"](f"{proj_prefix}/{relp}", expected_bytes)
+                except Exception as e:
+                    errors.append(f"post-repair transform failed: {asm}/{relp}: {e}")
             actual_bytes = None
             if os.path.isfile(dst):
                 with open(dst, "rb") as f:
@@ -1111,8 +1199,21 @@ def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
             os.path.relpath(os.path.join(dp, n), target_root).replace(os.sep, "/")
             for dp, _, fs in os.walk(target_root) for n in fs if n.endswith(".cs")
         }
-        if target_cs != set(mapping):
+        if target_cs != set(mapping) | set(template_extras):
             errors.append(f"unexpected source file set in working copy: {asm}")
+        for sub, trelp in sorted(template_extras.items()):
+            dst = os.path.join(target_root, *sub.split("/"))
+            actual_bytes = None
+            if os.path.isfile(dst):
+                with open(dst, "rb") as f:
+                    actual_bytes = f.read()
+            try:
+                expected_bytes = plan["expected_bytes"](trelp, b"")
+            except Exception as e:
+                errors.append(f"post-repair transform failed: {asm}/{sub}: {e}")
+                continue
+            if actual_bytes != expected_bytes:
+                errors.append(f"post-repair template mismatch: {asm}/{sub}")
         orig_metas = sorted(
             os.path.join(dp, n) for dp, _, fs in os.walk(orig_root) for n in fs if n.endswith(".cs.meta")
         )
@@ -1170,9 +1271,21 @@ def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
         dst = os.path.join(WORK_PROJECT, *spec["target"].split("/"))
         ok_src = (os.path.isfile(src) and os.path.getsize(src) == spec["bytes"]
                   and sha256_file(src) == spec["sha256"])
-        ok_dst = (os.path.isfile(dst) and os.path.getsize(dst) == spec["bytes"]
-                  and sha256_file(dst) == spec["sha256"])
-        meta = dst + ".meta"
+        archived = bool(plan and spec["target"] in plan["relocated_native"])
+        if archived:
+            archive_dir = os.path.join(WORK_PROJECT, "UnusedPlugins", "EOS")
+            archived_file = os.path.join(archive_dir, spec["name"])
+            ok_dst = (not os.path.exists(dst)
+                      and os.path.isfile(archived_file)
+                      and os.path.getsize(archived_file) == spec["bytes"]
+                      and sha256_file(archived_file) == spec["sha256"])
+            meta = archived_file + ".meta"
+            meta_rel = "UnusedPlugins/EOS/" + spec["name"] + ".meta"
+        else:
+            ok_dst = (os.path.isfile(dst) and os.path.getsize(dst) == spec["bytes"]
+                      and sha256_file(dst) == spec["sha256"])
+            meta = dst + ".meta"
+            meta_rel = spec["target"] + ".meta"
         expected_meta = native_meta_text(spec)
         actual_meta = read_text(meta) if os.path.isfile(meta) else None
         meta_analysis = parse_native_meta(actual_meta)
@@ -1199,7 +1312,7 @@ def measure_working_copy(expected_gaps=_DEFAULT_EXPECTED_GAPS):
             "bytes": spec["bytes"],
             "sha256": spec["sha256"],
             "target_ok": ok_dst,
-            "meta_path": spec["target"] + ".meta",
+            "meta_path": meta_rel,
             "meta_present": os.path.isfile(meta),
             "meta_ok": meta_ok,
             "meta_sha256": sha256_file(meta) if os.path.isfile(meta) else None,
