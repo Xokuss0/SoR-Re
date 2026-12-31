@@ -68,3 +68,16 @@ so the two rules are live in game.
 - `ambiance_context_harness.py` reuses `step6_harness.py` helpers (unchanged). Blob-based axe swing and
   inventory axe pick did not make noise in these runs; the retained scenario walks into the room and
   clicks a barrel.
+
+### Extra idle sessions (31 Dec. 2026, same day) — still no `metier_cop` / `metier_slumdweller`
+
+- `--session level10 --level 9 --wait 70` (`proof/context-level9.*`): exit 2, log `LEVEL NUM: 9 - 9`,
+  7 lines: `lieu_interieur` (Worker `ctx=in/n0` t=18.496, t=31.766, t=45.937, t=57.609), `metier_guard`
+  (Guard `ctx=in/n0` t=23.416, t=40.884), `evenement_bruit` (Robot `ctx=out/n1/danger` rel=Hostile
+  t=63.188); player died after turning Hostile; 0 exception. No `Loading Cops` line in this level.
+- `--session level10 --level 2 --wait 70` (`proof/context-level2.*`): exit 2 (`ambiance_logged` false),
+  0 line, player alive, 0 exception: no NPC within 9 u of the spawn point.
+
+Conclusion: waiting at a spawn point does not produce a Cop or a SlumDweller within 9 u of the
+player. Next idea: use a save where a Cop / SlumDweller is already next to the player (save edit or a
+hand-played game), or walk the player to a police officer / slum dweller.

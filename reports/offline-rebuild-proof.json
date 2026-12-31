@@ -11675,6 +11675,40 @@
           "proof/context-level8.game.log",
           "proof/context-level8-spawn.png"
         ]
+      },
+      "context-level9-2026-12-31": {
+        "date": "2026-12-31",
+        "command": "ambiance_context_harness.py --session level10 --level 9 --wait 70",
+        "exitCode": 2,
+        "lines": 7,
+        "cats": [
+          "evenement_bruit",
+          "lieu_interieur",
+          "metier_guard"
+        ],
+        "playerDead": true,
+        "exceptions": 0,
+        "note": "metier_guard x2 (Guard ctx=in/n0), lieu_interieur x4 (Worker), evenement_bruit with ctx=out/n1/danger rel=Hostile (Robot); player died after Hostile; no Loading Cops in this level",
+        "proof": [
+          "proof/context-level9.json",
+          "proof/context-level9.game.log",
+          "proof/context-level9-spawn.png"
+        ]
+      },
+      "context-level2-2026-12-31": {
+        "date": "2026-12-31",
+        "command": "ambiance_context_harness.py --session level10 --level 2 --wait 70",
+        "exitCode": 2,
+        "lines": 0,
+        "cats": [],
+        "playerDead": false,
+        "exceptions": 0,
+        "note": "no NPC within 9 u of the spawn point during 70 s",
+        "proof": [
+          "proof/context-level2.json",
+          "proof/context-level2.game.log",
+          "proof/context-level2-spawn.png"
+        ]
       }
     },
     "harness": "reports/offline-rebuild-proof/ai-ambiance-categories/ambiance_context_harness.py (reuses step6_harness.py)",
@@ -11696,7 +11730,8 @@
     "stillOpen": {
       "metier_cop": "needs an idle Cop within 9 u of the player; level 10 loads Cops but the player died from a bullet at spawn; level 8 spawns with no NPC nearby",
       "metier_slumdweller": "needs a SlumDweller within 9 u; level 1 Quick-Start spawn has Bartender/Vampire/Alien near the player",
-      "ambiance_alerte": "needs a quiet danger source (no loud noise in the last 12 s)"
+      "ambiance_alerte": "needs a quiet danger source (no loud noise in the last 12 s)",
+      "nextIdea": "use a save where a Cop / SlumDweller is already next to the player (save edit or hand-played game), or walk the player to a Cop / slum dweller; waiting at a spawn point does not put one within 9 u (levels 2, 8, 9, 10 tried)"
     }
   },
   "aiLocalization": {

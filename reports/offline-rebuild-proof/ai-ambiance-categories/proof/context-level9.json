@@ -1,0 +1,237 @@
+{
+  "session": "context-level9",
+  "mode": "on",
+  "shots": [
+    {
+      "n": 0,
+      "path": {
+        "file": "context-level9-spawn.png",
+        "bytes": 297823,
+        "sha256": "caade64b53d4c37e6da6d1e21ec97f8fab5f7ae00442864b9d427fab3704b9d6"
+      }
+    },
+    {
+      "n": 1,
+      "path": "/tmp/ambcat-context2/context-level9-01-bubble.png",
+      "line": "[OfflineAmbiance] say t=18.496 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=It's cramped in here."
+    },
+    {
+      "n": 2,
+      "path": "/tmp/ambcat-context2/context-level9-02-bubble.png",
+      "line": "[OfflineAmbiance] say t=23.416 agent=Guard#-191700 kind=ambiance cat=metier_guard rel=Neutral d=9.00 ctx=in/n0 text=No damage here, thanks."
+    },
+    {
+      "n": 3,
+      "path": "/tmp/ambcat-context2/context-level9-03-bubble.png",
+      "line": "[OfflineAmbiance] say t=31.766 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=It's cramped in here."
+    },
+    {
+      "n": 4,
+      "path": "/tmp/ambcat-context2/context-level9-04-bubble.png",
+      "line": "[OfflineAmbiance] say t=40.884 agent=Guard#-191700 kind=ambiance cat=metier_guard rel=Neutral d=8.94 ctx=in/n0 text=I'm watching the place."
+    },
+    {
+      "n": 5,
+      "path": "/tmp/ambcat-context2/context-level9-05-bubble.png",
+      "line": "[OfflineAmbiance] say t=45.937 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=Nice and cozy inside."
+    },
+    {
+      "n": 6,
+      "path": "/tmp/ambcat-context2/context-level9-06-bubble.png",
+      "line": "[OfflineAmbiance] say t=57.609 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n1 text=Nice and cozy inside."
+    },
+    {
+      "n": 7,
+      "path": "/tmp/ambcat-context2/context-level9-07-bubble.png",
+      "line": "[OfflineAmbiance] say t=63.188 agent=Robot#-336822 kind=ambiance cat=evenement_bruit rel=Hostile d=8.80 ctx=out/n1/danger text=What was that noise?"
+    }
+  ],
+  "loadAtStart": [
+    19.88818359375,
+    22.5400390625,
+    18.3095703125
+  ],
+  "saveLevelPatch": 8,
+  "savePatchOffset": 6527,
+  "boot_prefs_line": "[OfflineAI] prefs classic=0 curiosity=0 yield=0 laisserpasser=0 errands=0 gangAlert=0 greetings=0 chatter=0 ambient=1 curiosite=0 temoignage=0 salutations=0 ambiance=1",
+  "ssvsave_after_load": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b9a4dd41fdd02127ba915b0cc8f081a3973c220168b0d27c29d8c6d7bf3106b9",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "99a054937255dc51a2d384e4069aa5d540ee879e9818db63b2581db2508ddd11",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 282175,
+      "sha256": "0f8ea28e7d283c9975ed63f0590706776166f7f9c069fcf77e34c9164db2dd25",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "7b2cdd51d583d8c7d5f565b5996a117eef81aa5f546a093dfafaf244c0fc6c0f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "41907160cd9c5d52b3f7c626fb5c63df4693fc93fc1fb9677caf6504d354d619",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 522359,
+      "sha256": "57b4990de13e2937e8a718be66d03b3a397d39075722cde6d73dc03778195447",
+      "contains_sor_ai": false
+    }
+  },
+  "shotFields": {
+    "text": "What was that noise?",
+    "t": 63.188,
+    "agent": "Robot#-336822",
+    "kind": "ambiance",
+    "cat": "evenement_bruit",
+    "rel": "Hostile",
+    "d": 8.8
+  },
+  "sayLines": [
+    "[OfflineAmbiance] say t=18.496 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=23.416 agent=Guard#-191700 kind=ambiance cat=metier_guard rel=Neutral d=9.00 ctx=in/n0 text=No damage here, thanks.",
+    "[OfflineAmbiance] say t=31.766 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=It's cramped in here.",
+    "[OfflineAmbiance] say t=40.884 agent=Guard#-191700 kind=ambiance cat=metier_guard rel=Neutral d=8.94 ctx=in/n0 text=I'm watching the place.",
+    "[OfflineAmbiance] say t=45.937 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n0 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=57.609 agent=Worker#-173542 kind=ambiance cat=lieu_interieur rel=Neutral d=8.02 ctx=in/n1 text=Nice and cozy inside.",
+    "[OfflineAmbiance] say t=63.188 agent=Robot#-336822 kind=ambiance cat=evenement_bruit rel=Hostile d=8.80 ctx=out/n1/danger text=What was that noise?"
+  ],
+  "says": [
+    {
+      "text": "It's cramped in here.",
+      "t": 18.496,
+      "agent": "Worker#-173542",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.02,
+      "ctx": "in/n0"
+    },
+    {
+      "text": "No damage here, thanks.",
+      "t": 23.416,
+      "agent": "Guard#-191700",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 9.0,
+      "ctx": "in/n0"
+    },
+    {
+      "text": "It's cramped in here.",
+      "t": 31.766,
+      "agent": "Worker#-173542",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.02,
+      "ctx": "in/n0"
+    },
+    {
+      "text": "I'm watching the place.",
+      "t": 40.884,
+      "agent": "Guard#-191700",
+      "kind": "ambiance",
+      "cat": "metier_guard",
+      "rel": "Neutral",
+      "d": 8.94,
+      "ctx": "in/n0"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 45.937,
+      "agent": "Worker#-173542",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.02,
+      "ctx": "in/n0"
+    },
+    {
+      "text": "Nice and cozy inside.",
+      "t": 57.609,
+      "agent": "Worker#-173542",
+      "kind": "ambiance",
+      "cat": "lieu_interieur",
+      "rel": "Neutral",
+      "d": 8.02,
+      "ctx": "in/n1"
+    },
+    {
+      "text": "What was that noise?",
+      "t": 63.188,
+      "agent": "Robot#-336822",
+      "kind": "ambiance",
+      "cat": "evenement_bruit",
+      "rel": "Hostile",
+      "d": 8.8,
+      "ctx": "out/n1/danger"
+    }
+  ],
+  "kinds": [
+    "ambiance"
+  ],
+  "cats": [
+    "evenement_bruit",
+    "lieu_interieur",
+    "metier_guard"
+  ],
+  "relCounts": {
+    "Neutral": 6,
+    "Hostile": 1
+  },
+  "sayCount": 7,
+  "badCats": [],
+  "player_dead": true,
+  "ssvsave_after": {
+    "identity.ssvsave": {
+      "bytes": 221,
+      "sha256": "b9a4dd41fdd02127ba915b0cc8f081a3973c220168b0d27c29d8c6d7bf3106b9",
+      "contains_sor_ai": false
+    },
+    "migration.ssvsave": {
+      "bytes": 164,
+      "sha256": "99a054937255dc51a2d384e4069aa5d540ee879e9818db63b2581db2508ddd11",
+      "contains_sor_ai": false
+    },
+    "saves/unlocks/GameUnlocks.ssvsave": {
+      "bytes": 286975,
+      "sha256": "b9a4957432157def35f5cc90e1b5f1eb34899bee74df0482dc909b36728cec44",
+      "contains_sor_ai": false
+    },
+    "saves/tech/TechSettings.ssvsave": {
+      "bytes": 3494,
+      "sha256": "7b2cdd51d583d8c7d5f565b5996a117eef81aa5f546a093dfafaf244c0fc6c0f",
+      "contains_sor_ai": false
+    },
+    "saves/settings/GameSettings.ssvsave": {
+      "bytes": 3695,
+      "sha256": "41907160cd9c5d52b3f7c626fb5c63df4693fc93fc1fb9677caf6504d354d619",
+      "contains_sor_ai": false
+    },
+    "saves/game/SavedGame.ssvsave": {
+      "bytes": 9223,
+      "sha256": "46746d6f89e751705cbaa4803108b6553cbdb374f6f94252e714563b23a53871",
+      "contains_sor_ai": false
+    }
+  },
+  "ssvsave_intact": false,
+  "exception_count": 0,
+  "checks": {
+    "boot_ambiance_1": true,
+    "ambiance_logged": true,
+    "context_categories_only": true,
+    "ssvsave_intact": false,
+    "zero_exceptions": true
+  },
+  "log": "/tmp/sor-temoignage-proof/context-level9.game.log",
+  "log_sha256": "e7a42a54edc3e67dbea7e69fd404ec39aa6cdd9534ab5ba697cda8c0240add32"
+}
