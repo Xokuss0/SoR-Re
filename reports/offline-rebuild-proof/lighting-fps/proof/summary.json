@@ -1,0 +1,38 @@
+{
+  "sessions": {
+    "env-med": {
+      "ok": true,
+      "checks": {
+        "override_applied": true,
+        "level_loaded": true,
+        "no_error": true,
+        "zero_exceptions": true
+      }
+    },
+    "pref-none": {
+      "ok": true,
+      "checks": {
+        "pref_written": true,
+        "override_applied": true,
+        "level_loaded": true,
+        "no_error": true,
+        "zero_exceptions": true
+      }
+    },
+    "ui": {
+      "ok": true,
+      "checks": {
+        "tab_opened": true,
+        "log_med": true,
+        "log_none": true,
+        "log_full": true,
+        "pref_med": true,
+        "pref_none": true,
+        "pref_full_removed": true,
+        "no_error": true,
+        "zero_exceptions": true
+      }
+    }
+  },
+  "ok": true
+}

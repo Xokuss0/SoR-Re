@@ -66,6 +66,9 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 	}
 
 	private const string PrefMobileProfile = "sor.options.mobileprofile";
+	private const string PrefLighting = "sor.options.lighting";
+	public static string LightingMode = "Full";
+	private static readonly string[] LightingSteps = new string[] { "Full", "Med", "None" };
 	private const int MobileProfileMaxFps = 60;
 	private const int MobileProfileAiDivisor = 3;
 
@@ -216,6 +219,8 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			return;
 		}
 		Initialized = true;
+		string lightingPref = PlayerPrefs.GetString(PrefLighting, "");
+		LightingMode = (lightingPref == "Med" || lightingPref == "None") ? lightingPref : "Full";
 		OriginalQualityLevel = QualitySettings.GetQualityLevel();
 		// SOR_MOBILE_PROFILE=1 simulates a mobile platform on desktop: first launch applies and
 		// saves the preset, later launches take the saved-prefs branch like a real mobile device.
@@ -268,6 +273,35 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			UnityEngine.Debug.Log("[OfflineOptions] OfflineAI init failed: " + e.Message);
 		}
 		UnityEngine.Debug.Log("[OfflineOptions] defaults: quality=" + QualitySettings.names[OriginalQualityLevel] + " particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=" + QualitySettings.names[Mathf.Clamp(QualityLevel, 0, QualitySettings.names.Length - 1)] + " particles=" + Mathf.RoundToInt(ParticleLimit * 100f) + "% camera=" + CameraDistance.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + " aiDiv=" + AiTickDivisor + " maxFps=" + MaxFps);
+	}
+
+	/// <summary>Lighting mode override: SOR_LIGHTING=Full|Med|None (env, bench) or the F1 setting
+	/// sor.options.lighting (Med/None) replace the game lighting mode. Full = game default.</summary>
+	public static string LightingOverride(string current)
+	{
+		string value = Environment.GetEnvironmentVariable("SOR_LIGHTING");
+		if (!string.IsNullOrEmpty(value))
+		{
+			if (value == "Full" || value == "Med" || value == "None")
+			{
+				if (value != current)
+				{
+					UnityEngine.Debug.Log("[OfflineOptions] lighting override: " + current + " -> " + value + " (SOR_LIGHTING)");
+				}
+				return value;
+			}
+			UnityEngine.Debug.Log("[OfflineOptions] lighting override ignored (use Full, Med or None): " + value);
+		}
+		string pref = PlayerPrefs.GetString(PrefLighting, "");
+		if (pref == "Med" || pref == "None")
+		{
+			if (pref != current)
+			{
+				UnityEngine.Debug.Log("[OfflineOptions] lighting override: " + current + " -> " + pref + " (F1 setting)");
+			}
+			return pref;
+		}
+		return current;
 	}
 
 	public static bool ShouldSkipAi(Agent agent, int index)
@@ -357,6 +391,21 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		UnityEngine.Debug.Log("[OfflineOptions] aiDiv=" + AiTickDivisor);
 	}
 
+	private void SetLighting(string mode)
+	{
+		LightingMode = mode;
+		if (mode == "Full")
+		{
+			PlayerPrefs.DeleteKey(PrefLighting);
+		}
+		else
+		{
+			PlayerPrefs.SetString(PrefLighting, mode);
+		}
+		PlayerPrefs.Save();
+		UnityEngine.Debug.Log("[OfflineOptions] lighting=" + mode + " (applied at next level)");
+	}
+
 	private void SetFps(int fps)
 	{
 		MaxFps = Mathf.Max(0, fps);
@@ -381,6 +430,8 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		MobileProfileActive = false;
 		Application.targetFrameRate = 0;
 		qualityChanged = false;
+		LightingMode = "Full";
+		PlayerPrefs.DeleteKey(PrefLighting);
 		ApplyParticleLimit();
 		Save();
 		UnityEngine.Debug.Log("[OfflineOptions] reset defaults");
@@ -498,6 +549,18 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 				main.maxParticles = target;
 			}
 		}
+	}
+
+	private static int IndexOfString(string[] a, string v)
+	{
+		for (int i = 0; i < a.Length; i++)
+		{
+			if (a[i] == v)
+			{
+				return i;
+			}
+		}
+		return 0;
 	}
 
 	private static int IndexOfFloat(float[] a, float v)
@@ -923,7 +986,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		float cy = y + 64f;
 		string[] qnames = QualitySettings.names;
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("quality") + ": " + qnames[Mathf.Clamp(QualityLevel, 0, qnames.Length - 1)] + "   (" + OfflineLang.T("default") + ": " + qnames[Mathf.Clamp(OriginalQualityLevel, 0, qnames.Length - 1)] + ")", titleStyle);
-		cy += 24f;
+		cy += 22f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetQuality(QualityLevel - 1);
@@ -933,11 +996,25 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetQuality(QualityLevel + 1);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("quality_hint"), smallStyle);
-		cy += 42f;
+		cy += 34f;
+
+		int li = IndexOfString(LightingSteps, LightingMode);
+		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("lighting") + ": " + WithDefault(LightingSteps[li], li == 0), titleStyle);
+		cy += 22f;
+		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
+		{
+			SetLighting(LightingSteps[(li + LightingSteps.Length - 1) % LightingSteps.Length]);
+		}
+		if (DrawButton(new Rect(x + 76f, cy, 44f, 26f), ">"))
+		{
+			SetLighting(LightingSteps[(li + 1) % LightingSteps.Length]);
+		}
+		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("lighting_hint"), smallStyle);
+		cy += 34f;
 
 		int pi = IndexOfFloat(ParticleValues, ParticleLimit);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("particles") + ": " + WithDefault(ParticleSteps[pi], pi == ParticleSteps.Length - 1), titleStyle);
-		cy += 24f;
+		cy += 22f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetParticles(ParticleValues[(pi + ParticleValues.Length - 1) % ParticleValues.Length]);
@@ -947,11 +1024,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetParticles(ParticleValues[(pi + 1) % ParticleValues.Length]);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("particles_hint"), smallStyle);
-		cy += 42f;
+		cy += 34f;
 
 		int ci = IndexOfFloat(CameraValues, CameraDistance);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("camera") + ": " + WithDefault(CameraSteps[ci], ci == 2), titleStyle);
-		cy += 24f;
+		cy += 22f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetCamera(CameraValues[(ci + CameraValues.Length - 1) % CameraValues.Length]);
@@ -961,11 +1038,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetCamera(CameraValues[(ci + 1) % CameraValues.Length]);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("camera_hint"), smallStyle);
-		cy += 42f;
+		cy += 34f;
 
 		int ai = IndexOfInt(AiValues, AiTickDivisor);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("aiticks") + ": " + WithDefault(AiSteps[ai], ai == AiSteps.Length - 1), titleStyle);
-		cy += 24f;
+		cy += 22f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetAi(AiValues[(ai + AiValues.Length - 1) % AiValues.Length]);
@@ -975,11 +1052,11 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetAi(AiValues[(ai + 1) % AiValues.Length]);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("aiticks_hint"), smallStyle);
-		cy += 42f;
+		cy += 34f;
 
 		int fi = IndexOfInt(FpsValues, MaxFps);
 		GUI.Label(new Rect(x + 24f, cy, w - 48f, 20f), OfflineLang.T("maxfps") + ": " + FpsStepLabel(fi), titleStyle);
-		cy += 24f;
+		cy += 22f;
 		if (DrawButton(new Rect(x + 24f, cy, 44f, 26f), "<"))
 		{
 			SetFps(FpsValues[(fi + FpsValues.Length - 1) % FpsValues.Length]);
@@ -989,7 +1066,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 			SetFps(FpsValues[(fi + 1) % FpsValues.Length]);
 		}
 		GUI.Label(new Rect(x + 132f, cy + 3f, w - 156f, 20f), OfflineLang.T("maxfps_hint"), smallStyle);
-		cy += 46f;
+		cy += 44f;
 
 		if (DrawButton(new Rect(x + 24f, cy, 160f, 30f), OfflineLang.T("defaults_btn")))
 		{
@@ -1003,7 +1080,7 @@ public class OfflineOptions : MonoBehaviour, IOfflineOverlayOwner
 		{
 			CloseOverlay();
 		}
-		GUI.Label(new Rect(x + 24f, cy + 34f, w - 48f, 18f), OfflineLang.T("display_footer"), smallStyle);
+		GUI.Label(new Rect(x + 24f, cy + 32f, w - 48f, 18f), OfflineLang.T("display_footer"), smallStyle);
 	}
 
 	private void DrawAiPage(float x, float y, float w, float h)

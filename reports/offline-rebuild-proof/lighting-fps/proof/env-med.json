@@ -1,0 +1,42 @@
+{
+  "session": "env-med",
+  "loadAtStart": [
+    3.208984375,
+    4.4345703125,
+    9.23486328125
+  ],
+  "shots": [
+    {
+      "file": "env-med-in-game.png",
+      "bytes": 16036,
+      "sha256": "eb9ccbb6ec564402a020d6059e89e102c2dfe1e662f4a9a11955890391833582"
+    }
+  ],
+  "override_lines": [
+    "[OfflineOptions] lighting override: Full -> Med (SOR_LIGHTING)",
+    "[OfflineOptions] lighting override: Full -> Med (SOR_LIGHTING)"
+  ],
+  "level_loaded": true,
+  "log_lines": [
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[OfflineOptions] lighting override: Full -> Med (SOR_LIGHTING)",
+    "[OfflineOptions] settings tab added (OfflineButton)",
+    "[OfflineOptions] lighting override: Full -> Med (SOR_LIGHTING)"
+  ],
+  "exception_count": 0,
+  "prefs": {},
+  "prefLightingFinal": null,
+  "log_sha256": "35c83739c8cbd98c325f0633fe7cf243d0e6766deabcf0ae24945c772e4c30f7",
+  "checks": {
+    "override_applied": true,
+    "level_loaded": true,
+    "no_error": true,
+    "zero_exceptions": true
+  },
+  "ok": true,
+  "loadAtEnd": [
+    3.6298828125,
+    4.4638671875,
+    9.166015625
+  ]
+}

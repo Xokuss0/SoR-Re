@@ -165,6 +165,36 @@ this shared machine still vary between sessions.
 The final build was rebuilt with the idempotence fix of the `chunkpacks_trace_restart` patch
 (log moved after `restartingGame = true;`): 164,679,941 B, DLL SHA-256 `896b1fdd…`.
 
+## Frame-time cost of the lighting system (31 Dec. 2026, STEP 34)
+
+Target of task `01a2c86d-853f` “+ DOPRIMISATION DE PERFORMANCE”: FPS.
+`scripts/bench_scene.py` now accepts `--pref KEY=VALUE` (writes the seeded PlayerPrefs XML at
+`.config/unity3d/unknown/unknown/prefs`, string values base64-encoded like Unity does) and
+`--env KEY=VALUE` (game environment). `OfflineOptions.LightingOverride` (patch
+`offline_lighting_override` in `GameController.SetControllersAndLighting`) replaces the game
+lighting mode from `SOR_LIGHTING=Full|Med|None` (bench) or from the F1 Display > Lighting setting.
+
+Same measurement build (172 patches, DLL `c911dff8…`), scene `resume_save_level_7_scripted_25s`,
+ABBA order Full, Med, None, None, Med, Full, 25 s each (`reports/perf-runs/lighting-summary.json`):
+
+| Lighting mode | Average FPS (2 runs) | Δ FPS | 1% low FPS | p99 ms | Alloc B/frame |
+|---|---:|---:|---:|---:|---:|
+| Full (game default) | 544.2 (546.1 / 542.2) | — | 245.3 | 3.55 | 367 |
+| Med (no dynamic shadows) | 625.7 (625.7 / 625.7) | **+15.0 %** | 260.5 (+6.2 %) | 3.30 (−6.9 %) | 363 |
+| None (no lighting) | 1,057.4 (1,054.9 / 1,059.8) | **+94.3 %** | 428.8 (+74.8 %) | 1.82 (−48.8 %) | 348 |
+
+0 GC pause and `sceneStable=true` on all 6 runs; machine load (1 min) 5.75 → 9.09 (decaying after
+an external compile), the two runs of each mode agree within 1 %. The Light2D lighting system
+(obstacle render + downsample, light sources render + blur, ambient compute + blur, full-screen
+overlay) costs about 0.49 ms/frame (Med) or 0.89 ms/frame (None vs Full) of the 1.83 ms frame;
+the wrapped script methods total only 4.8 % of the frame time.
+
+Player access: F1 Display page new row **Lighting** (Full default / Med / None, pref
+`sor.options.lighting`, applied at the next level; the game's own Lighting option also still
+applies). The default stays Full (no visual change for existing players). Proof on the final
+build (DLL `f5cb0c19…`, 172 patches, 164,684,549 B): `reports/offline-rebuild-proof/lighting-fps/`
+(`summary.json`: `env-med`, `pref-none` and `ui` sessions — log lines, prefs, screenshots, 0 exception).
+
 ## Null audio output for headless bench runs (31 Dec. 2026)
 
 In an isolated HOME the headless bench has no sound device, so FMOD logged `FMOD failed to
@@ -180,7 +210,7 @@ run without this file still shows the 4 FMOD lines (e.g. `characters.game.log`).
 - [`02-offline-rebuild-pipeline.md`](02-offline-rebuild-pipeline.md) — how patches are applied.
 - [`07-build-size-and-audio.md`](07-build-size-and-audio.md) — the final build the patches ship in.
 - [`09-verification-and-reproducibility.md`](09-verification-and-reproducibility.md) — how to re-run checks.
-- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits), STEP 27 (desktop 60 s run), STEP 29 (null audio for bench, 31 Dec. 2026).
+- [`../OPTIM_LOG.md`](../OPTIM_LOG.md) — STEP 20 (full protocol and limits), STEP 27 (desktop 60 s run), STEP 29 (null audio for bench), STEP 34 (lighting cost, 31 Dec. 2026).
 - [`../scripts/bench_scene.py`](../scripts/bench_scene.py),
   [`../scripts/offline_rebuild/OfflineOptions.cs`](../scripts/offline_rebuild/OfflineOptions.cs),
   [`../scripts/offline_rebuild/measurement/OfflinePerf.cs`](../scripts/offline_rebuild/measurement/OfflinePerf.cs)

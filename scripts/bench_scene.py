@@ -72,6 +72,39 @@ ctl.!default {
 """
 
 
+def set_pref(home, key, value):
+    """Set one key in the seeded HOME's Unity PlayerPrefs XML file (test only).
+
+    Used to A/B the OfflineOptions settings (sor.options.*) without a rebuild.
+    """
+    cfg = os.path.join(home, ".config/unity3d/unknown/unknown/prefs")
+    os.makedirs(os.path.dirname(cfg), exist_ok=True)
+    if not os.path.exists(cfg):
+        seed = os.path.join(home, ".config/unity3d/Streets of Rogue/Streets of Rogue/prefs")
+        shutil.copyfile(seed, cfg)
+    with open(cfg, encoding="utf-8") as f:
+        text = f.read()
+    try:
+        ivalue = int(value)
+        ptype = "int"
+    except ValueError:
+        try:
+            fvalue = float(value)
+            ivalue = value
+            ptype = "float"
+        except ValueError:
+            ivalue = value
+            ptype = "string"
+    entry = '\t<pref name="%s" type="%s">%s</pref>\n' % (key, ptype, ivalue)
+    pat = re.compile(r'\t<pref name="%s" type="[^"]+">[^<]*</pref>\n' % re.escape(key))
+    if pat.search(text):
+        text = pat.sub(entry, text, count=1)
+    else:
+        text = text.replace("</unity_prefs>", entry + "</unity_prefs>")
+    with open(cfg, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
 def write_null_audio(home):
     """Point the isolated HOME's ALSA default PCM/CTL to the null device so FMOD opens an output
     device instead of logging 'Error initializing output device' (bench only; the normal game
@@ -272,6 +305,10 @@ def main():
     ap.add_argument("--alt-sequence", default="0,15,15,0",
                     help="comma-separated masks for the alternating blocks (default ABBA 0,15,15,0)")
     ap.add_argument("--keep-home", action="store_true")
+    ap.add_argument("--pref", action="append", default=[],
+                    help="KEY=VALUE written into the seeded PlayerPrefs before launch (repeatable)")
+    ap.add_argument("--env", action="append", default=[],
+                    help="KEY=VALUE added to the game environment (repeatable)")
     ap.add_argument("--sched", default="",
                     help="optional scheduler prefix for gamescope/game: nice:N (nice -n N) or rt:PRIO (chrt -f PRIO)")
     ap.add_argument("--cpus", default="", help="optional taskset CPU list for gamescope/game, e.g. 4-7")
@@ -290,6 +327,13 @@ def main():
             os.remove(p)
     os.makedirs(os.path.dirname(result_path), exist_ok=True)
     seed_home(home)
+    prefs = {}
+    for item in args.pref:
+        key, sep, value = item.partition("=")
+        if not sep:
+            raise SystemExit("invalid --pref (use KEY=VALUE): " + item)
+        set_pref(home, key, value)
+        prefs[key] = value
     null_audio_rc = write_null_audio(home)
     extra_env = {
         "SOR_BENCH_OUT": result_path,
@@ -302,6 +346,13 @@ def main():
         extra_env["SOR_BENCH_ALLOC"] = "1"
     if args.hotpath is not None:
         extra_env["SOR_HOTPATH"] = str(args.hotpath)
+    env_extra = {}
+    for item in args.env:
+        key, sep, value = item.partition("=")
+        if not sep:
+            raise SystemExit("invalid --env (use KEY=VALUE): " + item)
+        extra_env[key] = value
+        env_extra[key] = value
     if args.alt_seconds > 0:
         extra_env["SOR_BENCH_ALT_SECONDS"] = str(args.alt_seconds)
         extra_env["SOR_BENCH_ALT_SEQUENCE"] = args.alt_sequence
@@ -359,6 +410,8 @@ def main():
             "cpus": args.cpus or None,
             "env": {k: extra_env[k] for k in ("SOR_BENCH_SECONDS", "SOR_BENCH_SETTLE", "SOR_BENCH_LABEL", "SOR_BENCH_BUILD")},
             "nullAudioRc": null_audio_rc,
+            "prefs": prefs,
+            "envExtra": env_extra,
         }
         if args.alloc:
             data["driver"]["env"]["SOR_BENCH_ALLOC"] = "1"

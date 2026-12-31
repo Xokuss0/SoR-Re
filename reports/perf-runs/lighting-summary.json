@@ -1,0 +1,137 @@
+{
+  "task": "01a2c86d-853f + DOPRIMISATION DE PERFORMANCE (FPS)",
+  "date": "2026-12-31",
+  "harness": "scripts/bench_scene.py --env SOR_LIGHTING=<Full|Med|None> --seconds 25",
+  "scene": "resume_save_level_7_scripted_25s (measurement build, isolated HOME, gamescope headless 1280x800)",
+  "measurementBuild": {
+    "patches": 172,
+    "dllSha256": "c911dff8a8a159b04d6128558e837d7bbf5f858141e4117847271da389f37776",
+    "report": "reports/unity-linux-build-measure.json"
+  },
+  "finalBuild": {
+    "patches": 172,
+    "dllSha256": "f5cb0c1933de4c85a0cd4dff2287213964e9bad481e22d59e8e6e16dadce214c",
+    "totalSizeBytes": 164684549,
+    "report": "reports/unity-linux-build.json"
+  },
+  "order": "Full, Med, None, None, Med, Full (ABBA)",
+  "machineLoad1min": [
+    5.75,
+    7.5,
+    8.45,
+    8.83,
+    9.09,
+    8.58
+  ],
+  "runs": {
+    "Full": {
+      "runs": [
+        {
+          "name": "light-Full",
+          "frames": 13653,
+          "fpsAvg": 546.075,
+          "fps1Low": 241.478,
+          "frameMsAvg": 1.824,
+          "frameMsP99": 3.626,
+          "frameMsWorst": 9.066,
+          "gcAllocBytesPerFrame": 366.658,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "77222f81ec39f76116e8a2e8770a34fafdb5e670a06fa9b833cbd932cb51a8a0"
+        },
+        {
+          "name": "light-Full2",
+          "frames": 13557,
+          "fpsAvg": 542.239,
+          "fps1Low": 249.029,
+          "frameMsAvg": 1.837,
+          "frameMsP99": 3.468,
+          "frameMsWorst": 12.209,
+          "gcAllocBytesPerFrame": 366.954,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "08089739480501581e57b529392fefbde0cf72931d13c06fe93d17d8410c7353"
+        }
+      ],
+      "meanFpsAvg": 544.157,
+      "meanFps1Low": 245.254,
+      "meanFrameMsAvg": 1.8305,
+      "meanFrameMsP99": 3.547
+    },
+    "Med": {
+      "runs": [
+        {
+          "name": "light-Med",
+          "frames": 15644,
+          "fpsAvg": 625.687,
+          "fps1Low": 262.438,
+          "frameMsAvg": 1.593,
+          "frameMsP99": 3.28,
+          "frameMsWorst": 7.576,
+          "gcAllocBytesPerFrame": 363.548,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "362bae4b84f60b3245fe36e9c098a946ef950e5251ad5785f0d53cad967af61a"
+        },
+        {
+          "name": "light-Med2",
+          "frames": 15644,
+          "fpsAvg": 625.7,
+          "fps1Low": 258.49,
+          "frameMsAvg": 1.593,
+          "frameMsP99": 3.324,
+          "frameMsWorst": 7.904,
+          "gcAllocBytesPerFrame": 361.927,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "04613a87eb34109fab21c5b13c3dca2a50c765b1038aaffb1cb80729e580f287"
+        }
+      ],
+      "meanFpsAvg": 625.694,
+      "meanFps1Low": 260.464,
+      "meanFrameMsAvg": 1.593,
+      "meanFrameMsP99": 3.302,
+      "fpsDeltaPercent": 14.98,
+      "fps1LowDeltaPercent": 6.2,
+      "p99DeltaPercent": -6.91
+    },
+    "None": {
+      "runs": [
+        {
+          "name": "light-None",
+          "frames": 26376,
+          "fpsAvg": 1054.923,
+          "fps1Low": 414.681,
+          "frameMsAvg": 0.944,
+          "frameMsP99": 1.876,
+          "frameMsWorst": 7.553,
+          "gcAllocBytesPerFrame": 349.701,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "8916f9510ae6b7f30aaf9067a58572b2a3ffdda0e64e7d5dbab0f31aa5c4bcf9"
+        },
+        {
+          "name": "light-None2",
+          "frames": 26499,
+          "fpsAvg": 1059.846,
+          "fps1Low": 442.869,
+          "frameMsAvg": 0.94,
+          "frameMsP99": 1.761,
+          "frameMsWorst": 8.139,
+          "gcAllocBytesPerFrame": 345.905,
+          "gcPauseCount": 0,
+          "sceneStable": true,
+          "logSha256": "c25ae52bdfcace1ce9082f186552319ba160e790d25b96522814f5200cad7a1d"
+        }
+      ],
+      "meanFpsAvg": 1057.385,
+      "meanFps1Low": 428.775,
+      "meanFrameMsAvg": 0.942,
+      "meanFrameMsP99": 1.818,
+      "fpsDeltaPercent": 94.32,
+      "fps1LowDeltaPercent": 74.83,
+      "p99DeltaPercent": -48.75
+    }
+  },
+  "notes": "The lighting system (Light2D: obstacles render + light sources render/blur + ambient compute/blur + light overlay) is the main frame-time cost on this scene. Med skips the obstacle (shadow) pass; None disables the lighting system entirely (flat ambient light). Settings are chosen in the game menus (Lighting) or with the F1 Display > Lighting row (pref sor.options.lighting, applied at next level); SOR_LIGHTING overrides for the bench."
+}

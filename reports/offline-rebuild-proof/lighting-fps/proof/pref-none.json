@@ -1,0 +1,45 @@
+{
+  "session": "pref-none",
+  "loadAtStart": [
+    3.6298828125,
+    4.4638671875,
+    9.166015625
+  ],
+  "shots": [
+    {
+      "file": "pref-none-in-game.png",
+      "bytes": 132494,
+      "sha256": "320573f80bd313d0c21242141f290a2cdbef1cffa58811d7d7b160ac58259bc2"
+    }
+  ],
+  "prefBefore": "None",
+  "override_lines": [
+    "[OfflineOptions] lighting override: Full -> None (F1 setting)",
+    "[OfflineOptions] lighting override: Full -> None (F1 setting)"
+  ],
+  "log_lines": [
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[OfflineOptions] lighting override: Full -> None (F1 setting)",
+    "[OfflineOptions] settings tab added (OfflineButton)",
+    "[OfflineOptions] lighting override: Full -> None (F1 setting)"
+  ],
+  "exception_count": 0,
+  "prefs": {
+    "sor.options.lighting": "Tm9uZQ=="
+  },
+  "prefLightingFinal": "None",
+  "log_sha256": "4851594613da29a8201372cffa6a8ea21f7225910b4bb14e630fcf38580cb15d",
+  "checks": {
+    "pref_written": true,
+    "override_applied": true,
+    "level_loaded": true,
+    "no_error": true,
+    "zero_exceptions": true
+  },
+  "ok": true,
+  "loadAtEnd": [
+    3.7919921875,
+    4.44921875,
+    9.060546875
+  ]
+}

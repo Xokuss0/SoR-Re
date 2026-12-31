@@ -17,7 +17,7 @@ modified; every run uses workspace copies and isolated save directories.
   and a full network catalogue (659 RPCs, 176 SyncVars, 176 URLs).
 - **Offline rebuild pipeline**: the decompiled source is staged into a fresh Unity
   project, converted (C# 10 → 9, 4,544 namespace rewrites), repaired, patched with
-  **171 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
+  **172 offline patches** (Steam/GOG/EOS disabled, offline saves, Settings > Offline options menu,
   AI features, chunk packs, Workshop characters), compiled, validated
   (4/4 scenes, 902/902 prefabs, 0 errors) and built.
 - **Playable Linux build** (164.6 MB after audio + strip optimization): launches to
@@ -55,6 +55,7 @@ referenced in the table below).
 | [05 · Runtime validation](docs/05-runtime-validation.md) | BepInEx proofs: boot, save/load round-trip, LAN host/client |
 | [06 · Hot-path optimization](docs/06-hotpath-optimization.md) | Profiling, `SOR_HOTPATH` toggle, A/B benchmark protocol and numbers |
 | [07 · Build size and audio](docs/07-build-size-and-audio.md) | ADPCM→Vorbis conversion, Mono strip, 176 → 164.6 MB |
+| [06 · Hot-path and FPS](docs/06-hotpath-optimization.md) | hot-path patches, 60 s bench, lighting = main FPS cost: Med +15 %, None +94 % |
 | [08 · Multi-platform ports](docs/08-multiplatform-ports.md) | Windows, Android on-device test, retired macOS/iOS |
 | [09-verification-and-reproducibility.md](docs/09-verification-and-reproducibility.md) | `verify.py` suite, hash manifests, reproduction commands |
 | [10 · AI features and offline options menu](docs/10-ai-features-and-f1-menu.md) | Settings > Offline options menu (was F1) and the optional `sor.ai.*` NPC behaviours |

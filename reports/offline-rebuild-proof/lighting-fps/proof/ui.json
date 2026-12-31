@@ -1,0 +1,101 @@
+{
+  "session": "ui",
+  "loadAtStart": [
+    3.7919921875,
+    4.44921875,
+    9.060546875
+  ],
+  "shots": [
+    {
+      "file": "ui-01-title.png",
+      "bytes": 56785,
+      "sha256": "4ac907e87e9e8203baddbe7b6ac57a4c4044b0aacf301c6d05c3d36cd7704e8e"
+    },
+    {
+      "file": "ui-02-settings.png",
+      "bytes": 32792,
+      "sha256": "5ab5d81b3498d474495f02353e6bc5781cc300abefab16df3f271d4f72c29ef0"
+    },
+    {
+      "file": "ui-03-display.png",
+      "bytes": 71828,
+      "sha256": "c4421d57f074e7da4d61651943a7392fa171ec724366d6522a4b06e3cc848b92"
+    },
+    {
+      "file": "ui-04-after-right1.png",
+      "bytes": 71548,
+      "sha256": "324001365325d635938ea3f1bf038c3095d721b5980f8ba6d05a0ec46e59d08d"
+    },
+    {
+      "file": "ui-04-after-right2.png",
+      "bytes": 71521,
+      "sha256": "3139311bc0d397c73231f4e3475fc8350f80927be6ef732cd63f71c7e111be95"
+    },
+    {
+      "file": "ui-04-after-left1.png",
+      "bytes": 71549,
+      "sha256": "41015aaba886121ffb5335ac97e2c843565e2f9745dfc37f57a61c6ad8d34edf"
+    },
+    {
+      "file": "ui-04-after-left2.png",
+      "bytes": 71872,
+      "sha256": "66325c8630014e8f40f020cccc4fb682bb6869e308070d54fa203c3c36b9cea8"
+    }
+  ],
+  "rowsFound": [
+    480
+  ],
+  "rowClicked": 536,
+  "steps": [
+    {
+      "tag": "after-right1",
+      "expect": "Med",
+      "prefLighting": "Med"
+    },
+    {
+      "tag": "after-right2",
+      "expect": "None",
+      "prefLighting": "None"
+    },
+    {
+      "tag": "after-left1",
+      "expect": "Med",
+      "prefLighting": "Med"
+    },
+    {
+      "tag": "after-left2",
+      "expect": "Full",
+      "prefLighting": null
+    }
+  ],
+  "log_lines": [
+    "[OfflineOptions] defaults: quality=Fantastic particles=100% camera=1.0 ai=100% fps=unlimited; current: quality=Fantastic particles=100% camera=1.0 aiDiv=1 maxFps=0",
+    "[OfflineOptions] settings tab added (OfflineButton)",
+    "[OfflineOptions] settings tab opened",
+    "[OfflineOptions] lighting=Med (applied at next level)",
+    "[OfflineOptions] lighting=None (applied at next level)",
+    "[OfflineOptions] lighting=Med (applied at next level)",
+    "[OfflineOptions] lighting=Full (applied at next level)"
+  ],
+  "exception_count": 0,
+  "prefs": {},
+  "prefLightingFinal": null,
+  "log_sha256": "17bed6705b745f99b46d07dcb92ee63c6bc93d4e4e5ec8e2a5e3c445533ad49c",
+  "checks": {
+    "tab_opened": true,
+    "log_med": true,
+    "log_none": true,
+    "log_full": true,
+    "pref_med": true,
+    "pref_none": true,
+    "pref_full_removed": true,
+    "no_error": true,
+    "zero_exceptions": true
+  },
+  "ok": true,
+  "loadAtEnd": [
+    3.923828125,
+    4.44384765625,
+    8.98388671875
+  ]
+}

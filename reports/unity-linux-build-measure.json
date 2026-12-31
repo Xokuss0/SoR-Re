@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "generated_at_utc": "2026-12-31T00:47:02Z",
+  "generated_at_utc": "2026-12-31T12:24:20Z",
   "unity_version": "2022.3.60f1",
   "unity_platform": "LinuxEditor",
   "build_target": "StandaloneLinux64",
@@ -8,8 +8,8 @@
   "build_result": "Succeeded",
   "total_errors": 39,
   "total_warnings": 2843,
-  "total_size_bytes": 164714152,
-  "total_time_sec": 68.257,
+  "total_size_bytes": 164714664,
+  "total_time_sec": 70.673,
   "scenes": [
     "Assets/Scenes/MainGame.unity",
     "Assets/Scenes/StartScreen.unity",
@@ -23,39 +23,39 @@
   "product_name": "Streets of Rogue",
   "bundle_version": "1.0",
   "steps": [
-    "depth=0 duration_sec=68,257 Build player",
-    "depth=1 duration_sec=0,086 Preprocess Player",
-    "depth=1 duration_sec=0 Prepare For Build",
-    "depth=1 duration_sec=16,271 ProducePlayerScriptAssemblies",
-    "depth=2 duration_sec=14,828 Prebuild Cleanup and Recompile",
-    "depth=3 duration_sec=14,733 Compile scripts",
-    "depth=3 duration_sec=0,067 Generate and validate platform script types",
-    "depth=1 duration_sec=0,017 Verify Build setup",
+    "depth=0 duration_sec=70,673 Build player",
+    "depth=1 duration_sec=0,081 Preprocess Player",
+    "depth=1 duration_sec=0,001 Prepare For Build",
+    "depth=1 duration_sec=16,679 ProducePlayerScriptAssemblies",
+    "depth=2 duration_sec=15,241 Prebuild Cleanup and Recompile",
+    "depth=3 duration_sec=15,139 Compile scripts",
+    "depth=3 duration_sec=0,068 Generate and validate platform script types",
+    "depth=1 duration_sec=0,016 Verify Build setup",
     "depth=2 duration_sec=0 Check old data build",
-    "depth=1 duration_sec=0,111 Prepare assets for target platform",
-    "depth=1 duration_sec=0,018 Prepare splash screen",
-    "depth=1 duration_sec=20,218 Building scenes",
-    "depth=2 duration_sec=14,393 Building scene Assets/Scenes/MainGame.unity",
-    "depth=2 duration_sec=5,621 Building scene Assets/Scenes/StartScreen.unity",
+    "depth=1 duration_sec=0,115 Prepare assets for target platform",
+    "depth=1 duration_sec=0,02 Prepare splash screen",
+    "depth=1 duration_sec=21,44 Building scenes",
+    "depth=2 duration_sec=15,441 Building scene Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=5,801 Building scene Assets/Scenes/StartScreen.unity",
     "depth=2 duration_sec=0,15 Building scene Assets/Scenes/BetweenLevels.unity",
-    "depth=2 duration_sec=0,054 Building scene Assets/Scenes/Pools.unity",
-    "depth=1 duration_sec=0,521 Build scripts DLLs",
-    "depth=2 duration_sec=0,51 GetReferencedAssemblies",
-    "depth=1 duration_sec=0,125 Build GlobalGameManagers file",
-    "depth=1 duration_sec=14,375 Writing asset files",
-    "depth=2 duration_sec=1,267 Packaging assets - globalgamemanagers.assets",
-    "depth=2 duration_sec=0,94 Packaging assets - resources.assets",
-    "depth=2 duration_sec=7,598 Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/MainGame.unity",
-    "depth=2 duration_sec=3,898 Packaging assets - sharedassets1.assets = additional assets for scene 1: Assets/Scenes/StartScreen.unity",
-    "depth=2 duration_sec=0,026 Packaging assets - sharedassets2.assets = additional assets for scene 2: Assets/Scenes/BetweenLevels.unity",
-    "depth=2 duration_sec=0,024 Packaging assets - sharedassets3.assets = additional assets for scene 3: Assets/Scenes/Pools.unity",
-    "depth=1 duration_sec=3,295 Building Resources/unity_builtin_extra",
-    "depth=1 duration_sec=7,888 Creating compressed player package",
-    "depth=1 duration_sec=2,929 Write data build dirty tracking information",
-    "depth=1 duration_sec=0,781 Postprocess built player",
-    "depth=2 duration_sec=0,06 Setup incremental player build",
-    "depth=2 duration_sec=0,535 Incremental player build",
-    "depth=2 duration_sec=0,009 Report output files"
+    "depth=2 duration_sec=0,047 Building scene Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=0,535 Build scripts DLLs",
+    "depth=2 duration_sec=0,525 GetReferencedAssemblies",
+    "depth=1 duration_sec=0,154 Build GlobalGameManagers file",
+    "depth=1 duration_sec=14,769 Writing asset files",
+    "depth=2 duration_sec=1,358 Packaging assets - globalgamemanagers.assets",
+    "depth=2 duration_sec=0,843 Packaging assets - resources.assets",
+    "depth=2 duration_sec=7,903 Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/MainGame.unity",
+    "depth=2 duration_sec=3,987 Packaging assets - sharedassets1.assets = additional assets for scene 1: Assets/Scenes/StartScreen.unity",
+    "depth=2 duration_sec=0,023 Packaging assets - sharedassets2.assets = additional assets for scene 2: Assets/Scenes/BetweenLevels.unity",
+    "depth=2 duration_sec=0,022 Packaging assets - sharedassets3.assets = additional assets for scene 3: Assets/Scenes/Pools.unity",
+    "depth=1 duration_sec=3,382 Building Resources/unity_builtin_extra",
+    "depth=1 duration_sec=7,955 Creating compressed player package",
+    "depth=1 duration_sec=3,031 Write data build dirty tracking information",
+    "depth=1 duration_sec=0,817 Postprocess built player",
+    "depth=2 duration_sec=0,067 Setup incremental player build",
+    "depth=2 duration_sec=0,569 Incremental player build",
+    "depth=2 duration_sec=0,01 Report output files"
   ],
   "output_executable_exists": true,
   "output_executable_bytes": 14720,
@@ -113,32 +113,32 @@
     "library_existed_before": true,
     "library_removed_before_build": true,
     "exit_code": 0,
-    "elapsed_sec": 195.68,
+    "elapsed_sec": 261.52,
     "timed_out": false,
     "xdg_config_isolated": true,
     "xdg_config_cleanup_ok": true,
     "log": "logs/unity-linux-build-measure.log",
     "log_metrics": {
       "exists": true,
-      "log_bytes": 8422932,
-      "log_sha256": "964b1946bf8e192bf7d45d71ba560968949727eef3702d9784ed79fad9a970f4",
+      "log_bytes": 8422538,
+      "log_sha256": "f1cb5c27cd86f47383e9e169c69387893cbf0c4f0f2b9643c5df11e40f00b6e1",
       "script_errors": 0,
       "import_errors": 0,
-      "warnings": 11304,
+      "warnings": 11300,
       "warning_codes": {
         "CS0067": 8,
         "CS0108": 4,
         "CS0109": 8,
         "CS0162": 64,
         "CS0169": 396,
-        "CS0219": 98,
+        "CS0219": 95,
         "CS0252": 24,
         "CS0253": 8,
         "CS0414": 188,
         "CS0436": 1480,
         "CS0618": 1176,
         "CS0628": 32,
-        "CS0649": 2586,
+        "CS0649": 2585,
         "CS0675": 92,
         "CS1066": 16,
         "CS1717": 12,
@@ -166,12 +166,6 @@
         "[AssemblyUpdater] Failed to resolve assembly Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed. SearchPaths: Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/ref/2.1.0, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx, /home/dadounipattate/SoR-RE/runtime/unity-project/ExportedProject/Assets/Plugins, /home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/Managed/UnityEngine. Exception: System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
         "System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.",
         "---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonException.cs(19,48): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(14,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(48,89): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,58): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,108): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(35,101): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(14,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(48,96): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(53,65): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
@@ -179,7 +173,13 @@
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonSerializationException.cs(35,108): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(10,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
         "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(37,89): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
-        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(42,83): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context."
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(42,83): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonWriterException.cs(31,67): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(14,15): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(48,89): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,58): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonReaderException.cs(53,108): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.",
+        "Assets/GameAssemblies/Newtonsoft.Json/Newtonsoft.Json/JsonException.cs(19,48): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context."
       ],
       "exception_line_count": 204,
       "error_line_count": 0,
@@ -199,16 +199,16 @@
     "data_directory_exists": true,
     "managed_assemblies": {
       "Assembly-CSharp.dll": {
-        "bytes": 8753664,
-        "sha256": "204eea4f00f6e85c7c8259a7995837c86483fcdc9aa63e1a63e15a2a32c403e4"
+        "bytes": 8754176,
+        "sha256": "c911dff8a8a159b04d6128558e837d7bbf5f858141e4117847271da389f37776"
       },
       "Assembly-CSharp-firstpass.dll": {
         "bytes": 269824,
-        "sha256": "7d03b1790f8337202297a233cbc53cc66efdb19baafa50cfac97aab4c5587c51"
+        "sha256": "0951d6c49a524f80edb069ad6e3c1a1e388c5c08b777d207e3ebe3f6ba771c6b"
       },
       "Mirror.dll": {
         "bytes": 230400,
-        "sha256": "8b66ff2af1d715a8844fb521b336e8f459051d29434fe563ef98b43c5ae61603"
+        "sha256": "80df84a8c65f541057752b324f9d82b7f248e0ad079c83b2ae66b801474fc6b6"
       }
     },
     "managed_assemblies_total": 145,
@@ -219,68 +219,68 @@
     "non_source_managed_match_original": true,
     "source_compiled_assemblies": {
       "Assembly-CSharp.dll": {
-        "bytes": 8753664,
-        "sha256": "204eea4f00f6e85c7c8259a7995837c86483fcdc9aa63e1a63e15a2a32c403e4"
+        "bytes": 8754176,
+        "sha256": "c911dff8a8a159b04d6128558e837d7bbf5f858141e4117847271da389f37776"
       },
       "Assembly-CSharp-firstpass.dll": {
         "bytes": 269824,
-        "sha256": "7d03b1790f8337202297a233cbc53cc66efdb19baafa50cfac97aab4c5587c51"
+        "sha256": "0951d6c49a524f80edb069ad6e3c1a1e388c5c08b777d207e3ebe3f6ba771c6b"
       },
       "AlienFXManagedWrapper3.5.dll": {
         "bytes": 10752,
-        "sha256": "d7edefb95a620ebd4c75c581fc6697a41fd2d082f247c4d0b1ac85297275060a"
+        "sha256": "fb2e71fb9145104b3d3f494c22793dbee000e77248d77a24438722fbc05a3a0b"
       },
       "AstarPathfindingProject.dll": {
         "bytes": 605696,
-        "sha256": "b0ee823154d705d6948b762d2d71bfe249bd293dabb7be593023011fb55bc214"
+        "sha256": "28c330a041c9872d1284cf3075fad5c80d9d9af2d047179562db1a66d7221957"
       },
       "GalaxyCSharp.dll": {
         "bytes": 450048,
-        "sha256": "934d6c4acbb7e9eb156efa68efe6ae1ea671c06e958bbec7c70407fa849c2308"
+        "sha256": "dc5690496db3e15cfda8d7a5b9c10bcbe0e8c33a73b66e6daef2b9fa6fa1ec36"
       },
       "Mirror.dll": {
         "bytes": 230400,
-        "sha256": "8b66ff2af1d715a8844fb521b336e8f459051d29434fe563ef98b43c5ae61603"
+        "sha256": "80df84a8c65f541057752b324f9d82b7f248e0ad079c83b2ae66b801474fc6b6"
       },
       "Mirror.Authenticators.dll": {
         "bytes": 31744,
-        "sha256": "fd7f8303724f2feaa25e53b0199a896c86c35c7f784a38db67e2a7904d4ae05d"
+        "sha256": "60d0c00381bcd438b012968830462d7b529b2228aa29ee5af018ec3045b778d5"
       },
       "Mirror.BouncyCastle.Cryptography.dll": {
         "bytes": 7238144,
-        "sha256": "ebed198a9266dc1dae3c212235a26ff73c1916dda31ba6332b834c277ff398af"
+        "sha256": "60f39c6dccc51d32b7f1db857d5daf915bdd59328c3c4d7e462cb7faf59814dc"
       },
       "Mirror.Components.dll": {
         "bytes": 176128,
-        "sha256": "cc3a4a71e7400bf21f0757d01f6374236b75342ff6c84d9dc18288d77d441a70"
+        "sha256": "7064cbc5638b6890b498a0cf931f35c9bbe2e33d7627d626f6cd7dd16f98ae1e"
       },
       "Mirror.Examples.dll": {
         "bytes": 265216,
-        "sha256": "7c9032a842162e2ab957d15dd27c446570d6d5040be736d90d9546f65c0015ab"
+        "sha256": "a498b6723c7e57debd461acdeceab69c41f653a74fb802a742866659a4e86203"
       },
       "Mirror.Transports.dll": {
         "bytes": 95232,
-        "sha256": "dae8619073fe876b7d23fe690780249465c938e44c38069c1a12427aa2e25db3"
+        "sha256": "a955d32695de76cf07299bc1ff4aaecb21b560f1821214d9ef0820811c570a3f"
       },
       "Newtonsoft.Json.dll": {
         "bytes": 710144,
-        "sha256": "bb9331dca27fe822fd35fb6e3e027267c4148d9363a4a51e4ae8de0e32304a39"
+        "sha256": "f22730c42e4a3ec31c4e07ba9601bab5ba8a206b8664b6145d498eb789e2eeba"
       },
       "Pathfinding.ClipperLib.dll": {
         "bytes": 56832,
-        "sha256": "414b1ece263466ff78664f975c06011b4b25984df8c5ef8e72b5a066666a3d7c"
+        "sha256": "1f62ffe9a5ab3894e65d611ef8504085419a657682da221a081fba9520b9af4c"
       },
       "Pathfinding.Ionic.Zip.Reduced.dll": {
         "bytes": 233472,
-        "sha256": "79aa03cc14612765985d1ce4833a4afaaaed202f9787afd1cf6835ba4f766299"
+        "sha256": "8baac8fd2fe2f9d57509b4b5b34b0e1a4d163a247678d6e606c90b49e8fa77e7"
       },
       "Pathfinding.Poly2Tri.dll": {
         "bytes": 39424,
-        "sha256": "fe3e95297d3ca36dc7c99811c1c26bfbd6f95bf6256ded31db1a181083aebf98"
+        "sha256": "561bfe3bb1cb336f14278620ee5e189750e8a70470d777e769d0c2788bfdb661"
       },
       "Purchasing.Common.dll": {
         "bytes": 13824,
-        "sha256": "8655e3d201f5349ca50c37a06b76c3c8d793cb1c688f8db0cdcbd8080b29bbc3"
+        "sha256": "2e62ccbf46bc1be38285c9ee4267b0eba1fb3b563e3836f536f867fc26803d29"
       },
       "Rewired_Core.dll": {
         "bytes": 2048000,
@@ -292,35 +292,35 @@
       },
       "SimpleWebTransport.dll": {
         "bytes": 49152,
-        "sha256": "c0efb74018ca33dbb5eaf9c8b4deac9eda99753a2f10ffe08bc2e4c430f28da6"
+        "sha256": "1fc7b4e4f07865f0abce11270abef72651e94c5675b970d4c5b865d637a1097f"
       },
       "SonyPS4SavedGames.dll": {
         "bytes": 12800,
-        "sha256": "981b4bc94abee919085709e47378183baafedc61027d9736f8f9beffb1ef5b99"
+        "sha256": "59039d5463e712ddfe4f6695505ad5ae981ca6a3a9bb052472b3406bfdf75fdd"
       },
       "Telepathy.dll": {
         "bytes": 21504,
-        "sha256": "92bbbba7c61f5634627be2b00c5bf45058351555f045ac082f3e4a934999d1c6"
+        "sha256": "048c1e6bd80f3d113ce3a6263f29ec7d50f0796d3ab713a5ff8a92c8388a0585"
       },
       "TwitchChatter.dll": {
         "bytes": 33280,
-        "sha256": "5c35b462fec401067aed77ee0a824d43953340d5ffe87bf0ce28eb13e25f4d60"
+        "sha256": "6097e1038f47c779826c9af559781cf5a563227ddaadbb5f5d42b8a9d7ea3bde"
       },
       "XInputDotNetPure.dll": {
         "bytes": 11264,
-        "sha256": "993177705c359bed44eecb31f8cdab5327779d6f7ba4bec98843509a0c804d1b"
+        "sha256": "403a1b27625255f569e0cf2d84c01f1e9fcc27dc13c201578392c70965bca227"
       },
       "cInput.dll": {
         "bytes": 76800,
-        "sha256": "1829ac36477c305db9face85458e41d44a000ee9396bdf81fbf7c4e04f137d8a"
+        "sha256": "169dd71427927cdca07fc42398f1cd86f7a3990d1c67d8d1801a325aeb96b976"
       },
       "com.rlabrecque.steamworks.net.dll": {
         "bytes": 429568,
-        "sha256": "2f8a677d80c7f6cb2445a6465561dcc0c664687096b24d018abeada7c504fdfd"
+        "sha256": "09d00dc3721eb4f32c316cbf1e3bea7e0fc5e5530fd9e6ecd213057b73be1f3d"
       },
       "kcp2k.dll": {
         "bytes": 37888,
-        "sha256": "ea9bf547cccf0c0fc83bce2904ab386d17b19c18a9c3d98a75740b51c402c1d5"
+        "sha256": "ae720ec31c631cd734e1ebfa672c88fcfd77dd859b01b94b9ecde3846e3b2409"
       }
     },
     "source_compiled_assemblies_count": 26,
@@ -1155,10 +1155,10 @@
     },
     "build_tree": {
       "files": 221,
-      "bytes": 163471196
+      "bytes": 163471708
     },
     "binary_strip": {
-      "generated_at_utc": "2026-12-31T00:48:17Z",
+      "generated_at_utc": "2026-12-31T12:25:34Z",
       "status": "passed",
       "tool": "/usr/bin/strip",
       "scope": "MonoBleedingEdge shared libraries only; original game Plugins untouched",

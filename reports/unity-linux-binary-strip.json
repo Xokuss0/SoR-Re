@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T00:59:13Z",
+  "generated_at_utc": "2026-12-31T12:39:37Z",
   "status": "passed",
   "tool": "/usr/bin/strip",
   "scope": "MonoBleedingEdge shared libraries only; original game Plugins untouched",

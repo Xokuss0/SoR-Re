@@ -1362,5 +1362,13 @@
     "old": "\t\t\tsaveGameData.chunkPackNames = new List<string>();\n\t\t\tif (gc.sessionDataBig.useCustomLevelChunks)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tfor (int num9 = 0; num9 < gc.loadLevel.chunkPacks.Count; num9++)\n\t\t\t\t\t{\n\t\t\t\t\t\tsaveGameData.chunkPackNames.Add(gc.loadLevel.chunkPacks[num9].chunkPackName);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tsaveGameData.chunkPackNames.Clear();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n",
     "new": "\t\t\tsaveGameData.chunkPackNames = new List<string>();\n\t\t\tif (gc.sessionDataBig.useCustomLevelChunks)\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tfor (int num9 = 0; num9 < gc.loadLevel.chunkPacks.Count; num9++)\n\t\t\t\t\t{\n\t\t\t\t\t\tsaveGameData.chunkPackNames.Add(gc.loadLevel.chunkPacks[num9].chunkPackName);\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttry\n\t\t\t\t{\n\t\t\t\t\tsaveGameData.chunkPackNames.Clear();\n\t\t\t\t}\n\t\t\t\tcatch\n\t\t\t\t{\n\t\t\t\t}\n\t\t\t}\n\t\t\tDebug.Log(\"[ChunkPacks] Save names=\" + saveGameData.chunkPackNames.Count + \" chunkPacks=\" + gc.loadLevel.chunkPacks.Count + \" useCustom=\" + gc.sessionDataBig.useCustomLevelChunks + \" curLevel=\" + gc.sessionDataBig.curLevel);\n",
     "all": false
+  },
+  {
+    "file": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+    "name": "offline_lighting_override",
+    "marker": "lightingType = OfflineOptions.LightingOverride(lightingType);",
+    "old": "\t\telse if (!debugMode)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tif (levelEditing)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n",
+    "new": "\t\telse if (!debugMode)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tif (levelEditing)\n\t\t{\n\t\t\tlightingType = \"Full\";\n\t\t}\n\t\tlightingType = OfflineOptions.LightingOverride(lightingType);\n",
+    "all": false
   }
 ]

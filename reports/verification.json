@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T11:23:03Z",
-  "elapsed_sec": 24.73,
+  "generated_at_utc": "2026-12-31T12:46:08Z",
+  "elapsed_sec": 23.96,
   "checks_total": 26,
   "checks_passed": 26,
   "checks_failed": 0,
@@ -13,7 +13,7 @@
     {
       "name": "deliverables",
       "ok": true,
-      "seconds": 0.07,
+      "seconds": 0.09,
       "detail": {
         "required_docs_checked": 21,
         "missing": [],
@@ -91,7 +91,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.49,
+      "seconds": 0.53,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +121,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.24,
+      "seconds": 0.26,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -190,7 +190,7 @@
     {
       "name": "monobehaviours_48751",
       "ok": true,
-      "seconds": 0.21,
+      "seconds": 0.23,
       "detail": {
         "total": 48751,
         "decoded": 48365,
@@ -261,7 +261,7 @@
     {
       "name": "assetripper_export",
       "ok": true,
-      "seconds": 0.3,
+      "seconds": 0.35,
       "detail": {
         "checks": {
           "total_files_13054": true,
@@ -315,7 +315,7 @@
     {
       "name": "tool_provenance",
       "ok": true,
-      "seconds": 0.08,
+      "seconds": 0.18,
       "detail": {
         "assetripper_file_checks": {
           "AssetRipper.GUI.Free": true,
@@ -332,7 +332,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.73,
+      "seconds": 0.8,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -360,7 +360,7 @@
     {
       "name": "characterpack_and_custom_content",
       "ok": true,
-      "seconds": 0.02,
+      "seconds": 0.03,
       "detail": {
         "sha256": "02a26c32de535ad609884060248a488feeffd5c88eb2e63f1fcb6e500f5b0aec",
         "bytes": 390260,
@@ -379,7 +379,7 @@
     {
       "name": "tables_and_textassets",
       "ok": true,
-      "seconds": 0.16,
+      "seconds": 0.18,
       "detail": {
         "so_classes_declared": 32,
         "so_classes_with_instances": 13,
@@ -530,7 +530,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.23,
+      "seconds": 0.44,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -574,7 +574,7 @@
     {
       "name": "runtime_validation",
       "ok": true,
-      "seconds": 4.37,
+      "seconds": 3.44,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -614,7 +614,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": true,
-      "seconds": 2.52,
+      "seconds": 2.11,
       "detail": {
         "errors": [],
         "archived_live_drift": {
@@ -758,7 +758,7 @@
     {
       "name": "unity_staged_project",
       "ok": true,
-      "seconds": 3.32,
+      "seconds": 3.33,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -789,7 +789,7 @@
     {
       "name": "unity_first_compile",
       "ok": true,
-      "seconds": 3.38,
+      "seconds": 3.13,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -834,7 +834,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.7,
+      "seconds": 1.35,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -859,7 +859,7 @@
     {
       "name": "unity_project_validation",
       "ok": true,
-      "seconds": 1.5,
+      "seconds": 1.22,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -878,7 +878,7 @@
     {
       "name": "unity_player_build_launch",
       "ok": true,
-      "seconds": 1.61,
+      "seconds": 1.69,
       "detail": {
         "errors": [],
         "build_status": "passed",
@@ -894,7 +894,7 @@
         "native_plugins_deployed": 2,
         "game_dlls_in_project": 0,
         "launch_stop_reason": "boot_markers_seen_and_settled",
-        "markers_seen_at_sec": 3.76,
+        "markers_seen_at_sec": 2.5,
         "galaxy_exceptions": 0,
         "other_exceptions": 0,
         "crash_markers": 0,
@@ -908,7 +908,7 @@
     {
       "name": "unity_cached_reopen",
       "ok": true,
-      "seconds": 0.0,
+      "seconds": 0.01,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -953,7 +953,7 @@
     {
       "name": "hashes_unchanged",
       "ok": true,
-      "seconds": 3.56,
+      "seconds": 4.36,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
