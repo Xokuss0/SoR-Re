@@ -2408,12 +2408,14 @@ def main():
     keep_old = False
     try:
         prev = json.load(open(REPORT, encoding="utf-8"))
-        def _stable(rep):
-            out = {k: v for k, v in rep.items() if k != "generated_at_utc"}
-            ao = out.get("audio_optimization")
-            if isinstance(ao, dict):
-                out["audio_optimization"] = {k: v for k, v in ao.items() if k != "generated_at_utc"}
-            return out
+        VOLATILE = ("generated_at_utc", "changed", "converted_this_run", "copied_this_run",
+                    "restored_this_run", "applied_this_run", "moved_this_run")
+        def _stable(node):
+            if isinstance(node, dict):
+                return {k: _stable(v) for k, v in node.items() if k not in VOLATILE}
+            if isinstance(node, list):
+                return [_stable(v) for v in node]
+            return node
         keep_old = _stable(prev) == _stable(report)
     except Exception:
         keep_old = False
@@ -2421,6 +2423,7 @@ def main():
         with open(REPORT, "w", encoding="utf-8") as f:
             json.dump(report, f, indent=2)
             f.write("\n")
+        print("report: written")
     print("status=" + status)
     print("project settings: %d files, missing defaults=%d, restored this run=%s" % (
         ps["file_count"], len(ps["missing_default_files"]), ps["restored_this_run"]))

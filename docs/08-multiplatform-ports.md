@@ -35,9 +35,13 @@ Build tested on a real device (HONOR NLA-LX1):
 ![Android main menu after settings](../reports/multiplatform/android-main-menu-after-settings.png)
 ![Android character select, 32 characters](../reports/multiplatform/android-character-select-32.png)
 
-Pending: APK rebuild with the audio-optimized `.meta` files (current APK 177.4 MB), a virtual joystick
-and touch action buttons, an FPS probe for a measurement build, real-device FPS/1% low, and a
-battery/temperature session — all tracked as open tasks.
+APK rebuilt on 31 Dec. 2026 with the audio-optimized `.meta` files: 165,864,479 bytes (was
+177,367,329 before the Vorbis conversion and strip), 20/20 controls, 4 scenes, IL2CPP arm64-v8a
+(`reports/unity-android-build.json`, `reports/unity-android-verification.json`).
+
+Pending: reinstalling this APK on the device for a new smoke test (no Android device connected),
+a virtual joystick and touch action buttons, an FPS probe for a measurement build, real-device
+FPS/1% low, and a battery/temperature session — all tracked as open tasks.
 
 ## macOS / iOS (retired, archived)
 

@@ -1,30 +1,42 @@
 {
-  "generated_at_utc": "2026-12-31T11:21:29Z",
+  "generated_at_utc": "2026-12-31T11:32:34Z",
   "host_os": "Linux (CachyOS)",
   "editor": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Unity",
   "editor_version": "2022.3.60f1",
   "linux_pipeline": "scripts/unity_validate_and_build.py (validation + build + launch Linux)",
   "requested_platforms": [
-    "windows"
+    "android"
   ],
   "platforms": {
-    "windows": {
+    "android": {
       "status": "passed",
-      "label": "Windows x86_64 (Mono)",
-      "build_report": "reports/unity-windows-build.json",
-      "verification_report": "reports/unity-windows-verification.json",
-      "build_log": "logs/unity-windows-build.log",
-      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/windows-build/StreetsOfRogue.exe",
-      "output_bytes": 666624,
-      "checks_passed": 15,
-      "check_count": 15,
-      "output_bytes_kind": "exe_file_bytes",
+      "label": "Android APK (IL2CPP arm64-v8a)",
+      "build_report": "reports/unity-android-build.json",
+      "verification_report": "reports/unity-android-verification.json",
+      "build_log": "logs/unity-android-build.log",
+      "output_path": "/home/dadounipattate/SoR-RE/runtime/unity-project/android-build/StreetsOfRogue.apk",
+      "output_bytes": 165864479,
+      "checks_passed": 20,
+      "check_count": 20,
+      "output_bytes_kind": "apk_file_bytes",
       "runtime_tested": true,
-      "runtime_evidence": "reports/multiplatform/windows-wine-smoke.json",
-      "runtime_scope": "Wine 11.23 + gamescope headless : boot jusqu au menu principal, IWC 15+22, Galaxy desactive, 0 exception, LightFX absent (attendu sous Wine) ; build reconstruit apres optimisation audio ; pas de Windows natif ni de partie complete.",
+      "runtime_evidence": "reports/multiplatform/android-device-smoke.json",
+      "runtime_scope": "Lancement a froid, menu principal, Options>Graphiques (1600x720, Done sans rotation ni dialogue casse), retour menu, Quick-Start 1 joueur puis selection de personnage (32 personnages dont 6 DLC), 37 .dat installes. Gameplay/tactile non teste (pas de controles tactiles dedies), FPS non mesure.",
       "modules": {
-        "WindowsStandaloneSupport": {
-          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport",
+        "AndroidPlayer": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer",
+          "exists": true
+        },
+        "AndroidPlayer/SDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+          "exists": true
+        },
+        "AndroidPlayer/NDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK",
+          "exists": true
+        },
+        "AndroidPlayer/OpenJDK": {
+          "path": "/home/dadounipattate/Unity/Hub/Editor/2022.3.60f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK",
           "exists": true
         }
       }
