@@ -1365,6 +1365,7 @@ def build_after_hashes(rel_manifest, base_dir, after_rel):
 
 
 def check_hashes():
+    when_utc = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     game = build_after_hashes("analysis/hashes-before-game.sha256", GAME, "analysis/hashes-after-game.sha256")
     saves = build_after_hashes("analysis/hashes-before-saves.sha256", os.path.join(ROOT, "samples"), "analysis/hashes-after-saves.sha256")
     manifest_saves = {}
@@ -1448,9 +1449,25 @@ def check_hashes():
             "install differs from the baseline only in ./unity.lock, a file Steam rewrites."
         ),
     }
-    with open(os.path.join(ROOT, "reports", "live-save-snapshot.json"), "w", encoding="utf-8") as f:
-        json.dump(snapshot, f, indent=2)
-        f.write("\n")
+    snap_path = os.path.join(ROOT, "reports", "live-save-snapshot.json")
+    rewritten = True
+    try:
+        old = json.load(open(snap_path, encoding="utf-8"))
+    except Exception:
+        old = None
+    if old is not None:
+        # Compare everything except the clock fields: a clean state must not rewrite the file.
+        volatile = ("generated_at_utc", "rebased_at_utc", "scope_note")
+        strip = lambda s: {k: ("<ts>" if k == "scope_note" and isinstance(v, str) else v)
+                           for k, v in s.items() if k not in volatile}
+        rewritten = strip(old) != strip(snapshot)
+    if rewritten:
+        with open(snap_path, "w", encoding="utf-8") as f:
+            json.dump(snapshot, f, indent=2)
+            f.write("\n")
+        rebased = now_utc
+    else:
+        rebased = old.get("rebased_at_utc") or when_utc
     ok = (game_core_intact and saves["unchanged"] and live_checked == 14 and not live_missing)
     return ok, {"game": game, "saves": saves, "live_save_files_checked": live_checked,
                 "live_save_mismatches": live_mismatch, "live_save_missing": live_missing,
@@ -1459,6 +1476,8 @@ def check_hashes():
                 "live_saves_modified_since_baseline": len(live_drift_entries),
                 "live_saves_moved_after_baseline": sum(1 for e in live_drift_entries if e["modified_after_baseline"]),
                 "rebased": True,
+                "snapshot_rewritten": rewritten,
+                "snapshot_rebased_at_utc": rebased,
                 "live_unlisted_non_save_files": len(unlisted), "live_files_total": len(live_entries),
                 "live_unlisted_not_predating_session": len(unlisted_not_predating),
                 "live_optional_files_present": live_extra, "snapshot": "reports/live-save-snapshot.json"}
@@ -3780,7 +3799,18 @@ def main():
         "hs_manifests": {"game_after": "analysis/hashes-after-game.sha256", "saves_after": "analysis/hashes-after-saves.sha256"},
         "checks": CHECKS,
     }
-    json.dump(report, open(os.path.join(ROOT, "reports", "verification.json"), "w", encoding="utf-8"), indent=2)
+    rep_path = os.path.join(ROOT, "reports", "verification.json")
+    try:
+        prev = json.load(open(rep_path, encoding="utf-8"))
+    except Exception:
+        prev = None
+    def _stable_checks(r):
+        return [{k: v for k, v in c.items() if k != "seconds"} for c in r.get("checks", [])]
+    unchanged = bool(prev and prev.get("all_passed") == report["all_passed"]
+                     and prev.get("checks_total") == total and prev.get("checks_passed") == passed
+                     and _stable_checks(prev) == _stable_checks(report))
+    if not unchanged:
+        json.dump(report, open(rep_path, "w", encoding="utf-8"), indent=2)
     with open(os.path.join(ROOT, "logs", "verify.log"), "w", encoding="utf-8") as f:
         f.write("verification summary\n")
         f.write(f"generated_at_utc={report['generated_at_utc']}\n")

@@ -69,7 +69,15 @@ def main():
         "results": results,
     }
     out = os.path.join(ROOT, "reports", "save-dump-summary.json")
-    json.dump(summary, open(out, "w", encoding="utf-8"), indent=2)
+    keep_old = False
+    try:
+        prev = json.load(open(out, encoding="utf-8"))
+        keep_old = ({k: v for k, v in prev.items() if k != "elapsed_sec"}
+                    == {k: v for k, v in summary.items() if k != "elapsed_sec"})
+    except Exception:
+        keep_old = False
+    if not keep_old:
+        json.dump(summary, open(out, "w", encoding="utf-8"), indent=2)
     print(f"[savedump] ok={summary['ok']}/{summary['total']}")
     return 0 if summary["failed"] == 0 else 2
 
