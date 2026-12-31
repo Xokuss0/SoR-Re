@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-29T01:07:37Z",
-  "elapsed_sec": 38.93,
+  "generated_at_utc": "2026-12-31T01:31:02Z",
+  "elapsed_sec": 44.92,
   "checks_total": 26,
-  "checks_passed": 20,
-  "checks_failed": 6,
+  "checks_passed": 18,
+  "checks_failed": 8,
   "all_passed": false,
   "hs_manifests": {
     "game_after": "analysis/hashes-after-game.sha256",
@@ -13,7 +13,7 @@
     {
       "name": "deliverables",
       "ok": true,
-      "seconds": 0.12,
+      "seconds": 0.1,
       "detail": {
         "required_docs_checked": 21,
         "missing": [],
@@ -32,12 +32,68 @@
     },
     {
       "name": "docs_consistency",
-      "ok": true,
+      "ok": false,
       "seconds": 0.01,
       "detail": {
         "docs_checked": 18,
         "stale_hits": {},
-        "missing_required_terms": {},
+        "missing_required_terms": {
+          "README.md": [
+            "1,115 PNG",
+            "2,936",
+            "750 unresolved",
+            "231",
+            "live-save-snapshot.json",
+            "runtime/build-check-src",
+            "reports/build-check-patches.json",
+            "src-raw-ilspy.sha256",
+            "tool-provenance.json",
+            "build-check-projects.json",
+            "SOR_GAME",
+            "runtime-validation.json",
+            "analysis/09-runtime-validation.md",
+            "reports/unity-staging.json",
+            "3,018",
+            "2,348",
+            "12,528",
+            "game source assemblies",
+            "4,774",
+            "GameAssemblies",
+            "26 source-compiled",
+            "reports/unity-repairs.json",
+            "reports/unity-project-validation.json",
+            "reports/unity-linux-build.json",
+            "reports/unity-linux-launch.json",
+            "analysis/13-unity-project-repair-and-player.md",
+            "ClusterInputManager.asset",
+            "MemorySettings.asset",
+            "PresetManager.asset",
+            "VersionControlSettings.asset",
+            "NetworkRigidbodyUnreliable2D",
+            "Loaded Character Pack DLC (Folder)",
+            "32 support DLLs",
+            "original-player-vanilla-baseline.log",
+            "UUM-142569",
+            "UUM-156559",
+            "reports/unity-cached-reopen.json",
+            "reports/unity-cached-validation.json",
+            "unity-cached-reopen-root-cause.log",
+            "defaultCursor",
+            "XcursorImageLoadCursor",
+            "reports/unity-interactive-open.json",
+            "logs/unity-interactive-open.log",
+            "logs/unity-interactive-open.png",
+            "logs/unity-interactive-open-console.png",
+            "StartScreen.unity",
+            "gamescope",
+            "-openfile",
+            "Standalone: 0",
+            "Standalone: 6",
+            "reports/unity-linux-main-menu.json",
+            "logs/unity-linux-main-menu.png",
+            "scripts/unity_main_menu_probe.py"
+          ]
+        },
         "actual_inventory_sources": [
           "globalgamemanagers",
           "globalgamemanagers.assets",
@@ -69,7 +125,7 @@
     {
       "name": "inventory_181372",
       "ok": true,
-      "seconds": 0.21,
+      "seconds": 0.2,
       "detail": {
         "rows": 181372,
         "columns": [
@@ -91,7 +147,7 @@
     {
       "name": "code_index_and_sources",
       "ok": true,
-      "seconds": 0.62,
+      "seconds": 0.59,
       "detail": {
         "rows": 11422,
         "fields_recomputed": 67308,
@@ -121,7 +177,7 @@
     {
       "name": "code_index_ilspy_reconciliation",
       "ok": true,
-      "seconds": 0.29,
+      "seconds": 0.28,
       "detail": {
         "ilspycmd_list_lines": 2127,
         "ilspycmd_class_lines": 2125,
@@ -159,7 +215,7 @@
     {
       "name": "monoscripts_2997",
       "ok": true,
-      "seconds": 0.07,
+      "seconds": 0.04,
       "detail": {
         "total": 2997,
         "mapped": 2247,
@@ -190,7 +246,7 @@
     {
       "name": "monobehaviours_48751",
       "ok": true,
-      "seconds": 0.26,
+      "seconds": 0.24,
       "detail": {
         "total": 48751,
         "decoded": 48365,
@@ -244,7 +300,7 @@
     {
       "name": "assets_extraction",
       "ok": true,
-      "seconds": 0.01,
+      "seconds": 0.0,
       "detail": {
         "files": {
           "textures": 1118,
@@ -261,7 +317,7 @@
     {
       "name": "assetripper_export",
       "ok": true,
-      "seconds": 0.37,
+      "seconds": 0.38,
       "detail": {
         "checks": {
           "total_files_13054": true,
@@ -315,7 +371,7 @@
     {
       "name": "tool_provenance",
       "ok": true,
-      "seconds": 0.23,
+      "seconds": 0.21,
       "detail": {
         "assetripper_file_checks": {
           "AssetRipper.GUI.Free": true,
@@ -332,7 +388,7 @@
     {
       "name": "saves_12_of_12",
       "ok": true,
-      "seconds": 0.92,
+      "seconds": 0.9,
       "detail": {
         "dump_rerun_rc": 0,
         "files_dumped": 12,
@@ -379,7 +435,7 @@
     {
       "name": "tables_and_textassets",
       "ok": true,
-      "seconds": 0.21,
+      "seconds": 0.2,
       "detail": {
         "so_classes_declared": 32,
         "so_classes_with_instances": 13,
@@ -530,7 +586,7 @@
     {
       "name": "build_check_and_il_verify",
       "ok": true,
-      "seconds": 0.6,
+      "seconds": 0.54,
       "detail": {
         "build_assemblies": 26,
         "build_ok": 26,
@@ -574,7 +630,7 @@
     {
       "name": "runtime_validation",
       "ok": false,
-      "seconds": 12.25,
+      "seconds": 8.23,
       "detail": {
         "errors": [
           "report game hash fields match actual game files",
@@ -600,7 +656,7 @@
     {
       "name": "rebuilt_code_test",
       "ok": false,
-      "seconds": 3.07,
+      "seconds": 2.76,
       "detail": {
         "errors": [
           "rebuilt DLL hashes match runtime/build-check-src outputs",
@@ -655,7 +711,7 @@
     {
       "name": "unity_staged_project",
       "ok": false,
-      "seconds": 6.88,
+      "seconds": 8.72,
       "detail": {
         "errors": [
           "live staged working-copy validation failed: staged game source mismatch: Mirror/Mirror/NetworkManager.cs; staged source mismatch: Assembly-CSharp/Agent.cs; staged source mismatch: Assembly-CSharp/AgentHitbox.cs; staged source mismatch: Assembly-CSharp/AgentInteractions.cs; staged source mismatch: Assembly-CSharp/BasicAgent.cs",
@@ -676,7 +732,7 @@
         "monoscript_mappings": 17,
         "monoscript_present_refs": 898,
         "monoscript_old_dll_refs_remaining": 0,
-        "source_files": 2960,
+        "source_files": 2959,
         "namespace_conversions": 2348,
         "preserved_script_metas": 1572,
         "native_plugins": 2,
@@ -694,7 +750,7 @@
     {
       "name": "unity_first_compile",
       "ok": false,
-      "seconds": 3.65,
+      "seconds": 7.68,
       "detail": {
         "errors": [
           "compile report references passed staging report with matching hash",
@@ -739,7 +795,7 @@
     {
       "name": "unity_repairs",
       "ok": true,
-      "seconds": 1.76,
+      "seconds": 4.76,
       "detail": {
         "errors": [],
         "report_status": "passed",
@@ -763,10 +819,12 @@
     },
     {
       "name": "unity_project_validation",
-      "ok": true,
-      "seconds": 1.38,
+      "ok": false,
+      "seconds": 2.02,
       "detail": {
-        "errors": [],
+        "errors": [
+          "validation report references the current passed repairs report hash"
+        ],
         "report_status": "passed",
         "scenes": 4,
         "prefabs": 902,
@@ -783,7 +841,7 @@
     {
       "name": "unity_player_build_launch",
       "ok": true,
-      "seconds": 1.6,
+      "seconds": 2.18,
       "detail": {
         "errors": [],
         "build_status": "passed",
@@ -799,7 +857,7 @@
         "native_plugins_deployed": 2,
         "game_dlls_in_project": 0,
         "launch_stop_reason": "boot_markers_seen_and_settled",
-        "markers_seen_at_sec": 2.75,
+        "markers_seen_at_sec": 3.76,
         "galaxy_exceptions": 0,
         "other_exceptions": 0,
         "crash_markers": 0,
@@ -852,7 +910,7 @@
     {
       "name": "hashes_unchanged",
       "ok": false,
-      "seconds": 4.36,
+      "seconds": 4.8,
       "detail": {
         "game": {
           "manifest": "analysis/hashes-before-game.sha256",
@@ -1049,9 +1107,9 @@
     {
       "name": "reports_integrity",
       "ok": true,
-      "seconds": 0.03,
+      "seconds": 0.02,
       "detail": {
-        "reports_json_valid": 39,
+        "reports_json_valid": 44,
         "missing_required": [],
         "bad_json": [],
         "logs_count": 154
